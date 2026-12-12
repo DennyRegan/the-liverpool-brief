@@ -75,3 +75,29 @@
   .history-index .history-headline { font-size: 30px; }
   .history-list h3 { font-size: 23px; }
 }
+
+body .lb-fonts {--lb-body:var(--book);--lb-head:var(--book)}
+.history-index .history-header {border-bottom:3px double}
+.history-index .history-list li {padding-block:28px}
+.history-index .history-list h3 {font:650 clamp(24px,2.45vw,34px)/1.15 var(--book);letter-spacing:-.035em;margin:6px 0 10px}
+.history-index .history-list-meta {font:600 12px/1.6 var(--font-geist-sans);letter-spacing:.045em;text-transform:none}
+.history-index .history-list-excerpt {font-size:17px}
+.lbh .history-masthead {display:none}
+.lbh .lbh-entry-arrow {color:var(--accent);font-size:26px}
+.history-index .history-standfirst {font-size:21px}
+.era-links {display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:14px}
+.era-links a {color:var(--accent);padding-block:10px;font-size:15px;font-weight:550}
+.season-index li {scroll-margin-top:24px}
+@media(min-width:800px){
+ .lbh {display:grid;grid-template-columns:32% 1fr;column-gap:8%}
+ .lbh .history-header {grid-column:1/-1}
+ .lbh .lbh-about {margin-top:28px}
+ .history-index:not(.lbh) > .history-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+ .history-index.season-index > .history-list {grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}
+ .season-page .season-facts {display:grid;grid-template-columns:repeat(3,1fr);gap:0 30px}
+ .season-page > section {display:grid;grid-template-columns:24% minmax(0,1fr);column-gap:5%;padding:32px 0;border-bottom:1px solid var(--line)}
+ .season-page > section > * {grid-column:2}
+ .season-page > section .season-heading {grid-column:1;grid-row:1;margin:0;border:none;font-size:27px}
+}
+.ha-extras .era-links strong {width:100%;font:600 20px var(--book)}
+.ha-extras .era-links a {font:500 15px var(--font-geist-sans)}

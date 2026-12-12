@@ -1,3 +1,5 @@
+import {TypeSize} from "@/app/components/TypeSize";
+import { Save } from "@/app/components/Save";
 import { socialMetadata } from '@/lib/social-metadata';
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -80,20 +82,22 @@ export default async function ArchiveFeaturePage({
   return (
     <div className="min-h-screen">
       <SiteHeader active="articles" />
-      <main id="main-content" className="reading-page">
+      <main id="main-content" className="reading-page longread">
         <div className="reading-tools">
           <Link href="/articles" className="back-link">
             ‹ Articles
           </Link>
-          <ShareButton title={feature.title} />
+          <div className="book-actions"><TypeSize/><Save title={feature.title}/><ShareButton title={feature.title} /></div>
         </div>
 
+<header className="essay-title">
         <h1 className="article-title">{feature.title}</h1>
         <ArticleMeta {...feature} category={getArchiveCategory(feature)} author showColumn={false} />
         <p className="historical-date">
           Match date: {feature.historicalEventDate ? formatLongDate(feature.historicalEventDate) : feature.historicalPeriod}
         </p>
 
+        </header>
         <div className="article-body">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>{feature.body}</ReactMarkdown>
         </div>

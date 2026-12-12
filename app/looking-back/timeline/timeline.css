@@ -1,0 +1,603 @@
+.chronicle {
+  padding-block: 28px 72px;
+  --mono: var(--font-geist-mono), monospace;
+  overflow-wrap: anywhere;
+}
+.chronicle h1,
+.chronicle h2 {
+  font: 650 clamp(32px, 3vw, 40px) / 1.07 var(--book);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.chronicle h1 {
+  font-size: clamp(40px, 5vw, 66px);
+  margin: 6px 0 14px;
+}
+.time-title,
+.stepping,
+.bar-caption,
+.time-index header,
+.ledger footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+.time-title a,
+.turn-page small,
+.chapter-guide span,
+.time-index span,
+.time-index p,
+.ledger label {
+  font: 600 12px/1.4 var(--mono);
+  color: var(--accent-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.time-title em,
+.chronicle button:hover,
+.chronicle summary:hover,
+.time-routes button[aria-pressed="true"] {
+  color: var(--accent);
+}
+.find-year {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid;
+  padding: 13px 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.time-routes {
+  display: flex;
+  gap: 0 clamp(14px, 3vw, 42px);
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.time-routes button {
+  font-size: 14px;
+  font-weight: 550;
+  min-height: 44px;
+  border-bottom: 3px solid transparent;
+}
+.time-routes button[aria-pressed="true"] {
+  border-color: currentColor;
+}
+.reader {
+  background: var(--foreground);
+  scroll-margin-top: 12px;
+}
+.stepping,
+.ruler {
+  color: var(--background);
+}
+.stepping {
+  padding: 6px 14px 0;
+  font: 550 21px/1.2 var(--book);
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.stepping span {
+  margin-left: auto;
+}
+.stepping small {
+  margin-right: auto;
+  font: 13px var(--mono);
+  color: #e2c5a4;
+  white-space: nowrap;
+}
+.stepping button {
+  font: 26px/44px sans-serif;
+  width: 46px;
+  flex-shrink: 0;
+}
+.stepping button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.stepping button:enabled:hover,
+.tick-labels button:hover {
+  color: #ffc292;
+}
+.stepping :focus-visible,
+.ruler :focus-visible {
+  outline-color: white;
+  outline-offset: 1px;
+}
+.ruler {
+  margin: 0 38px;
+  position: relative;
+  height: 70px;
+}
+.marks {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  border-top: 1px solid #d6c9b0;
+}
+.marks i {
+  position: absolute;
+  bottom: -6px;
+  height: 13px;
+  background: #e7d7ba;
+  width: 1px;
+}
+.ruler input {
+  appearance: none;
+  background: transparent;
+  position: absolute;
+  left: -11px;
+  width: calc(100% + 22px);
+  height: 40px;
+  cursor: ew-resize;
+}
+.ruler input::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--background);
+  background: #c02930;
+  border-radius: 50%;
+}
+.ruler input::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--background);
+  background: #c02930;
+  border-radius: 50%;
+}
+.tick-labels button {
+  position: absolute;
+  top: 39px;
+  transform: translateX(-50%);
+  font: 12px/28px var(--mono);
+  min-width: 40px;
+}
+.moment,
+.turn-page {
+  background: var(--background);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+}
+.moment {
+  padding-block: clamp(24px, 3vw, 44px);
+  align-items: center;
+}
+.moment figure img {
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+.moment figcaption {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 6px;
+  text-align: right;
+}
+.when {
+  font: 550 clamp(23px, 2vw, 30px) / 1.2 var(--book);
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.moment h2 {
+  font-size: clamp(34px, 3.5vw, 50px);
+  outline: none;
+}
+.account,
+.method p,
+.chronicle noscript p {
+  margin-top: 18px;
+  font: 400 19px/1.55 var(--book);
+}
+.fixture-score {
+  font: 650 18px var(--book);
+  margin-top: 16px;
+  color: var(--accent);
+}
+.time-tools {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  font-size: 13px;
+}
+.time-tools button {
+  flex-shrink: 0;
+}
+.chronicle summary,
+.time-tools button {
+  cursor: pointer;
+  font-weight: 550;
+  padding-block: 12px;
+}
+.time-tools a,
+.connections a,
+.method a,
+.ledger a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
+.time-tools a,
+.connections a {
+  display: block;
+  padding-block: 5px;
+}
+.memory {
+  display: block;
+  padding-block: 56px;
+}
+.memory .moment-copy {
+  max-width: 670px;
+  margin: auto;
+}
+.memory .when {
+  color: var(--muted);
+}
+.turn-page {
+  border-block: 1px solid var(--foreground);
+}
+.turn-page button {
+  font: 600 20px/1.2 var(--book);
+  padding-block: 20px;
+  text-align: left;
+  letter-spacing: -0.02em;
+}
+.turn-page button:last-child {
+  text-align: right;
+}
+.turn-page small,
+.chapter-guide span,
+.time-index span {
+  display: block;
+  margin-bottom: 5px;
+}
+.connections,
+.compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  background: var(--panel);
+  padding: 30px;
+}
+.connections h2 {
+  margin-bottom: 14px;
+  font-size: 27px;
+}
+.connections p,
+.connections a {
+  font-size: 15px;
+  line-height: 1.65;
+}
+.connections a:hover,
+.ledger a:hover,
+.method a:hover,
+.time-tools a:hover {
+  text-decoration-thickness: 2px;
+}
+.chapter-guide,
+.league-strip {
+  margin-top: 48px;
+}
+.chapter-guide div {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 28px;
+}
+.chapter-guide button {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  font: 600 23px/1.18 var(--book);
+  letter-spacing: -0.03em;
+}
+.chapter-guide button[aria-current] {
+  box-shadow: inset 0 3px var(--accent);
+  color: var(--accent);
+}
+.league-strip {
+  padding-top: 26px;
+  border-top: 3px double;
+}
+.league-strip > p {
+  max-width: 70ch;
+  margin-block: 14px 20px;
+  color: var(--muted);
+}
+.bar-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: 12px;
+}
+.bar-key span:before {
+  display: inline-block;
+  content: "";
+  width: 11px;
+  height: 11px;
+  margin-right: 6px;
+}
+.bars {
+  display: flex;
+  height: 144px;
+  margin-top: 18px;
+  background: repeating-linear-gradient(to top, var(--line) 0 1px, transparent 1px 25%);
+}
+.bars > * {
+  flex: 1;
+  display: flex;
+  align-items: end;
+  min-width: 0;
+}
+.bars i,
+.bar-key span:before {
+  background: var(--foreground);
+}
+.bars i {
+  width: calc(100% - 1px);
+}
+.bars [data-level="Second Division"],
+.bar-key span:nth-child(2):before {
+  background: #988264;
+}
+.bars [data-level="Lancashire League"],
+.bar-key span:last-child:before {
+  background: #467776;
+}
+.bars :is(.picked, .compared, :hover) i {
+  background: var(--accent);
+}
+.bar-caption {
+  font: 12px var(--mono);
+  padding: 10px 0 18px;
+  text-align: center;
+}
+.ledger select {
+  display: block;
+  color: var(--foreground);
+  border-bottom: 1px solid var(--line);
+  width: 100%;
+  font: 600 30px var(--book);
+  cursor: pointer;
+  padding: 6px 0;
+  margin: 4px 0 14px;
+}
+.ledger p {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.ledger strong {
+  font: 600 60px/1 var(--book);
+  color: var(--accent);
+}
+.ledger div,
+.ledger footer {
+  font-size: 14px;
+  line-height: 1.75;
+}
+.ledger footer {
+  justify-content: start;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.method {
+  margin-top: 26px;
+}
+.method p {
+  max-width: 72ch;
+  font-size: 17px;
+}
+.time-index {
+  margin: auto;
+  width: min(600px, 94vw);
+  max-height: 86dvh;
+  background: var(--background);
+  color: var(--foreground);
+  padding: 24px;
+  border-top: 5px solid var(--accent);
+}
+.time-index[open] {
+  display: flex;
+  flex-direction: column;
+}
+.time-index::backdrop {
+  background: #121722bb;
+}
+.time-index header button {
+  font: 30px/44px sans-serif;
+  width: 44px;
+}
+.time-index input {
+  background: white;
+  padding: 12px;
+  border: 1px solid var(--line);
+  margin-block: 14px;
+  min-height: 50px;
+}
+.time-index > div {
+  overflow: auto;
+  margin-top: 12px;
+  overscroll-behavior: contain;
+}
+.time-index > div button {
+  display: block;
+  width: 100%;
+  padding: 13px 5px;
+  text-align: left;
+  font: 600 19px/1.2 var(--book);
+  border-top: 1px solid var(--line);
+}
+.time-index > div button:focus-visible {
+  outline-offset: -2px;
+}
+.clear-route {
+  align-self: start;
+  text-decoration: underline;
+  padding-block: 6px;
+}
+body:has(.time-index[open]) {
+  overflow: hidden;
+}
+@media (max-width: 900px) {
+  .tick-labels button:not(.edge, .major, .mid) {
+    display: none;
+  }
+  .chapter-guide div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .time-routes {
+    column-gap: 16px;
+  }
+  .time-routes button {
+    font-size: 13px;
+  }
+}
+@media (max-width: 720px) {
+  .chronicle {
+    padding-block: 14px 40px;
+  }
+  .time-title {
+    position: relative;
+    display: block;
+  }
+  .find-year {
+    position: absolute;
+    right: 0;
+    top: -6px;
+    padding: 0;
+    min-height: 38px;
+    border: none;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .time-title h1 {
+    font-size: clamp(29px, 8.5vw, 46px);
+    margin: 12px 0 6px;
+  }
+  .time-routes {
+    gap: 0 15px;
+  }
+  .time-routes button {
+    min-height: 38px;
+  }
+  .stepping {
+    font-size: 16px;
+    gap: 6px;
+    padding: 3px 0 0;
+  }
+  .stepping small {
+    font-size: 10px;
+  }
+  .stepping button {
+    width: 36px;
+  }
+  .ruler {
+    margin: 0 24px;
+    height: 62px;
+  }
+  .tick-labels button {
+    font-size: 11px;
+    top: 32px;
+  }
+  .tick-labels button:not(.edge, .major) {
+    display: none;
+  }
+  .moment {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+  .moment figure img {
+    aspect-ratio: 2.1;
+  }
+  .moment h2 {
+    font-size: 32px;
+  }
+  .account {
+    font-size: 18px;
+    margin-top: 12px;
+  }
+  .time-tools {
+    margin-top: 14px;
+  }
+  .turn-page button {
+    font-size: 16px;
+  }
+  .turn-page small,
+  .chapter-guide span {
+    font-size: 10px;
+  }
+  .connections,
+  .compare {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 22px;
+  }
+  .chapter-guide div {
+    gap: 0 14px;
+  }
+  .chapter-guide button {
+    font-size: 19px;
+  }
+  .chapter-guide,
+  .league-strip {
+    margin-top: 32px;
+  }
+  .bars {
+    height: 100px;
+  }
+  .bar-caption {
+    font-size: 10px;
+    gap: 6px;
+  }
+  .time-index {
+    padding: 16px;
+  }
+}
+@media (max-width: 720px) {
+  .moment:not(.memory) .moment-copy {
+    display: contents;
+  }
+  .moment:not(.memory) .moment-copy > div:first-child {
+    order: -2;
+  }
+  .moment figure {
+    order: -1;
+  }
+  .moment:not(.memory) .account,
+  .moment:not(.memory) .time-tools,
+  .moment .fixture-score {
+    margin-top: 0;
+  }
+  .moment figure img {
+    aspect-ratio: 2.35;
+  }
+  .ruler {
+    height: 68px;
+  }
+  .tick-labels button {
+    top: 39px;
+  }
+}
+.record-print{background:var(--panel);padding:clamp(18px,3vw,36px);border-block:4px double var(--foreground)}
+.record-print p,.record-print dt{font:600 12px var(--font-geist-sans);color:var(--accent-dark);text-transform:uppercase;letter-spacing:.065em}
+.record-print h3{font:650 clamp(27px,3vw,44px)/1.1 var(--book);letter-spacing:-.04em;margin:12px 0}
+.record-print dl{margin-top:20px}
+.record-print dl div{display:grid;grid-template-columns:30% 1fr;gap:10px;padding:10px 0;align-items:baseline;border-top:1px solid var(--line)}
+.record-print dd{font:500 18px var(--book)}
+.record-print a{color:var(--accent-dark);display:inline-block;font-size:14px;text-decoration:underline;margin:6px 0}
+.connections.reading-only{display:block;border-bottom:1px solid var(--line);background:none;padding:24px 0}
+.time-tools{flex-wrap:wrap;gap:6px 12px}
+@media(max-width:720px){
+.record-print{padding:14px}
+.record-print dd{font-size:16px}
+.record-print dt{font-size:10px}
+}

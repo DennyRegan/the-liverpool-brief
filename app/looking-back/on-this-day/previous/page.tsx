@@ -20,7 +20,7 @@ export default function OnThisDayPreviousPage() {
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
       <div className="reading-tools"><Link href={ON_THIS_DAY_PATH} className="back-link">‹ On This Day</Link></div>
-      <HistoryHeader title="Previous weeks" standfirst="Earlier weeks of On This Day." />
+      <HistoryHeader plate="annuals" title="Previous weeks" standfirst="Earlier weeks of On This Day." />
       {previousWeeks.length ? previousWeeks.map(week => <section key={week.sunday} className="history-decade" aria-labelledby={`week-${week.sunday}`}>
         <h2 id={`week-${week.sunday}`} className="history-decade-heading">{week.heading}</h2>
         <ol className="history-list">

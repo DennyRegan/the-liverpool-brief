@@ -59,11 +59,11 @@ test('the sitemap lists live pieces only', () => {
   assert.ok(urls.some(url => url.endsWith('/looking-back/match-revisited')));
 });
 
-test('the homepage and the Looking Back hub feature the latest live piece', () => {
+test('home selects live finals while the hub counts all live matches', () => {
   const home = fs.readFileSync('app/page.tsx', 'utf8');
-  assert.match(home, /<MatchRevisitedHome \/>/);
-  assert.ok(home.indexOf('<FootballObservedHome') < home.indexOf('<MatchRevisitedHome'), 'after Football Observed');
-  assert.match(fs.readFileSync('app/components/MatchRevisitedHome.tsx', 'utf8'), /getLatestMatchRevisited\(\)/);
+  assert.match(home, /getLiveMatchRevisited\(\)/);
+  assert.match(home, /game.competition/);
+  assert.doesNotMatch(home, /getLatestMatchRevisited/);
   assert.match(fs.readFileSync('app/looking-back/page.tsx', 'utf8'), /matchRevisited/);
   const root = makeRoot([past, future]);
   assert.equal(history.getLookingBackHub(now, root).matchRevisited.latest.slug, 'test-past');
@@ -79,4 +79,21 @@ test('Match Revisited joins Continue reading through its player and opponent tag
   assert.equal(mine.season, '1983-84');
   assert.deepEqual(mine.players, ['kenny-dalglish']);
   assert.ok(connection(mine, { ...mine, href: '/x', series: undefined }));
+});
+
+test('the staged collection has distinct fixtures, resolvable seasons and unique sitemap paths', async () => {
+  const { getSeasons } = await import('../lib/content/seasons.ts');
+  const { seasonOf, getConnectedPieces } = await import('../lib/content/related.ts');
+  const seasons = new Set(getSeasons().map(s => s.season));
+  const pieces = history.getLiveMatchRevisited();
+  const links = getConnectedPieces();
+  const sitemap = getPublicSitemap().map(item => new URL(item.url).pathname);
+  assert.equal(new Set(pieces.map(p => p.eventDate + p.opponent)).size, pieces.length);
+  for (const p of pieces) {
+    const url = history.MATCH_REVISITED_PATH + '/' + p.slug;
+    assert.ok(seasons.has(seasonOf(p.eventDate)), url);
+    assert.equal(links.find(item => item.href === url)?.season, seasonOf(p.eventDate));
+    assert.equal(sitemap.filter(path => path === url).length, 1);
+    assert.equal(p.decade, p.eventDate.slice(0, 3) + '0s');
+  }
 });

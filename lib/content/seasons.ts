@@ -3,10 +3,9 @@ import path from "node:path";
 import { z } from "zod";
 
 // Season-by-season records, restored under Looking Back on 12 November 2026 at
-// Denny's request. This is NOT a return of the History section: no eras, entity
-// registry or cross-links. Files: content/looking-back/seasons/[season].json.
-// People and competitions are stored by ID; their display names come from the plain
-// id-to-name list content/looking-back/season-names.json and show as text only.
+// Denny's request. Files: content/looking-back/seasons/[season].json.
+// Resolve display names via season-names.json. The presentation layer may link
+// exact IDs to live biographies. Never store reverse lists in season data.
 
 export const SEASONS_PATH = "/looking-back/seasons";
 

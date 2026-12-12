@@ -1,3 +1,5 @@
+import {getLiveBiographies,BIOGRAPHIES_PATH} from "@/lib/content/history";
+import {Career} from "@/app/components/Records";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -30,7 +32,7 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
     <SiteHeader active="articles" />
     <main id="main-content" className="site-width collection">
       <p className="eyebrow">Player</p>
-      <h1 className="collection-title">{playerName(slug)}</h1>
+      <header className="player-index"><h1>{playerName(slug)}</h1>{getLiveBiographies().some(p=>p.slug===slug)&&<Link href={BIOGRAPHIES_PATH+"/"+slug}>Read the biography →</Link>}</header><Career id={slug}/>
       <div className="article-grid">{articles.map(article => <article key={article.href} className="article-card">
         <ArticleMeta {...article} />
         <h2><Link href={article.href}>{article.title}</Link></h2>

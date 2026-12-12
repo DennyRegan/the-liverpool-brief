@@ -60,7 +60,7 @@ export default async function SeasonMapPage({ params }: Params) {
       <p className="ha-backline"><Link href={`${SEASONS_PATH}/${season}`}>Back to {label} <span aria-hidden="true">→</span></Link></p>
       <header className="ha-head">
         <p className="ha-kicker">Seasons · The map</p>
-        <h1 className="ha-headline">Liverpool {label}, game by game</h1>
+        <h1 className="ha-headline">Liverpool <span className="map-year">{label}</span>, game by game</h1>
         <p className="ha-standfirst">{describe(map.games.length, label)}</p>
         <p className="ha-dateline">{map.games.length} games · {first.date.replace(/^\S+ /, "")} to {last.date.replace(/^\S+ /, "")}{keyGames > 0 && ` · ${keyGames} key games`}</p>
       </header>

@@ -15,7 +15,7 @@ export default function FeaturesPage() {
   return <>
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
-      <HistoryHeader title="Features" standfirst="Longer historical pieces." count={plural(features.length, "feature")} />
+      <HistoryHeader plate="mersey" title="Features" standfirst="Longer historical pieces." count={plural(features.length, "feature")} />
       {features.length ? <ol className="history-list">
         {features.map(article => <li key={article.slug}>
           <p className="history-list-meta">{article.historicalPeriod}</p>

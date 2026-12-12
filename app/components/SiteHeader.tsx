@@ -1,20 +1,26 @@
 import Link from "next/link";
+import { getNewsletterConfig } from "@/lib/newsletter-config";
 
-export function SiteHeader({ active }: { active?: "home" | "articles" | "about" | "football-observed" | "looking-back" }) {
-  return (
-    <header className="site-header">
-      <a href="#main-content" className="skip-link">Skip to content</a>
-      <div className="site-width">
-        <Link href="/" className="masthead">The Liverpool<span> Brief</span><span className="masthead-dot">.</span></Link>
-        <div className="header-bottom">
-          <p>Independent Liverpool writing by Denny Regan.</p>
-          <nav aria-label="Main navigation">
-            {([{ href: "/", label: "Home", key: "home" }, { href: "/articles", label: "Articles", key: "articles" }, { href: "/regan-on-football", label: "Football Observed", key: "football-observed" }, { href: "/looking-back", label: "Looking Back", key: "looking-back" }] as const).map(item => (
-              <Link key={item.key} href={item.href} aria-current={active === item.key ? "page" : undefined}>{item.label}</Link>
-            ))}
-          </nav>
-        </div>
+const sections = [
+  ["/", "Home", "home"],
+  ["/articles", "Articles", "articles"],
+  ["/regan-on-football", "Football Observed", "football-observed"],
+  ["/looking-back", "Looking Back", "looking-back"],
+] as const;
+
+export function SiteHeader({ active }: { active?: typeof sections[number][2] | "about" }) {
+  return <header className={active === "home" ? "press cover" : "press"}>
+    <a href="#main-content" className="skip-link">Skip to content</a>
+    <div className="site-width">
+      <div className="imprint">
+        <Link href="/about"><span>Independent </span>Liverpool FC writing</Link>
+        <Link href="/library" className="shelf-link" aria-label="Search the library and saved reading"><svg width="14" height="14" viewBox="0 0 20 20" stroke="currentColor" fill="none" strokeWidth="2" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 6 6"/></svg>Library</Link>
+        <Link href={getNewsletterConfig() ? "/newsletter" : "/about"}>{getNewsletterConfig() ? "Newsletter ↗" : "About ↗"}</Link>
       </div>
-    </header>
-  );
+      <Link href="/" className="nameplate">The Liverpool <em>Brief</em></Link>
+      <nav aria-label="Main navigation">
+        {sections.map(([href, label, key]) => <Link key={href} href={href} aria-current={active === key ? "page" : undefined}>{label}</Link>)}
+      </nav>
+    </div>
+  </header>;
 }

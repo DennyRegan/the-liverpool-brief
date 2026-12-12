@@ -1,0 +1,612 @@
+.results-book {
+  max-width: 1040px;
+  padding: 32px 0 64px;
+  overflow-wrap: anywhere;
+  --navy: var(--foreground);
+  --red: var(--accent-dark);
+  --cream: var(--background);
+}
+.results-book header,
+.book-controls,
+.form-heading,
+.edition-links,
+.strip-key,
+.game-notes,
+.date-adjacent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.results-book h1,
+.results-book h2,
+.results-book h3 {
+  font: 650 clamp(27px, 3vw, 38px) / 1.07 var(--book);
+  letter-spacing: -0.045em;
+}
+.results-book h1 {
+  font-size: clamp(42px, 6vw, 80px);
+  margin: 10px 0 20px;
+}
+.results-book em,
+.results-book a:hover,
+.results-book button:hover,
+.edition-links a,
+.book-notice button,
+.game-notes a,
+.sample-dates button,
+.comparison-cards a,
+.date-adjacent a {
+  color: var(--red);
+}
+.results-book header p {
+  text-align: right;
+  font-size: 14px;
+}
+.results-book header strong {
+  font: 650 28px var(--book);
+  color: var(--red);
+}
+.results-book nav {
+  display: flex;
+  gap: 0 clamp(14px, 4vw, 52px);
+  border-top: 3px double;
+  flex-wrap: wrap;
+}
+.results-book nav a {
+  border-bottom: 4px solid transparent;
+  font: 600 15px/48px var(--font-geist-sans);
+}
+.results-book nav a[aria-current] {
+  color: var(--red);
+  border-color: var(--red);
+}
+.book-controls {
+  background: var(--navy);
+  color: var(--cream);
+  padding: 24px 32px;
+}
+.book-controls label,
+.edition-id,
+.day-ticket small,
+.book-totals dt {
+  font: 600 12px/1.5 var(--font-geist-sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.book-controls label,
+.edition-id small {
+  color: #efcd99;
+}
+.results-book select,
+.results-book input {
+  cursor: pointer;
+}
+.book-controls select,
+.book-controls input {
+  display: block;
+  max-width: 100%;
+  border-bottom: 1px solid #9c9280;
+  color: var(--cream);
+  color-scheme: dark;
+  padding-right: 14px;
+  font: 550 clamp(28px, 3.5vw, 44px) / 1.3 var(--book);
+  letter-spacing: -0.035em;
+}
+.book-controls select option {
+  font-size: 18px;
+  background: var(--navy);
+}
+.book-controls label {
+  max-width: 100%;
+  min-width: 0;
+}
+.book-controls :focus-visible,
+.day-ticket :focus-visible {
+  outline-color: white;
+}
+.edition-id {
+  text-align: right;
+}
+.edition-id strong {
+  display: block;
+  font: 550 clamp(22px, 2.7vw, 32px) / 1.3 var(--book);
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+.arrow-set {
+  margin-right: auto;
+}
+.arrow-set button {
+  width: 42px;
+  height: 42px;
+  font-size: 22px;
+  border: 1px solid #ffffff60;
+  margin-right: 4px;
+}
+.arrow-set button:enabled:hover,
+.day-ticket a:hover {
+  color: #efcd99;
+}
+.arrow-set button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.edition-links,
+.date-adjacent,
+.game-notes {
+  justify-content: start;
+  gap: 4px 22px;
+  font-size: 14px;
+  font-weight: 550;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.edition-links a,
+.date-adjacent a {
+  padding: 9px 0;
+}
+.edition-links button {
+  margin-left: auto;
+}
+.form-heading {
+  margin: 30px 0 18px;
+}
+.game-filters {
+  display: flex;
+  gap: 8px;
+}
+.game-filters select {
+  font-size: 14px;
+  font-weight: 550;
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+.book-totals dl {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  border-top: 1px solid var(--navy);
+  background: var(--panel);
+}
+.book-totals dl div {
+  text-align: center;
+  padding: 16px 0;
+}
+.book-totals dd {
+  font: 600 clamp(26px, 3vw, 40px) / 1.25 var(--book);
+  font-variant-numeric: tabular-nums;
+}
+.book-totals dt {
+  color: var(--muted);
+}
+.share-line,
+.season-strip {
+  display: flex;
+}
+.share-line span {
+  height: 6px;
+}
+.mark-W,
+.share-line span:first-child {
+  background: var(--red);
+  color: white;
+}
+.mark-D,
+.share-line span:nth-child(2) {
+  background: #d8c9b0;
+  color: var(--navy);
+}
+.mark-L,
+.share-line span:last-child {
+  background: var(--navy);
+  color: white;
+}
+.season-strip {
+  gap: 3px;
+  margin-top: 24px;
+}
+.season-strip button {
+  flex: 1;
+  font: 550 11px/38px var(--font-geist-mono);
+  min-width: 0;
+}
+.season-strip button:is(:hover, [aria-pressed="true"]) {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+  color: var(--cream);
+  background: #605242;
+}
+.strip-key {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0 22px;
+}
+.game-lines {
+  margin-top: 18px;
+}
+.game-lines li {
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 18px;
+}
+.game-lines li > button {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 120px 1fr 36px 60px;
+  gap: 12px;
+  padding: 14px 10px;
+  width: 100%;
+  font: 600 22px var(--book);
+}
+.game-lines time {
+  font: 500 13px var(--font-geist-mono);
+  text-align: left;
+}
+.game-lines button:is(:hover, [aria-expanded="true"]),
+.game-notes {
+  background: var(--panel);
+}
+.game-notes {
+  padding: 4px 16px 18px;
+  justify-content: center;
+  font-weight: 450;
+}
+.game-notes a,
+.results-book footer a,
+.comparison-cards a,
+.sample-dates button:hover,
+.book-notice button {
+  text-decoration: underline;
+}
+.fixture-line {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 18px;
+  font: 550 clamp(18px, 1.75vw, 23px) / 1.15 var(--book);
+  letter-spacing: -0.025em;
+}
+.fixture-line span:first-child {
+  text-align: right;
+}
+.fixture-line span:last-child {
+  text-align: left;
+}
+.fixture-line b {
+  font: 700 1.23em/1.1 var(--book);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.book-result {
+  font: 600 13px/28px var(--font-geist-mono);
+  width: 28px;
+}
+.results-book footer,
+.book-notice {
+  padding: 18px 0;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.results-book footer summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.results-book footer p {
+  max-width: 78ch;
+  margin-bottom: 10px;
+}
+.results-book footer small {
+  font-size: 13px;
+}
+.results-book footer a {
+  color: var(--red);
+}
+.compare-book label {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.compare-book input {
+  accent-color: var(--red);
+}
+.plot {
+  position: relative;
+  height: clamp(180px, 25vw, 320px);
+  margin: 36px 18px 36px 42px;
+  border-bottom: 1px solid;
+}
+.plot span {
+  position: absolute;
+  left: 0;
+  border-top: 1px solid var(--line);
+  width: 100%;
+  text-indent: -40px;
+  font: 12px var(--font-geist-mono);
+}
+.plot svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.plot i,
+.plot b {
+  position: absolute;
+}
+.plot i {
+  height: 100%;
+  top: 0;
+  border-left: 1px solid;
+}
+.plot b {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid var(--cream);
+}
+.plot input {
+  position: absolute;
+  bottom: -29px;
+  left: -8px;
+  width: calc(100% + 16px);
+  height: 32px;
+}
+.round {
+  font: 500 13px var(--font-geist-sans);
+  text-align: center;
+}
+.comparison-cards,
+.day-ticket {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 20px;
+}
+.comparison-cards section {
+  border-top: 5px solid;
+  background: var(--panel);
+  padding: 24px;
+}
+.comparison-cards section:first-child {
+  border-color: var(--red);
+}
+.comparison-cards section:first-child h3 {
+  color: var(--red);
+}
+.comparison-cards p {
+  font-size: 14px;
+}
+.comparison-cards [aria-live] {
+  margin: 16px 0;
+  text-align: center;
+  min-height: 136px;
+}
+.comparison-cards strong {
+  font: 600 34px var(--book);
+}
+.comparison-cards .fixture-line {
+  margin: 14px 0;
+  font-size: 18px;
+}
+.comparison-cards dl {
+  margin-bottom: 18px;
+}
+.comparison-cards dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  border-top: 1px solid var(--line);
+  padding-block: 9px;
+  font-size: 15px;
+}
+.comparison-cards dd {
+  font-weight: 600;
+}
+.day-finder .book-controls input {
+  font-size: 26px;
+}
+.day-finder .book-controls p {
+  font-size: 14px;
+}
+.day-ticket {
+  background: var(--panel);
+  padding: 32px;
+  align-items: center;
+  border-block: 3px double;
+}
+.day-ticket small {
+  color: var(--red);
+}
+.day-ticket > div + div {
+  text-align: center;
+  border-left: 1px dashed var(--line);
+}
+.day-ticket a {
+  display: inline-block;
+  color: var(--red);
+  margin-top: 14px;
+}
+.day-ticket h3,
+.sample-dates h3 {
+  margin-block: 10px;
+}
+.day-finder h2,
+.sample-dates {
+  margin-top: 36px;
+}
+.date-adjacent {
+  justify-content: space-between;
+}
+.sample-dates button {
+  padding: 12px 18px 12px 0;
+}
+@media (max-width: 740px) {
+  .results-book {
+    padding-top: 18px;
+  }
+  .results-book header {
+    gap: 0;
+    display: block;
+  }
+  .results-book h1 {
+    margin-bottom: 8px;
+  }
+  .results-book header p {
+    text-align: left;
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+  .results-book header br {
+    display: none;
+  }
+  .results-book header strong {
+    font-size: 18px;
+  }
+  .results-book header br:after {
+    content: " ";
+  }
+  .results-book nav {
+    justify-content: space-between;
+    gap: 0 14px;
+  }
+  .results-book nav a {
+    font-size: 13px;
+    line-height: 38px;
+  }
+  .book-controls {
+    padding: 14px;
+    gap: 10px;
+  }
+  .book-controls select,
+  .book-controls input {
+    font-size: 23px;
+  }
+  .book-controls label,
+  .edition-id,
+  .book-totals dt {
+    font-size: 10px;
+  }
+  .edition-id {
+    text-align: left;
+  }
+  .edition-id strong {
+    font-size: 19px;
+  }
+  .arrow-set button {
+    width: 34px;
+    height: 38px;
+  }
+  .edition-links {
+    font-size: 13px;
+    gap: 0 12px;
+  }
+  .book-totals dl {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .book-totals dl div {
+    padding: 8px 0;
+  }
+  .form-heading {
+    gap: 10px;
+    margin: 18px 0 12px;
+  }
+  .game-filters select {
+    font-size: 13px;
+  }
+  .season-strip {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+  }
+  .season-strip button {
+    line-height: 32px;
+  }
+  .game-lines li > button {
+    grid-template-columns: 1fr 26px 20px;
+    gap: 7px;
+    padding: 10px 0;
+  }
+  .game-lines time {
+    grid-column: 1/-1;
+    font-size: 11px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .fixture-line {
+    font-size: 16px;
+    gap: 8px;
+  }
+  .book-result {
+    width: 24px;
+    line-height: 24px;
+  }
+  .strip-key {
+    gap: 4px;
+  }
+  .comparison-cards {
+    gap: 8px;
+  }
+  .comparison-cards section {
+    padding: 10px;
+  }
+  .comparison-cards .fixture-line {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+  }
+  .comparison-cards .fixture-line span {
+    text-align: center;
+  }
+  .comparison-cards [aria-live] {
+    min-height: 215px;
+  }
+  .comparison-cards dl div {
+    font-size: 13px;
+  }
+  .comparison-cards strong {
+    font-size: 25px;
+  }
+  .comparison-cards h3 {
+    font-size: 23px;
+  }
+  .comparison-cards p {
+    font-size: 12px;
+  }
+  .day-ticket {
+    display: block;
+    text-align: center;
+    padding: 16px;
+  }
+  .day-ticket > div + div {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-left: none;
+    border-top: 1px dashed var(--line);
+  }
+}
+.book-controls select,
+.book-controls input {
+  margin-top: 6px;
+}
+.book-controls :focus-visible {
+  outline-offset: 1px;
+}
+@media (max-width: 560px) {
+  .results-book nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .results-book nav a {
+    width: fit-content;
+  }
+  .results-book header p {
+    font-size: 12px;
+  }
+  .edition-links {
+    gap: 0 14px;
+  }
+}

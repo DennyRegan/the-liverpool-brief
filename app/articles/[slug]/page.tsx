@@ -1,3 +1,5 @@
+import {TypeSize} from "@/app/components/TypeSize";
+import { Save } from "@/app/components/Save";
 import { articleMetadata } from '@/lib/social-metadata';
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -59,18 +61,20 @@ export default async function ArticlePage({
   return (
     <div className="min-h-screen">
       <SiteHeader active={column ? "football-observed" : "articles"} />
-      <main id="main-content" className="reading-page">
+      <main id="main-content" className="reading-page longread">
         <div className="reading-tools">
           <Link href="/articles" className="back-link">
             ‹ Articles
           </Link>
-          <ShareButton title={article.title} />
+          <div className="book-actions"><TypeSize/><Save title={article.title}/><ShareButton title={article.title} /></div>
         </div>
 
+<header className="essay-title">
         {column && <ReganOnFootballMasthead compact byline={isFootballObservedOpinion(article) ? null : undefined} />}
         <h1 className="article-title">{article.title}</h1>
         {/* Every article and Football Observed edition carries the byline under its headline. */}
         <ArticleMeta {...article} author showColumn={false} />
+        </header>
         {article.researchCutoff && <p className="text-sm text-[var(--muted)] mb-8">Research checked to {formatLongDate(article.researchCutoff)}.</p>}
 
         {column && <EditionContents body={article.body} title={article.title} />}

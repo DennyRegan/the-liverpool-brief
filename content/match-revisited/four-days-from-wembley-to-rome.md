@@ -9,7 +9,8 @@ scoreline: "3–1"
 competition: "European Cup final"
 decade: "1970s"
 excerpt: "On a Saturday in May 1977 Liverpool lost the FA Cup final, and with it the treble. On the Wednesday they faced Borussia Mönchengladbach in Rome for the trophy the club had chased for 13 years."
-players: ["kevin-keegan", "terry-mcdermott"]
+players: ["kevin-keegan","terry-mcdermott"]
+opponents: ["borussia-monchengladbach"]
 ---
 On Saturday 21 May 1977 Liverpool lost at Wembley. They were already league champions, having won the title with two games to spare, and they finished the season a point ahead of Manchester City. Manchester United beat them 2–1 in the FA Cup final, with all three goals coming in a five-minute spell early in the second half. With that went the chance to become the first English club to win the league, the FA Cup and the European Cup in the same season.
 

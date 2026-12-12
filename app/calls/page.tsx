@@ -1,3 +1,4 @@
+import { Opening } from "@/app/components/Print";
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { formatListDate } from "@/lib/format";
@@ -17,7 +18,7 @@ export default function CallsPage() {
   return <>
     <SiteHeader />
     <main id="main-content" className="site-width collection calls-page">
-      <h1 className="collection-title">Calls</h1>
+      <Opening plate="manager"><h1 className="collection-title">Calls</h1></Opening>
       <p className="calls-intro">Predictions made on this site, and how they turned out.</p>
       {calls.length ? <ol className="calls-list">
         {calls.map((call, index) => <li key={`${call.href}-${index}`} className="call">

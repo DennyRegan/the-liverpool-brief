@@ -1,3 +1,5 @@
+import {Fixture} from "@/app/components/Records";
+import { getSeasons, seasonLabel, SEASONS_PATH } from "@/lib/content/seasons";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -5,7 +7,7 @@ import { HistoryArticle } from "@/app/components/HistoryArticle";
 import { getVisibleMatchRevisited, getVisibleMatchRevisitedPiece, MATCH_REVISITED_PATH } from "@/lib/content/history";
 import { formatDayDate } from "@/lib/content/go-live";
 import { formatDayMonthYear, readTime } from "@/lib/content/history-article";
-import { getRelatedPieces } from "@/lib/content/related";
+import { getRelatedPieces, seasonOf } from "@/lib/content/related";
 import { socialMetadata } from "@/lib/social-metadata";
 
 // dynamicParams lets a piece whose Monday arrives later render on request instead
@@ -26,21 +28,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function MatchRevisitedPiecePage({ params }: { params: Promise<{ slug: string }> }) {
   const slug = (await params).slug;
-  const pieces = getVisibleMatchRevisited();
+  const pieces = getVisibleMatchRevisited().sort((a, b) => b.eventDate.localeCompare(a.eventDate));
   const index = pieces.findIndex(item => item.slug === slug);
   if (index < 0) notFound();
   const piece = pieces[index];
+  const season = getSeasons().find(s => s.season === seasonOf(piece.eventDate));
   // The list is newest first, so the next index is the previous (older) piece.
   const older = pieces[index + 1], newer = pieces[index - 1];
   const step = (item: typeof piece | undefined, label: string) => item ? { href: `${MATCH_REVISITED_PATH}/${item.slug}`, label, detail: item.title } : undefined;
   return <>
     <SiteHeader active="looking-back" />
     <HistoryArticle
+      record={<Fixture score={piece.scoreline} opponent={piece.opponent} day={formatDayMonthYear(piece.eventDate)} players={piece.players??[]} season={season}/>}
       masthead="The Liverpool Brief"
       back={{ href: MATCH_REVISITED_PATH, label: "Back to Match Revisited" }}
       kicker={`Match Revisited · ${piece.competition} · ${piece.eventDate.slice(0, 4)}`}
       title={piece.headline ?? piece.title}
-      scoreline={`${piece.scoreline} v ${piece.opponent}`}
+      scoreline={`Liverpool ${piece.scoreline} ${piece.opponent}`}
       standfirst={piece.excerpt}
       dateline={[formatDayMonthYear(piece.eventDate), "Match Revisited", readTime(piece.body)]}
       body={piece.body}
@@ -48,7 +52,7 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
       previous={step(older, "Earlier")}
       next={step(newer, "Later")}
       related={getRelatedPieces(`${MATCH_REVISITED_PATH}/${piece.slug}`)}
-      links={[{ href: MATCH_REVISITED_PATH, label: "All matches" }]}
+      links={[...(season ? [{ href: SEASONS_PATH + "/" + season.season, label: seasonLabel(season.season) + " season" }] : []), { href: MATCH_REVISITED_PATH, label: "All matches" }]}
     />
   </>;
 }

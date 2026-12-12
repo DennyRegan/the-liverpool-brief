@@ -1,3 +1,5 @@
+import {Career} from "@/app/components/Records";
+import "../../history.css";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -29,7 +31,7 @@ export default async function BiographyPage({ params }: { params: Promise<{ slug
   if (!person) notFound();
   return <>
     <SiteHeader active="looking-back" />
-    <HistoryArticle
+    <HistoryArticle record={<Career id={person.slug}/>}
       back={{ href: BIOGRAPHIES_PATH, label: "Back to Biographies" }}
       kicker={`Biography · ${person.decade}`}
       title={person.title}

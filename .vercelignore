@@ -1,3 +1,9 @@
 # Local editorial data never belongs in a hosting upload.
 prototype/
 docs/editorial/
+
+docs/
+tests/
+CLAUDE.md
+AGENTS.md
+content/series/match-revisited-list.md

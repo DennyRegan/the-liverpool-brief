@@ -14,7 +14,7 @@ export default function SeriesIndexPage() {
   return <>
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
-      <HistoryHeader title="Series" standfirst="Longer stories told part by part." />
+      <HistoryHeader plate="manager" title="Series" standfirst="Longer stories told part by part." />
       {series.length ? <ol className="history-list">
         {series.map(item => <li key={item.slug}>
           <p className="history-list-meta">{item.parts.filter(p => !p.scheduled).length} of {item.totalParts} parts published</p>

@@ -1,3 +1,4 @@
+import { Opening } from "@/app/components/Print";
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { SiteHeader } from '@/app/components/SiteHeader';
@@ -26,7 +27,7 @@ export default function NewsletterPage() {
     <SiteHeader />
     <main id="main-content" className="reading-page newsletter-page">
       <p className="eyebrow">The Liverpool Brief, by email</p>
-      <h1>The Sunday Brief</h1>
+      <Opening plate="press"><h1>The Sunday Brief</h1></Opening>
       <p className="standfirst">The best things worth reading from The Liverpool Brief that week. Opinion, analysis, history and match coverage — chosen for you, normally on Sundays.</p>
       <div className="newsletter-share" role="group" aria-label="Share The Sunday Brief">
         <ShareButton title={shareTitle} label="Share" />

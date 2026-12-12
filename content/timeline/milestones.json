@@ -1,0 +1,628 @@
+[
+  {
+    "id": "split",
+    "topic": "Anfield",
+    "title": "A ground without a team",
+    "text": "Everton had won the league at Anfield in 1891. Within a year, a dispute over the ground and its rent divided the club. On 15 March John Houlding broke with Everton. The team would move to Goodison Park. Houlding still had Anfield, and now needed a team to play there.",
+    "sources": [
+      "found"
+    ],
+    "when": "1892-03-15"
+  },
+  {
+    "id": "foundation",
+    "topic": "Anfield",
+    "title": "Liverpool gets its name",
+    "text": "March marks the split. The date Liverpool celebrates as its birthday comes later. On 3 June the Board of Trade certificate gave the new club its official existence. The name suggested by William Barclay belonged to the whole city.",
+    "sources": [
+      "found",
+      "first"
+    ],
+    "when": "1892-06-03"
+  },
+  {
+    "id": "first-game",
+    "topic": "Anfield",
+    "title": "The first afternoon at Anfield",
+    "text": "Before a league point was at stake, Liverpool welcomed Rotherham Town for a friendly. Seven goals for the new team, one for the visitors. The first competitive season would be spent in the Lancashire League.",
+    "sources": [
+      "first",
+      "record"
+    ],
+    "when": "1892-09-01"
+  },
+  {
+    "id": "lancashire",
+    "topic": "League",
+    "title": "A local beginning",
+    "text": "The first trophy in the league record sits outside the Football League. Liverpool won 17 of 22 games in the Lancashire League and finished first. The next summer brought election to the Second Division.",
+    "sources": [
+      "record"
+    ],
+    "season": "1892-93"
+  },
+  {
+    "id": "test-match",
+    "topic": "League",
+    "title": "Unbeaten, with one more test",
+    "text": "Twenty-two wins, six draws and no defeats put Liverpool top of the Second Division. Promotion still depended on a test match. A 2–0 win against Newton Heath took Liverpool into the First Division.",
+    "sources": [
+      "record",
+      "second"
+    ],
+    "season": "1893-94"
+  },
+  {
+    "id": "bury",
+    "topic": "League",
+    "title": "A year at the top table",
+    "text": "Last in a division of sixteen, Liverpool faced another test match. This time Bury won 1–0. In the space of a year the same system had taken Liverpool up and sent them back down.",
+    "sources": [
+      "record"
+    ],
+    "season": "1894-95"
+  },
+  {
+    "id": "century",
+    "topic": "League",
+    "title": "A hundred goals in the Second Division",
+    "text": "Liverpool scored 106 times in 30 league games. At Anfield the visitors took just one draw between them. Liverpool won the division and came through the test matches to regain a place in the top flight.",
+    "sources": [
+      "record",
+      "second"
+    ],
+    "season": "1895-96"
+  },
+  {
+    "id": "watson",
+    "topic": "People",
+    "title": "A manager from Sunderland",
+    "text": "Tom Watson arrived aged 37, already a championship-winning manager with Sunderland. In his first season Liverpool finished fifth in the First Division and reached the FA Cup semi-final.",
+    "sources": [
+      "watson",
+      "record"
+    ],
+    "people": [
+      "tom-watson"
+    ],
+    "when": "1896"
+  },
+  {
+    "id": "villa",
+    "topic": "League",
+    "title": "A title decided at Villa Park",
+    "text": "A draw against Aston Villa on the final day would have made Liverpool champions. Villa won 5–0. Watson’s side had to settle for second place, the closest the club had come to a league title.",
+    "sources": [
+      "watson",
+      "record"
+    ],
+    "people": [
+      "tom-watson"
+    ],
+    "season": "1898-99"
+  },
+  {
+    "id": "hawthorns",
+    "topic": "League",
+    "title": "The first championship",
+    "text": "A run of twelve unbeaten league matches had brought Liverpool to The Hawthorns needing a point. Johnny Walker scored the only goal against West Bromwich Albion. Tom Watson had beaten his former club Sunderland to the title.",
+    "sources": [
+      "title",
+      "watson"
+    ],
+    "people": [
+      "tom-watson",
+      "alex-raisbeck"
+    ],
+    "when": "1901-04-29"
+  },
+  {
+    "id": "fall",
+    "topic": "League",
+    "title": "Three years from first to relegation",
+    "text": "The champions of 1901 finished seventeenth in a division of eighteen. Liverpool went down with just nine league wins. The recovery would take them through two divisions in two seasons.",
+    "sources": [
+      "record"
+    ],
+    "people": [
+      "alex-raisbeck"
+    ],
+    "season": "1903-04"
+  },
+  {
+    "id": "return",
+    "topic": "League",
+    "title": "Straight back up",
+    "text": "Twenty-seven wins in 34 games brought the Second Division title. Watson was still in charge and Alex Raisbeck was still captain. A year later the same pair would lift another championship.",
+    "sources": [
+      "record",
+      "watson"
+    ],
+    "people": [
+      "alex-raisbeck",
+      "tom-watson"
+    ],
+    "season": "1904-05"
+  },
+  {
+    "id": "second-title",
+    "topic": "League",
+    "title": "Two divisions, two titles",
+    "text": "Liverpool followed the Second Division championship with the First Division title. There was no double. Everton ended Liverpool’s FA Cup run in the semi-final.",
+    "sources": [
+      "watson",
+      "record"
+    ],
+    "people": [
+      "alex-raisbeck",
+      "tom-watson"
+    ],
+    "season": "1905-06"
+  },
+  {
+    "id": "kop",
+    "topic": "Anfield",
+    "title": "A hill on Walton Breck Road",
+    "text": "Archibald Leitch’s reconstruction gave Anfield a steep bank at the Walton Breck Road end. Ernest Edwards of the Liverpool Echo compared its slope to Spion Kop, the hill in South Africa where so many soldiers had died. The name stuck.",
+    "sources": [
+      "terrace"
+    ],
+    "when": "1906"
+  },
+  {
+    "id": "second-again",
+    "topic": "League",
+    "title": "Back within reach",
+    "text": "A year after finishing sixteenth, Liverpool won 21 league games and finished second. It was the last time a Watson team finished in the top two.",
+    "sources": [
+      "record",
+      "watson"
+    ],
+    "people": [
+      "tom-watson"
+    ],
+    "season": "1909-10"
+  },
+  {
+    "id": "scott",
+    "topic": "People",
+    "title": "A clean sheet on New Year’s Day",
+    "text": "Elisha Scott’s first Liverpool appearance ended goalless at Newcastle. More than two decades separated that afternoon from his last game for the club, with a world war interrupting his career.",
+    "sources": [
+      "scott"
+    ],
+    "people": [
+      "elisha-scott"
+    ],
+    "when": "1913-01-01"
+  },
+  {
+    "id": "palace",
+    "topic": "Cup",
+    "title": "The first FA Cup final",
+    "text": "Liverpool went to Crystal Palace for the club’s first FA Cup final. Burnley scored the only goal. It would be 36 years before Liverpool got back to the final, by which time it had a different home.",
+    "sources": [
+      "burnley",
+      "record"
+    ],
+    "people": [
+      "tom-watson"
+    ],
+    "when": "1914-04-25"
+  },
+  {
+    "id": "war",
+    "topic": "Club",
+    "title": "A break in the league record",
+    "text": "The 1914–15 campaign ended with Liverpool thirteenth. The next national league table in the club’s record is for 1919–20. The gap marks the interruption of regular league competition during the First World War.",
+    "sources": [
+      "record",
+      "scott"
+    ],
+    "when": "1915"
+  },
+  {
+    "id": "restart",
+    "topic": "League",
+    "title": "A division of twenty-two",
+    "text": "The First Division returned with 22 clubs, two more than before the war. Liverpool finished fourth in successive seasons. In the third season after the restart they would win it.",
+    "sources": [
+      "record"
+    ],
+    "season": "1919-20"
+  },
+  {
+    "id": "third-title",
+    "topic": "League",
+    "title": "Sixteen years on",
+    "text": "Liverpool conceded just 36 goals across 42 league games. With Elisha Scott in goal, the club won its first championship since 1906. For the first time, another would follow immediately.",
+    "sources": [
+      "record",
+      "scott"
+    ],
+    "people": [
+      "elisha-scott"
+    ],
+    "season": "1921-22"
+  },
+  {
+    "id": "defence",
+    "topic": "League",
+    "title": "Champions change managers",
+    "text": "David Ashworth left for Oldham during the title defence. Matt McQueen, a former player then serving as a director, stepped in. Liverpool won 26 league games to keep the championship at Anfield.",
+    "sources": [
+      "mcqueen",
+      "record"
+    ],
+    "people": [
+      "elisha-scott"
+    ],
+    "season": "1922-23"
+  },
+  {
+    "id": "roof",
+    "topic": "Anfield",
+    "title": "A roof over the Kop",
+    "text": "The terrace got a roof, and the club formally recognised the name supporters already used. Covering that bank of voices changed the acoustics at Anfield.",
+    "sources": [
+      "terrace"
+    ],
+    "when": "1928"
+  },
+  {
+    "id": "hodgson",
+    "topic": "People",
+    "title": "Gordon Hodgson’s 36",
+    "text": "Two seasons after scoring 32 goals, the South African forward went four better. Liverpool scored 86 goals in the league, conceded 85 and finished ninth.",
+    "sources": [
+      "hodgson",
+      "record"
+    ],
+    "season": "1930-31"
+  },
+  {
+    "id": "farewell-scott",
+    "topic": "People",
+    "title": "Scott’s last game",
+    "text": "Chelsea provided the opposition for Elisha Scott’s 468th and last appearance for Liverpool. His next role took him to Belfast Celtic as player-manager.",
+    "sources": [
+      "scott"
+    ],
+    "people": [
+      "elisha-scott"
+    ],
+    "when": "1934-02"
+  },
+  {
+    "id": "liddell",
+    "topic": "People",
+    "title": "An eight-year wait",
+    "text": "Billy Liddell signed in 1938. By the time he could make his competitive senior debut, a world war had intervened. His name would become so closely associated with Liverpool that supporters called the side Liddellpool.",
+    "sources": [
+      "billy",
+      "wembley"
+    ],
+    "people": [
+      "billy-liddell"
+    ],
+    "when": "1938"
+  },
+  {
+    "id": "abandoned",
+    "topic": "Club",
+    "title": "Three games into a season",
+    "text": "Liverpool had won twice and lost once when the outbreak of the Second World War brought the league programme to a halt. Those three games produced no final league position. The next completed league season began in 1946.",
+    "sources": [
+      "record"
+    ],
+    "when": "1939"
+  },
+  {
+    "id": "chester",
+    "topic": "People",
+    "title": "Liddell finally makes his debut",
+    "text": "The FA Cup returned before the Football League. In January, Billy Liddell scored against Chester on his competitive debut. The player signed in 1938 was at last on the scoresheet.",
+    "sources": [
+      "billy"
+    ],
+    "people": [
+      "billy-liddell"
+    ],
+    "when": "1946-01"
+  },
+  {
+    "id": "balmer",
+    "topic": "People",
+    "title": "Three games, three hat-tricks",
+    "text": "Portsmouth, Derby County, Arsenal. Jack Balmer scored at least three in each of those successive league matches. He and Albert Stubbins would finish level as Liverpool’s leading scorers that season.",
+    "sources": [
+      "balmer"
+    ],
+    "people": [
+      "albert-stubbins"
+    ],
+    "when": "1946-11"
+  },
+  {
+    "id": "wolves",
+    "topic": "League",
+    "title": "Top, but still waiting",
+    "text": "Liverpool went to Molineux needing to beat leaders Wolves. Jack Balmer and Albert Stubbins scored in a 2–1 win. Liverpool had finished their fixtures, but winter postponements meant Stoke still had a game to play.",
+    "sources": [
+      "wolves"
+    ],
+    "people": [
+      "albert-stubbins"
+    ],
+    "when": "1947-05-31"
+  },
+  {
+    "id": "stoke",
+    "topic": "League",
+    "title": "Champions while playing another cup",
+    "text": "Liverpool were playing Everton in the Liverpool Senior Cup when the league championship was decided in Sheffield. Stoke failed to beat Sheffield United. After a fortnight’s wait, Liverpool had their fifth title.",
+    "sources": [
+      "wolves",
+      "record"
+    ],
+    "people": [
+      "albert-stubbins"
+    ],
+    "when": "1947-06-14"
+  },
+  {
+    "id": "wembley",
+    "topic": "Cup",
+    "title": "The road to Wembley",
+    "text": "Billy Liddell scored in both the quarter-final and the semi-final. Back in the final for the first time since 1914, Liverpool lost 2–0 to Arsenal at Wembley.",
+    "sources": [
+      "wembley",
+      "record"
+    ],
+    "people": [
+      "billy-liddell"
+    ],
+    "season": "1949-50"
+  },
+  {
+    "id": "bottom",
+    "topic": "League",
+    "title": "Out of the First Division",
+    "text": "Liverpool won nine league games and finished bottom. It was the club’s first relegation in fifty years. The Second Division would be home for eight seasons.",
+    "sources": [
+      "record",
+      "second"
+    ],
+    "people": [
+      "billy-liddell"
+    ],
+    "season": "1953-54"
+  },
+  {
+    "id": "near-miss",
+    "topic": "League",
+    "title": "One place short",
+    "text": "Liverpool climbed from eleventh to third in the Second Division. They finished third again the following season, then fourth twice. In December 1959 the job of getting them up passed to Bill Shankly.",
+    "sources": [
+      "record",
+      "bill"
+    ],
+    "season": "1955-56"
+  },
+  {
+    "id": "boot-room",
+    "topic": "People",
+    "title": "The change in the Boot Room",
+    "text": "Just weeks after the FA Cup victory at Wembley, Bill Shankly announced his retirement. His successor was already at Anfield. Bob Paisley moved from assistant to manager.",
+    "sources": [
+      "bill"
+    ],
+    "people": [
+      "bill-shankly",
+      "bob-paisley"
+    ],
+    "when": "1974-07"
+  },
+  {
+    "id": "heysel",
+    "topic": "Remembrance",
+    "title": "Heysel",
+    "text": "Thirty-nine people died at Heysel Stadium in Brussels before the European Cup final between Liverpool and Juventus. A charge by Liverpool supporters led to a crush and the collapse of a wall. Most of those who died were Juventus supporters.",
+    "sources": [
+      "heysel",
+      "witness"
+    ],
+    "when": "1985-05-29"
+  },
+  {
+    "id": "hillsborough",
+    "topic": "Remembrance",
+    "title": "Hillsborough",
+    "text": "Ninety-seven Liverpool supporters lost their lives as a result of the disaster at the FA Cup semi-final against Nottingham Forest in Sheffield. The bereaved families and survivors campaigned for decades to establish the truth.",
+    "sources": [
+      "hills"
+    ],
+    "when": "1989-04-15"
+  },
+  {
+    "id": "newton",
+    "topic": "Women",
+    "title": "The beginnings of Liverpool FC Women",
+    "text": "Former England international Liz Deighan founded Newton LFC. The team would play as Knowsley before taking the Liverpool name in 1994.",
+    "sources": [
+      "women"
+    ],
+    "when": "1989"
+  },
+  {
+    "id": "last-stand",
+    "topic": "Anfield",
+    "title": "The last day on the standing Kop",
+    "text": "Norwich City won 1–0 through Jeremy Goss. The occasion supporters remember was the farewell. This was the last home match before the standing terrace made way for an all-seater Kop.",
+    "sources": [
+      "kop"
+    ],
+    "when": "1994-04-30"
+  },
+  {
+    "id": "ladies",
+    "topic": "Women",
+    "title": "The Liverpool name",
+    "text": "Five years after the team began as Newton, the side became Liverpool FC Ladies. The name linked its history to Anfield, but the story had begun outside the club.",
+    "sources": [
+      "women"
+    ],
+    "when": "1994"
+  },
+  {
+    "id": "wsl",
+    "topic": "Women",
+    "title": "A new national league",
+    "text": "Liverpool were among the founding clubs of the Women’s Super League. Within three seasons the team would be champions.",
+    "sources": [
+      "women",
+      "honours"
+    ],
+    "when": "2011"
+  },
+  {
+    "id": "new-inquests",
+    "topic": "Remembrance",
+    "title": "The original verdicts are quashed",
+    "text": "The High Court overturned the original accidental death verdicts at the Hillsborough inquests. New inquests were ordered, following the long campaign by families and survivors.",
+    "sources": [
+      "hills"
+    ],
+    "when": "2012"
+  },
+  {
+    "id": "wsl-title",
+    "topic": "Women",
+    "title": "The first Super League title",
+    "text": "Playing as Liverpool FC Ladies, the team won the Women’s Super League for the first time. Their next championship would come down to the last round of fixtures.",
+    "sources": [
+      "honours"
+    ],
+    "when": "2013"
+  },
+  {
+    "id": "wsl-again",
+    "topic": "Women",
+    "title": "From third to first on the final day",
+    "text": "Liverpool started the final round in third place and ended it as champions. They had retained the Women’s Super League title a year after winning it for the first time.",
+    "sources": [
+      "honours"
+    ],
+    "when": "2014"
+  },
+  {
+    "id": "verdicts",
+    "topic": "Remembrance",
+    "title": "The Hillsborough inquest verdicts",
+    "text": "The jury at the new inquests returned verdicts of unlawful killing for the 96 people whose deaths were considered. Andrew Devine, who died in 2021 from the injuries he suffered at Hillsborough, was the 97th victim.",
+    "sources": [
+      "hills",
+      "devine"
+    ],
+    "when": "2016-04-26"
+  },
+  {
+    "id": "main-stand",
+    "topic": "Anfield",
+    "title": "A new view of the pitch",
+    "text": "Liverpool opened the redeveloped Main Stand with a match against the reigning league champions. Leicester City were the visitors. Liverpool won 4–1.",
+    "sources": [
+      "stand"
+    ],
+    "when": "2016-09-10"
+  },
+  {
+    "id": "madrid",
+    "topic": "Europe",
+    "title": "A sixth European Cup",
+    "text": "The first goal came in the second minute, the last in the 87th. Mohamed Salah’s penalty and Divock Origi’s finish gave Liverpool a 2–0 win over Tottenham Hotspur in Madrid.",
+    "sources": [
+      "madrid"
+    ],
+    "people": [
+      "mohamed-salah",
+      "divock-origi",
+      "jurgen-klopp"
+    ],
+    "when": "2019-06-01"
+  },
+  {
+    "id": "bristol",
+    "topic": "Women",
+    "title": "Back to the Super League",
+    "text": "Liverpool FC Women won 4–2 at Bristol City to secure the Women’s Championship. The result confirmed promotion back to the top flight.",
+    "sources": [
+      "bristol"
+    ],
+    "when": "2022-04-03"
+  },
+  {
+    "id": "farewell",
+    "topic": "People",
+    "title": "Klopp says goodbye",
+    "text": "After his final match in charge, Jürgen Klopp addressed the supporters at Anfield. His farewell marked the end of a spell that had begun in October 2015.",
+    "sources": [
+      "klopp"
+    ],
+    "people": [
+      "jurgen-klopp"
+    ],
+    "when": "2024-05-19"
+  },
+  {
+    "id": "jota",
+    "topic": "Remembrance",
+    "title": "Diogo Jota and André Silva",
+    "text": "Diogo Jota and his brother André Silva died in a road traffic accident in Spain. Liverpool later retired the number 20 shirt across the club in Diogo’s memory.",
+    "sources": [
+      "jota",
+      "twenty"
+    ],
+    "when": "2025-07-03"
+  },
+  {
+    "id": "iraola",
+    "topic": "People",
+    "title": "Andoni Iraola takes charge",
+    "text": "After three seasons at Bournemouth, Andoni Iraola succeeded Arne Slot as Liverpool head coach in the summer of 2026.",
+    "sources": [
+      "iraola"
+    ],
+    "when": "2026"
+  },
+  {
+    "id": "sunderland",
+    "topic": "Match",
+    "title": "A winner in the fifth added minute",
+    "text": "Florian Wirtz put Liverpool ahead against Sunderland at Anfield. With the score level deep into stoppage time, Bradley Barcola met a deflected Alexis Mac Allister effort and made it 2–1.",
+    "sources": [
+      "barcola"
+    ],
+    "when": "2026-12-02"
+  },
+  {
+    "id": "chelsea",
+    "topic": "Match",
+    "title": "From Anfield to Stamford Bridge",
+    "text": "Three days after the late win over Sunderland, Liverpool went to Stamford Bridge. Chelsea led through Moisés Caicedo and scored twice more in the closing stages to win 3–0.",
+    "sources": [
+      "chelsea"
+    ],
+    "when": "2026-12-05"
+  },
+  {
+    "id": "porto",
+    "topic": "Europe",
+    "title": "Porto turn it round at Anfield",
+    "text": "Florian Wirtz opened the scoring on the hour in the Champions League. Porto replied through Pepê in the 80th minute and Borja Sainz in the 89th to win 2–1.",
+    "sources": [
+      "porto"
+    ],
+    "when": "2026-12-09"
+  }
+]

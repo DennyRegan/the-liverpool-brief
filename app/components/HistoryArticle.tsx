@@ -1,3 +1,5 @@
+import { Save } from "@/app/components/Save";
+import {TypeSize} from "./TypeSize";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import ReactMarkdown from "react-markdown";
@@ -22,8 +24,9 @@ export type HistoryLink = { href: string; label: string; detail?: string };
  * previous/next and section links. Only the words passed in vary by type.
  * Current-day articles and Football Observed never use it.
  */
-export function HistoryArticle({ masthead, back, kicker, title, scoreline, standfirst, byline, dateline, body, scheduledFor, previous, next, links, related = [], extras, children }: {
-  /** Small line at the very top (Match Revisited): switches on the premium edition styling. */
+export function HistoryArticle({ record, masthead, back, kicker, title, scoreline, standfirst, byline, dateline, body, scheduledFor, previous, next, links, related = [], extras, children }: {
+  /** Optional season links or match result alongside the opening. */
+  record?: ReactNode;
   masthead?: string;
   back: HistoryLink;
   kicker: string;
@@ -45,17 +48,17 @@ export function HistoryArticle({ masthead, back, kicker, title, scoreline, stand
   return (
     <main id="main-content" className={`ha-page ${historyFonts}${masthead ? " ha-edition" : ""}`}>
       {masthead && <p className="ha-masthead">{masthead}</p>}
-      <p className="ha-backline"><Link href={back.href}>{back.label} <span aria-hidden="true">→</span></Link></p>
+      <div className="ha-backline book-actions"><p><Link href={back.href}>{back.label} <span aria-hidden="true">→</span></Link></p><div className="book-actions"><TypeSize/>{!scheduledFor&&<Save title={title}/>}</div></div>
       {scheduledFor && <p className="ha-scheduled" role="note">Scheduled for {scheduledFor}</p>}
       <article aria-labelledby="ha-headline">
-        <header className="ha-head">
+        <div className={masthead?"story-title match-title":"story-title"}><header className="ha-head">
           <p className="ha-kicker"><Caps text={kicker} /></p>
           <h1 id="ha-headline" className="ha-headline">{title}</h1>
-          {scoreline && <p className="ha-scoreline">{scoreline}</p>}
+          {scoreline && !masthead && <p className="ha-scoreline">{scoreline}</p>}
           <p className="ha-standfirst">{standfirst}</p>
           {byline && <p className="ha-byline">{byline}</p>}
           <p className="ha-dateline">{dateline.map((part, index) => <span key={part}>{index > 0 && <span aria-hidden="true"> · </span>}<Caps text={part} /></span>)}</p>
-        </header>
+        </header>{record}</div>
         <div className="ha-body"><ReactMarkdown remarkPlugins={[remarkGfm]}>{body}</ReactMarkdown></div>
         <div className="ha-extras">
           {extras}

@@ -2,9 +2,6 @@ import assert from 'node:assert/strict';
 import { getReganOnFootballEditions, isReganOnFootball, REGAN_ON_FOOTBALL_PATH } from '../lib/content/regan-on-football.ts';
 import { getEditionContents } from '../lib/edition-contents.ts';
 import { getArticles } from '../lib/content/articles.ts';
-import { getWriting } from '../lib/content/writing.ts';
-import { selectHomePage } from '../lib/content/homepage.ts';
-import { getHomeLeadOverride } from '../lib/content/homepage-config.ts';
 import { SITE_URL } from '../lib/site.ts';
 const base = process.env.BASE_URL || 'http://127.0.0.1:3159';
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll("'", '&#x27;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -24,20 +21,14 @@ assert.ok(/<footer\b[\s\S]*href="\/about"/.test(home));
 await page('/about');
 assert.match(all, /href="\/regan-on-football"/);
 assert.ok(/<a\b(?=[^>]*href="\/regan-on-football")(?=[^>]*aria-current="page")[^>]*>/.test(landing), 'Column category is selected');
-const { column } = selectHomePage(getWriting(), new Date(), getHomeLeadOverride());
-// The lead is the newest piece of any kind (see lib/content/home-lead.ts), so only check it exists.
-assert.ok(/<h1><a href="[^"]+">/.test(home), 'Homepage has a lead');
-const expectedCards = [column].filter(Boolean);
-const renderedCards = [...home.matchAll(/<article\b[^>]*>[\s\S]*?<\/article>/g)].map(match => match[0]);
-assert.ok(!home.includes('href="/history'), 'Homepage has no History links');
-for (const article of expectedCards) assert.ok(renderedCards.filter(card => card.includes(`href="${article.href}"`)).length <= 1, `Homepage card count for ${article.href}`);
+assert.doesNotMatch(home, /Latest writing|home-recent|home-observed|href="\/history/);
+for (const path of ['/articles', '/looking-back/seasons', '/looking-back/match-revisited']) {
+  assert.ok(home.includes('href="' + path + '"'), path);
+}
 if (editions.length) {
-  // The column's own block is skipped when it is already the lead.
-  if (home.includes('class="home-observed"')) assert.ok(home.indexOf('class="home-lead"') < home.indexOf('class="home-observed"'));
+  assert.ok(!home.includes(`/articles/${editions[0].slug}`));
   assert.ok(landing.includes(escape(editions[0].title)));
   assert.equal(landing.includes('id="previous-editions-heading"'), editions.length > 1);
-  const recent = (home.split('class="home-recent"')[1] || '').split('class="home-observed"')[0];
-  assert.ok(!recent.includes(`/articles/${editions[0].slug}`));
 } else {
   assert.ok(!home.includes('class="home-observed"'));
   assert.match(landing, /The first edition will appear here when published/);
@@ -62,4 +53,4 @@ if (ordinary) {
   assert.ok(!html.includes('aria-label="Football Observed editions"'));
   checked++;
 }
-console.log(`PASS: ${checked} routes; homepage journalism without duplicate cards or History links, Articles membership, published editions, contents targets, canonical URLs, ordinary article isolation.`);
+console.log(`PASS: ${checked} routes; evergreen homepage and column links, Articles membership, published editions, contents targets, canonical URLs, ordinary article isolation.`);

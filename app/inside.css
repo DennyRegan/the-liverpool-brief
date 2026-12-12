@@ -1,0 +1,136 @@
+/* Interior spreads. The cover retains its own masthead and artwork. */
+body .collection {padding-top:32px}
+.opening,body .article-collection .featured-article {
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+ gap:clamp(24px,4vw,68px);align-items:center;
+ padding:0 0 30px;margin:0 0 24px;border-bottom:3px double var(--foreground);
+}
+.engraving {display:block;width:100%;height:auto;object-fit:cover}
+.opening .engraving {aspect-ratio:1.84}
+.opening .history-header,.opening .column-masthead {padding:0;margin:0;border:none;text-align:left}
+.opening .history-masthead,.opening .ha-kicker,.match-register time,.campaigns small,.opening .history-dateline {
+ font:650 12px/1.5 var(--font-geist-sans);text-transform:uppercase;
+ letter-spacing:.1em;color:var(--accent);
+}
+.opening .history-masthead a {color:inherit}
+.opening .history-dateline {color:var(--muted);margin:10px 0}
+.opening .history-count {display:block;margin-top:14px;color:var(--accent);font:550 14px/1.6 var(--font-geist-sans)}
+body .opening .collection-title {margin:0}
+.opening .column-masthead::before {display:none}
+.column-page .opening .column-name {font:700 clamp(44px,6vw,82px)/.98 var(--book);letter-spacing:-.055em}
+.opening .column-byline {font:italic 19px/1.5 var(--book);margin:20px 0 0}
+.opening .observed-introduction {margin:14px 0 0;padding:0;text-align:left;border:none}
+.column-page .writing-types,.collection:has(.article-collection) .writing-types {margin:0 0 28px}
+body .article-collection .featured-article {grid-template-columns:1.1fr 1fr}
+body .article-collection .featured-article h2 {font-size:clamp(31px,3.25vw,46px)}
+.article-collection .featured-article .engraving {height:100%;max-height:440px}
+body .article-collection .featured-article .preview-excerpt {font-size:18px}
+body .article-collection .featured-article .read-link,.series-start a:first-child {
+ background:var(--accent);color:var(--background);padding:12px 20px;margin-top:18px;border:0;
+}
+body .article-collection .featured-article .read-link:hover,.series-start a:first-child:hover {background:var(--foreground);color:var(--background)}
+body .history-index.lbh {display:block}
+.lbh .opening .history-standfirst {color:var(--accent)}
+.lbh .opening .lbh-about {margin-top:18px}
+.lbh .opening .lbh-about p {font-size:17px}
+.lbh .opening .engraving {aspect-ratio:1.45}
+.lbh nav .history-list {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 32px}
+.lbh nav .history-list li {grid-column:span 2;padding:0 0 22px}
+.lbh nav .history-list li:nth-child(n+4) {grid-column:span 3}
+.lbh .lbh-entry {display:block;position:relative}
+.lbh-entry .engraving {aspect-ratio:1.95;margin-bottom:16px}
+.lbh .lbh-entry-arrow {position:absolute;right:0;bottom:0;color:var(--accent)}
+.lbh-entry .history-list-excerpt {padding-right:34px;display:block}
+.history-index .era-links {border-bottom:1px solid;padding:0 0 12px;gap:4px clamp(14px,2vw,32px)}
+.history-index .era-links a {font:600 18px/1.3 var(--book)}
+.era-links a:hover {text-decoration:underline}
+.history-index .history-decade {display:grid;grid-template-columns:18% 1fr;gap:4%;margin:0;border-bottom:1px solid}
+.history-index .history-decade-heading {align-self:start;border:none;font:600 clamp(25px,3vw,44px)/1.08 var(--book);letter-spacing:-.04em;padding:28px 0;position:sticky;top:0}
+.history-decade .history-list li:last-child {border:none}
+.campaigns a,.match-register li>a {display:grid;align-items:center;gap:24px;grid-template-columns:1fr 1fr 1.4fr 1.3fr auto;border-bottom:1px solid var(--line);padding:22px 0;font:500 18px/1.35 var(--book)}
+.campaigns h2,.match-register h2 {font:650 clamp(25px,2.45vw,36px)/1.12 var(--book);letter-spacing:-.04em}
+.campaigns small {display:block;font-size:10px;margin-bottom:6px}
+.campaigns span:last-child {color:var(--accent);font-size:26px}
+.campaigns a:hover,.match-register a:hover {background:var(--panel)}
+.match-register li>a {grid-template-columns:17% 1fr 21%;padding:34px 0}
+.match-register h2 {margin:6px 0 12px}
+.match-register time {color:var(--muted);align-self:start}
+.match-register .result {text-align:center;border-left:1px dashed var(--line);padding-left:16px;font:600 16px/1.2 var(--book)}
+.result strong {display:block;margin:10px 0;color:var(--accent);font:650 clamp(22px,2.2vw,36px)/1.15 var(--book)}
+body .season-page .season-map-link {background:var(--foreground);padding:8px 22px}
+.season-page .season-map-link a {color:var(--background);font:550 16px var(--font-geist-sans);text-transform:none;letter-spacing:0}
+.season-page .season-map-link a:hover {color:white;text-decoration:underline}
+.season-page .season-facts div:last-child {grid-column:1/-1}
+body .season-page .season-facts dd {font:600 22px/1.3 var(--book)}
+body .season-page .season-facts div:last-child dd {font:400 18px/1.5 var(--book)}
+body .season-page .season-text {font:400 20px/1.65 var(--book)}
+/* Reading columns stay narrow below the illustrated title spread. */
+body .longread .opening,body .ha-page:not(.sm-sheet) .opening {
+ width:min(1120px,91vw);position:relative;left:50%;transform:translateX(-50%);
+ grid-template-columns:1.35fr 1fr;margin:22px 0 36px;
+}
+body .longread .opening .article-meta {margin:20px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+body .longread .opening .engraving,body .ha-page .opening .engraving {aspect-ratio:1.32}
+body .ha-page .opening .ha-head {border:0;text-align:left;padding:0}
+body .ha-page .opening .ha-headline,body .longread .opening h1 {font-size:clamp(34px,4vw,56px);margin:10px 0}
+body .ha-page .opening .ha-standfirst {font-size:clamp(18px,1.65vw,22px)}
+body .ha-page .opening .ha-dateline {border-bottom:0;padding-bottom:0}
+body .ha-page .opening .ha-scoreline {display:inline-block;padding:7px 14px;background:var(--accent);color:#fff;font:600 16px/1.4 var(--book);text-transform:none;letter-spacing:0}
+body .ha-page:not(.sm-sheet) .ha-body {padding-top:0}
+body .longread .article-body>p:first-child::first-letter {font:650 3.4em/.85 var(--book);float:left;margin:.06em .09em 0 0;color:var(--accent)}
+body .longread .reading-tools,body .ha-page:not(.sm-sheet) .ha-backline {width:min(1120px,91vw);position:relative;left:50%;transform:translateX(-50%);text-align:left;border-top:none}
+body .ha-page .ha-backline a {font:550 13px var(--font-geist-sans);color:var(--accent);letter-spacing:0;text-transform:none}
+body .sm-sheet .ha-head {text-align:left;padding:24px 0;margin-bottom:22px}
+body .sm-sheet .ha-headline {max-width:24ch}
+body .sm-sheet .ha-standfirst {margin-left:0}
+body .sm-sheet .ha-dateline {background:var(--foreground);color:var(--background);padding-inline:18px}
+body .about-page .opening,body .newsletter-page .opening {display:block}
+.about-page .engraving,.newsletter-page .engraving {aspect-ratio:2.65}
+@media(max-width:900px){
+ .lbh .opening .lbh-about p {font-size:16px}
+ .lbh .opening {grid-template-columns:1fr 1fr;gap:22px}
+ .lbh .opening .engraving {height:100%}
+ .lbh nav .history-list {gap:20px}
+ .campaigns a {gap:12px;font-size:16px}
+ .opening .engraving {aspect-ratio:1.35}
+ .history-index .history-decade {grid-template-columns:23% 1fr}
+ .match-register li>a {grid-template-columns:1fr 24%;gap:10px 20px}
+ .match-register time {grid-column:1/-1}
+}
+@media(max-width:680px){
+ body .collection {padding-top:22px}
+ body .opening,body .article-collection .featured-article,body .ha-page:not(.sm-sheet) .opening,body .longread .opening,.lbh .opening {display:flex;flex-direction:column;align-items:stretch;gap:16px;margin:0 0 20px;padding:0 0 18px}
+ body .ha-page:not(.sm-sheet) .opening,body .longread .opening {margin-top:18px}
+ body .opening .engraving,body .article-collection .featured-article .engraving,body .ha-page .opening .engraving,body .longread .opening .engraving {height:auto;aspect-ratio:2.15}
+ .opening .history-count {display:inline;margin:0}
+ .opening .history-standfirst {font-size:18px}
+ .lbh nav .history-list,.history-index .history-decade {display:block}
+ .lbh .lbh-entry {display:grid;grid-template-columns:31% 1fr;gap:16px}
+ .lbh-entry .engraving {aspect-ratio:1;height:auto;margin:0}
+ .lbh nav .history-list li {padding:16px 0}
+ .lbh .lbh-entry-arrow {display:none}
+ .lbh-entry .history-list-excerpt {font-size:15px;padding:0}
+ .history-index .history-decade-heading {position:static;padding:20px 0 0}
+ .match-register li>a {display:block;padding:24px 0}
+ .match-register .result {display:flex;align-items:center;gap:12px;padding:12px 0 0;margin-top:14px;border-left:none;border-top:1px dashed var(--line)}
+ .result strong {font-size:18px;margin:0}
+ .campaigns a {grid-template-columns:1fr 1fr;gap:14px;position:relative}
+ .campaigns span:last-child {display:none}
+ .campaigns a h2 {font-size:29px}
+ .history-index .era-links a {font-size:16px}
+ body .ha-page .opening .ha-dateline {margin-top:14px}
+ body .season-page .season-text {font-size:18px}
+}
+.map-year {white-space:nowrap}
+body .history-index .opening .history-header {border:0}
+.season-contents {display:flex;gap:0 24px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:16px}
+.season-contents a {display:inline-flex;align-items:center;min-height:44px;font:550 14px var(--font-geist-sans)}
+.season-page h2 {scroll-margin-top:24px}
+.history-index .history-decade-heading {overflow-wrap:anywhere}
+@media(max-width:680px){
+ .history-index .opening .history-count {display:block;margin-top:6px}
+ .lbh .opening .engraving {order:-1}
+ .lbh .opening .lbh-about {margin-bottom:0}
+ .lbh .opening .lbh-about p:last-child {margin-bottom:0}
+ .opening .history-headline {text-wrap:balance}
+}

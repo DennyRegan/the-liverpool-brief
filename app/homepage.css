@@ -1,21 +1,38 @@
-/* Homepage-only refinements; masthead, shared navigation and footer are unchanged. */
-.newsletter-invitation { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; border: 1px solid var(--line); border-left: 3px solid var(--accent); padding: 8px 18px; margin-bottom: 28px; }
-.home-page .newsletter-invitation h2 { font-family: var(--font-source-serif), Georgia, serif; font-size: 19px; font-weight: 600; line-height: 1.4; margin: 0; }
-.home-page .newsletter-invitation .read-link { flex-shrink: 0; margin-top: 0; color: var(--accent); }
-.newsletter-invitation p { font-size: 14px; line-height: 1.6; color: var(--muted); }
-.home-lead-block { padding-bottom: 30px; }
-.home-lead-block .home-lead h1 { max-width: 34ch; }
-/* The column follows the Liverpool sections, so it opens with a clear section break. */
-.home-history { margin-top: 56px; }
-.home-history-meta { color: var(--accent-dark); font-size: 13px; margin: 0 0 6px; }
-.home-observed { border-top: 2px solid var(--accent); border-bottom: 1px solid var(--line); margin-top: 56px; }
-.observed-home-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-top: 24px; }
-.observed-home-heading h2 { font: 600 clamp(28px, 3vw, 36px)/1.15 var(--font-source-serif), Georgia, serif; letter-spacing: -.03em; }
-.observed-home-heading > a { flex-shrink: 0; }
-.observed-home-heading .column-byline { margin-top: 6px; }
-@media (max-width: 700px) {
-  .home-lead-block { padding-bottom: 20px; }
-  .home-observed { margin-top: 40px; }
-  .home-history { margin-top: 40px; }
-  .observed-home-heading { flex-wrap: wrap; gap: 4px 20px; padding-top: 20px; }
+.front {padding: 18px 0 52px}
+.print {display:block;width:100%;height:auto;aspect-ratio:3.05;object-fit:cover;object-position:50% 55%}
+.doors,.spread {display:grid;grid-template-columns:repeat(3,1fr);padding:28px 0;border-bottom:3px double}
+.doors a {font:650 clamp(22px,2.25vw,33px)/1.13 var(--book);letter-spacing:-.04em}
+.doors small {display:block;font:400 15px/1.5 var(--font-geist-sans);letter-spacing:0;color:var(--muted);margin-top:10px;max-width:32ch}
+.doors span,.fixture span {float:right;color:var(--accent);transition:transform .2s}
+.doors a:hover span,.fixture:hover span {transform:translateX(4px)}
+.doors a:not(:first-child),.spread section+section {border-left:1px solid var(--line);padding-left:clamp(18px,2.4vw,36px)}
+.doors a:not(:last-child),.spread section:first-child {padding-right:clamp(18px,2.4vw,36px)}
+.spread {grid-template-columns:1.4fr 1fr;padding:48px 0;border-bottom:0}
+.folio {font:650 12px/1.4 var(--font-geist-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+.spread h3,.directory h2 {font:650 clamp(34px,3.6vw,52px)/1.07 var(--book);letter-spacing:-.045em;text-wrap:balance}
+.spread p {font:19px/1.55 var(--book);margin-top:20px;max-width:50ch}
+.fixture {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;overflow-wrap:anywhere;gap:4px;border-top:1px solid var(--line);padding:11px 0;font:600 clamp(18px,1.6vw,23px)/1.25 var(--book);letter-spacing:-.025em}
+.fixture time {display:inline-block;width:3.4em;color:var(--accent);font:500 14px var(--font-geist-mono)}
+.directory {padding:36px;background:var(--accent);color:var(--background);display:flex;justify-content:space-between;gap:24px}
+.directory div {width:48%;display:grid;grid-template-columns:auto auto;gap:12px 20px}
+.directory a {padding:8px 0}
+.directory a:hover {color:white;text-decoration:underline}
+.directory a:focus-visible {outline-color:white}
+@media(max-width:760px){
+ .front {padding-top:12px}
+ .print {aspect-ratio:1.55;object-position:54% center}
+ .doors,.spread,.directory {display:block;padding:0}
+ .doors a:nth-child(n),.spread section:nth-child(n) {display:block;padding:20px 0;border-left:0;border-top:1px solid var(--line)}
+ .doors a {font-size:26px}
+ .doors small {font-size:14px;max-width:none;margin-top:5px}
+ .spread section:nth-child(n),.directory {padding-block:30px}
+ .directory {padding-inline:20px}
+ .directory div {width:100%;margin-top:16px;grid-template-columns:1fr;gap:4px}
+}
+.front .newsletter-invitation {display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:26px 0;border-bottom:1px solid var(--line)}
+.front .newsletter-invitation h2 {font:600 clamp(22px,2.25vw,30px)/1.25 var(--book);letter-spacing:-.025em}
+.front .newsletter-invitation a {margin:0}
+@media(min-width:761px) and (max-width:980px){
+ .spread {grid-template-columns:1.15fr 1fr}
+ .fixture {font-size:17px}
 }

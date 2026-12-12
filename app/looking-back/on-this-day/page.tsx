@@ -10,7 +10,7 @@ export const revalidate = 3600;
 
 export const metadata = socialMetadata(
   "On This Day | Looking Back | The Liverpool Brief",
-  "Moments from Liverpool's past that happened this week.",
+  "Anniversaries and stories from Liverpool’s history.",
   ON_THIS_DAY_PATH,
 );
 
@@ -33,8 +33,12 @@ export default function OnThisDayPage() {
   return <>
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
-      <HistoryHeader title="On This Day" standfirst={`This week · ${week.range}`} />
-      {thisWeek.length ? <PieceList pieces={thisWeek} /> : <p className="empty-state">Nothing this week yet.</p>}
+      <HistoryHeader plate="annuals" title="On This Day" standfirst={thisWeek.length ? `This week · ${week.range}` : "Anniversaries from Liverpool’s history."} />
+      {thisWeek.length ? <PieceList pieces={thisWeek} /> : previousWeeks.slice(0, 2).map(group =>
+        <section className="history-decade" key={group.sunday}>
+          <h2 className="history-decade-heading">{group.heading}</h2>
+          <PieceList pieces={group.pieces} />
+        </section>)}
       {previousWeeks.length > 0 && <p className="otd-previous"><Link href={ON_THIS_DAY_PREVIOUS_PATH}>Previous weeks <span aria-hidden="true">→</span></Link></p>}
       {/* Previews and local only: production never has pieces from later weeks. */}
       {upcoming.length > 0 && <section className="history-decade" aria-labelledby="otd-upcoming">

@@ -85,12 +85,11 @@ test('homepage excludes future dates and deduplicates canonical URLs', () => {
   assert.equal(selectHomePage([future], at('2026-10-10T23:00:00Z')).lead, undefined);
 });
 
-test('the homepage has no More articles list and renders Football Observed after Latest writing', () => {
+test('home opens with permanent routes to writing, seasons and classic matches', () => {
   const page = fs.readFileSync('app/page.tsx', 'utf8');
-  assert.equal(page.includes('home-recent-heading'), false);
-  const order = ['NewsletterInvitation />', 'home-articles-heading', '<FootballObservedHome'].map(marker => page.indexOf(marker));
-  assert.ok(order.every(index => index >= 0));
-  assert.deepEqual([...order].sort((x, y) => x - y), order);
+  assert.doesNotMatch(page, /selectNewestLead|Latest writing|HistoryLatest|home-recent-heading/);
+  for (const target of ['"/articles"', '{SEASONS_PATH}', '{MATCH_REVISITED_PATH}']) assert.ok(page.includes('href=' + target));
+  assert.match(page, /getNewsletterConfig\(\) && <NewsletterInvitation/);
 });
 
 test('Analysis pieces can take Latest writing like any other Liverpool piece', () => {
@@ -124,8 +123,9 @@ test('a pin may name a series part, and is active only between its start and exp
   assert.equal(activePinnedHref(null, now), undefined);
 });
 
-test('the homepage skips the Football Observed and history blocks when they are already the lead', () => {
+test('the selected essay resolves to a retained canonical URL', async () => {
+  const { getWriting } = await import('../lib/content/writing.ts');
   const page = fs.readFileSync('app/page.tsx', 'utf8');
-  assert.ok(page.includes('column?.href !== leadHref'));
-  assert.ok(page.includes('<HistoryLatest exclude={leadHref} />'));
+  const slug = page.match(/article.slug === "([^"]+)"/)[1];
+  assert.equal(getWriting().find(a => a.slug === slug)?.href, '/archive/' + slug);
 });

@@ -1,8 +1,13 @@
+import {LeagueRun} from "@/app/components/LeagueRun";
+import { BIOGRAPHIES_PATH, getLiveBiographies } from "@/lib/content/history";
+import { getConnectedPieces } from "@/lib/content/related";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
-import { HistoryHeader, plural } from "@/app/components/HistoryHeader";
+import { Save } from "@/app/components/Save";
+import { RecordStrip } from "@/app/components/Records";
+import { plural } from "@/app/components/HistoryHeader";
 import { getSeasonNames, getSeasons, leagueFinish, seasonLabel, SEASONS_PATH, type LookingBackSeason } from "@/lib/content/seasons";
 import { getSeasonMapSeasons, seasonMapPath } from "@/lib/content/season-map";
 import { socialMetadata } from "@/lib/social-metadata";
@@ -44,6 +49,13 @@ export default async function SeasonPage({ params }: Params) {
   const names = getSeasonNames();
   const name = (id: string) => names[id];
   const trophies = season.trophyIds.map(name);
+  const bios=new Set(getLiveBiographies().map(p=>p.slug));
+  const person=(id:string)=>bios.has(id)?<Link key={id} href={BIOGRAPHIES_PATH+"/"+id}>{name(id)}</Link>:<span key={id}>{name(id)}</span>;
+  const reading = [
+    ...getConnectedPieces().filter(p => p.history && p.season === slug),
+    ...getLiveBiographies().filter(b => season.managerIds.includes(b.slug))
+      .map(b => ({ href: BIOGRAPHIES_PATH + "/" + b.slug, title: b.title })),
+  ];
   const hasMap = getSeasonMapSeasons().includes(season.season);
   const dealLabel = { permanent: "", loan: "loan", free: "free transfer", released: "released", retired: "retired" } as const;
   const transferLine = (t: LookingBackSeason["transfers"]["in"][number]) =>
@@ -52,26 +64,37 @@ export default async function SeasonPage({ params }: Params) {
   return <>
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index season-page">
-      <HistoryHeader
-        title={`Liverpool ${seasonLabel(season.season)}`}
-        dateline={`${name(season.league.competitionId)} · ${leagueFinish(season.league.position)}`}
-        standfirst={`Managed by ${season.managerIds.map(name).join(" and ")}.${season.managerNote ? ` ${season.managerNote}` : ""}`}
-      />
-
+      <div className="book-actions"><Link href={SEASONS_PATH} className="rubric">← All seasons</Link><Save title={season.season}/></div>
+      <div className="season-cover"><header>
+      <p className="rubric">{name(season.league.competitionId)} · {leagueFinish(season.league.position)}</p>
+      <h1>Liverpool <em>{seasonLabel(season.season)}</em></h1>
+      <p>Managed by {season.managerIds.map((id,i)=><span key={id}>{i>0?" and ":""}{person(id)}</span>)}.{season.managerNote?" "+season.managerNote:""}</p>
+      </header><RecordStrip rows={all} index={index}/></div>
       {hasMap && <p className="season-map-link"><Link href={seasonMapPath(season.season)}>The season on a map, game by game <span aria-hidden="true">→</span></Link></p>}
 
+      <nav className="season-contents" aria-label="In this season">
+        <a href="#record">The record</a>
+        <Link href={"/looking-back/results#season/"+season.season}>League results →</Link>
+        {season.competitions.length > 0 && <a href="#competitions">Competitions</a>}
+        {season.events.length > 0 && <a href="#events">Moments</a>}
+        {(season.transfers.in.length > 0 || season.transfers.out.length > 0) && <a href="#transfers">Transfers</a>}
+        <a href="#sources">Sources</a>
+        {reading.length > 0 && <a href="#reading">Further reading</a>}
+        <Link href={`/looking-back/timeline#${season.season}`}>Club timeline →</Link>
+      </nav>
       <section aria-labelledby="overview">
         <h2 id="overview" className="season-heading">The season</h2>
         {season.overview.map((paragraph, i) => <p key={i} className="season-text">{paragraph}</p>)}
       </section>
 
+      <LeagueRun id={season.season}/>
       <section aria-labelledby="record">
         <h2 id="record" className="season-heading">The record</h2>
         <dl className="season-facts">
           <div><dt>League</dt><dd>{name(season.league.competitionId)}: {leagueFinish(season.league.position)}</dd></div>
           <div><dt>{trophies.length === 1 ? "Trophy" : "Trophies"}</dt><dd>{trophies.length ? trophies.join(", ") : "None"}</dd></div>
-          <div><dt>{season.topScorers.length === 1 ? "Top scorer" : "Top scorers"}</dt><dd>{season.topScorers.map(s => `${name(s.personId)} (${s.goals})`).join(", ")}</dd></div>
-          <div><dt>Key players</dt><dd>{season.keyPlayerIds.map(name).join(", ")}</dd></div>
+          <div><dt>{season.topScorers.length === 1 ? "Top scorer" : "Top scorers"}</dt><dd>{season.topScorers.map((s,i)=><span key={s.personId}>{i?", ":""}{person(s.personId)} ({s.goals})</span>)}</dd></div>
+          <div><dt>Key players</dt><dd>{season.keyPlayerIds.map((id,i)=><span key={id}>{i?", ":""}{person(id)}</span>)}</dd></div>
         </dl>
       </section>
 
@@ -112,6 +135,12 @@ export default async function SeasonPage({ params }: Params) {
         </ul>
       </section>
 
+      {reading.length > 0 && <section aria-labelledby="reading">
+        <h2 id="reading" className="season-heading">Further reading</h2>
+        <ul className="season-list">{reading.map(item => <li key={item.href}>
+          <Link href={item.href}>{item.title} →</Link>
+        </li>)}</ul>
+      </section>}
       <nav className="season-nav" aria-label="Other seasons">
         {older ? <Link href={`${SEASONS_PATH}/${older.season}`}>← {seasonLabel(older.season)}</Link> : <span />}
         <Link href={SEASONS_PATH}>All seasons</Link>

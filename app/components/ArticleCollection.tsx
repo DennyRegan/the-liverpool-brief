@@ -1,3 +1,4 @@
+import { Print } from "@/app/components/Print";
 import Link from "next/link";
 import { getArticleExcerpt } from "@/lib/format";
 import { ArticleMeta } from "./ArticleMeta";
@@ -19,10 +20,11 @@ export function ArticleCollection({ articles, column = false, emptyMessage }: {
       {featured ? (
         <>
           <article className="featured-article">
-            <ArticleMeta {...featured} showColumn={!column} />
+            <Print plate={featured.category === "History" ? "annuals" : "press"} />
+            <div><ArticleMeta {...featured} showColumn={!column} />
             <h2><Link href={featured.href}>{featured.title}</Link></h2>
             <p className="preview-excerpt">{getArticleExcerpt(featured, 240)}</p>
-            <Link href={featured.href} className="read-link" aria-label={`Read article: ${featured.title}`}>Read article</Link>
+            <Link href={featured.href} className="read-link" aria-label={`Read article: ${featured.title}`}>Read article</Link></div>
           </article>
           {rest.length > 0 && (
             <section className="more-writing" aria-label={column ? "Previous editions" : "More articles"}>

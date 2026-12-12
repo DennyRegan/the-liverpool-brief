@@ -1,3 +1,4 @@
+import { Opening } from "@/app/components/Print";
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { ArticlesNavigation } from "@/app/components/ArticlesNavigation";
@@ -28,7 +29,7 @@ export default function MatchdayPage() {
   return <>
     <SiteHeader active="articles" />
     <main id="main-content" className="site-width collection">
-      <h1 className="collection-title">Matchday</h1>
+      <Opening plate="kop"><h1 className="collection-title">Matchday</h1></Opening>
       <ArticlesNavigation selected="Matchday" hasAnalysis={all.some(article => article.category === "Analysis")} />
       {pieces.length === 0 && <p className="empty-state">Matchday pieces will appear here when published.</p>}
       {fixtures.map((fixture, index) => (

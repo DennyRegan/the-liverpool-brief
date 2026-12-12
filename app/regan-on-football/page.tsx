@@ -1,3 +1,4 @@
+import { Opening } from "@/app/components/Print";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { ReganOnFootballMasthead } from "@/app/components/ReganOnFootballMasthead";
 import { ArticlesNavigation } from "@/app/components/ArticlesNavigation";
@@ -25,8 +26,8 @@ export default function ReganOnFootballPage() {
     <SiteHeader active="football-observed" />
     <main id="main-content" className="site-width collection column-page">
       <ArticlesNavigation selected="Football Observed" hasAnalysis={getWriting().some(article => article.category === "Analysis")} />
-      <ReganOnFootballMasthead byline="A weekly column and occasional articles by Denny Regan" />
-      <p className="observed-introduction">Opinions, observations and commentary on football.</p>
+      <Opening plate="manager"><ReganOnFootballMasthead byline="A weekly column and occasional articles by Denny Regan" />
+      <p className="observed-introduction">Opinions, observations and commentary on football.</p></Opening>
       {opinionFirst && <FootballObservedFeature article={latestOpinion} />}
       {latest ? <FootballObservedFeature article={latest} />
         : !opinionFirst && <p className="empty-state">The first edition will appear here when published.</p>}

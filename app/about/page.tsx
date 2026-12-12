@@ -1,3 +1,4 @@
+import { Opening } from "@/app/components/Print";
 import { SiteHeader } from "@/app/components/SiteHeader";
 
 export const metadata = {
@@ -8,7 +9,7 @@ export const metadata = {
 
 export default function AboutPage() {
   return <><SiteHeader active="about" /><main id="main-content" className="reading-page about-page">
-    <h1>About The Liverpool Brief</h1>
+    <Opening plate="mersey"><h1>About The Liverpool Brief</h1></Opening>
     <div className="article-body">
       <p>The Liverpool Brief is an independent Liverpool FC publication built around opinion, analysis, history and the stories that matter around the club.</p>
       <p>I’m Denny, a Liverpool supporter and the person behind the site.</p>

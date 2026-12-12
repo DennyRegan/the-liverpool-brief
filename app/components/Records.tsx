@@ -1,0 +1,148 @@
+import Link from "next/link";
+import {
+  getLiveBiographies,
+  BIOGRAPHIES_PATH,
+  getLiveMatchRevisited,
+  MATCH_REVISITED_PATH,
+} from "@/lib/content/history";
+import {
+  getSeasons,
+  seasonLabel,
+  SEASONS_PATH,
+  getSeasonNames,
+  leagueFinish,
+  type LookingBackSeason,
+} from "@/lib/content/seasons";
+import { getTimeline } from "@/lib/content/timeline";
+
+export function Career({ id }: { id: string }) {
+  const rows = getSeasons()
+    .reverse()
+    .flatMap((s) => {
+      const scorer = s.topScorers.find((p) => p.personId === id);
+      const roles = [
+        s.managerIds.includes(id) && "Manager",
+        scorer && "Top scorer · " + scorer.goals + " goals",
+        !scorer && s.keyPlayerIds.includes(id) && "Key player",
+        s.transfers.in.some((t) => t.personId === id) && "Joined",
+        s.transfers.out.some((t) => t.personId === id) && "Left",
+      ].filter(Boolean);
+      return roles.length ? [{ label: roles.join(" · "), season: s.season }] : [];
+    });
+  const reports = getLiveMatchRevisited()
+    .filter((m) => m.players?.includes(id))
+    .sort((a, b) => a.eventDate.localeCompare(b.eventDate));
+  const events = getTimeline().moments.filter(
+    (m) => m.topic !== "Season" && !m.match && m.reading.some((r) => r.href === BIOGRAPHIES_PATH + "/" + id),
+  );
+  if (!rows.length && !reports.length && !events.length) return null;
+  return (
+    <details className="career">
+      <summary>
+        In the Liverpool records{" "}
+        <span>
+          {rows.length ? rows.length + " " + (rows.length === 1 ? "season" : "seasons") : "Timeline"}
+        </span>
+      </summary>
+      <p>Selected references in the archive. Season records begin in 1959–60.</p>
+      {rows.map((r) => (
+        <Link key={r.season} href={SEASONS_PATH + "/" + r.season}>
+          <strong>{seasonLabel(r.season)}</strong>
+          {r.label} →
+        </Link>
+      ))}
+      {reports.map((r) => (
+        <Link key={r.slug} href={MATCH_REVISITED_PATH + "/" + r.slug}>
+          <strong>{r.eventDate.slice(0, 4)}</strong>
+          {r.title} →
+        </Link>
+      ))}
+      {events.map((r) => (
+        <Link key={r.id} href={"/looking-back/timeline#" + r.id}>
+          <strong>{r.date}</strong>
+          {r.title} →
+        </Link>
+      ))}
+    </details>
+  );
+}
+
+export function Fixture({
+  score,
+  opponent,
+  day,
+  players,
+  season,
+}: {
+  score: string;
+  opponent: string;
+  day: string;
+  players: string[];
+  season?: LookingBackSeason;
+}) {
+  const names = getSeasonNames(),
+    available = new Set(getLiveBiographies().map((b) => b.slug));
+  const profiles = Array.from(new Set([...players, ...(season?.managerIds ?? [])])).filter(
+    (id) => available.has(id) && names[id],
+  );
+  const [result, ...rest] = score.split(" ");
+  return (
+    <aside className="scorecard">
+      <small>{day}</small>
+      <div>
+        <span>Liverpool</span>
+        <strong>{result}</strong>
+        <span>{opponent}</span>
+      </div>
+      {rest.length > 0 && <p>{rest.join(" ")}</p>}
+      <footer>
+        {season && <Link href={SEASONS_PATH + "/" + season.season}>{seasonLabel(season.season)} season</Link>}
+        {profiles.map((id) => (
+          <Link key={id} href={BIOGRAPHIES_PATH + "/" + id}>
+            {names[id]}
+          </Link>
+        ))}
+      </footer>
+    </aside>
+  );
+}
+export function RecordStrip({ rows, index }: { rows: LookingBackSeason[]; index: number }) {
+  const season = rows[index],
+    names = getSeasonNames();
+  const start = Math.min(Math.max(index - 5, 0), Math.max(0, rows.length - 11));
+  const range = rows.slice(start, start + 11).reverse();
+  return (
+    <div className="form-strip">
+      <p>
+        League finishes <span>Position in each division</span>
+      </p>
+      <div>
+        {range.map((s) => (
+          <Link
+            key={s.season}
+            aria-current={s === season ? "page" : undefined}
+            href={SEASONS_PATH + "/" + s.season}
+            title={
+              seasonLabel(s.season) +
+              " · " +
+              names[s.league.competitionId] +
+              " · " +
+              leagueFinish(s.league.position)
+            }
+          >
+            <span style={{ height: 14 + (22 - s.league.position) * 3 }}>
+              <b>{s.league.position}</b>
+            </span>
+            <small>{s.season.slice(2, 4)}</small>
+            <span className="sr-only">
+              {seasonLabel(s.season)} · {names[s.league.competitionId]}
+            </span>
+          </Link>
+        ))}
+      </div>
+      <footer>
+        {seasonLabel(range[0].season)} to {seasonLabel(range.at(-1)!.season)}
+      </footer>
+    </div>
+  );
+}

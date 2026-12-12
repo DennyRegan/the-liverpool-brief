@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Geist, Geist_Mono, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import "./editorial.css";
+import "./inside.css";
+import "./library.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_URL } from "@/lib/site";
 import { getNewsletterConfig } from "@/lib/newsletter-config";
@@ -29,8 +31,7 @@ export const metadata: Metadata = {
   description: "Independent Liverpool opinion and history by Denny Regan.",
 };
 
-// Matches --background in globals.css: colours the phone's browser bar and keeps native controls dark.
-export const viewport: Viewport = { themeColor: "#1e1c1a", colorScheme: "dark" };
+export const viewport: Viewport = { themeColor: "#faf6eb", colorScheme: "light" };
 
 export default function RootLayout({
   children,
@@ -46,7 +47,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         {children}
         {popup && <SenderNewsletterPopup {...popup} />}
-        <footer className="site-footer"><div className="site-width"><p>The Liverpool Brief<span>Independent writing by Denny Regan.</span></p><div className="footer-links"><Link href="/about">About</Link><Link href="/calls">Calls</Link>{getNewsletterConfig() && <a href="/newsletter">The Sunday Brief</a>}<a href="mailto:theliverpoolbrief@gmail.com">Get in touch ↗</a></div></div></footer>
+        <footer className="site-footer"><div className="site-width"><p>The Liverpool Brief<span>Independent writing by Denny Regan.</span><span>Artwork includes AI illustrations.</span></p><div className="footer-links"><Link href="/library">Library</Link><Link href="/looking-back/timeline">Timeline</Link><Link href="/about">About</Link><Link href="/calls">Calls</Link>{getNewsletterConfig() && <a href="/newsletter">The Sunday Brief</a>}<a href="mailto:theliverpoolbrief@gmail.com">Get in touch ↗</a></div></div></footer>
         <Analytics />
       </body>
     </html>

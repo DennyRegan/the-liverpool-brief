@@ -1,10 +1,5 @@
 @import "tailwindcss";
-/* Whole site: warm charcoal with warm off-white text (changed 11 November 2026 at
-   Denny's request). Every colour below is checked at WCAG AA or better on
-   --background and --panel. The Looking Back pieces are the exception: they sit
-   on a cream "sheet" that restores the original light tokens (see
-   app/components/history-article.css). */
-:root { color-scheme: dark; --background: #1e1c1a; --panel: #292623; --foreground: #ece6d8; --accent: #e8636e; --accent-dark: #f08a92; --line: #3e3a35; --muted: #a9a296; }
+:root { color-scheme:light; --book:var(--font-source-serif),Georgia,serif; --background:#faf6eb; --panel:#f0eadd; --foreground:#161c26; --accent:#aa1e24; --accent-dark:#8b1921; --line:#c9c2b3; --muted:#565650; }
 @theme inline { --color-background: var(--background); --color-foreground: var(--foreground); --color-accent: var(--accent); --color-accent-dark: var(--accent-dark); --font-sans: var(--font-geist-sans); --font-mono: var(--font-geist-mono); --font-serif: var(--font-source-serif); }
 body { background: var(--background); color: var(--foreground); font-family: var(--font-geist-sans), Arial, sans-serif; }
 a, button { -webkit-tap-highlight-color: transparent; }

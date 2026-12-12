@@ -10,20 +10,28 @@ import "../history.css";
 // Regenerated at most hourly, so a Monday piece appears without a new deploy.
 export const revalidate = 3600;
 
-export const metadata = socialMetadata("Match Revisited | Looking Back | The Liverpool Brief", "One classic Liverpool match, written up at length every Monday.", MATCH_REVISITED_PATH);
+export const metadata = socialMetadata("Match Revisited | Looking Back | The Liverpool Brief", "Classic Liverpool matches, from the first whistle to the last.", MATCH_REVISITED_PATH);
 
 export default function MatchRevisitedPage() {
-  const pieces = getVisibleMatchRevisited();
+  const pieces = getVisibleMatchRevisited().sort((a, b) => a.eventDate.localeCompare(b.eventDate));
   return <>
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
-      <HistoryHeader title="Match Revisited" standfirst="One classic Liverpool match, written up at length every Monday." count={plural(pieces.filter(p => !p.scheduled).length, "match", "matches")} />
-      {pieces.length ? <ol className="history-list">
-        {pieces.map(piece => <li key={piece.slug}>
+      <HistoryHeader plate="striker" title="Match Revisited" standfirst="Classic Liverpool matches, from the first whistle to the last." count={plural(pieces.filter(p => !p.scheduled).length, "match", "matches")} />
+      <nav className="era-links" aria-label="Jump to decade">
+        {Array.from(new Set(pieces.map(p => p.decade))).map(decade =>
+          <a key={decade} href={"#games-" + decade}>{decade}</a>)}
+      </nav>
+      {pieces.length ? <ol className="match-register">
+        {pieces.map((piece, i) => <li key={piece.slug} id={pieces[i-1]?.decade !== piece.decade ? "games-" + piece.decade : undefined}>
           {piece.scheduled && <ScheduledNote date={formatDayDate(piece.liveFrom)} />}
-          <p className="history-list-meta">{piece.scoreline} · {piece.competition} · {formatDayMonthYear(piece.eventDate)}</p>
-          <h3><Link href={`${MATCH_REVISITED_PATH}/${piece.slug}`}>{piece.title}</Link></h3>
-          <p className="history-list-excerpt">{piece.excerpt}</p>
+          <Link href={`${MATCH_REVISITED_PATH}/${piece.slug}`}>
+            <time dateTime={piece.eventDate}>{formatDayMonthYear(piece.eventDate)}</time>
+            <div><p className="history-list-meta">{piece.competition}</p>
+              <h2>{piece.title}</h2><p className="history-list-excerpt">{piece.excerpt}</p>
+            </div>
+            <div className="result">Liverpool<strong>{piece.scoreline}</strong>{piece.opponent}</div>
+          </Link>
         </li>)}
       </ol> : <p className="empty-state">The first Match Revisited will appear here when published.</p>}
     </main>
