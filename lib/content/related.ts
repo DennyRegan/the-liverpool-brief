@@ -1,3 +1,4 @@
+import { managerSeries } from "./series-subject.ts";
 import { getArticles } from "./articles.ts";
 import { getArchiveFeatures } from "./archive.ts";
 import { getLiveLookingBack, LOOKING_BACK_PATH } from "./looking-back.ts";
@@ -24,12 +25,18 @@ export type ConnectedPiece = {
   history: boolean;
   /** Series slug, so parts of one series don't suggest each other (they have previous/next). */
   series?: string;
+  /** Only the biography of the manager whose career is the subject of a series. */
+  subjectOf?: string;
 };
 
 export type RelatedPiece = { href: string; title: string; kind: string; reasons: string[] };
 
 /** The football season a date falls in: July starts a new one. "1985-09-21" is "1985-86". */
-export function seasonOf(iso: string) {
+export function seasonOf(iso: string, recordedSeason?: string) {
+  if (recordedSeason) return recordedSeason;
+  // Liverpool completed the delayed 2019–20 campaign at Newcastle on 26 July.
+  // Regression coverage checks this boundary against the recorded league schedule.
+  if (iso >= "2020-07-01" && iso <= "2020-07-26") return "2019-20";
   const year = Number(iso.slice(0, 4));
   const start = Number(iso.slice(5, 7)) >= 7 ? year : year - 1;
   return `${start}-${String((start + 1) % 100).padStart(2, "0")}`;
@@ -47,7 +54,7 @@ export function getConnectedPieces(now = new Date(), root = process.cwd()): Conn
     ...getArchiveFeatures(root).map(a => ({
       href: `/archive/${a.slug}`, title: a.title, kind: a.editorialMode === "factual" ? "Feature" : "Opinion", date: a.date,
       players: a.players ?? [], opponents: a.opponents ?? [], history: true,
-      season: a.season ?? (a.historicalEventDate ? seasonOf(a.historicalEventDate) : undefined),
+      season: a.historicalEventDate ? seasonOf(a.historicalEventDate, a.season) : a.season,
     })),
     ...getLiveLookingBack(now, root).map(p => ({
       href: `${LOOKING_BACK_PATH}/${p.slug}`, title: p.title, kind: "On This Day", date: p.date,
@@ -58,7 +65,7 @@ export function getConnectedPieces(now = new Date(), root = process.cwd()): Conn
       players: m.players ?? [], opponents: m.opponents ?? [], history: true, season: seasonOf(m.eventDate),
     })),
     ...getLiveBiographies(now, root).map(b => ({
-      href: `${BIOGRAPHIES_PATH}/${b.slug}`, title: b.title, kind: "Biography", date: b.date,
+      href: `${BIOGRAPHIES_PATH}/${b.slug}`, title: b.title, kind: "Biography", date: b.date, subjectOf: managerSeries[b.slug],
       players: [...new Set([...(isKnownPlayer(b.slug) ? [b.slug] : []), ...(b.players ?? [])])], opponents: [], history: true,
     })),
     ...getLiveSeriesParts(now, root).map(p => {
@@ -76,6 +83,9 @@ const shared = (a: readonly string[], b: readonly string[]) => a.filter(x => b.i
 /** Scores one candidate against the current piece; undefined when they share nothing. */
 export function connection(current: ConnectedPiece, other: ConnectedPiece) {
   if (other.href === current.href || (current.series && other.series === current.series)) return undefined;
+  const subject = current.series && other.subjectOf === current.series ? other
+    : other.series && current.subjectOf === other.series ? current : undefined;
+  if (subject) return { score: 5, reasons: [subject.title.split(":")[0]] };
   const players = shared(current.players, other.players);
   const season = current.history && other.history && current.season && current.season === other.season ? current.season : undefined;
   const opponents = shared(current.opponents, other.opponents);

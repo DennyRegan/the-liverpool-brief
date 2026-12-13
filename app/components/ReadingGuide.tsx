@@ -14,7 +14,8 @@ export function ReadingGuide() {
   useEffect(() => {
     const body = document.querySelector<HTMLElement>(selector);
     if (!body) return;
-    let frame = 0;
+    let frame = 0,
+      previousY = window.scrollY;
     function paint() {
       frame = 0;
       if (!body || !bar.current) return;
@@ -23,7 +24,14 @@ export function ReadingGuide() {
         1,
         Math.max(0, -rect.top / Math.max(1, rect.height - innerHeight)),
       );
-      bar.current.dataset.active=String(rect.top<0 && rect.bottom>innerHeight*.35);
+      bar.current.dataset.active = String(
+        rect.top < 0 && rect.bottom > innerHeight * 0.35,
+      );
+      // On a phone reveal the shortcut on an upward scroll. Keep the column clear while reading down.
+      if (Math.abs(window.scrollY - previousY) > 8) {
+        bar.current.dataset.returning = String(window.scrollY < previousY);
+        previousY = window.scrollY;
+      }
       bar.current.style.transform = "scaleX(" + fraction + ")";
     }
     function scroll() {
@@ -64,7 +72,14 @@ export function ReadingGuide() {
   return (
     <>
       <div aria-hidden="true" className="reader-line" ref={bar} />
-      <button className="reader-jump" aria-haspopup="dialog" onClick={open}>Guide ↑</button>
+      <button
+        className="reader-jump"
+        aria-label="Guide to this article"
+        aria-haspopup="dialog"
+        onClick={open}
+      >
+        Guide ↑
+      </button>
       <button className="night-read" onClick={open} aria-haspopup="dialog">
         Guide
       </button>

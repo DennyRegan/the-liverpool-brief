@@ -5,6 +5,8 @@ title: "The arithmetic of almost"
 slug: "the-arithmetic-of-almost"
 date: "2026-11-10"
 excerpt: "In 2021–22 Liverpool played 63 matches and were still in contention for four trophies entering the final week of their season. This is the season measured in the only way that settles arguments: point by point, kick by kick, save by save."
+players: ["sadio-mane", "mohamed-salah"]
+season: "2021-22"
 ---
 
 The previous season had ended in relief: third place, rescued late, by a side that had spent the winter fielding whichever centre-backs were still standing. Liverpool's answer that summer was a single senior signing. Ibrahima Konaté arrived from RB Leipzig for £36m, the value of his release clause, as Sky Sports reported, and the logic was plain enough. With Virgil van Dijk and Joe Gomez lost to knee injuries in the autumn of 2020, Jürgen Klopp had used 16 different centre-back pairings in the league.

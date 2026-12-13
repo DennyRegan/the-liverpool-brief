@@ -10,6 +10,7 @@ competition: "First Division"
 decade: "1990s"
 excerpt: "Liverpool had gone seven League visits to Old Trafford without a win. John Barnes put them two up and Ronnie Whelan gave Manchester United the goal they couldn’t get for themselves."
 players: ["bruce-grobbelaar", "john-barnes", "peter-beardsley"]
+opponents: ["manchester-united"]
 ---
 The only man to beat Bruce Grobbelaar at Old Trafford on 18 March 1990 was Ronnie Whelan. A minute earlier one of the Manchester United players had tried to do it and brought what Liverpool remember as an exceptional save out of their goalkeeper.
 

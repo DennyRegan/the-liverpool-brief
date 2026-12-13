@@ -127,18 +127,37 @@ export function SeasonMap({ data, seasonLabel, writeUps, children }: {
     return () => cancelAnimationFrame(frame);
   }, [legs, index]);
 
-  // The reader's place, kept in this browser only.
+  // A shared stop takes precedence over this device's last position.
   useEffect(() => {
-    let saved = 0;
-    try { saved = Number(window.localStorage.getItem(storageKey)); } catch { /* private window or storage blocked: start at game 1 */ }
-    if (!Number.isInteger(saved) || saved < 2 || saved > games.length) return;
-    const frame = requestAnimationFrame(() => { setIndex(saved - 1); setResumed(true); });
-    return () => cancelAnimationFrame(frame);
+    let frame = 0;
+    const restore = () => {
+      const linked = Number(/^#game-([1-9]\d*)$/.exec(location.hash)?.[1]);
+      const explicit = linked > 0 && linked <= games.length;
+      let number = explicit ? linked : 1;
+      if (!explicit) {
+        try { number = Number(localStorage.getItem(storageKey)) || 1; } catch { /* storage is optional */ }
+      }
+      if (!Number.isInteger(number) || number < 1 || number > games.length) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        setIndex(number - 1);
+        setManualView(null);
+        setOpenStop(null);
+        setResumed(!explicit && number > 1);
+        if (explicit) {
+          try { localStorage.setItem(storageKey, String(number)); } catch { /* continue without saving */ }
+        }
+      });
+    };
+    restore();
+    window.addEventListener("hashchange", restore);
+    return () => { cancelAnimationFrame(frame); window.removeEventListener("hashchange", restore); };
   }, [storageKey, games.length]);
 
   const go = useCallback((next: number) => {
     const clamped = Math.max(0, Math.min(last, next));
     setIndex(clamped);
+    history.replaceState(history.state, "", "#game-" + (clamped + 1));
     setManualView(null);
     setOpenStop(null);
     setResumed(false);
@@ -311,6 +330,11 @@ function GameCard({ game, writeUp, atStop }: { game: MapGame; writeUp?: ReactNod
       {game.attendance && <div><dt>Attendance</dt><dd>{game.attendance}</dd></div>}
       {game.leaguePosition && <div><dt>League position</dt><dd>{game.leaguePosition}</dd></div>}
     </dl>
+    <p className="sm-card-article">
+      <a href={`#game-${game.number}`}>Link to game {game.number}</a>
+      {game.fixtureSource ? <> · <a href={game.fixtureSource}>Fixture record</a></> :
+        game.campaignSource && <> · <a href={game.campaignSource}>Season results</a></>}
+    </p>
     {writeUp && <section className="sm-writeup">
       <h3 className="sm-writeup-title">{game.writeUp?.title}</h3>
       <div className="ha-body">{writeUp}</div>

@@ -9,7 +9,7 @@ scoreline: "1–2"
 competition: "European Cup semi-final, first leg"
 decade: "1970s"
 excerpt: "Graeme Souness made his European debut for Liverpool in Düsseldorf. For the last part of it he had Ian Callaghan alongside him."
-players: ["kenny-dalglish"]
+players: ["kenny-dalglish", "ian-callaghan", "graeme-souness"]
 opponents: ["borussia-monchengladbach"]
 ---
 When Graeme Souness went on for his first game in the European Cup for Liverpool the man who came off was Steve Heighway. It is worth getting that substitution right. Two weeks later Souness had Ian Callaghan’s shirt and Callaghan had his, and it would be easy enough to imagine Bob Paisley making a rather tidy exchange of one Liverpool midfield for another on the touchline in Düsseldorf.

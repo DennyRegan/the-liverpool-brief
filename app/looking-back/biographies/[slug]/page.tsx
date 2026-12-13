@@ -1,3 +1,5 @@
+import { directoryNames } from "@/lib/content/directory";
+import { profileReference } from "@/lib/content/references";
 import {managerIds, managersPath} from "@/lib/content/managers";
 import {Career} from "@/app/components/Records";
 import "../../history.css";
@@ -38,9 +40,10 @@ export default async function BiographyPage({ params }: { params: Promise<{ slug
       title={person.title}
       standfirst={person.excerpt}
       dateline={[person.historicalPeriod, person.role ?? "Biography", readTime(person.body)]}
+      references={profileReference(person.slug)}
       body={person.body}
       scheduledFor={person.scheduled ? formatDayDate(person.liveFrom) : undefined}
-      links={[...(managerIds().includes(person.slug)?[{href:managersPath+"/"+person.slug,label:"Manager record"}]:[]),{ href: BIOGRAPHIES_PATH, label: "All biographies" }]}
+      links={[...(directoryNames().names.has(person.slug) ? [{ href: "/players#" + person.slug, label: "Player directory" }] : []), ...(managerIds().includes(person.slug)?[{href:managersPath+"/"+person.slug,label:"Manager record"}]:[]),{ href: BIOGRAPHIES_PATH, label: "All biographies" }]}
       related={getRelatedPieces(`${BIOGRAPHIES_PATH}/${person.slug}`)}
     />
   </>;

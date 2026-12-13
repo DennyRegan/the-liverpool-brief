@@ -1,22 +1,30 @@
-import { people } from "./explore.ts";
 import { getLiveBiographies } from "./history.ts";
 import { getPlayerPageSlugs } from "./players.ts";
 import { getConnectedPieces } from "./related.ts";
-import { getSeasons } from "./seasons.ts";
+import { getSeasonNames, getSeasons } from "./seasons.ts";
 
-export function directory() {
-  const { list } = people(),
-    seasons = getSeasons(),
-    pages = getPlayerPageSlugs(),
-    pieces = getConnectedPieces();
-  const names = new Map(
-    list.filter((p) => p.player).map((p) => [p.id, p.name]),
-  );
+/** Key players and leading scorers form the season-based part of the directory. */
+export function directoryPlayerIds(seasons = getSeasons()) {
+  return new Set(seasons.flatMap(s => [...s.keyPlayerIds, ...s.topScorers.map(r => r.personId)]));
+}
+
+/** Only link players who actually have a directory entry. */
+export function directoryNames(seasons = getSeasons()) {
+  const labels = getSeasonNames();
+  const names = new Map([...directoryPlayerIds(seasons)].map(id => [id, labels[id]]));
   const bios = getLiveBiographies().filter(
     (b) => b.role !== "Manager" && b.role !== "Secretary-manager",
   );
   for (const b of bios)
     if (!names.has(b.slug)) names.set(b.slug, b.title.split(":")[0]);
+  return { names, bios };
+}
+
+export function directory() {
+  const seasons = getSeasons(),
+    { names, bios } = directoryNames(seasons),
+    pages = getPlayerPageSlugs(),
+    pieces = getConnectedPieces();
   return [...names]
     .map(([id, name]) => {
       const bio = bios.find((b) => b.slug === id);

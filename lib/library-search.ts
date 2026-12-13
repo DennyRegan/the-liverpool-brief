@@ -7,29 +7,121 @@ export function fold(s: string) {
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 }
-export function findRows(rows: LibraryRow[], query: string) {
-  const phrase = fold(query);
+
+export function quoted(query: string) {
+  return /^(?:"[^"]+"|“[^”]+”)$/.test(query.trim());
+}
+
+// Parse only complete, unambiguous dates. Never let Date roll 31 February into March.
+const months =
+  "january february march april may june july august september october november december".split(
+    " ",
+  );
+export function searchDate(query: string) {
+  const text = fold(query);
+  const dayFirst = text.match(
+    /^(\d{1,2})(?:st|nd|rd|th)? ([a-z]+|\d{1,2}) (\d{4})$/,
+  );
+  let iso = text.replaceAll(" ", "-");
+  if (dayFirst) {
+    const [, day, label, year] = dayFirst;
+    const month =
+      Number(label) ||
+      1 + months.findIndex((m) => label === m || label === m.slice(0, 3));
+    iso =
+      year + "-" + String(month).padStart(2, "0") + "-" + day.padStart(2, "0");
+  }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return "";
+  const parsed = new Date(iso + "T00:00:00Z");
+  return Number.isFinite(parsed.getTime()) &&
+    parsed.toISOString().startsWith(iso)
+    ? iso
+    : "";
+}
+
+export function datePhrases(day: string) {
+  const [year, month, date] = day.split("-");
+  const label = months[Number(month) - 1];
+  return [
+    fold(day),
+    Number(date) + " " + label + " " + year,
+    Number(date) + " " + label.slice(0, 3) + " " + year,
+  ];
+}
+
+export function findRows(
+  rows: LibraryRow[],
+  query: string,
+  exact = quoted(query),
+) {
+  const day = searchDate(query);
+  const phrase = fold(day || query);
   if (!phrase) return rows;
   const words = phrase.split(" ");
+  const variants = day ? datePhrases(day) : [];
+  function rank(row: LibraryRow) {
+    const title = fold(row.title);
+    const detail = fold(row.detail);
+    const body = fold(row.keywords);
+    const heading = title + " " + detail;
+    const all = heading + " " + body;
+    if (day) {
+      if (row.group === "Matches" && row.keywords.includes(day)) return 10;
+      return variants.some((d) => (" " + all + " ").includes(" " + d + " "))
+        ? 1
+        : 0;
+    }
+    if (title.startsWith(phrase)) return 5;
+    if (title.includes(phrase)) return 4;
+    if (detail.includes(phrase)) return 3;
+    if (exact) return body.includes(phrase) ? 1 : 0;
+    if (words.every((w) => heading.includes(w))) return 2;
+    return words.every((w) => all.includes(w)) ? 1 : 0;
+  }
   return rows
-    .map((row) => {
-      const title = fold(row.title),
-        detail = fold(row.detail),
-        body = fold(row.keywords);
-      const rank = title.startsWith(phrase)
-        ? 5
-        : title.includes(phrase)
-          ? 4
-          : detail.includes(phrase)
-            ? 3
-            : words.every((w) => (title + " " + detail).includes(w))
-              ? 2
-              : words.every((w) => (title + " " + detail + " " + body).includes(w))
-                ? 1
-                : 0;
-      return { rank, row };
-    })
+    .map((row) => ({ rank: rank(row), row }))
     .filter((r) => r.rank)
     .sort((a, b) => b.rank - a.rank)
     .map((r) => r.row);
+}
+
+export const emptyFilters = {
+  club: "",
+  venue: "",
+  score: "",
+  competition: "",
+  from: "",
+  until: "",
+};
+
+export function finderFilters(params: URLSearchParams) {
+  const query = params.get("q")?.trim().slice(0, 90) ?? "";
+  const filters = { ...emptyFilters };
+  const day = searchDate(query);
+  if (params.has("filters")) {
+    for (const key of Object.keys(filters) as (keyof typeof filters)[]) {
+      filters[key] = params.get(key)?.slice(0, 90) ?? "";
+    }
+  } else if (day) {
+    filters.from = filters.until = day;
+  } else if (/^\d{4}$/.test(query)) {
+    filters.from = query + "-01-01";
+    filters.until = query + "-12-31";
+  } else if (/^\d{1,2}[-–:]\d{1,2}$/.test(query)) {
+    filters.score = query.replace(/[-:]/, "–");
+  } else {
+    // Parse a final score or calendar year, keeping quoted club names intact.
+    const suffix = query.match(/^(.+?)\s+(\d{1,2}[-–:]\d{1,2}|(?:19|20)\d{2})$/);
+    if (suffix) {
+      const term = suffix[2];
+      if (/^\d{4}$/.test(term)) {
+        filters.from = term + "-01-01";
+        filters.until = term + "-12-31";
+      } else filters.score = term.replace(/[-:]/, "–");
+    }
+    filters.club = (suffix?.[1] ?? query)
+      .replace(/^Liverpool (?:v[s.]? )?/i, "")
+      .replace(/^["“]|["”]$/g, "");
+  }
+  return filters;
 }

@@ -1,32 +1,70 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { dateName, gamePath, summary, type SeasonGames } from "@/lib/league";
-import { fold } from "@/lib/library-search";
+import { emptyFilters, finderFilters, fold } from "@/lib/library-search";
 import type { matches } from "@/lib/content/explore";
 function selectItems(values: string[]) {
   return [...new Set(values)].sort().map((v) => <option key={v}>{v}</option>);
 }
 export function Finder({ rows, reports }: ReturnType<typeof matches>) {
-  const [q, set] = useState({
-    club: "",
-    venue: "",
-    score: "",
-    competition: "",
-    from: "",
-    until: "",
-  });
+  const [q, set] = useState(emptyFilters);
   const [limit, more] = useState(25);
+  const [back, setBack] = useState("");
+  useEffect(() => {
+    function restore() {
+      const params = new URLSearchParams(location.search);
+      const filters = finderFilters(params);
+      if (
+        filters.score &&
+        !rows.some((m) => m.score.split(" ")[0] === filters.score)
+      ) {
+        filters.club = [filters.club, filters.score].filter(Boolean).join(" ");
+        filters.score = "";
+      }
+      set(filters);
+      more(
+        Math.min(rows.length, Math.max(25, Number(params.get("count")) || 25)),
+      );
+      const previous = new URLSearchParams();
+      for (const key of ["q", "kind", "exact", "show"]) {
+        const value = params.get(key);
+        if (value) previous.set(key, value);
+      }
+      setBack(previous.toString());
+    }
+    restore();
+    window.addEventListener("popstate", restore);
+    return () => window.removeEventListener("popstate", restore);
+  }, [rows]);
+
+  function update(filters: typeof q, count = 25) {
+    const url = new URL(location.href);
+    url.searchParams.set("filters", "1");
+    for (const [key, value] of Object.entries(filters)) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    if (count > 25) url.searchParams.set("count", String(count));
+    else url.searchParams.delete("count");
+    history.replaceState(null, "", url);
+    set(filters);
+    more(count);
+  }
+  const names = useMemo(
+    () => rows.map((m) => fold(m.club + " " + m.alias)),
+    [rows],
+  );
+  const opponent = fold(q.club);
   const field = (k: keyof typeof q) => ({
     value: q[k],
     onChange: (e: { target: { value: string } }) => {
-      more(25);
-      set({ ...q, [k]: e.target.value });
+      update({ ...q, [k]: e.target.value });
     },
   });
   const found = rows.filter(
-    (m) =>
-      (!q.club || fold(m.club + " " + m.alias).includes(fold(q.club))) &&
+    (m, i) =>
+      (!q.club || names[i].includes(opponent)) &&
       (!q.score || m.score.split(" ")[0] === q.score) &&
       (!q.competition || q.competition === m.competition) &&
       (!q.venue || q.venue === m.venue) &&
@@ -35,6 +73,11 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
   );
   return (
     <>
+      {back && (
+        <p>
+          <a href={"/library/research?" + back}>← Back to site search</a>
+        </p>
+      )}
       <form className="filters" onSubmit={(e) => e.preventDefault()}>
         <label>
           Opponent
@@ -78,28 +121,25 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
             ? "Check the date range"
             : found.length + " " + (found.length === 1 ? "match" : "matches")}
         </strong>
-        <button
-          onClick={() => {
-            set({
-              club: "",
-              score: "",
-              competition: "",
-              from: "",
-              until: "",
-              venue: "",
-            });
-            more(25);
-          }}
-        >
-          Clear filters
-        </button>
+        <button onClick={() => update(emptyFilters)}>Clear filters</button>
       </div>
+      {!found.length && !(q.until && q.from > q.until) && (
+        <p>
+          No matches in the league results or selected cup reports with these
+          filters.{" "}
+          {q.club && (
+            <a href={"/library/research?q=" + encodeURIComponent(q.club)}>
+              Search all collections for “{q.club}” →
+            </a>
+          )}
+        </p>
+      )}
       {found.slice(0, limit).map((m) => (
         <div className="ledger" key={m.date}>
           <span>
             {dateName(m.date)} · {m.competition}
           </span>
-          <Link href={m.href}>
+          <Link id={`match-${m.date}`} href={m.href}>
             Liverpool {m.score} {m.alias || m.club}{" "}
             {m.venue && "(" + m.venue + ")"} →
           </Link>
@@ -109,7 +149,11 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
         </div>
       ))}
       {found.length > limit && (
-        <button onClick={() => more(limit + 25)}>More matches ↓</button>
+        <button onClick={() => {
+          const next = found[limit];
+          update(q, limit + 25);
+          requestAnimationFrame(() => document.getElementById("match-"+next.date)?.focus());
+        }}>More matches ↓</button>
       )}
     </>
   );

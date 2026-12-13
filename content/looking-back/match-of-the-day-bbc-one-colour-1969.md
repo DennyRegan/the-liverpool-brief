@@ -6,6 +6,7 @@ eventDate: "1969-11-15"
 dateline: "Anfield · Saturday 15 November 1969 · First Division"
 scoreline: "Liverpool 2 West Ham United 0"
 excerpt: "On the day BBC One switched to colour, Match of the Day's featured game was at Anfield."
+opponents: ["west-ham-united"]
 ---
 
 Saturday 15 November 1969 was the day BBC One began broadcasting in colour. ITV started its colour service on the same day. Match of the Day was one of the first programmes in the new schedule, and its featured game was Liverpool against West Ham United at Anfield.

@@ -10,6 +10,7 @@ competition: "Champions League quarter-final, first leg"
 decade: "2010s"
 excerpt: "Manchester City picked Leroy Sané as their best player at Anfield. There was a good case for giving Liverpool’s award to the lad marking him."
 players: ["trent-alexander-arnold"]
+opponents: ["manchester-city"]
 ---
 There is a section at the foot of Manchester City’s report of the European Cup tie at Anfield in April 2018 given over to the choice of their star man. They went for Leroy Sané. Anybody coming away from the ground that night with the idea that Trent Alexander-Arnold had been the best player on the field for Liverpool could have made a good case for the pair of them.
 

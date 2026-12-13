@@ -9,6 +9,8 @@ scoreline: "1–0"
 competition: "FA Cup fourth-round replay"
 decade: "2020s"
 excerpt: "There were 52,399 at Anfield to watch the youngest side Liverpool had ever put out. One of the more experienced members of the first team had asked Neil Critchley if he could come along too."
+players: ["james-milner"]
+opponents: ["shrewsbury-town"]
 ---
 James Milner trained with the Liverpool players on the Monday and asked the manager if it would be all right for him to come to the match on the Tuesday. The manager, who was Neil Critchley for the purposes of getting Liverpool through a fourth-round replay with Shrewsbury Town, was rather taken with the courtesy of the request.
 

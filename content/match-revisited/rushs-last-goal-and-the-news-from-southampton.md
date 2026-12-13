@@ -10,6 +10,7 @@ competition: "Premier League"
 decade: "1990s"
 excerpt: "Ian Rush signed off in the League with his 346th Liverpool goal. At the other end of Maine Road Manchester City were trying to save themselves with a result that would send them down."
 players: ["ian-rush"]
+opponents: ["manchester-city"]
 ---
 Ian Rush had six days left as a Liverpool player, in terms of the football still to be played, when he scored his last goal for the club. There was a spell towards the end of his last League match when he might reasonably have expected to have the whole of the Manchester City side coming down the field at him. Instead, a couple of them went off towards a corner flag with the ball.
 

@@ -9,7 +9,7 @@ scoreline: "3–1"
 competition: "Premier League"
 decade: "2000s"
 excerpt: "For most of the derby Everton had a man to spare. By the time Harry Kewell settled it, both centre-halves were looking for the same one."
-players: ["steven-gerrard"]
+players: ["steven-gerrard", "peter-crouch", "harry-kewell"]
 opponents: ["everton"]
 ---
 When Steve Finnan got the ball on the right with six minutes left at Anfield, Alan Stubbs and David Weir had a fair idea where it was going. They had spent the best part of an hour trying to get underneath the things Liverpool had been putting in the direction of Peter Crouch. There was a good deal to be said for finding out where he was before Finnan had time to put another one in.

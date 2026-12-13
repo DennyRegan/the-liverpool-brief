@@ -1,3 +1,4 @@
+import { seasonLinks } from "@/lib/content/seasons";
 import {TypeSize} from "@/app/components/TypeSize";
 import { Save } from "@/app/components/Save";
 import { socialMetadata } from '@/lib/social-metadata';
@@ -12,7 +13,7 @@ import { SiteHeader } from "@/app/components/SiteHeader";
 import { ShareButton } from "@/app/components/ShareButton";
 import { PlayerTags } from "@/app/components/PlayerTags";
 import { ContinueReading } from "@/app/components/ContinueReading";
-import { getRelatedPieces } from "@/lib/content/related";
+import { getRelatedPieces, seasonOf } from "@/lib/content/related";
 import { ArticleMeta } from "@/app/components/ArticleMeta";
 import { HistoryArticle } from "@/app/components/HistoryArticle";
 import { FEATURES_PATH } from "@/lib/content/looking-back";
@@ -59,6 +60,9 @@ export default async function ArchiveFeaturePage({
     notFound();
   }
 
+  const campaigns = seasonLinks(feature.historicalEventDate
+    ? seasonOf(feature.historicalEventDate, feature.season) : feature.season);
+
   // Features (factual pieces) are Looking Back pieces and use the shared history
   // article template. Opinion pieces keep the modern article layout below.
   if (feature.editorialMode === "factual") {
@@ -72,7 +76,7 @@ export default async function ArchiveFeaturePage({
         byline="By Denny Regan"
         dateline={[feature.historicalEventDate ? formatDayMonthYear(feature.historicalEventDate) : feature.historicalPeriod, "Feature", readTime(feature.body)]}
         body={feature.body}
-        links={[{ href: FEATURES_PATH, label: "All Features" }]}
+        links={[...campaigns, { href: FEATURES_PATH, label: "All Features" }]}
         related={getRelatedPieces(`/archive/${feature.slug}`)}
         extras={<PlayerTags players={feature.players} />}
       />
@@ -102,6 +106,7 @@ export default async function ArchiveFeaturePage({
           <ReactMarkdown remarkPlugins={[remarkGfm]}>{feature.body}</ReactMarkdown>
         </div>
         <PlayerTags players={feature.players} />
+        {campaigns.map(campaign => <Link className="back-link" key={campaign.href} href={campaign.href}>{campaign.label} →</Link>)}
         <ContinueReading items={getRelatedPieces(`/archive/${feature.slug}`)} />
       </main>
     </div>

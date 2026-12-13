@@ -1,8 +1,9 @@
+import { fixtureRecord } from "./references.ts";
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { getVisibleMatchRevisitedPiece, MATCH_REVISITED_PATH } from "./history.ts";
-import { SeasonIdSchema, SEASONS_PATH } from "./seasons.ts";
+import { getSeason, SeasonIdSchema, SEASONS_PATH } from "./seasons.ts";
 import { britainCamera, inView, project, unitsPerKm, type Camera, type Projection } from "../season-map/views.ts";
 
 // The season map (Looking Back > Seasons): one season's games on a vintage map,
@@ -67,6 +68,8 @@ export type SeasonMapGame = z.infer<typeof SeasonMapGameSchema>;
 /** One game as the page shows it: display text only, no research notes. */
 export type MapGame = {
   number: number;
+  fixtureSource?: string;
+  campaignSource?: string;
   date: string;       // "Wednesday 16 March 1977"
   shortDate: string;  // "16 Mar"
   month: string;      // "March 1977"
@@ -194,6 +197,7 @@ export function getSeasonMap(season: string, root = process.cwd(), now = new Dat
     if (config.season !== season) throw new Error("Season in map.json must match its folder name");
     for (const number of Object.keys(config.keyGames)) if (Number(number) > games.length) throw new Error(`Key game ${number} is not in games.json`);
 
+    const campaignSource = getSeason(season,root)?.sources.find(s=>s.url.includes("/season-archive/games/"))?.url;
     const projection = readProjection(root);
     const britain = britainCamera(projection);
     const stops: MapStop[] = [];
@@ -217,6 +221,8 @@ export function getSeasonMap(season: string, root = process.cwd(), now = new Dat
       const piece = key?.matchRevisited ? getVisibleMatchRevisitedPiece(key.matchRevisited, now, env, root) : undefined;
       return {
         number: game.n,
+        fixtureSource: fixtureRecord(game.date),
+        campaignSource,
         date: formatDate(game.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" }),
         shortDate: formatDate(game.date, { day: "numeric", month: "short" }),
         month: formatDate(game.date, { month: "long", year: "numeric" }),

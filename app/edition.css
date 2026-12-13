@@ -67,12 +67,12 @@
 .press nav a:hover,
 .edition-bar a:hover,
 .edition a:hover,
-.chronicle a:hover,
+.history-lead a:hover,
 .history-crossing a:hover {
   color: var(--accent);
 }
 .edition,
-.chronicle,
+.history-lead,
 .personal-intro {
   overflow-wrap: break-word;
 }
@@ -86,14 +86,14 @@
 .edition :is(h1, h2, h3),
 .edition-heading h2,
 .home-fold strong,
-.chronicle h1,
+.history-lead h1,
 .personal-intro h1 {
   font: 700 clamp(28px, 3vw, 44px) / 1.05 var(--book);
   letter-spacing: -0.045em;
   text-wrap: balance;
 }
 .edition h1,
-.hub .chronicle h1,
+.hub .history-lead h1,
 .register .personal-intro h1 {
   font-size: clamp(56px, 6.8vw, 94px);
   line-height: 1;
@@ -101,7 +101,7 @@
   margin: 0;
 }
 .edition em,
-.chronicle em,
+.history-lead em,
 .personal-intro em {
   color: var(--accent);
   font-family: Georgia, serif;
@@ -160,7 +160,7 @@
 .cover-story,
 .mag-lead,
 .portrait,
-.chronicle,
+.history-lead,
 .personal-intro,
 .edition-pair,
 .match-bill {
@@ -397,7 +397,7 @@
 .portrait img {
   aspect-ratio: 1.23;
 }
-.hub .chronicle {
+.hub .history-lead {
   grid-template-columns: 1fr 1.25fr;
 }
 .chronicle-lead {
@@ -464,9 +464,14 @@ main.hub #records nav a {
   .edition-bar {
     gap: 12px;
     padding: 0;
+    flex-wrap: wrap;
+  }
+  .edition-bar form {
+    flex: 0 1 174px;
+    min-width: 132px;
   }
   .edition-bar a:first-child {
-    font-size: 13px;
+    font-size: 14px;
     letter-spacing: 0;
     text-transform: none;
   }
@@ -477,11 +482,12 @@ main.hub #records nav a {
     display: inline;
   }
   .edition-bar a {
-    font-size: 13px;
+    font-size: 14px;
     padding: 14px 0;
   }
   .edition-bar input {
-    width: 125px;
+    min-width: 0;
+    flex: 1;
     font-size: 16px;
   }
   .edition-bar button {
@@ -546,18 +552,18 @@ main.hub #records nav a {
     padding: 24px 0 45px;
   }
   .edition h1,
-  .hub .chronicle h1,
+  .hub .history-lead h1,
   .register .personal-intro h1 {
     font-size: clamp(36px, 11.4vw, 64px);
   }
   .cover-story,
   .mag-lead,
   .portrait,
-  .chronicle,
+  .history-lead,
   .personal-intro,
   .edition-pair,
   .match-bill,
-  .hub .chronicle {
+  .hub .history-lead {
     grid-template-columns: 1fr;
     gap: 22px;
   }
@@ -658,7 +664,7 @@ main.hub #records nav a {
   .personal-intro img {
     display: none;
   }
-  .chronicle img {
+  .history-lead img {
     grid-row: 1;
     aspect-ratio: 2.9;
   }
@@ -676,11 +682,11 @@ main.hub #records nav a {
 .edition .match-bill a:focus-visible {
   outline-color: #fff;
 }
-.hub .chronicle h1 {
+.hub .history-lead h1 {
   font-size: clamp(45px, 5.7vw, 74px);
 }
 @media (max-width: 760px) {
-  .hub .chronicle h1 {
+  .hub .history-lead h1 {
     font-size: clamp(41px, 11vw, 64px);
   }
   .portrait img {

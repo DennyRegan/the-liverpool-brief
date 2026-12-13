@@ -5,6 +5,8 @@ title: "Year one"
 slug: "year-one"
 date: "2026-11-10"
 excerpt: "In the summer of 2023 Liverpool replaced almost an entire midfield and lost their captain to Saudi Arabia. By January they were top of the league with a team few had predicted. Then Jürgen Klopp told the world he was leaving."
+players: ["jordan-henderson", "alexis-mac-allister"]
+season: "2023-24"
 ---
 
 Two days after the 4–4 draw at Southampton, Liverpool appointed a new sporting director. Jörg Schmadtke was 59, had left Wolfsburg at the start of the year and had signed only a short-term deal, according to the Guardian. He replaced Julian Ward, who was leaving after a single year in the job. Even in Germany the appointment was something of a surprise: Schmadtke, Eurosport Germany's Marc Hlusiak said, did not have a special reputation there. He began work on 1 June, and the first signing of the summer came a week later.

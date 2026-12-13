@@ -5,7 +5,8 @@ import os from 'node:os';
 import path from 'node:path';
 const { ArticleSchema } = await import('../lib/content/types.ts');
 const { getArticles } = await import('../lib/content/articles.ts');
-const { getMatchRevisited } = await import('../lib/content/history.ts');
+const { getLookingBack } = await import('../lib/content/looking-back.ts');
+const { getMatchRevisited, getSeriesParts, getBiographies } = await import('../lib/content/history.ts');
 const { getWriting } = await import('../lib/content/writing.ts');
 const { knownPlayers, playerName } = await import('../lib/content/player-names.ts');
 const { getPlayerArticles, getPlayerPageSlugs, PLAYER_PAGE_MINIMUM } = await import('../lib/content/players.ts');
@@ -39,7 +40,7 @@ test('player pages exist only for players with three or more articles, listed ne
 });
 
 test('every registered player is tagged somewhere, and no article is tagged twice with the same player', () => {
-  const pieces = [...getWriting(), ...getMatchRevisited()];
+  const pieces = [...getWriting(), ...getMatchRevisited(), ...getLookingBack(), ...getSeriesParts(), ...getBiographies()];
   const tagged = new Set(pieces.flatMap(article => article.players ?? []));
   for (const slug of knownPlayers()) assert.ok(tagged.has(slug), `${slug} is in content/players.json but tags no article`);
   for (const article of pieces) assert.equal(new Set(article.players ?? []).size, (article.players ?? []).length, article.slug);

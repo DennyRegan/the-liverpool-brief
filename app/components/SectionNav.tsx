@@ -32,8 +32,12 @@ export function SectionNav() {
         }}
       >
         <summary>
-          <span className="menu-closed">☰ &nbsp; Menu</span>
-          <span className="menu-open">× &nbsp; Close menu</span>
+          <span className="menu-closed">
+            <span aria-hidden="true">☰ &nbsp;</span> Menu
+          </span>
+          <span className="menu-open">
+            <span aria-hidden="true">× &nbsp;</span> Close menu
+          </span>
           <span>
             {current?.label ??
               (path === "/"
@@ -48,8 +52,12 @@ export function SectionNav() {
         <nav
           aria-label="Sections"
           onClick={(e) => {
-            if ((e.target as HTMLElement).closest("a"))
-              e.currentTarget.closest("details")!.open = false;
+            const link = (e.target as HTMLElement).closest("a");
+            if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)
+              return;
+            const menu = e.currentTarget.closest("details")!;
+            menu.open = false;
+            if (link.pathname === path) menu.querySelector("summary")?.focus();
           }}
         >
           {links}

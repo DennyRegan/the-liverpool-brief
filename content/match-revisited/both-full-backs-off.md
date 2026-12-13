@@ -9,6 +9,8 @@ scoreline: "3–2"
 competition: "Premier League"
 decade: "2000s"
 excerpt: "Wigan had the best goal of the afternoon and a lead with a quarter of an hour to play. Rafael Benítez took a look at his bench and dispensed with both sides of his defence."
+players: ["dirk-kuyt", "albert-riera"]
+opponents: ["wigan-athletic"]
 ---
 Amr Zaki and Dirk Kuyt each scored twice at Anfield. Both got their second with a scissors kick. If the two goals were shown one after the other to anybody unfamiliar with the result it would take a bit of explaining how the man who hit his into the ground went home with the points.
 

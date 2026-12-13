@@ -1,3 +1,5 @@
+import { getTimeline } from "@/lib/content/timeline";
+import { matchReferences } from "@/lib/content/references";
 import {Fixture} from "@/app/components/Records";
 import { getSeasons, seasonLabel, SEASONS_PATH } from "@/lib/content/seasons";
 import type { Metadata } from "next";
@@ -22,7 +24,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const piece = getVisibleMatchRevisitedPiece((await params).slug);
   if (!piece) return {};
-  const metadata = socialMetadata(piece.headline ?? piece.title, piece.excerpt, `${MATCH_REVISITED_PATH}/${piece.slug}`);
+  const metadata = socialMetadata(`Liverpool v ${piece.opponent}, ${piece.eventDate.slice(0, 4)} ${piece.competition} | ${piece.headline ?? piece.title}`, piece.excerpt, `${MATCH_REVISITED_PATH}/${piece.slug}`);
   return { ...metadata, openGraph: { ...metadata.openGraph, type: "article", publishedTime: piece.date } };
 }
 
@@ -32,6 +34,10 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
   const index = pieces.findIndex(item => item.slug === slug);
   if (index < 0) notFound();
   const piece = pieces[index];
+  // The Wolves match and the title decision were a fortnight apart.
+  const moments = slug === "what-stubbins-asked-of-priday"
+    ? getTimeline().moments.filter(m => m.id === "wolves" || m.id === "stoke")
+    : [];
   const season = getSeasons().find(s => s.season === seasonOf(piece.eventDate));
   // The list is newest first, so the next index is the previous (older) piece.
   const older = pieces[index + 1], newer = pieces[index - 1];
@@ -39,7 +45,7 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
   return <>
     <SiteHeader active="looking-back" />
     <HistoryArticle
-      record={<Fixture score={piece.scoreline} opponent={piece.opponent} day={formatDayMonthYear(piece.eventDate)} players={piece.players??[]} season={season}/>}
+      record={<Fixture eventDate={piece.eventDate} score={piece.scoreline} opponent={piece.opponent} day={formatDayMonthYear(piece.eventDate)} players={piece.players??[]} season={season}/>}
       masthead="The Liverpool Brief"
       back={{ href: MATCH_REVISITED_PATH, label: "Back to Match Revisited" }}
       kicker={`Match Revisited · ${piece.competition} · ${piece.eventDate.slice(0, 4)}`}
@@ -47,12 +53,13 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
       scoreline={`Liverpool ${piece.scoreline} ${piece.opponent}`}
       standfirst={piece.excerpt}
       dateline={[formatDayMonthYear(piece.eventDate), "Match Revisited", readTime(piece.body)]}
+      references={matchReferences(piece.eventDate)}
       body={piece.body}
       scheduledFor={piece.scheduled ? formatDayDate(piece.liveFrom) : undefined}
       previous={step(older, "Earlier")}
       next={step(newer, "Later")}
       related={getRelatedPieces(`${MATCH_REVISITED_PATH}/${piece.slug}`)}
-      links={[...(season ? [{ href: SEASONS_PATH + "/" + season.season, label: seasonLabel(season.season) + " season" }] : []), { href: MATCH_REVISITED_PATH, label: "All matches" }]}
+      links={[...moments.map(m => ({ href: "/looking-back/timeline#" + m.id, label: m.date + " · " + m.title })), ...(season ? [{ href: SEASONS_PATH + "/" + season.season, label: seasonLabel(season.season) + " season" }] : []), { href: MATCH_REVISITED_PATH, label: "All matches" }]}
     />
   </>;
 }

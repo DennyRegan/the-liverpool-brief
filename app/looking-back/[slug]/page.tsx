@@ -1,10 +1,12 @@
+import { seasonLinks } from "@/lib/content/seasons";
+import { anniversaryReferences } from "@/lib/content/references";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { HistoryArticle } from "@/app/components/HistoryArticle";
 import { formatDayDate, getVisibleLookingBack, getVisibleLookingBackPiece, LOOKING_BACK_BYLINE, LOOKING_BACK_PATH, ON_THIS_DAY_PATH, ON_THIS_DAY_PREVIOUS_PATH } from "@/lib/content/looking-back";
 import { formatDayMonthYear, onThisDayKicker, readTime } from "@/lib/content/history-article";
-import { getRelatedPieces } from "@/lib/content/related";
+import { getRelatedPieces, seasonOf } from "@/lib/content/related";
 import { socialMetadata } from "@/lib/social-metadata";
 
 // Pages built at deploy time cover the pieces visible then. dynamicParams lets
@@ -41,11 +43,12 @@ export default async function LookingBackPiecePage({ params }: { params: Promise
       standfirst={piece.excerpt}
       byline={`By ${LOOKING_BACK_BYLINE}`}
       dateline={[formatDayMonthYear(piece.eventDate), "On This Day", readTime(piece.body)]}
+      references={anniversaryReferences(piece.eventDate)}
       body={piece.body}
       scheduledFor={piece.scheduled ? formatDayDate(piece.liveFrom) : undefined}
       previous={previous && { href: `${LOOKING_BACK_PATH}/${previous.slug}`, label: "Previous", detail: previous.title }}
       next={next && { href: `${LOOKING_BACK_PATH}/${next.slug}`, label: "Next", detail: next.title }}
-      links={[{ href: ON_THIS_DAY_PREVIOUS_PATH, label: "Previous weeks" }]}
+      links={[...seasonLinks(seasonOf(piece.eventDate)), { href: ON_THIS_DAY_PREVIOUS_PATH, label: "Previous weeks" }]}
       related={getRelatedPieces(`${LOOKING_BACK_PATH}/${piece.slug}`)}
     >
       <p className="lb-actions">

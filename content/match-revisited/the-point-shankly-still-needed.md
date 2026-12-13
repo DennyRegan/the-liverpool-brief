@@ -9,6 +9,7 @@ scoreline: "0–0"
 competition: "First Division"
 decade: "1970s"
 excerpt: "Leicester gave Liverpool a guard of honour before the championship was settled. Peter Shilton made sure Liverpool got precisely the point they needed."
+opponents: ["leicester-city"]
 ---
 Leicester City had gone to the trouble of giving Liverpool a guard of honour for winning the League. There was still the small matter of getting a point off them.
 

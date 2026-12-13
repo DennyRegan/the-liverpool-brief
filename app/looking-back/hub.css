@@ -379,7 +379,7 @@
     display: block;
   }
   .hub-era nav a {
-    font-size: clamp(11px, 3.3vw, 14px);
+    font-size: 14px;
     min-height: 44px;
   }
   .hub-match b {
@@ -414,4 +414,38 @@
 }
 .hub-plot a:focus-visible {
   outline-offset: 0;
+}
+
+.hub .subline span {
+  color: var(--muted);
+  font: 600 13px/1.4 var(--font-geist-sans);
+}
+.hub .subline a,
+.history-crossing a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.hub-cover[data-modern="false"] {
+  text-align: center;
+}
+.hub-cover[data-modern="false"] h3 {
+  font-style: italic;
+  border-block: 3px double #fff2d58c;
+  margin-top: 14px;
+  padding-block: 9px;
+}
+.hub-cover[data-modern="true"] h3 {
+  font-family: var(--font-geist-sans);
+  font-weight: 750;
+  line-height: 0.99;
+  letter-spacing: -0.065em;
+  text-transform: uppercase;
+  max-width: 10ch;
+}
+@media (max-width: 760px) {
+  .hub .subline span {
+    width: 100%;
+    padding-top: 6px;
+  }
 }

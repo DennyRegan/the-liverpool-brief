@@ -9,7 +9,8 @@ scoreline: "3–3"
 competition: "First Division"
 decade: "1980s"
 excerpt: "Jan Mølby made his Liverpool debut at Carrow Road. The first man to head in one of his crosses in the First Division was making his debut for Norwich."
-players: ["bruce-grobbelaar", "kenny-dalglish"]
+players: ["bruce-grobbelaar", "kenny-dalglish", "jan-molby"]
+opponents: ["norwich-city"]
 ---
 Steve Bruce was prepared to give Kenny Dalglish the second goal at Carrow Road, up to a point. He could remember the way Dalglish went inside Dave Watson and the bend he put on the ball with his left foot. It was what happened to it on the line that troubled him.
 

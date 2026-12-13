@@ -9,7 +9,8 @@ scoreline: "7–0"
 competition: "FA Cup quarter-final"
 decade: "2000s"
 excerpt: "A month after the injury in Lisbon, Momo Sissoko was back in the Liverpool midfield. Birmingham had scarcely had a kick by the time he made the first goal."
-players: ["steven-gerrard"]
+players: ["steven-gerrard", "mohamed-sissoko"]
+opponents: ["birmingham-city"]
 ---
 Steve Finnan had a throw-in. The Liverpool right-back got the ball to Steven Gerrard, Gerrard helped it on and in the time it took Birmingham City to get anybody across to Luis García he was through and looking for Peter Crouch. A short pass gave Crouch a clear shot at goal. He scored with his right foot.
 

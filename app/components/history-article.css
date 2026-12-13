@@ -157,3 +157,13 @@ body .ha-page .ha-masthead {display:none}
 body .ha-page .ha-standfirst {font:italic 400 clamp(19px,2vw,24px)/1.45 var(--book)}
 body .ha-page .ha-scoreline {color:var(--accent-dark)}
 body .ha-page .ha-head {border-bottom:3px double var(--foreground)}
+
+.record-references {
+  margin: 2rem auto 1rem;
+  max-width: 62ch;
+  border-block: 1px solid var(--line);
+  font: 1rem/1.6 var(--lb-body, Georgia, serif);
+}
+.record-references summary { padding-block: .8rem; cursor: pointer; }
+.record-references li { margin-bottom: .75rem; overflow-wrap: anywhere; }
+.record-references a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: .2em; }

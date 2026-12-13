@@ -41,12 +41,14 @@ export function Catalogue({
       const g = p.get("section") ?? "";
       setQuery(p.get("q") ?? "");
       setGroup(groups.includes(g) ? g : "All");
-      setLimit(20);
+      setLimit(
+        Math.min(rows.length, Math.max(20, Number(p.get("show")) || 20)),
+      );
     }
     restore();
     window.addEventListener("popstate", restore);
     return () => window.removeEventListener("popstate", restore);
-  }, []);
+  }, [rows.length]);
   function change(q: string, g: string) {
     setQuery(q);
     setGroup(g);
@@ -81,7 +83,7 @@ export function Catalogue({
         <div>
           <p className="rubric">The Liverpool Brief · Catalogue</p>
           <h1>The Library</h1>
-          <label className="book-search">
+          <form className="book-search" action="/library/research">
             <svg
               width="22"
               height="22"
@@ -96,21 +98,27 @@ export function Catalogue({
             </svg>
             <input
               type="search"
+              name="q"
+              maxLength={90}
               aria-label="Search the library"
               placeholder="Search by name, year or subject"
               value={query}
               onChange={(e) => change(e.target.value, group)}
             />
-          </label>
-          <Link className="tool-link" href="/looking-back/explore/finder">
+            <button className="tool-link">Search</button>
+          </form>
+          <a
+            className="tool-link"
+            href={"/looking-back/explore/finder?q=" + encodeURIComponent(query)}
+          >
             Search match results →
-          </Link>
-          <Link
+          </a>
+          <a
             className="tool-link"
             href={"/library/research?q=" + encodeURIComponent(query)}
           >
             Search full text →
-          </Link>
+          </a>
           <div className="subjects">
             Try{" "}
             {["Dalglish", "Istanbul", "1976–77"].map((q) => (
@@ -191,8 +199,17 @@ export function Catalogue({
             <p className="empty-shelf">
               {group === "Saved" && !saved.length
                 ? "Use the bookmark beside a piece to keep it here. Your list stays in this browser."
-                : "No entries found."}{" "}
-              <button onClick={() => change("", "All")}>Browse all →</button>
+                : "No catalogue entries here."}{" "}
+              {term ? (
+                <a
+                  className="tool-link"
+                  href={"/library/research?q=" + encodeURIComponent(term)}
+                >
+                  Search the entire site for “{term}” →
+                </a>
+              ) : (
+                <button onClick={() => change("", "All")}>Browse all →</button>
+              )}
             </p>
           )}
           {results.slice(0, limit).map((r) => (
@@ -207,7 +224,15 @@ export function Catalogue({
             </article>
           ))}
           {limit < results.length && (
-            <button className="ink-button" onClick={() => setLimit(limit + 20)}>
+            <button
+              className="ink-button"
+              onClick={() => {
+                const url = new URL(location.href);
+                url.searchParams.set("show", String(limit + 20));
+                history.replaceState(null, "", url);
+                setLimit(limit + 20);
+              }}
+            >
               Show more ↓
             </button>
           )}

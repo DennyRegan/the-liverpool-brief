@@ -1,10 +1,24 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { filterPlayers, type Entry } from "@/lib/content/directory-filter";
 export function Directory({ rows }: { rows: Entry[] }) {
   const [q, search] = useState(""),
     [season, choose] = useState(""),
     [kind, select] = useState("");
+  // A fragment targets the existing directory entry, including on Back/Forward.
+  // Keep the native disclosure interactive afterwards.
+  useEffect(() => {
+    function reveal() {
+      const entry = document.getElementById(window.location.hash.slice(1));
+      if (!(entry instanceof HTMLDetailsElement) || !entry.matches(".reg-person")) return;
+      entry.open = true;
+      entry.querySelector("summary")?.focus({ preventScroll: true });
+      entry.scrollIntoView({ block: "start" });
+    }
+    reveal();
+    window.addEventListener("hashchange", reveal);
+    return () => window.removeEventListener("hashchange", reveal);
+  }, []);
   const filtered = filterPlayers(rows, q, season, kind);
   return (
     <>
@@ -56,7 +70,7 @@ export function Directory({ rows }: { rows: Entry[] }) {
         by first name
       </p>
       {filtered.map((p) => (
-        <details className="reg-person" key={p.id}>
+        <details className="reg-person" id={p.id} key={p.id}>
           <summary>
             {p.name}
             <small>

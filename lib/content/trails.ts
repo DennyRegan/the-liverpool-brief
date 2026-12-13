@@ -15,10 +15,14 @@ export function trails(now = new Date()) {
   );
   return pieces.flatMap((seed, i) => {
     const path = [{ index: i, reasons: [] as string[] }];
+    // Prefer a shared thread over a detour via one prolific player. A trail
+    // beginning at Istanbul should stay in that campaign when possible.
     for (const next of links[i]) {
       const last = links[next.index].find(
         (c) =>
           c.index !== i &&
+          (!seed.season || !pieces[c.index].season || pieces[c.index].season === seed.season) &&
+          (!seed.season || !pieces[next.index].season || pieces[next.index].season === seed.season) &&
           (!seed.series || pieces[c.index].series !== seed.series),
       );
       if (last) {

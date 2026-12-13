@@ -79,7 +79,7 @@ export function Timeline({ moments, league }: Data) {
     setCopied(false);
     const hash = to.id + (lane === "All history" ? "" : "/" + lane.replaceAll(" ", "-").toLowerCase());
     if (location.hash !== "#" + hash)
-      window.history[replace ? "replaceState" : "pushState"](null, "", path + "#" + hash);
+      window.history[replace ? "replaceState" : "pushState"](null, "", path + location.search + "#" + hash);
   }
   function choose(to: Moment, lane = route) {
     dialog.current?.close();
@@ -105,21 +105,28 @@ export function Timeline({ moments, league }: Data) {
             Liverpool FC <em>Timeline</em>
           </h1>
         </div>
-        <button className="find-year" onClick={openIndex}>
-          <svg
-            width="19"
-            height="19"
-            viewBox="0 0 20 20"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.7"
-            aria-hidden="true"
-          >
-            <circle cx="8" cy="8" r="6" />
-            <path d="M13 13l6 6" />
-          </svg>
-          Find a moment
-        </button>
+        <div className="timeline-shortcuts">
+          <button onClick={() => {
+            const title = document.getElementById("league-title");
+            title?.focus({ preventScroll: true });
+            title?.scrollIntoView({ block: "start" });
+          }}>Compare seasons ↓</button>
+          <button className="find-year" aria-haspopup="dialog" onClick={openIndex}>
+            <svg
+              width="19"
+              height="19"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              aria-hidden="true"
+            >
+              <circle cx="8" cy="8" r="6" />
+              <path d="M13 13l6 6" />
+            </svg>
+            Find a moment
+          </button>
+        </div>
       </div>
       <nav className="time-routes" aria-label="Follow a theme">
         {routes.map((r) => (

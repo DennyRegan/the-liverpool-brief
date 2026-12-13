@@ -1,3 +1,4 @@
+import { managerSeries } from "./series-subject.ts";
 import { getSeasons, getSeasonNames } from "./seasons.ts";
 import { getYears } from "./years.ts";
 import { getLiveBiographies } from "./history.ts";
@@ -22,12 +23,7 @@ export function managers() {
         note: seasons.find((s) => s.season === y.id)?.managerNote,
       }));
     const solo = campaigns.filter((y) => y.managers.length === 1);
-    const series =
-      id === "bob-paisley"
-        ? "the-paisley-era"
-        : id === "jurgen-klopp"
-          ? "klopps-liverpool"
-          : undefined;
+    const series = managerSeries[id];
     return {
       id,
       name: names[id],

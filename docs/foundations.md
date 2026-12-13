@@ -1,0 +1,22 @@
+# Evidence, quality and preservation
+
+## What each link supports
+
+A fixture sheet supports the named opponents, date and match score. Check aggregate, extra time and shoot-out results separately. A career register supports appearances or managerial tenure. A season bibliography supplies campaign context. A contemporary report records what its author reported at the time. Identify recollections as such, and keep judgement and opinion with the original author. Never extend a result citation to cover an interview, motive or anecdote.
+
+Use the established season source ID for each fact, the fixture table in content/timeline/results.json for Match Revisited and the career register before adding a verified profile link. Keep profile fallbacks in lib/content/profile-references.json. Keep references separate from the strict article schemas. Preserve approved inline attribution and original headlines. Never expose evidence sheets, personal information, draft notes or restricted press scans. For private evidence retain the exact claim, publication, author, date, page or item number, holding institution, URL, access date, discrepancies and decision. A response code alone cannot verify a claim.
+
+For corrections log the permanent address, questioned words, evidence for and against, status, reviewer, date and approved change. Retain the earlier edition. With approval, place a dated correction by the affected record. Unresolved queries stay in the restricted editorial log. Avoid speculative edits to signed work.
+
+## Release checks
+
+Use the verification commands in CLAUDE.md. Run the local server with VERCEL_ENV=production to exercise the public visibility gates. Supply the same public newsletter configuration for build, server and checks. Missing newsletter configuration omits those two routes. Save the JSON from `npm run --silent validate` outside the repository. Investigate errors before release. Review exceptions individually, including pre-season transfers and stories without related links. Empty suggestions can be correct. For external checks run `npm run --silent validate -- --external` separately. A block, timeout or unsupported HEAD request needs manual review, not deletion.
+
+Compare sitemap URLs and canonicals to the last register. Check redirects, removed and scheduled pages, share images and section links. On a phone and desktop test the five sections, search, Back, keyboard focus, increased type, night mode, saved reading, season comparison and the map list. Test at 320px too. For a screen reader check headings, name and state of controls, changes of focus and selected fixtures.
+
+## Private recovery editions
+
+1. Start with a clean reviewed commit. Build and start that exact commit locally using the production visibility rules. Run the checks above. Use a new dated path outside this checkout, for example `npm run preserve -- 3000 ../editions/2026-12-13-a` after creating the parent directory. Never replace a previous edition. An interrupted run lacks a valid SHA256SUMS file.
+2. In the new folder run `shasum -a 256 -c SHA256SUMS`. Check register.json for the revision, permanent addresses and corresponding files. The catalogue works without JavaScript. Interactive states freeze at defaults. For the full underlying records use source/content and source/lib. The map has a separate plain fixture register. Retain the league licence, Natural Earth credit, illustrations and permitted media with the edition. Web-only material stays linked. The archive is private.
+3. Archive the full directory, including SHA256SUMS, to encrypted independent storage. Keep three copies on two kinds of media with one off site. Verify after transfer and after each release. Keep the restricted editorial originals, rights and correction records in a separate access-controlled backup. Do not send them to hosting, or bundle secrets, analytics or readers’ browser data. A second folder on this machine is only a staging copy.
+4. Restore to an empty directory on a separate device. Disconnect the network, verify hashes again and open catalogue.html. Check an article, its byline and links, a season, a local image and the last two fixtures on the map. Record device, date, revision and outcome privately. Repeat quarterly and after a storage migration. For an interactive rebuild use the instructions in README.txt. Dependency installation and web fonts may need network access. Plain HTML needs neither.

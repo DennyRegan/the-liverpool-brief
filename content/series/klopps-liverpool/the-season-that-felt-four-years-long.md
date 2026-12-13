@@ -5,6 +5,8 @@ title: "The season that felt four years long"
 slug: "the-season-that-felt-four-years-long"
 date: "2026-11-10"
 excerpt: "A year after chasing four trophies into the last week of May, Liverpool began 2022–23 with the same core of players and the same manager. This is the story of why that team stopped working, and of a late spring that made the ending harder to read."
+players: ["darwin-nunez", "fabinho"]
+season: "2022-23"
 ---
 
 On 13 July 2022, 46 days after the Champions League final in Paris, the French Senate published its provisional findings into what had happened outside the Stade de France. Blaming Liverpool supporters, as the interior minister Gérald Darmanin had done, had been unfair, the Senate said, and a way of diverting attention from the state's failure to manage the crowds. Billy Hogan, Liverpool's chief executive, backed the report's 15 recommendations and called on the French government to apologise. UEFA's own independent review was still months away. The new season would begin before the supporters who had been in Paris had been fully cleared.

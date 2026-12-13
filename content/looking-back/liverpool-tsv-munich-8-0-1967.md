@@ -6,6 +6,7 @@ eventDate: "1967-11-07"
 dateline: "Anfield · Tuesday 7 November 1967 · Inter-Cities Fairs Cup, second round, first leg"
 scoreline: "Liverpool 8 TSV 1860 Munich 0"
 excerpt: "Six different scorers, a pop-singing goalkeeper and Liverpool's 8–0 Fairs Cup night against Munich."
+players: ["roger-hunt", "ian-callaghan"]
 ---
 
 TSV 1860 Munich came to Anfield as one of West Germany's best sides, Bundesliga champions the year before last. They went home having conceded eight.

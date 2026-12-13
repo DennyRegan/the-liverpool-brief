@@ -1,3 +1,4 @@
+import { directoryPlayerIds } from "@/lib/content/directory";
 import {LeagueRun} from "@/app/components/LeagueRun";
 import { BIOGRAPHIES_PATH, getLiveBiographies } from "@/lib/content/history";
 import { getConnectedPieces } from "@/lib/content/related";
@@ -48,9 +49,17 @@ export default async function SeasonPage({ params }: Params) {
   const older = all[index + 1];
   const names = getSeasonNames();
   const name = (id: string) => names[id];
+  const citations = (ids: string[]) => <span className="season-citations">{ids.map(id => {
+    const number = season.sources.findIndex(s => s.id === id) + 1;
+    return <a key={id} href={`#source-${id}`} aria-label={`Source ${number}, ${season.sources[number-1].label}`}>[{number}]</a>;
+  })}</span>;
   const trophies = season.trophyIds.map(name);
   const bios=new Set(getLiveBiographies().map(p=>p.slug));
-  const person=(id:string)=>bios.has(id)?<Link key={id} href={BIOGRAPHIES_PATH+"/"+id}>{name(id)}</Link>:<span key={id}>{name(id)}</span>;
+  const directoryIds = directoryPlayerIds(all);
+  const person = (id: string) => {
+    const href = bios.has(id) ? BIOGRAPHIES_PATH + "/" + id : directoryIds.has(id) ? "/players#" + id : null;
+    return href ? <Link key={id} href={href}>{name(id)}</Link> : <span key={id}>{name(id)}</span>;
+  };
   const reading = [
     ...getConnectedPieces().filter(p => p.history && p.season === slug),
     ...getLiveBiographies().filter(b => season.managerIds.includes(b.slug))
@@ -92,9 +101,9 @@ export default async function SeasonPage({ params }: Params) {
       <section aria-labelledby="record">
         <h2 id="record" className="season-heading">The record</h2>
         <dl className="season-facts">
-          <div><dt>League</dt><dd>{name(season.league.competitionId)}: {leagueFinish(season.league.position)}</dd></div>
+          <div><dt>League</dt><dd>{name(season.league.competitionId)}: {leagueFinish(season.league.position)}{citations(season.league.sourceIds)}</dd></div>
           <div><dt>{trophies.length === 1 ? "Trophy" : "Trophies"}</dt><dd>{trophies.length ? trophies.join(", ") : "None"}</dd></div>
-          <div><dt>{season.topScorers.length === 1 ? "Top scorer" : "Top scorers"}</dt><dd>{season.topScorers.map((s,i)=><span key={s.personId}>{i?", ":""}{person(s.personId)} ({s.goals})</span>)}</dd></div>
+          <div><dt>{season.topScorers.length === 1 ? "Top scorer" : "Top scorers"}</dt><dd>{season.topScorers.map((s,i)=><span key={s.personId}>{i?", ":""}{person(s.personId)} ({s.goals}){citations(s.sourceIds)}</span>)}</dd></div>
           <div><dt>Key players</dt><dd>{season.keyPlayerIds.map((id,i)=><span key={id}>{i?", ":""}{person(id)}</span>)}</dd></div>
         </dl>
       </section>
@@ -102,7 +111,7 @@ export default async function SeasonPage({ params }: Params) {
       {season.competitions.length > 0 && <section aria-labelledby="competitions">
         <h2 id="competitions" className="season-heading">Competitions</h2>
         <ul className="season-list">
-          {season.competitions.map(c => <li key={c.competitionId}><strong>{name(c.competitionId)}.</strong> {c.result}</li>)}
+          {season.competitions.map(c => <li key={c.competitionId}><strong>{name(c.competitionId)}.</strong> {c.result}{citations(c.sourceIds)}</li>)}
         </ul>
       </section>}
 
@@ -111,7 +120,7 @@ export default async function SeasonPage({ params }: Params) {
         <ul className="season-list">
           {season.events.map(e => <li key={e.id}>
             <strong>{e.title}</strong>{e.date && <span className="season-date"> · {formatDate(e.date)}</span>}
-            <span className="season-detail">{e.detail}</span>
+            <span className="season-detail">{e.detail}{citations(e.sourceIds)}</span>
           </li>)}
         </ul>
       </section>}
@@ -120,11 +129,11 @@ export default async function SeasonPage({ params }: Params) {
         <h2 id="transfers" className="season-heading">Transfers</h2>
         {season.transfers.in.length > 0 && <>
           <h3 className="season-subheading">In</h3>
-          <ul className="season-list">{season.transfers.in.map(t => <li key={`${t.personId}-${t.club}`}>{transferLine(t)}</li>)}</ul>
+          <ul className="season-list">{season.transfers.in.map(t => <li key={`${t.personId}-${t.club}`}>{transferLine(t)}{citations(t.sourceIds)}</li>)}</ul>
         </>}
         {season.transfers.out.length > 0 && <>
           <h3 className="season-subheading">Out</h3>
-          <ul className="season-list">{season.transfers.out.map(t => <li key={`${t.personId}-${t.club}`}>{transferLine(t)}</li>)}</ul>
+          <ul className="season-list">{season.transfers.out.map(t => <li key={`${t.personId}-${t.club}`}>{transferLine(t)}{citations(t.sourceIds)}</li>)}</ul>
         </>}
       </section>}
 
@@ -132,7 +141,7 @@ export default async function SeasonPage({ params }: Params) {
         <h2 id="sources" className="season-heading">Sources</h2>
         <p className="season-note">{plural(season.sources.length, "source")}, last reviewed {formatDate(season.reviewedOn)}.</p>
         <ul className="season-list">
-          {season.sources.map(s => <li key={s.id}><a href={s.url} rel="noopener noreferrer" target="_blank">{s.label}</a></li>)}
+          {season.sources.map((s,i) => <li key={s.id} id={`source-${s.id}`} tabIndex={-1}>[{i+1}] <a href={s.url}>{s.label}</a></li>)}
         </ul>
       </section>
 

@@ -1,10 +1,9 @@
-import { sections } from "@/lib/navigation";
-import { getNewsletterConfig } from "@/lib/newsletter-config";
+import { destinations, siteSearch } from "@/lib/content/site-search";
 import { dateName } from "@/lib/league";
 import { SiteHeader } from "@/app/components/SiteHeader";
-import { index, results, similar } from "@/lib/content/research";
+import { index, similar } from "@/lib/content/research";
 import { getSeasonNames } from "@/lib/content/seasons";
-import { fold } from "@/lib/library-search";
+import { fold, quoted, searchDate, datePhrases } from "@/lib/library-search";
 import "../../looking-back/register.css";
 export const metadata = {
   title: "Search the site | The Liverpool Brief",
@@ -23,9 +22,15 @@ export default async function Research({
     kinds = [...new Set(docs.map((d) => d.kind))],
     kind = kinds.includes(get("kind")) ? get("kind") : "",
     q = get("q"),
-    exact = get("exact") === "1";
-  const hits = results(docs, q, kind, exact),
-    limit = Math.max(20, Math.min(500, Number(get("show")) || 20));
+    exact = quoted(q) || get("exact") === "1";
+  const hits = siteSearch(docs, q, kind, exact),
+    limit = Math.max(
+      20,
+      Math.min(
+        Math.max(20, hits.length),
+        Math.floor(Number(get("show"))) || 20,
+      ),
+    );
   const names = [...new Set(Object.values(getSeasonNames()))];
   const suggestions =
     q && !hits.length
@@ -35,31 +40,34 @@ export default async function Research({
           )
           .slice(0, 6)
       : [];
-  const terms = fold(q).split(" ").filter(Boolean);
-  const destinations =
-    !kind && terms.length
-      ? [
-          ...sections.flatMap((s) => [[s.href, s.label], ...s.links]),
-          ["/library", "Library catalogue"],
-          ["/about", "About Denny Regan"],
-          ["/library/research", "Full-text search"],
-        ].filter(
-          ([href, label]) =>
-            (href !== "/newsletter" || getNewsletterConfig()) &&
-            terms.every((term) => fold(label + " " + href).includes(term)),
-        )
-      : [];
+  const day = searchDate(q);
+  const terms = (day ? datePhrases(day)[1] : fold(q))
+    .split(" ")
+    .filter(Boolean);
+  const tools = kind ? [] : destinations(q, exact);
+  const search = new URLSearchParams({ q });
+  if (kind) search.set("kind", kind);
+  if (exact) search.set("exact", "1");
+  if (limit > 20) search.set("show", String(limit));
+  const total = hits.length + tools.length;
+  const finder = "/looking-back/explore/finder";
   return (
     <>
       <SiteHeader />
       <main className="site-width register" id="main-content">
-        <a href="/library" className="rubric">
+        <a
+          href={q ? "/library?q=" + encodeURIComponent(q) : "/library"}
+          className="rubric"
+        >
           ← Library
         </a>
         <h1>
           Search the <em>site</em>
         </h1>
-        <p>Search sections, tools and the full text of the collection.</p>
+        <p>
+          Search the catalogue and full text together. Use quotation marks for a
+          phrase, or enter a match date.
+        </p>
         <form className="reg-controls" key={q + kind + exact}>
           <label>
             Words or name
@@ -80,7 +88,7 @@ export default async function Research({
           <label>
             Collection
             <select name="kind" defaultValue={kind}>
-              <option value="">All collections</option>
+              <option value="">Entire site</option>
               {kinds.map((k) => (
                 <option key={k}>{k}</option>
               ))}
@@ -95,9 +103,9 @@ export default async function Research({
           </label>
           <button>Search →</button>
         </form>
-        {destinations.length > 0 && (
+        {tools.length > 0 && (
           <nav aria-label="Matching destinations">
-            {destinations.map(([href, label]) => (
+            {tools.map(([href, label]) => (
               <a key={href} href={href}>
                 {label} →
               </a>
@@ -115,23 +123,43 @@ export default async function Research({
         ) : (
           <>
             <p>
-              {hits.length} writing results for “{q}”
+              {total} {total === 1 ? "result" : "results"} for{" "}
+              {quoted(q) ? q : "“" + q + "”"}
+              {kind ? " in " + kind : ""}
             </p>
-            {!hits.length && (
+            <nav aria-label="Refine search">
+              {!tools.some(([href]) => href === finder) && (
+                <a href={finder + "?" + search}>Try this in Match finder →</a>
+              )}
+              {kind && (
+                <a
+                  href={
+                    "/library/research?q=" +
+                    encodeURIComponent(q) +
+                    (exact ? "&exact=1" : "")
+                  }
+                >
+                  Search the entire site →
+                </a>
+              )}
+              <a href="/library/research">Clear search</a>
+            </nav>
+            {!hits.length && !tools.length && suggestions.length > 0 && (
               <nav>
                 {suggestions.map((n) => (
                   <a key={n} href={"?q=" + encodeURIComponent(n)}>
                     Try {n} →
                   </a>
                 ))}
-                <a href={"/library?q=" + encodeURIComponent(q)}>
-                  Search the library catalogue →
-                </a>
-                <a href="/library/research">Clear search</a>
               </nav>
             )}
-            {hits.slice(0, limit).map((h) => {
-              const at = fold(h.line).indexOf(terms[0]);
+            {hits.slice(0, limit).map((h,index) => {
+              const at = fold(h.line).indexOf(
+                day
+                  ? (datePhrases(day).find((d) => fold(h.line).includes(d)) ??
+                      terms[0])
+                  : terms[0],
+              );
               const start = at > 90 ? h.line.lastIndexOf(" ", at - 75) + 1 : 0;
               const snippet = h.line.slice(start, start + 285);
               return (
@@ -139,14 +167,14 @@ export default async function Research({
                   <small>
                     {h.kind}{" "}
                     {h.date
-                      ? (h.kind === "Matches"
+                      ? (h.kind === "Matches" || h.kind === "League fixture"
                           ? " · Played "
                           : " · Published ") + dateName(h.date)
                       : ""}
                   </small>
                   <div>
-                    <h3>
-                      <a
+                    <h2>
+                      <a id={`hit-${index+1}`}
                         href={
                           h.href +
                           (h.line
@@ -157,7 +185,7 @@ export default async function Research({
                       >
                         {h.title} →
                       </a>
-                    </h3>
+                    </h2>
                     {h.line && (
                       <p>
                         {start > 0 ? "…" : ""}
@@ -187,7 +215,7 @@ export default async function Research({
                       kind,
                       exact: exact ? "1" : "0",
                       show: String(limit + 20),
-                    })
+                    }) + "#hit-" + (limit + 1)
                   }
                 >
                   More results →

@@ -1,3 +1,4 @@
+import type { Reference } from "@/lib/content/references";
 import { Save } from "@/app/components/Save";
 import {TypeSize} from "./TypeSize";
 import type { ReactNode } from "react";
@@ -24,9 +25,10 @@ export type HistoryLink = { href: string; label: string; detail?: string };
  * previous/next and section links. Only the words passed in vary by type.
  * Current-day articles and Football Observed never use it.
  */
-export function HistoryArticle({ record, masthead, back, kicker, title, scoreline, standfirst, byline, dateline, body, scheduledFor, previous, next, links, related = [], extras, children }: {
+export function HistoryArticle({ references, record, masthead, back, kicker, title, scoreline, standfirst, byline, dateline, body, scheduledFor, previous, next, links, related = [], extras, children }: {
   /** Optional season links or match result alongside the opening. */
   record?: ReactNode;
+  references?: Reference[];
   masthead?: string;
   back: HistoryLink;
   kicker: string;
@@ -60,6 +62,10 @@ export function HistoryArticle({ record, masthead, back, kicker, title, scorelin
           <p className="ha-dateline">{dateline.map((part, index) => <span key={part}>{index > 0 && <span aria-hidden="true"> · </span>}<Caps text={part} /></span>)}</p>
         </header>{record}</div>
         <div className="ha-body"><ReactMarkdown remarkPlugins={[remarkGfm]}>{body}</ReactMarkdown></div>
+        {references?.length ? <details className="record-references" id="references">
+          <summary>Sources and records</summary>
+          <ul>{references.map(({href, label, scope}) => <li key={href}><a href={href}>{label}</a> · {scope}</li>)}</ul>
+        </details> : null}
         <div className="ha-extras">
           {extras}
           <ShareButton title={title} />

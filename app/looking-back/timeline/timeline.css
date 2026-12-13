@@ -28,7 +28,7 @@
 .chapter-guide span,
 .time-index span,
 .time-index p,
-.ledger label {
+.league-selectors label {
   font: 600 12px/1.4 var(--mono);
   color: var(--accent-dark);
   text-transform: uppercase;
@@ -356,12 +356,13 @@
   padding: 10px 0 18px;
   text-align: center;
 }
-.ledger select {
+.league-selectors select {
   display: block;
   color: var(--foreground);
   border-bottom: 1px solid var(--line);
   width: 100%;
-  font: 600 30px var(--book);
+  font: 600 clamp(17px, 4vw, 26px) var(--book);
+  min-height: 44px;
   cursor: pointer;
   padding: 6px 0;
   margin: 4px 0 14px;
@@ -468,11 +469,8 @@ body:has(.time-index[open]) {
     display: block;
   }
   .find-year {
-    position: absolute;
-    right: 0;
-    top: -6px;
     padding: 0;
-    min-height: 38px;
+    min-height: 44px;
     border: none;
     font-size: 13px;
     gap: 6px;
@@ -484,8 +482,9 @@ body:has(.time-index[open]) {
   .time-routes {
     gap: 0 15px;
   }
-  .time-routes button {
-    min-height: 38px;
+  .timeline-shortcuts {
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
   }
   .stepping {
     font-size: 16px;
@@ -496,7 +495,7 @@ body:has(.time-index[open]) {
     font-size: 10px;
   }
   .stepping button {
-    width: 36px;
+    width: 44px;
   }
   .ruler {
     margin: 0 24px;
@@ -555,7 +554,7 @@ body:has(.time-index[open]) {
     height: 100px;
   }
   .bar-caption {
-    font-size: 10px;
+    font-size: 12px;
     gap: 6px;
   }
   .time-index {
@@ -601,3 +600,28 @@ body:has(.time-index[open]) {
 .record-print dd{font-size:16px}
 .record-print dt{font-size:10px}
 }
+
+.timeline-shortcuts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  font: 600 14px var(--font-geist-sans);
+}
+.timeline-shortcuts button,
+.ledger footer a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+#league-title { scroll-margin-top: 20px; }
+.league-selectors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 4vw, 30px);
+}
+.ledger h3 {
+  font: 650 26px var(--book);
+  margin-bottom: 10px;
+}
+.bars > span:has(i) { cursor: pointer; }

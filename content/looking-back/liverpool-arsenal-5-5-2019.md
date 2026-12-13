@@ -6,6 +6,8 @@ eventDate: "2019-10-30"
 dateline: "Anfield · Wednesday 30 October 2019 · League Cup, fourth round"
 scoreline: "Liverpool 5 Arsenal 5 (Liverpool won 5–4 on penalties)"
 excerpt: "Ten goals, an Origi equaliser in stoppage time and a teenage penalty in front of the Kop."
+players: ["divock-origi", "caoimhin-kelleher"]
+opponents: ["arsenal"]
 ---
 
 It started with an Arsenal own goal and ended with a teenager from Liverpool scoring in front of the Kop. In between came nine more goals.

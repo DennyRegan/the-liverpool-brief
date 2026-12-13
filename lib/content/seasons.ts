@@ -137,3 +137,10 @@ export function getSeasonsSummary(root = process.cwd()) {
   if (!seasons.length) return undefined;
   return { count: seasons.length, newest: seasons[0].season, oldest: seasons[seasons.length - 1].season };
 }
+
+/** Public links must wait for an actual season page, even when the year is known. */
+export function seasonLinks(id?: string) {
+  return id && getSeasons().some(s => s.season === id)
+    ? [{ href: SEASONS_PATH + "/" + id, label: seasonLabel(id) + " season" }]
+    : [];
+}

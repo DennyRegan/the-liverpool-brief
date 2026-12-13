@@ -5,6 +5,8 @@ title: "Third, that's alright"
 slug: "the-farewell"
 date: "2026-11-10"
 excerpt: "Liverpool began the last four months of Jürgen Klopp's time in charge chasing four trophies with a squad that kept losing players. This is the story of a team that led the league with eight games to go, and of what the last month showed about it."
+players: ["darwin-nunez", "mohamed-salah"]
+season: "2023-24"
 ---
 
 Five days after Jürgen Klopp told the world he was leaving, his team played Chelsea at Anfield. He had given his reason in the club's own interview on 26 January: after more than eight years, he was "running out of energy". The question that week was whether a squad told its manager was going could keep its focus through a four-month farewell. On 31 January Liverpool beat Chelsea 4–1 and went five points clear at the top of the table.

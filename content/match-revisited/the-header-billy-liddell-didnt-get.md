@@ -10,6 +10,7 @@ competition: "FA Cup semi-final"
 decade: "1950s"
 excerpt: "Bob Paisley put Liverpool in front at Maine Road. It took the word of the Everton goalkeeper and the Liverpool outside-left to settle who had scored."
 opponents: ["everton"]
+players: ["billy-liddell"]
 ---
 George Burnett and Billy Liddell were in agreement. Neither of them had touched the ball.
 

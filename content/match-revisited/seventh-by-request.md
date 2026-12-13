@@ -10,6 +10,7 @@ competition: "FA Cup final"
 decade: "2020s"
 excerpt: "Kostas Tsimikas told Jürgen Klopp how far down the list he wanted to be. Four other Liverpool substitutes had a hand in getting the FA Cup as far as him."
 players: ["kostas-tsimikas", "trent-alexander-arnold"]
+opponents: ["chelsea"]
 ---
 Of the five substitutes Liverpool used in the FA Cup final, the only one who didn’t score was Joël Matip. He got as far as the end of extra time without having a go and there was still a fair chance he might be needed when Kostas Tsimikas walked up to take the fourteenth penalty.
 

@@ -5,6 +5,7 @@ title: "The Inheritance"
 slug: "the-inheritance"
 date: "2026-11-05"
 excerpt: "In October 2015 Liverpool were tenth, eighteen months on from nearly winning the league. What had gone wrong, and what did the owners think they were buying in Jürgen Klopp?"
+players: ["steven-gerrard", "raheem-sterling"]
 ---
 
 The last public act of Brendan Rodgers as Liverpool manager was to explain why the job would take time.

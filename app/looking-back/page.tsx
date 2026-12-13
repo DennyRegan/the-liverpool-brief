@@ -53,7 +53,7 @@ export default function LookingBackHub() {
     <>
       <SiteHeader active="looking-back" />
       <main id="main-content" className="site-width hub">
-        <header className="chronicle">
+        <header className="history-lead">
           <div>
             <h1>
               The <em>History</em>
@@ -74,12 +74,12 @@ export default function LookingBackHub() {
           <Plate name="kop" />
         </header>
         <nav className="subline" aria-label="History sections">
+          <span>On this page</span>
           <a href="#books">Series</a>
           <a href="#decades">By decade</a>
-          <a href="#today">On This Day</a>
           <a href="#records">Club records</a>
-          <a href="#matches">Classic matches</a>
-          <Link href="/looking-back/biographies">Biographies</Link>
+          <a href="#matches">Match Revisited</a>
+          <a href="#today">On This Day</a>
         </nav>
         <section id="books">
           <div className="hub-head">
@@ -192,7 +192,10 @@ export default function LookingBackHub() {
           </section>
         </div>
         <div className="history-crossing" id="people">
-          <Link href="/people">The People · {people.length} biographies →</Link>
+          <Link href="/people">The People →</Link>
+          <Link href="/looking-back/biographies">
+            {people.length} biographies →
+          </Link>
           <Link href="/matches">The Matches · Results &amp; Europe →</Link>
         </div>
         <footer>

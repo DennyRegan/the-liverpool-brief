@@ -78,7 +78,7 @@ body .ha-page .opening .ha-dateline {border-bottom:0;padding-bottom:0}
 body .ha-page .opening .ha-scoreline {display:inline-block;padding:7px 14px;background:var(--accent);color:#fff;font:600 16px/1.4 var(--book);text-transform:none;letter-spacing:0}
 body .ha-page:not(.sm-sheet) .ha-body {padding-top:0}
 body .longread .article-body>p:first-child::first-letter {font:650 3.4em/.85 var(--book);float:left;margin:.06em .09em 0 0;color:var(--accent)}
-body .longread .reading-tools,body .ha-page:not(.sm-sheet) .ha-backline {width:min(1120px,91vw);position:relative;left:50%;transform:translateX(-50%);text-align:left;border-top:none}
+body .longread .reading-tools,body .ha-page:not(.sm-sheet) .ha-backline {width:min(1120px,91vw);margin-inline:calc(50% - min(560px,45.5vw));text-align:left;border-top:none}
 body .ha-page .ha-backline a {font:550 13px var(--font-geist-sans);color:var(--accent);letter-spacing:0;text-transform:none}
 body .sm-sheet .ha-head {text-align:left;padding:24px 0;margin-bottom:22px}
 body .sm-sheet .ha-headline {max-width:24ch}

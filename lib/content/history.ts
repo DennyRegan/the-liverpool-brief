@@ -52,6 +52,11 @@ export function getLiveBiographies(now = new Date(), root = process.cwd()) {
   return onlyLive(getBiographies(root), now);
 }
 
+/** The ID is the join key. A pre-1959 biography need not have a full season record. */
+export function biographyNames(now = new Date(), root = process.cwd()) {
+  return new Map(getLiveBiographies(now, root).map(b => [b.slug, b.title.split(":")[0]]));
+}
+
 export function getVisibleBiography(slug: string, now = new Date(), env: Env = process.env, root = process.cwd()) {
   return getVisibleBiographies(now, env, root).find(item => item.slug === slug);
 }

@@ -5,6 +5,8 @@ title: "Eighth in March"
 slug: "when-everything-fell-apart"
 date: "2026-11-10"
 excerpt: "Liverpool were top of the league at Christmas 2020. By March they had lost six home games in a row and were eighth. This is the story of the champions' broken season, and of what really broke it."
+players: ["virgil-van-dijk", "joel-matip", "joe-gomez"]
+season: "2020-21"
 ---
 
 The defence of the title began with a decision not to buy. In late July 2020 Dejan Lovren left for Zenit St Petersburg for a fee reported at around £10.9m, and Adam Lallana, out of contract, joined Brighton. Lovren had been the fourth of Liverpool's senior centre-backs, behind Virgil van Dijk, Joe Gomez and Joël Matip, and he was not replaced. Asked about it before the season, Klopp said the club had a lot of centre-backs, and that Fabinho could play there as well. He was ready, he added, for a creative solution in the right moments, but hoped those moments would never come.

@@ -9,6 +9,8 @@ scoreline: "2–1"
 competition: "First Division"
 decade: "1940s"
 excerpt: "Wolves had scored 65 league goals at Molineux. Liverpool went there needing to win and found a way past Stan Cullis that took scarcely any time at all."
+players: ["albert-stubbins"]
+opponents: ["wolverhampton-wanderers"]
 ---
 Bob Priday was Liverpool’s outside-left. Albert Stubbins wanted him to do something about the centre-half.
 

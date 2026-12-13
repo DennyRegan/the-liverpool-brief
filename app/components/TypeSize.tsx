@@ -1,4 +1,5 @@
 "use client";
+import { useRef } from "react";
 import { Offline } from "./Offline";
 import { ReadingGuide } from "./ReadingGuide";
 import { ReadingPosition } from "./ReadingPosition";
@@ -7,25 +8,44 @@ export { usePreference } from "./preferences";
 export function TypeSize({ offline = true }: { offline?: boolean }) {
   const [large, size] = usePreference("tlb.large"),
     [night, mode] = usePreference("tlb.night");
+  const settings = useRef<HTMLDialogElement>(null);
   return (
     <>
       <button
-        className="type-size"
-        title="Larger text"
-        aria-label="Larger article text"
-        aria-pressed={!!large}
-        onClick={() => size(large ? "" : "1")}
+        type="button"
+        className="reading-options"
+        aria-haspopup="dialog"
+        onClick={() => settings.current?.showModal()}
       >
-        A<span>A</span>
+        Reading options
       </button>
-      <button
-        className="night-read"
-        aria-pressed={!!night}
-        onClick={() => mode(night ? "" : "1")}
+      <dialog
+        ref={settings}
+        aria-label="Reading options"
+        className="reading-settings"
       >
-        Night
-      </button>
-      {offline && <Offline key="offline" />}
+        <header>
+          <strong>Reading options</strong>
+          <button type="button" onClick={() => settings.current?.close()}>
+            Close ×
+          </button>
+        </header>
+        <button
+          className="type-size"
+          aria-pressed={!!large}
+          onClick={() => size(large ? "" : "1")}
+        >
+          Larger article text
+        </button>
+        <button
+          className="night-read"
+          aria-pressed={!!night}
+          onClick={() => mode(night ? "" : "1")}
+        >
+          Night mode
+        </button>
+        {offline && <Offline key="offline" />}
+      </dialog>
       <ReadingGuide />
       <ReadingPosition />
     </>

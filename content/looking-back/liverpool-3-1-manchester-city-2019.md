@@ -6,6 +6,8 @@ eventDate: "2019-11-10"
 dateline: "Anfield · Sunday 10 November 2019 · Premier League"
 scoreline: "Liverpool 3 Manchester City 1"
 excerpt: "Three goals at Anfield in a game that suggested what kind of season it was going to be."
+players: ["fabinho", "mohamed-salah", "sadio-mane"]
+opponents: ["manchester-city"]
 ---
 
 Liverpool met Manchester City at Anfield on Sunday 10 November 2019 and came out of it eight points clear at the top of the Premier League.

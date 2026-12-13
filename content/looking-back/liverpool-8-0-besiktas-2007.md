@@ -6,6 +6,7 @@ eventDate: "2007-11-06"
 dateline: "Anfield · Tuesday 6 November 2007 · Champions League, Group A"
 scoreline: "Liverpool 8 Beşiktaş 0"
 excerpt: "With one point from three group games, Liverpool needed a win at Anfield and got a Champions League record."
+players: ["yossi-benayoun", "peter-crouch"]
 ---
 
 Liverpool went into their fourth Champions League group game, against Beşiktaş at Anfield on Tuesday 6 November 2007, with one point from three matches. A month earlier they had lost 2–1 to the same side. To be sure of going through, they had to keep winning.

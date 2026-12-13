@@ -9,7 +9,7 @@ scoreline: "2–0 (2–0 agg)"
 competition: "League Cup semi-final, second leg"
 decade: "2020s"
 excerpt: "Twice at the Emirates Trent Alexander-Arnold found Diogo Jota. The first time Jota had most of the Arsenal defence to beat. The second time he had to wait for the linesman to be overruled."
-players: ["trent-alexander-arnold"]
+players: ["trent-alexander-arnold", "diogo-jota"]
 opponents: ["arsenal"]
 ---
 There were two passes to Diogo Jota over the heads of the Arsenal defence in the League Cup semi-final. A week and the best part of two matches separated them. The first got Granit Xhaka sent off. The second got Liverpool to Wembley.

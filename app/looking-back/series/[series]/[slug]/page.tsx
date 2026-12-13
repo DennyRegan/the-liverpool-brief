@@ -1,3 +1,5 @@
+import { seasonLinks } from "@/lib/content/seasons";
+import { chapterReferences } from "@/lib/content/references";
 import { MarkRead } from "@/app/components/SeriesReader";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -38,12 +40,13 @@ export default async function SeriesPartPage({ params }: { params: Promise<{ ser
       title={part.title}
       standfirst={part.excerpt}
       dateline={[formatDayMonthYear(part.date), "Series", readTime(part.body)]}
+      references={chapterReferences(series.slug, part.slug, part.season)}
       body={part.body}
       extras={!part.scheduled && <MarkRead number={part.partNumber} href={seriesPath+"/"+part.slug} />}
       scheduledFor={part.scheduled ? formatDayDate(part.liveFrom) : undefined}
       previous={previous && { href: `${seriesPath}/${previous.slug}`, label: `Part ${previous.partNumber}`, detail: previous.title }}
       next={next && { href: `${seriesPath}/${next.slug}`, label: `Part ${next.partNumber}`, detail: next.title }}
-      links={[{ href: seriesPath, label: "All parts" }]}
+      links={[...seasonLinks(part.season), { href: seriesPath, label: "All parts" }]}
       related={getRelatedPieces(`${seriesPath}/${part.slug}`)}
     />
   </>;

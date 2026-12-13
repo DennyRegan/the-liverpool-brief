@@ -90,6 +90,12 @@ function Choose({
     </label>
   );
 }
+function focusFixture(day: string) {
+  const row=document.getElementById("row-" + day);
+  row?.querySelector("button")?.focus({preventScroll:true});
+  row?.scrollIntoView({block:"center"});
+}
+
 function Games({
   items,
   reports,
@@ -104,7 +110,12 @@ function Games({
   const [venue, setVenue] = useState(""),
     [res, setRes] = useState(""),
     [open, setOpen] = useState(selected);
-  const [limit, setLimit] = useState(42);
+  const [limit, setLimit] = useState(() => Math.max(42, items.findIndex(x=>x.game[0]===selected)+1));
+  useEffect(() => {
+    if(!selected)return;
+    const frame=requestAnimationFrame(()=>focusFixture(selected));
+    return ()=>cancelAnimationFrame(frame);
+  }, [selected]);
   const rows = items.filter(({ game: g }) => (!venue || g[2] === venue) && (!res || outcome(g) === res));
   const filter = (
     <div className="game-filters">
@@ -141,7 +152,7 @@ function Games({
     setRes("");
     setVenue("");
     setLimit(Math.max(42, items.findIndex((x) => x.game[0] === day) + 1));
-    requestAnimationFrame(() => document.getElementById("row-" + day)?.scrollIntoView({ block: "center" }));
+    requestAnimationFrame(() => focusFixture(day));
   }
   return (
     <>

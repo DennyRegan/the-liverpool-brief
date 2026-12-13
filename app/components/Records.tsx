@@ -1,6 +1,9 @@
+import { directoryNames } from "@/lib/content/directory";
+import { leagueGames } from "@/lib/content/league";
+import { seasonOf } from "@/lib/content/related";
 import Link from "next/link";
 import {
-  getLiveBiographies,
+  biographyNames,
   BIOGRAPHIES_PATH,
   getLiveMatchRevisited,
   MATCH_REVISITED_PATH,
@@ -33,7 +36,7 @@ export function Career({ id }: { id: string }) {
     .filter((m) => m.players?.includes(id))
     .sort((a, b) => a.eventDate.localeCompare(b.eventDate));
   const events = getTimeline().moments.filter(
-    (m) => m.topic !== "Season" && !m.match && m.reading.some((r) => r.href === BIOGRAPHIES_PATH + "/" + id),
+    (m) => m.topic !== "Season" && !m.id.startsWith("story-") && m.reading.some((r) => r.href === BIOGRAPHIES_PATH + "/" + id),
   );
   if (!rows.length && !reports.length && !events.length) return null;
   return (
@@ -41,7 +44,7 @@ export function Career({ id }: { id: string }) {
       <summary>
         In the Liverpool records{" "}
         <span>
-          {rows.length ? rows.length + " " + (rows.length === 1 ? "season" : "seasons") : "Timeline"}
+          {rows.length ? rows.length + " " + (rows.length === 1 ? "season" : "seasons") : events.length ? "Timeline" : "Match Revisited"}
         </span>
       </summary>
       <p>Selected references in the archive. Season records begin in 1959–60.</p>
@@ -69,26 +72,31 @@ export function Career({ id }: { id: string }) {
 
 export function Fixture({
   score,
+  eventDate,
   opponent,
   day,
   players,
   season,
 }: {
   score: string;
+  eventDate: string;
   opponent: string;
   day: string;
   players: string[];
   season?: LookingBackSeason;
 }) {
-  const names = getSeasonNames(),
-    available = new Set(getLiveBiographies().map((b) => b.slug));
-  const profiles = Array.from(new Set([...players, ...(season?.managerIds ?? [])])).filter(
-    (id) => available.has(id) && names[id],
+  const biographies = biographyNames();
+  const { names } = directoryNames();
+  const profiles = [...new Set([...players, ...(season?.managerIds ?? [])])].filter(
+    id => biographies.has(id) || names.has(id),
+  );
+  const fixture = leagueGames(seasonOf(eventDate)).find(
+    game => game[0] === eventDate && game[1] === opponent && game[3] + "–" + game[4] === score,
   );
   const [result, ...rest] = score.split(" ");
   return (
     <aside className="scorecard">
-      <small>{day}</small>
+      <small>{day}{fixture && (fixture[2] === "A" ? " · Away" : " · Home")}</small>
       <div>
         <span>Liverpool</span>
         <strong>{result}</strong>
@@ -98,8 +106,8 @@ export function Fixture({
       <footer>
         {season && <Link href={SEASONS_PATH + "/" + season.season}>{seasonLabel(season.season)} season</Link>}
         {profiles.map((id) => (
-          <Link key={id} href={BIOGRAPHIES_PATH + "/" + id}>
-            {names[id]}
+          <Link key={id} href={biographies.has(id) ? BIOGRAPHIES_PATH + "/" + id : "/players#" + id}>
+            {biographies.get(id) ?? names.get(id)}
           </Link>
         ))}
       </footer>

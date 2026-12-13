@@ -18,3 +18,14 @@
 .season-map-link { margin: 4px 0 0; }
 .season-map-link a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--accent-dark); font: 400 16px/1.2 var(--lb-caps); letter-spacing: .08em; text-transform: lowercase; text-decoration: none; }
 .season-map-link a:hover { color: var(--accent); }
+
+.season-citations a {
+  display: inline-block;
+  min-width: 26px;
+  padding-inline: 4px;
+  font: 400 .875rem/1.85 var(--lb-body);
+  color: var(--accent-dark);
+  text-align: center;
+  vertical-align: .15em;
+}
+.season-list li:target { border-inline-start: 3px solid var(--accent-dark); padding-left: .75rem; scroll-margin-top: 5rem; }

@@ -134,7 +134,9 @@
   padding: 10px 0;
   color: var(--accent);
 }
+.reg-person:target { border-top: 3px solid var(--accent); }
 .reg-person {
+  scroll-margin-top: 25px;
   border-top: 1px solid var(--line);
   padding: 8px 0;
 }

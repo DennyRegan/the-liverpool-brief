@@ -9,7 +9,7 @@ scoreline: "4–0 (4–3 agg)"
 competition: "Champions League semi-final, second leg"
 decade: "2010s"
 excerpt: "Liverpool lost the first leg 3–0 at the Camp Nou and went into the second without Mohamed Salah or Roberto Firmino. Divock Origi scored twice, Georginio Wijnaldum came off the bench to score twice, and Trent Alexander-Arnold took a corner before Barcelona were ready."
-players: ["trent-alexander-arnold","divock-origi"]
+players: ["trent-alexander-arnold","divock-origi","georginio-wijnaldum"]
 opponents: ["barcelona"]
 ---
 On 1 May 2019, in the first leg of the Champions League semi-final, Liverpool played well at the Camp Nou and lost 3–0. Luis Suárez scored against his old club in the first half, and Lionel Messi added two late goals, the second a free-kick from long range. Jürgen Klopp said afterwards that his side could hardly have played much better.

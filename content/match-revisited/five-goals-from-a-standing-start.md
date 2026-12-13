@@ -10,6 +10,7 @@ competition: "First Division"
 decade: "1980s"
 excerpt: "Kenny Dalglish scored straight from a corner as Liverpool went three up at Villa Park. By the time they got to half-time the lead was down to one."
 players: ["alan-kennedy", "ian-rush", "kenny-dalglish"]
+opponents: ["aston-villa"]
 ---
 Alan Kennedy had run over the ball. As far as his part in the free-kick was concerned he might have carried on running back to left-back. Graeme Souness was going to hit it and the job of the men in the Aston Villa wall was to stop him getting it through to Jimmy Rimmer.
 

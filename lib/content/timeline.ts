@@ -6,7 +6,7 @@ import results from "../../content/timeline/results.json" with { type: "json" };
 import early from "../../content/timeline/early-league.json" with { type: "json" };
 import {
   getLiveMatchRevisited,
-  getLiveBiographies,
+  biographyNames,
   MATCH_REVISITED_PATH,
   BIOGRAPHIES_PATH,
 } from "./history.ts";
@@ -88,17 +88,12 @@ export function getTimeline(now = new Date()) {
   const today = getLondonToday(now);
   const records = getSeasons().filter((s) => yearOf(s.season) + "-06-01" <= today);
   const names = getSeasonNames();
-  const biographies = new Set(getLiveBiographies(now).map((b) => b.slug));
+  const biographies = biographyNames(now);
   const people = (ids: string[]) =>
     Array.from(new Set(ids))
       .filter((p) => biographies.has(p))
       .map((p) => ({
-        label:
-          names[p] ??
-          p
-            .split("-")
-            .map((w) => w[0].toUpperCase() + w.slice(1))
-            .join(" "),
+        label: biographies.get(p)!,
         href: BIOGRAPHIES_PATH + "/" + p,
       }));
   const pieces = getConnectedPieces(now).filter((p) => p.history);
@@ -244,6 +239,9 @@ export function getTimeline(now = new Date()) {
     const score = match ? "Liverpool " + piece.scoreline + " " + piece.opponent : undefined;
     if (existing) {
       existing.item.reading.unshift(link);
+      for (const person of people(piece.players ?? [])) {
+        if (!existing.item.reading.some((r) => r.href === person.href)) existing.item.reading.push(person);
+      }
       if (score) {
         existing.item.match = score;
         if (matchSources[date] && !existing.item.sources.some((s) => s.href === matchSources[date]))

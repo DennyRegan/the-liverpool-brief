@@ -8,7 +8,7 @@ import {
 import { getSeasons, getSeasonNames } from "./seasons.ts";
 import { managerIds } from "./managers.ts";
 import { getLondonToday } from "./homepage.ts";
-import { fold } from "../library-search.ts";
+import { fold, searchDate, datePhrases, quoted } from "../library-search.ts";
 import { unified } from "unified";
 import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
@@ -111,13 +111,19 @@ export function results(
   docs: DocumentRow[],
   q: string,
   kind = "",
-  exact = false,
+  exact = quoted(q),
 ) {
+  const day = searchDate(q);
+  const variants = day ? datePhrases(day) : [];
   const phrase = fold(q),
     words = phrase.split(" ");
   if (!phrase) return [];
   const match = (s: string) =>
-    exact ? s.includes(phrase) : words.every((w) => s.includes(w));
+    day
+      ? variants.some((d) => (" " + s + " ").includes(" " + d + " "))
+      : exact
+        ? s.includes(phrase)
+        : words.every((w) => s.includes(w));
   return docs
     .flatMap((doc) => {
       if (kind && doc.kind !== kind) return [];
@@ -129,7 +135,7 @@ export function results(
         if (match(s)) {
           line = l;
           score = 1;
-          if (s.includes(phrase)) {
+          if (day || s.includes(phrase)) {
             score = 2;
             break;
           }
@@ -149,6 +155,7 @@ export function results(
           line,
           score:
             score +
+            (day && doc.kind === "Matches" && doc.date === day ? 20 : 0) +
             (fixture ? 2 : 0) +
             (match(title) ? 4 : 0) +
             (title.startsWith(phrase) ? 4 : 0),

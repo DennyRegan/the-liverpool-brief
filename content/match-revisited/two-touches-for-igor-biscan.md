@@ -9,6 +9,8 @@ scoreline: "4–2"
 competition: "Premier League"
 decade: "2000s"
 excerpt: "Xabi Alonso had the whole of the second half to put Liverpool right at Craven Cottage. The last man Rafael Benítez sent on had rather less time to make an impression."
+players: ["igor-biscan", "xabi-alonso"]
+opponents: ["fulham"]
 ---
 Rafael Benítez made three substitutions at Fulham. The first man he sent on got the winner. The second made the last goal for the third, who, according to the following morning’s Observer, had touched the ball once before he scored it.
 

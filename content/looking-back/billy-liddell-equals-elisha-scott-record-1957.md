@@ -6,6 +6,7 @@ eventDate: "1957-11-09"
 dateline: "Anfield · Saturday 9 November 1957 · Second Division"
 scoreline: "Liverpool 4 Notts County 0"
 excerpt: "Notts County's players lined up to shake Liverpool's captain by the hand before a Second Division game at Anfield."
+players: ["billy-liddell", "elisha-scott"]
 ---
 
 Before a ball was kicked at Anfield on Saturday 9 November 1957, every Notts County player walked to the centre of the pitch to shake hands with Liverpool's captain. Billy Liddell was playing his 430th league game for the club, drawing level with Elisha Scott, Liverpool's goalkeeper from 1912 to 1934.
