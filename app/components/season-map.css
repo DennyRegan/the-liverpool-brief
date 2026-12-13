@@ -139,3 +139,8 @@
   .sm-pin-halo { animation: none; }
   .sm-sea, .sm-pin, .sm-pin-label, .sm-scale-bar { transition: none; }
 }
+.sm-exhibition {display:grid;gap:8px;font:600 15px/1.4 var(--font-geist-sans);margin:10px 0}
+.sm-exhibition label {display:grid;gap:4px;min-width:0}
+.sm-exhibition select {width:100%;min-width:0;min-height:44px;background:var(--sm-paper);padding:6px;border:1px solid}
+.sm-exhibition a {padding:12px 0;text-decoration:underline;color:var(--accent-dark)}
+.sm-panel:has(.sm-exhibition){min-width:0}

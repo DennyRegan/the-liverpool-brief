@@ -26,8 +26,11 @@ function jump(body: HTMLElement, place: Place) {
 }
 
 const selector = ".article-body,.ha-body";
-export function ReadingPosition() {
-  const path = usePathname();
+export function ReadingPosition({
+  readingPath,
+}: { readingPath?: string } = {}) {
+  const pathname = usePathname();
+  const path = readingPath ?? pathname;
   const key = positionPrefix + path;
   const [finished] = usePreference(finishedKey(path));
   const [raw] = usePreference(key);

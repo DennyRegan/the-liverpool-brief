@@ -43,7 +43,8 @@ function Compass() {
   </svg>;
 }
 
-export function SeasonMap({ data, seasonLabel, writeUps, children }: {
+export function SeasonMap({ exhibition, data, seasonLabel, writeUps, children }: {
+  exhibition?: string;
   data: SeasonMapData;
   seasonLabel: string;
   /** Long write-ups for key games, already rendered, by game number. */
@@ -192,7 +193,7 @@ export function SeasonMap({ data, seasonLabel, writeUps, children }: {
   };
 
   const onKey = (event: KeyboardEvent<HTMLDivElement>) => {
-    if (event.target instanceof HTMLInputElement || event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.target instanceof HTMLSelectElement || event.target instanceof HTMLInputElement || event.metaKey || event.ctrlKey || event.altKey) return;
     if (event.key === "ArrowRight") { event.preventDefault(); go(index + 1); }
     if (event.key === "ArrowLeft") { event.preventDefault(); go(index - 1); }
   };
@@ -285,6 +286,8 @@ export function SeasonMap({ data, seasonLabel, writeUps, children }: {
         onChange={event => go(Number(event.target.value) - 1)}
         aria-label="Move through the season" aria-valuetext={`Game ${game.number}: ${game.fixture}`}
       />
+      {exhibition&&<div className="sm-exhibition"><label>Key games<select value={game.key?game.number:""} onChange={e=>{if(e.target.value)go(Number(e.target.value)-1)}}><option value="">Choose a fixture</option>{games.filter(g=>g.key).map(g=><option key={g.number} value={g.number}>{g.shortDate} · {g.fixture}</option>)}</select></label>
+      <a href={exhibition+"?view=match&id="+game.number}>Exhibition · game {game.number} and related material →</a></div>}
       {resumed && <p className="sm-resumed">Picked up where you left off. <button type="button" onClick={() => go(0)}>Start again</button></p>}
 
       {list && openStop !== null

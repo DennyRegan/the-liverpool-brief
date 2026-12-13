@@ -1,0 +1,243 @@
+.ex .race .race-compact {
+  display: none;
+}
+.ex .race {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.ex .race h1 {
+  font: 650 clamp(2.15rem, 5vw, 4.5rem) / 1.04 var(--serif);
+  letter-spacing: -0.04em;
+  margin: 0 0 0.55em;
+}
+.ex .race-work {
+  display: grid;
+  grid-template-columns: minmax(15rem, 1fr) 2fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  border-block: 2px solid currentColor;
+  padding-block: 1.5rem;
+}
+.ex .race-summary {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.ex .race :is(label, dt, .race-plot p, figcaption, thead, .race-note) {
+  font: 600 0.875rem/1.45 var(--sans);
+  letter-spacing: 0.015em;
+}
+.ex .race select {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  color: inherit;
+  background: var(--paper);
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  font: 600 clamp(1.3rem, 2.25vw, 2rem) / 1.2 var(--serif);
+  margin: 0.25rem 0;
+}
+.ex .race button {
+  color: var(--red);
+  font: inherit;
+  min-height: 44px;
+  cursor: pointer;
+}
+.ex .race button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.ex .race button:hover:not(:disabled) {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.ex .race :is(input, button, select, a):focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.ex .race button.race-game {
+  font: 600 1rem/1.5 var(--sans);
+  text-align: left;
+}
+.ex .race dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 1rem 0;
+  gap: 1rem 0.75rem;
+}
+.ex .race dd {
+  font: 500 clamp(1.85rem, 4vw, 3.6rem) / 1.18 var(--serif);
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+.ex .race dd.race-unknown {
+  font-size: 1.25rem;
+}
+.ex .race-track {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  gap: 0.7rem;
+}
+.ex .race-track button {
+  border: 1px solid currentColor;
+  font: 600 1.25rem var(--sans);
+}
+.ex .race-track input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  accent-color: var(--red);
+}
+.ex .race figure {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: 1fr 1fr auto;
+  gap: 1rem;
+}
+.ex .race-plot {
+  display: flex;
+  flex-direction: column;
+}
+.ex .race-sheet {
+  position: relative;
+  margin: 1.2rem 0.75rem 0.75rem 2rem;
+  flex: 1;
+  min-height: 6rem;
+}
+.ex .race-sheet svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--red);
+  overflow: visible;
+}
+.ex .race-grid {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--rule);
+}
+.ex .race-grid span {
+  position: absolute;
+  right: calc(100% + 0.65rem);
+  transform: translateY(-50%);
+  font: 500 0.85rem var(--sans);
+}
+.ex .race-mark,
+.ex .race-gap {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font: 700 0.875rem var(--sans);
+}
+.ex .race-mark {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--red);
+}
+.ex .race-mark:last-child {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+.ex .race figcaption {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 2rem;
+}
+.ex .race-note {
+  padding-top: 0.65rem;
+}
+.ex .race table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 1.125rem/1.4 var(--serif);
+  margin: 2rem 0;
+}
+.ex .race caption,
+.ex .race h2 {
+  text-align: left;
+  font: 600 1.65rem/1.2 var(--serif);
+  padding: 1rem 0;
+}
+.ex .race :is(th, td) {
+  text-align: left;
+  padding: 0.45rem;
+  border-bottom: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+.ex .race th:first-child {
+  padding-left: 0;
+}
+.ex .race :is(th, td):nth-last-child(-n + 2) {
+  text-align: right;
+}
+.ex .race thead th {
+  border-block: 1px solid currentColor;
+  padding-block: 0.6rem;
+}
+.ex .race tbody th {
+  font: 600 1rem/1.3 var(--sans);
+}
+.ex .race tr[data-compare="true"] {
+  color: var(--red);
+  font-weight: 700;
+}
+.ex .race-standings select {
+  max-width: 25rem;
+}
+@media (max-width: 780px) {
+  .ex .race .race-compact {
+    display: inline;
+  }
+  .ex .race .race-full {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .ex .race-work {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.65rem;
+    padding-block: 1rem;
+  }
+  .ex .race dl {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr));
+    gap: 0.5rem 1rem;
+    margin: 0.45rem 0 1rem;
+  }
+  .ex .race-plot .race-sheet {
+    min-height: 5rem;
+  }
+  .ex .race table {
+    font-size: 1rem;
+    table-layout: fixed;
+  }
+  .ex .race :is(th, td) {
+    padding: 0.35rem 0.16rem;
+  }
+  .ex .race :is(thead, tbody th) {
+    font-size: 0.875rem;
+  }
+  .ex .race table:not(.race-clubs) th:nth-child(2) {
+    width: 37%;
+  }
+  .ex .race table:not(.race-clubs) th:nth-child(3) {
+    width: 18%;
+  }
+  .ex .race tbody button {
+    text-align: left;
+  }
+}
+@media (forced-colors: active) {
+  .ex .race-mark {
+    border: 2px solid CanvasText;
+  }
+  .ex .race-grid {
+    border-top: 1px solid GrayText;
+  }
+}

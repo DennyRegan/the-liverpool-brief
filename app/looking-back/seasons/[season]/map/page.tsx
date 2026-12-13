@@ -1,3 +1,4 @@
+import {exhibitionEnabled} from "@/lib/exhibition/season";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
@@ -64,7 +65,7 @@ export default async function SeasonMapPage({ params }: Params) {
         <p className="ha-standfirst">{describe(map.games.length, label)}</p>
         <p className="ha-dateline">{map.games.length} games · {first.date.replace(/^\S+ /, "")} to {last.date.replace(/^\S+ /, "")}{keyGames > 0 && ` · ${keyGames} key games`}</p>
       </header>
-      <SeasonMap data={data} seasonLabel={label} writeUps={writeUps}>
+      <SeasonMap exhibition={exhibitionEnabled(season)?SEASONS_PATH+"/"+season+"/exhibition":undefined} data={data} seasonLabel={label} writeUps={writeUps}>
         <SeasonMapBase />
       </SeasonMap>
       <footer className="ha-foot">

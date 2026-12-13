@@ -71,7 +71,7 @@ export default function RootLayout({
           </div>
         </footer>
         <Passage/>
-        <Analytics />
+        {process.env.EXHIBITION_PREVIEW !== "private" && <Analytics />}
       </body>
     </html>
   );

@@ -5,7 +5,13 @@ import { ReadingGuide } from "./ReadingGuide";
 import { ReadingPosition } from "./ReadingPosition";
 import { usePreference } from "./preferences";
 export { usePreference } from "./preferences";
-export function TypeSize({ offline = true }: { offline?: boolean }) {
+export function TypeSize({
+  offline = true,
+  readingPath,
+}: {
+  offline?: boolean;
+  readingPath?: string;
+}) {
   const [large, size] = usePreference("tlb.large"),
     [night, mode] = usePreference("tlb.night");
   const settings = useRef<HTMLDialogElement>(null);
@@ -47,7 +53,7 @@ export function TypeSize({ offline = true }: { offline?: boolean }) {
         {offline && <Offline key="offline" />}
       </dialog>
       <ReadingGuide />
-      <ReadingPosition />
+      <ReadingPosition readingPath={readingPath} />
     </>
   );
 }
