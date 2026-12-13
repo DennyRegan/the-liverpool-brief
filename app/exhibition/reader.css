@@ -149,6 +149,12 @@
   border-inline-start: 3px solid var(--red);
   padding-inline-start: 0.8rem;
 }
+.ex .ex-reader:not([data-kind="chapter"]) .ha-body p:first-of-type::first-letter {
+  float: none;
+  font: inherit;
+  color: inherit;
+  margin: 0;
+}
 .ex .ex-sheet {
   overflow-x: auto;
   margin: 1.5rem 0;

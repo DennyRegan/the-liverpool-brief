@@ -45,7 +45,7 @@ export function MarkRead({ href, number }: { href: string; number: number }) {
     <div className="chapter-mark">
       <button
         type="button"
-        aria-label={"Mark part " + number + " as read"}
+        aria-label={(done ? "✓ Read · Undo" : "Mark as read") + " · Part " + number}
         aria-pressed={done}
         onClick={() => {
           try {

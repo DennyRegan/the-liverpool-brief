@@ -12,13 +12,7 @@ import ties from "../content/europe-ties.json" with { type: "json" };
 import { loadPack } from "./pack.ts";
 import type { Game, Entry, Pack } from "./model.ts";
 
-export function exhibitionEnabled(id: string) {
-  return (
-    id === "1976-77" &&
-    !process.env.VERCEL &&
-    process.env.EXHIBITION_PREVIEW === "private"
-  );
-}
+export { exhibitionEnabled } from "./published.ts";
 export function fixtures(id: string): Game[] {
   const map = getSeasonMap(id, process.cwd(), new Date(), {
     VERCEL_ENV: "production",
@@ -255,10 +249,10 @@ export function collection(id: string, games: Game[], reading = "", room = "") {
               body: "",
               images: e === feature ? e.images : [],
               audio: undefined,
-              intro: undefined,
+              intro: e.category === "Guide" ? e.body : undefined,
             },
       ),
-      sources,
+      sources: room === "museum" ? sources : sources.filter(s => s.id.startsWith("lb-") || entries.find(e => e.id === reading)?.sources.includes(s.id)),
     } as Pack,
   };
 }

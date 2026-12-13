@@ -1,21 +1,15 @@
 # Season exhibitions
 
-## Running this private build
+## The 1976–77 museum
 
-Start at the repository root on Node 22.18 or newer. Use the normal project dependencies. The build and the server need the same environment. Stop other Next builds in this checkout before rebuilding, since they share .next.
+The season record links to `/looking-back/seasons/1976-77/exhibition`. The cover is canonical. Query views remain outside the sitemap. A selected release in content/exhibitions/1976-77 enables the route. The loader checks the approved text and original image digests. The two unmodified Dr Neil Clifton photographs carry the Geograph credit, date and CC BY-SA 2.0 links. All other objects use text and references only.
 
-```sh
-export EXHIBITION_PREVIEW=private VERCEL_ENV=production
-npm run build
-npm run start -- --hostname 127.0.0.1 --port 3414
-```
-
-Open [the cover](http://127.0.0.1:3414/looking-back/seasons/1976-77/exhibition) or enter through the season page. Bind only to this computer. Never expose this server through a tunnel. VERCEL_ENV selects published archive content. A VERCEL deployment or missing preview flag disables the exhibition. The invitation is compiled into the season page at build time. The route is excluded from the sitemap and marked noindex. These controls are safeguards for local development. They do not provide authentication. The separate public build must run without EXHIBITION_PREVIEW.
+Build with VERCEL_ENV=production. Test the production server on loopback. A private intake stays outside the checkout. Never copy evidence, condition reports or internal registers into public assets. To withdraw the museum, revert the complete museum release including its static photographs and sitemap test, then verify the previous season page and map.
 
 ## Decisions for maintainers
 
 - Treat the original season, season map, results archive, European ties and published articles as the records of authority. lib/exhibition/season.ts checks the league sequence and joins those records for display. The existing biography and player directory stay in charge of identity links. Keep the original writing at its canonical URL. There is no duplicate editorial store for existing work.
-- The reader, object viewer, evidence links and progress controls take data. The private route chooses which manuscript to send. It sends the index elsewhere, with only the featured gallery media for the collection or city. When reviewed chapters exist they determine the order. Until then the reading path uses existing work. Positions use the existing browser preferences and the exact chapter address. Clearing browser storage removes local progress.
+- The reader, object viewer, evidence links and progress controls take data. The exhibition route chooses which manuscript to send. It sends the index elsewhere, with only the featured gallery media for the collection or city. When reviewed chapters exist they determine the order. Until then the reading path uses existing work. Positions use the existing browser preferences and the exact chapter address. Clearing browser storage removes local progress.
 - Use ordinary links for sharing and history. The view query chooses a room, id selects the work, match, date or person. The fixture index stores filter values in the URL. The map and league graph keep their existing fragment navigation. For chronological mode the server explicitly lists allowed fields and slices before sending anything. No article index, illustrations, rival scenarios or retrospective links travel with that request. An explicit exit returns to unrestricted history.
 - Chart.tsx uses the same projected locations and base geography as the existing map. Arcs only connect venues. They do not represent actual travel routes or historical political boundaries. The textual list and the full season map provide alternatives. The race has its own [rules and limitations](race.md).
 - [Intake contract](exhibition-contract.md) and [editorial handover](exhibition-handover.md) cover the separate candidate and manual release steps. Keep original packages, rights evidence, approved media, decision records and checksum manifests backed up independently. Confirm backups by restoring to a private checkout and running validation. Preserve source Markdown and data even if the rendering framework changes.

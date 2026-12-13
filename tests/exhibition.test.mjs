@@ -1,3 +1,4 @@
+import { loadPack } from "../lib/exhibition/pack.ts";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
@@ -129,4 +130,18 @@ test("Table guard accepts a balanced synthetic two-club return", () => {
     ],
   };
   assert.equal(checkedTable(sheet, season, [g], 2)?.clubs[0].remaining, 1);
+});
+
+test("The released 1976–77 museum has every fixture and only the two licensed photographs", () => {
+  assert.equal(exhibitionEnabled(season), true);
+  const media = loadPack(season).entries.flatMap(e => e.images);
+  assert.deepEqual(media.map(m => m.src), ["james-street","sandhills"].map(name => "/exhibitions/1976-77/"+name+".jpg"));
+  assert.ok(media.every(m => m.rights.includes("CC BY-SA 2.0") && m.credit.includes("Dr Neil Clifton")));
+  const { entries } = collection(season, games).pack;
+  const published = entries.filter(e => !e.id.startsWith("lb-"));
+  assert.equal(published.length, 179);
+  assert.equal(published.filter(e => e.kind === "chapter").length, 10);
+  assert.deepEqual(published.filter(e => e.kind === "fixture").map(e => [e.games[0],e.date]), games.map(g => [g.number,g.iso]));
+  assert.equal(published.filter(e => e.kind === "object").length, 19);
+  assert.ok(published.every(e => e.byline === "The Liverpool Brief"));
 });

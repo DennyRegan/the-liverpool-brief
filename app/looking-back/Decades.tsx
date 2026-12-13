@@ -59,17 +59,23 @@ export function Decades({ items }: { items: Decade[] }) {
                 <a
                   key={y}
                   href={s.href}
-                  aria-label={caption}
+                  aria-label={[
+                    s.position,
+                    String(y).slice(-2),
+                    mixed ? code(s.division) : "",
+                    "·",
+                    caption,
+                  ].filter(Boolean).join(" ")}
                   title={caption}
                   data-title={s.position === 1}
                 >
-                  <b>{s.position}</b>
+                  <b>{s.position}</b>{" "}
                   <span
                     style={{
                       height: (24 - s.position) * (mixed ? 2.76 : 3.15) + "%",
                     }}
                   />
-                  <small>{String(y).slice(-2)}</small>
+                  <small>{String(y).slice(-2)}</small>{" "}
                   {mixed && (
                     <em className="hub-division">{code(s.division)}</em>
                   )}

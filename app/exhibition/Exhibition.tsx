@@ -9,7 +9,7 @@ import type { Collection } from "@/lib/exhibition/season";
 import type { Game, Go } from "@/lib/exhibition/model";
 import { Reader } from "./Reader";
 import { Race } from "./Race";
-import { RecordBook, Match } from "./Record";
+import { RecordBook, Match, ReadingLinks } from "./Record";
 import { People, City, Museum, Days, Europe } from "./Rooms";
 import { target, numberLabel, mapUrl } from "./links";
 import "@/app/components/history-article.css";
@@ -53,7 +53,7 @@ function Resume({ c }: { c: Collection }) {
   const place = parsePlace(raw);
   return (
     <a className="ex-resume" href={href + (place && !done ? "#resume" : "")}>
-      {done ? "Revisit" : "Resume"} · {chapter.title}
+      {done ? "Revisit" : c.pack.entries.find(e => e.id === "u17")?.title ?? "Resume"} · {chapter.title}
       {place && !done ? " · " + place.pct + "%" : ""} →
     </a>
   );
@@ -65,6 +65,7 @@ function Index({ c }: { c: Collection }) {
     <div className="ex-index" id="explore">
       <div>
         <h2>Guided reading</h2>
+        <Guide c={c} ids={["u02"]} />
         {chapters.map((e, i) => (
           <a className="ex-row" key={e.id} href={target("read", e.id)}>
             <small>{numberLabel(i + 1)}</small>
@@ -75,12 +76,6 @@ function Index({ c }: { c: Collection }) {
             →
           </a>
         ))}
-        <p className="ex-note">
-          Private preview ·{" "}
-          {chapters[0]?.id.startsWith("lb-")
-            ? "Existing published writing. Exhibition manuscript pending."
-            : "Reviewed chapters."}
-        </p>
         <a className="ex-row" href={target("sequence", "1")}>
           <span>
             As it happened<small>Start with later results hidden</small>
@@ -99,14 +94,6 @@ function Index({ c }: { c: Collection }) {
           <a key={href} className="ex-row" href={href}>
             <span>
               {label}
-              {href === target("museum") &&
-                !c.pack.entries.some((e) => e.kind === "object") && (
-                  <small>Sources · objects pending</small>
-                )}
-              {href === target("city") &&
-                !c.pack.entries.some((e) => e.kind === "city") && (
-                  <small>Anfield · city material pending</small>
-                )}
             </span>
             <span>→</span>
           </a>
@@ -114,6 +101,12 @@ function Index({ c }: { c: Collection }) {
       </div>
     </div>
   );
+}
+function Guide({c, ids}: {c: Collection; ids: string[]}) {
+  return ids.map(id => {
+    const item = c.pack.entries.find(e => e.id === id);
+    return item && <p key={id} className="ex-note"><a href={target("read", id)}><strong>{item.title}</strong></a> · {item.intro}</p>;
+  });
 }
 function Cover({
   c,
@@ -130,7 +123,7 @@ function Cover({
     <>
       <div className="ex-cover">
         <div className="ex-cover-type">
-          <p className="ex-tag">The season exhibition</p>
+          <p className="ex-tag">The Liverpool Brief · Season museum</p>
           <h1>
             Liverpool <em>1976–77</em>
           </h1>
@@ -147,11 +140,7 @@ function Cover({
               Explore <span>↓</span>
             </a>
           </div>
-          {introduction && (
-            <a className="ex-resume" href={target("read", introduction.id)}>
-              {introduction.title} →
-            </a>
-          )}
+          {introduction && <Guide c={c} ids={[introduction.id]} />}
           <Resume c={c} />
           <a className="ex-quiet" href={target("sequence", "1")}>
             Follow game by game · hide later results →
@@ -160,7 +149,6 @@ function Cover({
         <a
           className="ex-plate-link"
           href={target("europe")}
-          aria-label="Explore the European Cup campaign"
         >
           {children}
           <span>European Cup · Open the route ↗</span>
@@ -254,7 +242,10 @@ export function Exhibition({
           return <Reader entry={entry} pack={c.pack} names={c.names} />;
         break;
       case "race":
-        return <Race {...props} />;
+        return <><Race {...props} />
+          <h2 className="ex-section">The championship race, evening by evening</h2>
+          <ReadingLinks entries={c.pack.entries.filter(e => e.category === "Championship race")} />
+        </>;
       case "record":
         return <RecordBook {...data} filters={filters} />;
       case "match":
@@ -300,7 +291,14 @@ export function Exhibition({
           </>
         )}
       </header>
-      <main id="main-content">{room()}</main>
+      <main id="main-content">
+        {c && <Guide c={c} ids={({
+          race:["u07","u08"], record:["u03","u04","u05","u06","u09"], people:["u10"],
+          europe:["u11"], days:["u12"], city:["u13"], museum:["u14","u15"],
+        } as Record<string,string[]>)[view] ?? []} />}
+        {room()}
+        {c && view === "read" && entry?.id === "c10" && <ReadingLinks entries={c.pack.entries.filter(e => e.id === "u16")} />}
+      </main>
       {c && view !== "cover" && view !== "contents" && view !== "read" && (
         <nav aria-label="Exhibition" className="ex-bottom">
           <a href={target("contents")}>← Exhibition index</a>

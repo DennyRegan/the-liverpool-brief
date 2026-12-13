@@ -1,3 +1,4 @@
+import { unavailable } from "./citations";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Collection } from "@/lib/exhibition/season";
@@ -126,11 +127,6 @@ export function Days({ games, c, id, children }: Props & { id: string }) {
           ) : (
             <>
               <ReadingLinks entries={records} />
-              {!records.length && (
-                <p className="ex-note">
-                  Private preview · No approved material attached to this date.
-                </p>
-              )}
             </>
           )}
         </div>
@@ -195,6 +191,7 @@ export function People({ c, id, games }: Props & { id: string }) {
         <span>Selected season records</span>
         <a href="#transfers">Transfers ↓</a>
       </p>
+      <ReadingLinks entries={c.pack.entries.filter(e => e.category === "People" && !e.people.length)} />
       <div className="ex-roll">
         {group.map((key) => {
           const p = c.people.find((p) => p.id === key)!;
@@ -267,19 +264,7 @@ export function City({ games, c }: Props) {
         <div>
           <p className="ex-tag">City &amp; supporters</p>
           <Catalogue entries={entries} />
-          {!entries.length && (
-            <p className="ex-note">
-              Private preview · City photographs, prices and oral histories
-              await editorial approval.
-            </p>
-          )}
-          <Link
-            prefetch={false}
-            className="folio-link"
-            href="/looking-back/anfield"
-          >
-            Anfield history ↗
-          </Link>
+          <Link prefetch={false} className="folio-link" href="/looking-back/anfield">Anfield history ↗</Link>
         </div>
         <div>
           <h2 className="ex-section">At Anfield</h2>
@@ -309,7 +294,7 @@ export function City({ games, c }: Props) {
 export function Museum({ c }: Props) {
   const entries = c.pack.entries.filter(
     (e) =>
-      ["object", "press", "perspective"].includes(e.kind) &&
+      ["object", "press"].includes(e.kind) &&
       !e.id.startsWith("lb-"),
   );
   return (
@@ -321,43 +306,18 @@ export function Museum({ c }: Props) {
         <div>
           <p className="ex-tag">Museum catalogue</p>
           <Catalogue entries={entries} />
-          {!entries.length && (
-            <p className="ex-note">
-              Private preview · No cleared museum objects supplied.
-            </p>
-          )}
-          {!entries.length && (
-            <details className="ex-test">
-              <summary>Private viewer test · neutral shapes</summary>
-              <Plate
-                title="Viewer test"
-                images={["Front", "Reverse"].map((view, i) => ({
-                  view,
-                  credit: "Development test",
-                  rights: "Local preview only",
-                  alt: i
-                    ? "A white square on a red field"
-                    : "A red circle on a white field",
-                  src:
-                    "data:image/svg+xml," +
-                    encodeURIComponent(
-                      `<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000"><path fill="${i ? "#af2026" : "white"}" d="M0 0h1600v1000H0z"/>${i ? '<rect fill="white" x="500" y="200" width="600" height="600"/>' : '<circle fill="#af2026" cx="800" cy="500" r="300"/>'}</svg>`,
-                    ),
-                }))}
-              />
-            </details>
-          )}
         </div>
         <div>
           <h2 className="ex-section">Source register</h2>
           {c.pack.sources.map((s, i) => (
             <div key={s.id} id={"ref-" + s.id}>
+              {unavailable.has(s.url) ? <p>{s.label} · Original link unavailable</p> :
               <a className="folio-link" href={s.url}>
                 <span>
                   {numberLabel(i + 1)} · {new URL(s.url).hostname}
                 </span>
                 {s.label}&nbsp;↗
-              </a>
+              </a>}
               {(s.publication || s.date || s.archive) && (
                 <p>
                   {[s.publication, s.date, s.archive]

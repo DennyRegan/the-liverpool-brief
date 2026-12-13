@@ -282,7 +282,10 @@ export function RecordBook({
           )}
         </section>
       ))}
-      {!matches.length && <p>No fixtures match those filters.</p>}
+      {!matches.length && <p>{/^197[67]-\d\d-\d\d$/.test(club) &&
+        club > games[0].iso && club < games[games.length-1].iso &&
+        new Date(club + "T12:00Z").toJSON()?.slice(0,10) === club &&
+        !games.some(g => g.iso === club) ? c.pack.entries.find(e => e.id === "u18")?.intro : "No fixtures match those filters."}</p>}
       <h2 className="ex-section">Competitions</h2>
       {c.competitions.map((r) => (
         <p key={r.competitionId}>

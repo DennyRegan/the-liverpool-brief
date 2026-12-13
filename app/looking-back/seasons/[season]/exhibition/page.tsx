@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-metadata";
 import { loadTables } from "@/lib/exhibition/pack";
 import { checkedTable } from "@/lib/exhibition/race";
 import { notFound } from "next/navigation";
@@ -48,10 +49,10 @@ export async function generateMetadata({
       through(fixtures(season), id).length;
   if (view === "days" && /^1977-05-2[1-5]$/.test(id))
     title += " · " + id.slice(-2) + " May";
-  return {
-    title: title + " · Liverpool 1976–77",
-    robots: { index: false, follow: false },
-  };
+  const path = "/looking-back/seasons/" + season + "/exhibition";
+  const metadata = socialMetadata(title + " · Liverpool 1976–77 | The Liverpool Brief",
+    "Explore Liverpool’s 1976–77 season through ten chapters, all 62 fixtures, the championship race and the journey from Wembley to Rome.", path);
+  return view && view !== "cover" ? { ...metadata, robots: { index: false, follow: true } } : metadata;
 }
 export default async function Page({
   params,

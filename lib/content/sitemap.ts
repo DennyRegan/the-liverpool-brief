@@ -1,3 +1,4 @@
+import { exhibitionEnabled } from "../exhibition/published.ts";
 import {sections} from "../navigation.ts";
 import {rivals} from "./rivals.ts";
 import {managerIds,managersPath} from "./managers.ts";
@@ -43,6 +44,7 @@ export function getPublicSitemap(root = process.cwd(), env = process.env): Metad
     ...getLiveMatchRevisited(new Date(), root).map(item => `/looking-back/match-revisited/${item.slug}`),
     ...getSeasons(root).map(item => `/looking-back/seasons/${item.season}`),
     ...getSeasonMapSeasons(root).map(seasonMapPath),
+    ...getSeasonMapSeasons(root).filter(id => exhibitionEnabled(id, root)).map(id => `/looking-back/seasons/${id}/exhibition`),
     ...liveSeriesPaths(root),
     ...getPlayerPageSlugs(root).map(slug => `/players/${slug}`),
   ];

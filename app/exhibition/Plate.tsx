@@ -156,7 +156,8 @@ export function Plate({ images, title }: { images: Media[]; title: string }) {
   );
   const credit = (
     <span>
-      {image.view} · {image.credit} · {image.rights}
+      {image.view} · {image.credit} · {image.rights.startsWith("CC BY-SA 2.0") ?
+        <a href="https://creativecommons.org/licenses/by-sa/2.0/">{image.rights}</a> : image.rights}
     </span>
   );
   return (

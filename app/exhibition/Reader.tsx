@@ -9,6 +9,7 @@ import { MarkRead } from "@/app/components/SeriesReader";
 import type { Entry, Pack } from "@/lib/exhibition/model";
 import { target as link } from "./links";
 import { dateName } from "@/lib/league";
+import { unavailable } from "./citations";
 import { Plate } from "./Plate";
 
 type Props = {
@@ -108,7 +109,7 @@ function Page({ entry, pack, names }: Props) {
             : entry.category || labels[entry.kind]}
         </p>
         <h1>{entry.title}</h1>
-        {entry.intro && <div>{entry.intro}</div>}
+        {entry.intro && entry.kind !== "fixture" && <div>{entry.intro}</div>}
         {(entry.byline || entry.published) && (
           <small>
             {[
@@ -199,16 +200,23 @@ function Page({ entry, pack, names }: Props) {
               <a href={entry.canonical}>Original publication →</a>
             </p>
           )}
+          {entry.kind === "fixture" && entry.intro && (
+            <details>
+              <summary>Starting XI and changes</summary>
+              {entry.intro.split("\n").map(line => <p key={line}>{line}</p>)}
+            </details>
+          )}
           {sources.length > 0 && (
             <details
               className="ex-evidence"
               open={entry.kind === "object" || undefined}
             >
               <summary>Sources and references ({sources.length})</summary>
+              {(entry.id === "f05" || entry.id === "f40") && <p>For Albion on 31 August we count Fairclough for Johnson. The 11v11 card omits the change. For the first leg in France we count Johnson for Toshack where 11v11 has Smith coming on. Both choices follow LFChistory.</p>}
               <ol>
                 {sources.map((s) => (
                   <li key={s.id} id={"source-" + s.id} tabIndex={-1}>
-                    <a href={s.url}>{s.label}</a>
+                    {unavailable.has(s.url) ? s.label + " · Original link unavailable" : <a href={s.url}>{s.label}</a>}
                     <div>
                       {[s.publication, s.date, s.archive]
                         .filter(Boolean)
@@ -245,6 +253,12 @@ function Page({ entry, pack, names }: Props) {
               ))}
             </nav>
           )}
+          {entry.kind !== "chapter" && <a className="folio-link" href={link(
+            entry.kind === "object" ? "museum" : entry.category === "People" ? "people" :
+            entry.kind === "fixture" ? "record" : entry.kind === "city" ? "city" :
+            entry.category === "European Cup" ? "europe" : entry.category === "Championship race" ? "race" :
+            entry.category === "Wembley to Rome" ? "days" : "contents"
+          )}>← Return to {entry.kind === "object" ? "the collection" : "the exhibition"}</a>}
           {chapter && <MarkRead href={href} number={index + 1} />}
         </div>
       </div>
