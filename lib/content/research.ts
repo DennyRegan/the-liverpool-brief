@@ -46,13 +46,22 @@ export function research(now = new Date()) {
       ...a,
       href: "/looking-back/match-revisited/" + a.slug,
       kind: "Matches",
+      date: a.eventDate,
+      matchTerms: [
+        a.opponent,
+        a.competition,
+        a.eventDate,
+        a.scoreline,
+        a.headline,
+      ].join(" "),
     })),
-  ].map(({ title, href, kind, body, date }) => ({
-    title,
-    href,
-    kind,
-    date,
-    lines: parser.parse(body).children.map(plain).filter(Boolean),
+  ].map((item) => ({
+    title: item.title,
+    href: item.href,
+    kind: item.kind,
+    date: item.date,
+    matchTerms: "matchTerms" in item ? item.matchTerms : "",
+    lines: parser.parse(item.body).children.map(plain).filter(Boolean),
   }));
   const names = getSeasonNames();
   return [
@@ -126,7 +135,11 @@ export function results(
           }
         }
       }
-      if (!score && !match(title)) return [];
+      const fixture =
+        "matchTerms" in doc &&
+        typeof doc.matchTerms === "string" &&
+        match(fold(doc.matchTerms));
+      if (!score && !match(title) && !fixture) return [];
       return [
         {
           title: doc.title,
@@ -135,7 +148,10 @@ export function results(
           date: doc.date,
           line,
           score:
-            score + (match(title) ? 4 : 0) + (title.startsWith(phrase) ? 4 : 0),
+            score +
+            (fixture ? 2 : 0) +
+            (match(title) ? 4 : 0) +
+            (title.startsWith(phrase) ? 4 : 0),
         },
       ];
     })

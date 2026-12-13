@@ -1,0 +1,693 @@
+/* Masthead and the five front pages */
+.edition-bar,
+.edition-bar form,
+.edition-bar button,
+.edition-heading,
+.edition-title,
+.subline,
+.history-crossing {
+  display: flex;
+  align-items: center;
+}
+.edition-bar {
+  gap: 25px;
+  font: 600 12px/1.2 var(--font-geist-sans);
+  padding: 7px 0 2px;
+}
+.edition-bar a:first-child {
+  margin-right: auto;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+.edition-bar a {
+  padding: 10px 0;
+}
+.edition-bar a b {
+  display: none;
+}
+.edition-bar form {
+  border-bottom: 1px solid var(--foreground);
+  gap: 5px;
+}
+.edition-bar input {
+  width: 145px;
+  font-size: 14px;
+  padding: 6px 2px;
+}
+.edition-bar input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.edition-bar button {
+  color: var(--accent);
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+}
+.press .nameplate {
+  width: fit-content;
+  margin-inline: auto;
+  line-height: 1.04;
+}
+.press.cover .nameplate {
+  font-size: clamp(55px, 7.35vw, 105px);
+}
+.press nav.principal {
+  gap: clamp(24px, 6vw, 94px);
+}
+.press nav.principal a {
+  font-size: 15px;
+  padding: 14px 0;
+}
+.principal small,
+.edition-menu {
+  display: none;
+}
+.press nav a:hover,
+.edition-bar a:hover,
+.edition a:hover,
+.chronicle a:hover,
+.history-crossing a:hover {
+  color: var(--accent);
+}
+.edition,
+.chronicle,
+.personal-intro {
+  overflow-wrap: break-word;
+}
+.edition {
+  padding: 40px 0 68px;
+}
+.edition.home-edition {
+  width: min(1220px, 92%);
+  padding-top: 0;
+}
+.edition :is(h1, h2, h3),
+.edition-heading h2,
+.home-fold strong,
+.chronicle h1,
+.personal-intro h1 {
+  font: 700 clamp(28px, 3vw, 44px) / 1.05 var(--book);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.edition h1,
+.hub .chronicle h1,
+.register .personal-intro h1 {
+  font-size: clamp(56px, 6.8vw, 94px);
+  line-height: 1;
+  letter-spacing: -0.064em;
+  margin: 0;
+}
+.edition em,
+.chronicle em,
+.personal-intro em {
+  color: var(--accent);
+  font-family: Georgia, serif;
+}
+.edition h3 {
+  font-size: clamp(23px, 2vw, 30px);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+.edition p,
+.register .personal-intro p {
+  font: 400 clamp(18px, 1.55vw, 22px) / 1.44 var(--book);
+  margin: 16px 0;
+  color: #373931;
+}
+.edition :is(small, .folio-link),
+.edition-list a,
+.subline a,
+.edition-heading a,
+.edition .ink-link,
+.signature,
+.history-crossing {
+  font: 600 14px/1.35 var(--font-geist-sans);
+}
+.edition :is(small, .folio-link) {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.edition .folio-link {
+  display: inline-block;
+  border-top: 3px solid;
+  padding: 7px 0 4px;
+}
+.edition .ink-link,
+.match-bill div > a,
+.chronicle-lead {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 7px 0;
+  color: var(--accent);
+  border-bottom: 1px solid;
+  font: 650 15px/1.35 var(--font-geist-sans);
+}
+.edition .ink-link:hover,
+.chronicle-lead:hover {
+  border-bottom-width: 2px;
+  padding-bottom: 6px;
+}
+.signature {
+  font-size: 13px;
+}
+.cover-story,
+.mag-lead,
+.portrait,
+.chronicle,
+.personal-intro,
+.edition-pair,
+.match-bill {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 4.5%;
+  min-width: 0;
+}
+.cover-story {
+  padding: 32px 0 36px;
+}
+.cover-story h3,
+.mag-lead h2,
+.portrait h2 {
+  font-size: clamp(35px, 3.75vw, 57px);
+  letter-spacing: -0.05em;
+  line-height: 1.01;
+}
+.cover-story img {
+  width: 100%;
+  height: 100%;
+  min-height: 325px;
+  max-height: 480px;
+  object-fit: cover;
+  object-position: 52% center;
+  mix-blend-mode: multiply;
+}
+.home-fold {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 3px double;
+  border-bottom: 1px solid;
+  padding: 26px 0;
+}
+.home-fold a {
+  padding: 0 22px;
+  border-left: 1px solid var(--line);
+}
+.home-fold a:first-child {
+  border: 0;
+  padding-left: 0;
+}
+.home-fold a:last-child {
+  padding-right: 0;
+}
+.home-fold strong {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: clamp(24px, 2.15vw, 32px);
+}
+.home-fold span {
+  font: 400 20px var(--font-geist-sans);
+  color: var(--accent);
+}
+.home-fold p {
+  font-size: 17px;
+  line-height: 1.35;
+  margin: 10px 0 0;
+}
+.home-edition .newsletter-invitation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+  padding: 22px 0 0;
+}
+.home-edition .newsletter-invitation h2 {
+  font-size: clamp(24px, 2.1vw, 32px);
+}
+.home-edition .newsletter-invitation a {
+  font: 650 15px/1.4 var(--font-geist-sans);
+  padding: 10px 0;
+  color: var(--accent);
+  margin: 0;
+}
+.edition-title,
+.edition-heading,
+.history-crossing {
+  justify-content: space-between;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+}
+.edition-title {
+  margin-bottom: 30px;
+}
+.edition-heading {
+  border-top: 3px double;
+  padding: 16px 0;
+  align-items: baseline;
+}
+.edition-heading h2 {
+  font-size: clamp(26px, 2.5vw, 35px);
+}
+.edition-heading a,
+.history-crossing a {
+  color: var(--accent);
+  padding: 6px 0;
+}
+.edition-pair {
+  grid-template-columns: 1.4fr 1fr;
+  align-items: start;
+  margin: 42px 0;
+}
+.edition-pair > * {
+  min-width: 0;
+}
+.edition-list,
+.register nav.edition-list {
+  display: block;
+  margin: 0;
+}
+.edition-list a,
+.register nav.edition-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  font-size: 16px;
+  color: var(--foreground);
+}
+.edition-list span,
+.register nav.edition-list a:hover {
+  color: var(--accent);
+}
+.edition-list + .edition-heading {
+  margin-top: 32px;
+}
+.feature-row,
+.edition-fixture {
+  display: block;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.feature-row p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+.edition-print {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+}
+.subline {
+  gap: 0 28px;
+  flex-wrap: wrap;
+  border-block: 1px solid var(--line);
+  margin: 25px 0;
+}
+.subline a {
+  padding: 14px 0;
+}
+.magazine > h1 {
+  text-align: center;
+}
+.magazine .subline {
+  justify-content: center;
+}
+.mag-lead {
+  grid-template-columns: 1.2fr 1fr;
+  padding: 10px 0;
+}
+.mag-lead img {
+  aspect-ratio: 1.8;
+}
+.match-bill {
+  background: #161c26;
+  color: #fff8e8;
+  gap: 0;
+  grid-template-columns: 1.23fr 1fr;
+}
+.match-bill div {
+  padding: 7%;
+}
+.match-bill img {
+  height: 100%;
+  mix-blend-mode: normal;
+}
+.edition .match-bill :is(p, small),
+.match-bill div > a,
+.match-bill a:hover {
+  color: #f8e7c5;
+}
+.match-bill h2 {
+  font-size: clamp(34px, 4.1vw, 60px);
+  line-height: 1.1;
+}
+.match-bill strong {
+  display: block;
+  color: #ffad93;
+  font-variant-numeric: lining-nums;
+  font-size: 1.35em;
+}
+.edition-fixture {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 20px;
+  align-items: baseline;
+}
+.edition-fixture time,
+.edition-fixture b {
+  font: 650 20px/1 var(--book);
+  white-space: nowrap;
+}
+.edition-fixture b {
+  color: var(--accent);
+}
+.finals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+.finals a {
+  font-size: 14px;
+  font-weight: 600;
+  padding-bottom: 10px;
+}
+.finals strong {
+  display: block;
+  font: italic 600 40px/1.2 var(--book);
+  color: var(--accent);
+}
+.portrait {
+  grid-template-columns: 1.4fr 1fr;
+  border-block: 1px solid var(--line);
+  padding: 24px 0;
+}
+.portrait img {
+  aspect-ratio: 1.23;
+}
+.hub .chronicle {
+  grid-template-columns: 1fr 1.25fr;
+}
+.chronicle-lead {
+  margin: 15px 0 24px;
+  font-size: 18px;
+  border: none;
+}
+main.hub #records nav {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 20px;
+}
+main.hub #records nav a {
+  border: 0;
+  color: var(--accent);
+  padding: 4px 0 15px;
+}
+.history-crossing {
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+  padding-top: 18px;
+}
+.personal-intro {
+  grid-template-columns: 1.12fr 1fr;
+}
+.register.personal-edition > nav {
+  border-block: 1px solid var(--line);
+  padding: 10px 0;
+  margin: 30px 0;
+}
+.register.personal-edition > h2 {
+  margin-top: 34px;
+}
+.register.personal-edition > details {
+  margin-top: 32px;
+}
+@media (max-width: 980px) {
+  .home-fold {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 0;
+  }
+  .home-fold a:nth-child(3) {
+    border: 0;
+    padding-left: 0;
+  }
+  .press nav.principal {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .cover-story {
+    grid-template-columns: 1fr 1fr;
+  }
+  main.hub #records nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .press .site-width,
+  body .site-width.edition {
+    width: 91%;
+  }
+  .press nav.principal {
+    display: none;
+  }
+  .edition-bar {
+    gap: 12px;
+    padding: 0;
+  }
+  .edition-bar a:first-child {
+    font-size: 13px;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .edition-bar a:first-child span {
+    display: none;
+  }
+  .edition-bar a:first-child b {
+    display: inline;
+  }
+  .edition-bar a {
+    font-size: 13px;
+    padding: 14px 0;
+  }
+  .edition-bar input {
+    width: 125px;
+    font-size: 16px;
+  }
+  .edition-bar button {
+    height: 40px;
+    width: 32px;
+  }
+  .press .nameplate,
+  .press.cover .nameplate {
+    font-size: clamp(26px, 9.15vw, 59px);
+    padding: 10px 0 16px;
+  }
+  .edition-menu {
+    display: block;
+    border-block: 1px solid;
+    border-top: 3px double;
+  }
+  .edition-menu summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    min-height: 45px;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .edition-menu summary::-webkit-details-marker {
+    display: none;
+  }
+  .edition-menu .menu-open,
+  .edition-menu[open] .menu-closed {
+    display: none;
+  }
+  .edition-menu .menu-closed,
+  .edition-menu[open] .menu-open {
+    display: inline;
+    color: var(--accent);
+  }
+  .press .edition-menu nav {
+    display: block;
+    border: 0;
+  }
+  .press .edition-menu nav a {
+    display: block;
+    font: 700 23px/1.1 var(--book);
+    letter-spacing: -0.035em;
+    border-top: 1px solid var(--line);
+    padding: 12px 0;
+  }
+  .press .edition-menu nav small {
+    display: block;
+    font: 400 13px/1.4 var(--font-geist-sans);
+    color: var(--muted);
+    letter-spacing: 0;
+    margin-top: 4px;
+  }
+  .press .edition-menu nav a:after {
+    display: none;
+  }
+  .edition,
+  .hub,
+  .register.personal-edition {
+    padding: 24px 0 45px;
+  }
+  .edition h1,
+  .hub .chronicle h1,
+  .register .personal-intro h1 {
+    font-size: clamp(36px, 11.4vw, 64px);
+  }
+  .cover-story,
+  .mag-lead,
+  .portrait,
+  .chronicle,
+  .personal-intro,
+  .edition-pair,
+  .match-bill,
+  .hub .chronicle {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .cover-story {
+    padding: 18px 0 28px;
+  }
+  .cover-story img {
+    grid-row: 1;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 2.33;
+  }
+  .edition .folio-link {
+    margin-bottom: 6px;
+  }
+  .edition-pair {
+    margin: 28px 0;
+    gap: 32px;
+  }
+  .home-fold {
+    display: block;
+    padding: 0;
+  }
+  .home-fold a,
+  .home-fold a:nth-child(3),
+  .home-fold a:first-child {
+    display: block;
+    border: none;
+    border-bottom: 1px solid var(--line);
+    padding: 19px 0;
+  }
+  .home-fold p {
+    font-size: 17px;
+    margin-top: 6px;
+  }
+  .home-fold strong {
+    font-size: 28px;
+  }
+  .subline,
+  .magazine .subline {
+    gap: 0 19px;
+    justify-content: flex-start;
+    margin: 18px 0;
+    padding: 6px 0;
+  }
+  .subline a {
+    padding: 12px 0;
+  }
+  .magazine > h1 {
+    text-align: left;
+  }
+  .edition-print,
+  .portrait img,
+  .mag-lead img,
+  .match-bill img {
+    aspect-ratio: 2.25;
+    height: auto;
+  }
+  .mag-lead,
+  .portrait {
+    padding: 0;
+    border: 0;
+  }
+  .match-bill {
+    gap: 0;
+  }
+  .match-bill img,
+  .portrait img {
+    grid-row: 1;
+  }
+  .match-bill div {
+    padding: 23px;
+  }
+  .match-bill h2 {
+    font-size: 34px;
+  }
+  .match-bill strong {
+    font-size: 1.08em;
+    margin-block: 5px;
+  }
+  .edition-fixture {
+    gap: 12px;
+  }
+  .edition-title {
+    margin: 0 0 18px;
+    gap: 0;
+  }
+  main.hub #records nav {
+    gap: 0 12px;
+  }
+  main.hub #records nav a {
+    font-size: 18px;
+  }
+  .finals {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .personal-intro img {
+    display: none;
+  }
+  .chronicle img {
+    grid-row: 1;
+    aspect-ratio: 2.9;
+  }
+}
+@media print {
+  .edition-menu,
+  .edition-bar {
+    display: none;
+  }
+}
+.match-bill strong span {
+  font-size: 0.64em;
+  white-space: nowrap;
+}
+.edition .match-bill a:focus-visible {
+  outline-color: #fff;
+}
+.hub .chronicle h1 {
+  font-size: clamp(45px, 5.7vw, 74px);
+}
+@media (max-width: 760px) {
+  .hub .chronicle h1 {
+    font-size: clamp(41px, 11vw, 64px);
+  }
+  .portrait img {
+    object-position: 50% 20%;
+  }
+  .edition-bar button {
+    width: 44px;
+    height: 44px;
+  }
+}

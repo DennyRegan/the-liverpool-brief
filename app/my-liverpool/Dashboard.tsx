@@ -39,11 +39,11 @@ export function Dashboard({
     .slice(0, 5);
   return (
     <>
-      <nav>
+      <nav aria-label="Your reading and favourites">
         <Link href="/library">Library →</Link>
         <a href="#saved">Saved ({saved.length}) ↓</a>
         <a href="#favourites">Favourites ↓</a>
-        <Link href="/looking-back/explore/quiz">Daily games →</Link>
+        <a href="#progress">Reading progress ↓</a>
       </nav>
       <div className="reg-controls">
         <label>
@@ -111,7 +111,7 @@ export function Dashboard({
           </a>
         </section>
       )}
-      <ReadingShelf rows={rows} />
+      <div id="progress"><ReadingShelf rows={rows} /></div>
       <h2 id="favourites">Your favourites</h2>
       {!favourites.length && !memories.length && (
         <p>Add a player or match above to keep their stories here.</p>

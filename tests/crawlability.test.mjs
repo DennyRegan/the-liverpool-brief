@@ -22,6 +22,7 @@ const newsletter = { SENDER_PUBLIC_ACCOUNT_ID: 'abc123', SENDER_NEWSLETTER_FORM_
 test('sitemap lists only the public pages and retained articles', () => {
   const entries = sitemap();
   const expected = [
+    "/magazine","/people","/matches",
     "/looking-back/anfield","/looking-back/transfers","/looking-back/rivalries","/looking-back/europe","/looking-back/record-book","/library/trails","/players","/looking-back/statistics",
     ...["everton","arsenal","chelsea","manchester-united","manchester-city","real-madrid","ac-milan","barcelona","borussia-dortmund"].map(slug=>"/looking-back/rivalries/"+slug),
     "/looking-back/managers",...getSeasons().flatMap(s=>s.managerIds.map(id=>"/looking-back/managers/"+id)),

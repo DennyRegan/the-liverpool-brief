@@ -98,3 +98,9 @@ test("Dashboard rejects stale or external entries and totals from the selected s
   });
   assert.equal(personalYears("unknown", rows), undefined);
 });
+test("Match searches use fixture dates and find metadata without inventing passages",()=>{
+ const docs=research(new Date("2026-12-13T12:00:00Z"))
+ const match=results(docs,"Istanbul","Matches")[0]
+ assert.equal(match.date,"2005-05-25")
+ assert.ok(results(docs,"2005-05-25","Matches").some(h=>h.href===match.href))
+})

@@ -1,3 +1,5 @@
+import { sections } from "@/lib/navigation";
+import { getNewsletterConfig } from "@/lib/newsletter-config";
 import { dateName } from "@/lib/league";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { index, results, similar } from "@/lib/content/research";
@@ -5,7 +7,7 @@ import { getSeasonNames } from "@/lib/content/seasons";
 import { fold } from "@/lib/library-search";
 import "../../looking-back/register.css";
 export const metadata = {
-  title: "Search the writing | The Liverpool Brief",
+  title: "Search the site | The Liverpool Brief",
   robots: { index: false, follow: true },
 };
 type Query = Promise<Record<string, string | string[] | undefined>>;
@@ -33,7 +35,20 @@ export default async function Research({
           )
           .slice(0, 6)
       : [];
-  const terms = fold(q).split(" ");
+  const terms = fold(q).split(" ").filter(Boolean);
+  const destinations =
+    !kind && terms.length
+      ? [
+          ...sections.flatMap((s) => [[s.href, s.label], ...s.links]),
+          ["/library", "Library catalogue"],
+          ["/about", "About Denny Regan"],
+          ["/library/research", "Full-text search"],
+        ].filter(
+          ([href, label]) =>
+            (href !== "/newsletter" || getNewsletterConfig()) &&
+            terms.every((term) => fold(label + " " + href).includes(term)),
+        )
+      : [];
   return (
     <>
       <SiteHeader />
@@ -42,12 +57,9 @@ export default async function Research({
           ← Library
         </a>
         <h1>
-          Search the <em>writing</em>
+          Search the <em>site</em>
         </h1>
-        <p>
-          Find words together in a title or passage. Choose a result to open the
-          original.
-        </p>
+        <p>Search sections, tools and the full text of the collection.</p>
         <form className="reg-controls" key={q + kind + exact}>
           <label>
             Words or name
@@ -83,6 +95,15 @@ export default async function Research({
           </label>
           <button>Search →</button>
         </form>
+        {destinations.length > 0 && (
+          <nav aria-label="Matching destinations">
+            {destinations.map(([href, label]) => (
+              <a key={href} href={href}>
+                {label} →
+              </a>
+            ))}
+          </nav>
+        )}
         {!q ? (
           <nav>
             {["Kenny Dalglish", "Istanbul", "Melwood", "Spion Kop"].map((n) => (
@@ -94,7 +115,7 @@ export default async function Research({
         ) : (
           <>
             <p>
-              {hits.length} results for “{q}”
+              {hits.length} writing results for “{q}”
             </p>
             {!hits.length && (
               <nav>
@@ -103,6 +124,9 @@ export default async function Research({
                     Try {n} →
                   </a>
                 ))}
+                <a href={"/library?q=" + encodeURIComponent(q)}>
+                  Search the library catalogue →
+                </a>
                 <a href="/library/research">Clear search</a>
               </nav>
             )}
@@ -113,7 +137,12 @@ export default async function Research({
               return (
                 <section className="reg-season" key={h.href}>
                   <small>
-                    {h.kind} {h.date ? " · " + dateName(h.date) : ""}
+                    {h.kind}{" "}
+                    {h.date
+                      ? (h.kind === "Matches"
+                          ? " · Played "
+                          : " · Published ") + dateName(h.date)
+                      : ""}
                   </small>
                   <div>
                     <h3>

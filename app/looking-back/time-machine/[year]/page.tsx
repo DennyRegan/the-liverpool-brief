@@ -122,7 +122,7 @@ export default async function Machine({ params }: Props) {
       <SiteHeader active="looking-back" />
       <main id="main-content" className="site-width tm">
         <div className="tm-top">
-          <Link href="/looking-back">← Looking Back</Link>
+          <Link href="/looking-back">← The History</Link>
           <span>Time machine</span>
           <Link href="/looking-back/timeline">Timeline →</Link>
         </div>

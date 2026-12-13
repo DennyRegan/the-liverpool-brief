@@ -45,7 +45,7 @@ test('/calls collects every call, newest article first, with date, status and li
   }
   const page = fs.readFileSync('app/calls/page.tsx', 'utf8');
   assert.match(page, /Predictions made on this site, and how they turned out\./);
-  assert.match(fs.readFileSync('app/layout.tsx', 'utf8'), /<Link href="\/calls">Calls<\/Link>/);
+  assert.match(fs.readFileSync('app/magazine/page.tsx', 'utf8'), /\["\/calls",\s*"Calls"\]/);
 });
 
 test('each call shows its article\'s own publication date and links with the article title as the link text', () => {

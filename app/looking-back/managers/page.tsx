@@ -13,8 +13,8 @@ export default function Managers() {
     <>
       <SiteHeader active="looking-back" />
       <main id="main-content" className="site-width register">
-        <Link className="rubric" href="/looking-back">
-          ← Looking Back
+        <Link className="rubric" href="/people">
+          ← The People
         </Link>
         <h1>
           Liverpool <em>managers</em>

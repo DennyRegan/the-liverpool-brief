@@ -15,8 +15,8 @@ export default function Players() {
     <>
       <SiteHeader active="looking-back" />
       <main className="register site-width" id="main-content">
-        <Link className="rubric" href="/looking-back">
-          ← Looking Back
+        <Link className="rubric" href="/people">
+          ← The People
         </Link>
         <h1>
           Player <em>directory</em>

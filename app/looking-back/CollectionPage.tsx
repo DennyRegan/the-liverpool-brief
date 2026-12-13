@@ -1,4 +1,4 @@
-import Link from "next/link";
+import {SectionBack} from "../components/SectionNav";
 import { SiteHeader } from "../components/SiteHeader";
 import { LeagueCredit } from "../components/LeagueCredit";
 import type { ReactNode } from "react";
@@ -18,9 +18,7 @@ export function CollectionPage({
     <>
       <SiteHeader active="looking-back" />
       <main className="site-width register" id="main-content">
-        <Link className="rubric" href="/looking-back">
-          ← Looking Back
-        </Link>
+        <span className="rubric">← <SectionBack/></span>
         <h1>{title}</h1>
         <p>{sub}</p>
         {children}

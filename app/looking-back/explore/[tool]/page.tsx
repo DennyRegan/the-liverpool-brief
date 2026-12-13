@@ -1,3 +1,4 @@
+import {parentSection} from "@/lib/navigation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -57,6 +58,7 @@ export default async function Explore({ params }: Props) {
   if (!Object.hasOwn(tools, tool)) notFound();
   const [title, sub] = tools[tool];
   const url = explorePath(tool);
+  const parent=parentSection(url)!;
   return (
     <>
       <SiteHeader active="looking-back" />
@@ -69,7 +71,7 @@ export default async function Explore({ params }: Props) {
               "@type": "BreadcrumbList",
               itemListElement: [
                 ["Home", "/"],
-                ["Looking Back", "/looking-back"],
+                [parent.label, parent.href],
                 [title, url],
               ].map(([name, path], i) => ({
                 "@type": "ListItem",
@@ -81,8 +83,8 @@ export default async function Explore({ params }: Props) {
           }}
         />
         <header>
-          <Link className="rubric" href="/looking-back">
-            ← Looking Back
+          <Link className="rubric" href={parent.href}>
+            ← {parent.label}
           </Link>
           <h1>{title}</h1>
           <p>{sub}</p>

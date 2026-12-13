@@ -85,10 +85,12 @@ test('homepage excludes future dates and deduplicates canonical URLs', () => {
   assert.equal(selectHomePage([future], at('2026-10-10T23:00:00Z')).lead, undefined);
 });
 
-test('home opens with permanent routes to writing, seasons and classic matches', () => {
+test('home leads with the magazine and four other sections without a feature directory', () => {
   const page = fs.readFileSync('app/page.tsx', 'utf8');
   assert.doesNotMatch(page, /selectNewestLead|Latest writing|HistoryLatest|home-recent-heading/);
-  for (const target of ['"/articles"', '{SEASONS_PATH}', '{MATCH_REVISITED_PATH}']) assert.ok(page.includes('href=' + target));
+  assert.match(page, /href="\/magazine"/);
+  assert.match(page, /sections.slice\(1\)/);
+  assert.doesNotMatch(page, /explorePath|className="directory"/);
   assert.match(page, /getNewsletterConfig\(\) && <NewsletterInvitation/);
 });
 

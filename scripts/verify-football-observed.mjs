@@ -14,16 +14,19 @@ const editions = getReganOnFootballEditions();
 const home = await page('/');
 const landing = await page(REGAN_ON_FOOTBALL_PATH);
 const all = await page('/articles');
-const mainNavigation = home.match(/<nav aria-label="Main navigation">([\s\S]*?)<\/nav>/)?.[1] ?? '';
-assert.ok(mainNavigation.includes('href="/regan-on-football"'));
+const magazine = await page("/magazine");
+const mainNavigation = home.match(/<nav[^>]*aria-label="Main navigation"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? '';
+assert.ok(mainNavigation.includes('href="/magazine"'));
+assert.ok(magazine.includes('href="/regan-on-football"'));
 assert.ok(!mainNavigation.includes('href="/about"'));
 assert.ok(/<footer\b[\s\S]*href="\/about"/.test(home));
 await page('/about');
 assert.match(all, /href="\/regan-on-football"/);
 assert.ok(/<a\b(?=[^>]*href="\/regan-on-football")(?=[^>]*aria-current="page")[^>]*>/.test(landing), 'Column category is selected');
 assert.doesNotMatch(home, /Latest writing|home-recent|home-observed|href="\/history/);
-for (const path of ['/articles', '/looking-back/seasons', '/looking-back/match-revisited']) {
-  assert.ok(home.includes('href="' + path + '"'), path);
+for (const [section, path] of [['/magazine','/articles'], ['/looking-back','/looking-back/seasons'], ['/matches','/looking-back/match-revisited']]) {
+  assert.ok(mainNavigation.includes('href="' + section + '"'), section);
+  assert.ok((await page(section)).includes('href="' + path + '"'), path);
 }
 if (editions.length) {
   assert.ok(!home.includes(`/articles/${editions[0].slug}`));
@@ -33,7 +36,7 @@ if (editions.length) {
   assert.ok(!home.includes('class="home-observed"'));
   assert.match(landing, /The first edition will appear here when published/);
 }
-let checked = 4;
+let checked = 7;
 for (const edition of editions) {
   const route = `/articles/${edition.slug}`;
   const html = await page(route);

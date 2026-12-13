@@ -24,8 +24,8 @@ export default function Results() {
       <main className="site-width results-book" id="main-content">
         <header>
           <div>
-            <Link className="rubric" href="/looking-back">
-              ← Looking Back
+            <Link className="rubric" href="/matches">
+              ← The Matches
             </Link>
             <h1>
               The results <em>book</em>

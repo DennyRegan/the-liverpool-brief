@@ -23,8 +23,8 @@ export default function Statistics() {
       <main className="site-width stats" id="main-content">
         <header>
           <div>
-            <Link className="rubric" href="/looking-back">
-              ← Looking Back
+            <Link className="rubric" href="/matches">
+              ← The Matches
             </Link>
             <h1>
               Statistics <em>centre</em>

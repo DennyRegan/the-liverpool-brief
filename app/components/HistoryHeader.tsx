@@ -1,6 +1,6 @@
 import { Opening, type Plate } from "@/app/components/Print";
-import Link from "next/link";
-import { LOOKING_BACK_PATH } from "@/lib/content/looking-back";
+import {SectionBack} from "./SectionNav";
+
 
 /**
  * The header shared by every Looking Back section page and piece (biographies,
@@ -11,7 +11,7 @@ import { LOOKING_BACK_PATH } from "@/lib/content/looking-back";
 export function HistoryHeader({ title, dateline, standfirst, count, plate }: { plate: Plate; title: string; dateline?: string; standfirst?: string; count?: string }) {
   return (
     <Opening plate={plate}><header className="history-header">
-      <p className="history-masthead"><Link href={LOOKING_BACK_PATH}>Looking Back</Link></p>
+      <p className="history-masthead"><SectionBack/></p>
       {dateline && <p className="history-dateline">{dateline}</p>}
       <h1 className="history-headline">{title}</h1>
       {(standfirst || count) && <p className="history-standfirst">

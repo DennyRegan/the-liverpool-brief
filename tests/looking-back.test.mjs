@@ -180,8 +180,9 @@ test('keepsakes carry the publication byline and no AI disclosure; the disclosur
   assert.match(fs.readFileSync('app/about/page.tsx', 'utf8'), /Looking Back pieces are researched and drafted with AI tools from published sources, then checked and edited before publication\./);
 });
 
-test('Looking Back is in the main navigation after Football Observed, and the old History section has not returned', () => {
-  const header = fs.readFileSync('app/components/SiteHeader.tsx', 'utf8');
-  assert.ok(header.indexOf('"Football Observed"') < header.indexOf('"Looking Back"'));
+test('The History retains Looking Back as its canonical hub in the five sections', async () => {
+  const { sections } = await import('../lib/navigation.ts');
+  assert.deepEqual(sections.map(s=>s.href), ['/magazine','/looking-back','/matches','/people','/my-liverpool']);
+  assert.equal(sections[1].label,'The History');
   for (const dir of ['app/this-week', 'content/history', 'content/this-week']) assert.equal(fs.existsSync(dir), false);
 });

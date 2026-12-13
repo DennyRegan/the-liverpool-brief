@@ -150,22 +150,22 @@ test('History pages revalidate hourly, render dated pieces on request, and the r
   }
 });
 
-test('Looking Back index pages share one header with plain list styling, and Looking Back is active on every page', () => {
+test('Looking Back index pages share one header with plain list styling, and every page has access to the principal navigation', () => {
   const css = fs.readFileSync('app/looking-back/history.css', 'utf8');
   assert.doesNotMatch(css, /column-count|first-letter|--paper/);
   const indexPages = ['app/looking-back/on-this-day/page.tsx', 'app/looking-back/on-this-day/previous/page.tsx', 'app/looking-back/features/page.tsx', 'app/looking-back/biographies/page.tsx', 'app/looking-back/series/page.tsx', 'app/looking-back/series/[series]/page.tsx'];
   for (const file of indexPages) assert.match(fs.readFileSync(file, 'utf8'), /HistoryHeader/, file);
   for (const file of ['app/looking-back/page.tsx', ...indexPages, ...HISTORY_ARTICLE_PAGES.slice(0, 3)]) assert.match(fs.readFileSync(file, 'utf8'), /<SiteHeader active="looking-back" \/>/, file);
-  const header = fs.readFileSync('app/components/SiteHeader.tsx', 'utf8');
-  assert.ok(header.indexOf('"Football Observed"') < header.indexOf('"Looking Back"'));
-  assert.doesNotMatch(header, /"History"/);
+  assert.match(fs.readFileSync('app/components/SiteHeader.tsx', 'utf8'), /<SectionNav/);
 });
 
-test('no reader-facing label says History in the Looking Back pages, homepage block or Articles filter', () => {
-  for (const file of ['app/looking-back/page.tsx', 'app/components/HistoryLatest.tsx', 'app/components/HistoryHeader.tsx', 'app/components/ArticlesNavigation.tsx', 'app/looking-back/on-this-day/page.tsx', 'app/looking-back/on-this-day/previous/page.tsx', 'app/looking-back/features/page.tsx']) {
-    const text = fs.readFileSync(file, 'utf8').replace(/\/\/.*$|\/\*[\s\S]*?\*\/|^import .*$|History(Header|Latest)|getLatestHistory/gm, '');
-    assert.doesNotMatch(text, /History/, file);
-  }
+test('History is the section label and the original article types and URLs stay intact', async () => {
+  const {parentSection} = await import('../lib/navigation.ts');
+  assert.equal(parentSection('/looking-back/series').label,'The History');
+  assert.equal(parentSection('/looking-back/biographies').label,'The People');
+  assert.equal(parentSection('/looking-back/match-revisited').label,'The Matches');
+  assert.equal(parentSection('/looking-back/features').label,'The Magazine');
+  assert.doesNotMatch(fs.readFileSync('app/components/ArticlesNavigation.tsx', 'utf8'), /"History"/);
 });
 
 test('the hub has rows counted from live content: series and parts, the current week, and lives', () => {

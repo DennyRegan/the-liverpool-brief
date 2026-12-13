@@ -59,8 +59,8 @@ test('the sitemap lists live pieces only', () => {
   assert.ok(urls.some(url => url.endsWith('/looking-back/match-revisited')));
 });
 
-test('home selects live finals while the hub counts all live matches', () => {
-  const home = fs.readFileSync('app/page.tsx', 'utf8');
+test('The Matches selects live finals while the hub counts all live matches', () => {
+  const home = fs.readFileSync('app/matches/page.tsx', 'utf8');
   assert.match(home, /getLiveMatchRevisited\(\)/);
   assert.match(home, /game.competition/);
   assert.doesNotMatch(home, /getLatestMatchRevisited/);

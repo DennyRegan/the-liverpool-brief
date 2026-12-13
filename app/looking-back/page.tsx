@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { tools, explorePath } from "@/lib/explore";
+import { Plate, Pages } from "../components/Edition";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { BookLink } from "@/app/components/SeriesReader";
 import { LeagueCredit } from "@/app/components/LeagueCredit";
 import {
-  BIOGRAPHIES_PATH,
   getLiveBiographies,
   getLiveMatchRevisited,
   MATCH_REVISITED_PATH,
@@ -26,7 +25,7 @@ import "./hub.css";
 
 export const revalidate = 3600;
 export const metadata = socialMetadata(
-  "Looking Back | The Liverpool Brief",
+  "The History | The Liverpool Brief",
   "Read Liverpool’s story through the people, matches and seasons that shaped the club. Explore the records from 1892 onwards.",
   LOOKING_BACK_PATH,
 );
@@ -54,29 +53,33 @@ export default function LookingBackHub() {
     <>
       <SiteHeader active="looking-back" />
       <main id="main-content" className="site-width hub">
-        <header className="hub-title">
-          <h1>
-            Looking <em>Back</em>
-          </h1>
-          <form action="/library" role="search">
-            <input
-              aria-label="Search the library"
-              name="q"
-              placeholder="Search by name, year or subject"
+        <header className="chronicle">
+          <div>
+            <h1>
+              The <em>History</em>
+            </h1>
+            <Link href="/looking-back/timeline" className="chronicle-lead">
+              Explore the timeline from 1892 →
+            </Link>
+            <Pages
+              label="Explore club history"
+              items={[
+                [SEASONS_PATH, "Season by season"],
+                ["/looking-back/time-machine/1988", "Liverpool Time Machine"],
+                ["/looking-back/managers", "Managerial eras"],
+                ["/looking-back/anfield", "Anfield history"],
+              ]}
             />
-            <button>Search →</button>
-          </form>
+          </div>
+          <Plate name="kop" />
         </header>
-        <nav className="hub-nav" aria-label="Looking Back sections">
+        <nav className="subline" aria-label="History sections">
           <a href="#books">Series</a>
           <a href="#decades">By decade</a>
-          <a href="#matches">Matches</a>
           <a href="#today">On This Day</a>
-          <a href="#people">Biographies</a>
-          <Link href="/players">Players</Link>
-          <Link href="/looking-back/managers">Managers</Link>
-          <a href={SEASONS_PATH}>Seasons</a>
-          <a href="#records">Records &amp; games</a>
+          <a href="#records">Club records</a>
+          <a href="#matches">Classic matches</a>
+          <Link href="/looking-back/biographies">Biographies</Link>
         </nav>
         <section id="books">
           <div className="hub-head">
@@ -111,6 +114,18 @@ export default function LookingBackHub() {
             <Link href="/looking-back/timeline">Club timeline →</Link>
           </div>
           <Decades items={hubDecades(now)} />
+        </section>
+        <section id="records">
+          <div className="hub-head">
+            <h2>Club records</h2>
+            <Link href="/looking-back/statistics">Statistics centre →</Link>
+          </div>
+          <nav aria-label="Club collections">
+            <Link href="/looking-back/explore/trophies">Trophy room →</Link>
+            <Link href="/looking-back/transfers">Transfers →</Link>
+            <Link href="/looking-back/rivalries">Rivalries →</Link>
+            <Link href="/looking-back/record-book">Record book →</Link>
+          </nav>
         </section>
         <div className="hub-columns">
           <section id="matches">
@@ -176,60 +191,10 @@ export default function LookingBackHub() {
             )}
           </section>
         </div>
-        <section id="people">
-          <div className="hub-head">
-            <h2>Biographies</h2>
-            <a href={BIOGRAPHIES_PATH}>All {people.length} →</a>
-          </div>
-          <div className="hub-people">
-            {[
-              "elisha-scott",
-              "billy-liddell",
-              "bill-shankly",
-              "kenny-dalglish",
-              "robbie-fowler",
-              "mohamed-salah",
-            ]
-              .flatMap((slug) => people.filter((b) => b.slug === slug))
-              .map((b) => (
-                <a key={b.slug} href={BIOGRAPHIES_PATH + "/" + b.slug}>
-                  <small>
-                    {b.historicalPeriod} · {b.role}
-                  </small>
-                  <h3>{b.title}</h3>
-                </a>
-              ))}
-          </div>
-        </section>
-        <section id="records">
-          <div className="hub-head">
-            <h2>Records &amp; games</h2>
-            <a href="/library">The Library →</a>
-          </div>
-          <nav aria-label="Supporter tools">
-            {[
-              ["/my-liverpool", "My Liverpool"],
-              ["/library/research", "Search the writing"],
-              ["/looking-back/anfield", "Anfield"],
-              ["/looking-back/transfers", "Transfer museum"],
-              ["/looking-back/rivalries", "Great rivalries"],
-              ["/looking-back/europe", "Liverpool in Europe"],
-              ["/looking-back/record-book", "The record book"],
-              ["/looking-back/results", "The results book"],
-              ["/looking-back/statistics", "Statistics centre"],
-              ["/looking-back/time-machine/1988", "Liverpool Time Machine"],
-              ["/looking-back/your-years", "Your Liverpool years"],
-              ...Object.entries(tools).map(([k, [label]]) => [
-                explorePath(k),
-                label,
-              ]),
-            ].map(([href, title]) => (
-              <a key={href} href={href}>
-                {title} →
-              </a>
-            ))}
-          </nav>
-        </section>
+        <div className="history-crossing" id="people">
+          <Link href="/people">The People · {people.length} biographies →</Link>
+          <Link href="/matches">The Matches · Results &amp; Europe →</Link>
+        </div>
         <footer>
           <a href="mailto:theliverpoolbrief@gmail.com?subject=Liverpool%20memory">
             Send Denny a Liverpool memory ↗

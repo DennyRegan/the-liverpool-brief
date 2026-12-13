@@ -6,6 +6,7 @@ import "./globals.css";
 import "./editorial.css";
 import "./inside.css";
 import "./library.css";
+import "./edition.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_URL } from "@/lib/site";
 import { getNewsletterConfig } from "@/lib/newsletter-config";
@@ -51,20 +52,15 @@ export default function RootLayout({
         <footer className="site-footer">
           <div className="site-width colophon">
             <p>The Liverpool Brief<span>Independent writing by Denny Regan.</span><span>Artwork includes AI illustrations.</span></p>
-            <nav aria-label="Reading"><b>Reading</b>
-              <Link href="/my-liverpool">My Liverpool</Link>
-              <a href="/offline.html">Offline reading</a>
+            <nav aria-label="Library"><b>Library</b>
+              <Link href="/library">Browse the library</Link>
               <Link href="/library/research">Full-text search</Link>
-              <Link href="/library">Library</Link>
               <Link href="/library/trails">Reading trails</Link>
-              <Link href="/library/annual">The 2026 annual</Link>
-              <Link href="/calls">Calls</Link>
             </nav>
-            <nav aria-label="Club records"><b>Club records</b>
-              <Link href="/looking-back/timeline">Timeline</Link>
-              <Link href="/looking-back/managers">Managers</Link>
-              <Link href="/players">Player directory</Link>
-              <Link href="/looking-back/explore/trophies">Trophy room</Link>
+            <nav aria-label="Reader"><b>Reading</b>
+              <Link href="/my-liverpool#saved">Saved reading</Link>
+              <a href="/offline.html">Offline reading</a>
+              <Link href="/library/annual">The annual</Link>
             </nav>
             <nav aria-label="Publication"><b>The publication</b>
               <Link href="/about">About</Link>

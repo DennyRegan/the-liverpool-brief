@@ -100,7 +100,7 @@ export function Timeline({ moments, league }: Data) {
     <>
       <div className="time-title">
         <div>
-          <Link href="/looking-back">← Looking Back</Link>
+          <Link href="/looking-back">← The History</Link>
           <h1>
             Liverpool FC <em>Timeline</em>
           </h1>

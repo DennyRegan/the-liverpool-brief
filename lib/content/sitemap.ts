@@ -1,3 +1,4 @@
+import {sections} from "../navigation.ts";
 import {rivals} from "./rivals.ts";
 import {managerIds,managersPath} from "./managers.ts";
 import {timeMachineIndex} from "./time-machine.ts";
@@ -23,6 +24,7 @@ function liveSeriesPaths(root: string) {
 /** Mirror public page selectors; never scan editorial folders for destinations. */
 export function getPublicSitemap(root = process.cwd(), env = process.env): MetadataRoute.Sitemap {
   const paths = [
+    ...sections.filter(section=>section.href!=="/my-liverpool").map(section=>section.href),
     "/looking-back/anfield","/looking-back/transfers","/looking-back/rivalries","/looking-back/europe","/looking-back/record-book","/library/trails","/players","/looking-back/statistics",
     ...Array.from(rivals.keys(),slug=>"/looking-back/rivalries/"+slug),
     managersPath,...managerIds(root).map(id=>managersPath+"/"+id),

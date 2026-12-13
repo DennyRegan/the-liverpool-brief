@@ -51,8 +51,8 @@ export function Years({ rows }: { rows: Year[] }) {
     <>
       <div className="year-cover">
         <div>
-          <Link href="/looking-back" className="rubric">
-            ← Looking Back
+          <Link href="/my-liverpool" className="rubric">
+            ← My Liverpool
           </Link>
           <h1>
             Your Liverpool <em>years</em>
