@@ -4,6 +4,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
+import { getTimeline } from "../lib/content/timeline.ts";
 import { SITE_URL } from "../lib/site.ts";
 import { getPublicSitemap } from "../lib/content/sitemap.ts";
 const { parse } = createRequire(import.meta.url)(
@@ -125,14 +126,31 @@ const pages = [],
 async function worker() {
   while (queue.length) {
     const p = queue.shift(),
-      doc = parse(await read(p)),
+      // The parser treats noscript as raw text. Expose the fallback index
+      // before rewriting URLs so it also works in a script-enabled reader.
+      doc = parse(
+        (await read(p))
+          .replaceAll("<noscript>", '<div class="plain-index">')
+          .replaceAll("</noscript>", "</div>"),
+      ),
       main = doc.querySelector("main");
     if (!main || main.querySelector(".ha-scheduled")) throw Error("Check " + p);
     if (
       new URL(doc.querySelector("link[rel=canonical]")?.getAttribute("href"))
-        .pathname !== p
+        .href !== new URL(p, SITE_URL).href
     )
       throw Error("Unexpected canonical " + p);
+    if (p === "/looking-back/timeline") {
+      const entries = main.querySelectorAll(".plain-index article");
+      const { moments } = getTimeline();
+      if (entries.length !== moments.length)
+        throw Error("Unexpected timeline length");
+      entries.forEach((entry, i) => {
+        if (!entry.querySelector("h3")?.text.includes(moments[i].title))
+          throw Error("Check timeline order " + i);
+        entry.setAttribute("id", moments[i].id);
+      });
+    }
     const title = doc.querySelector("h1")?.text.trim() || p;
     const relative = (f) => path.posix.relative(path.posix.dirname(html(p)), f);
     for (const el of main.querySelectorAll(
@@ -193,7 +211,20 @@ async function worker() {
             )
             .join("") +
           "</ol>";
+      for (const file of articles[p].filter((f) => f.endsWith(".md"))) {
+        const [heading, ...paragraphs] = fs
+          .readFileSync(path.join(out, "source", file), "utf8")
+          .trim()
+          .split(/\n\n+/);
+        extra +=
+          "<h2>" +
+          escape(heading.replace(/^# /, "")) +
+          "</h2>" +
+          paragraphs.map((t) => "<p>" + escape(t) + "</p>").join("");
+      }
     }
+    if (/\s(?:href|src)="\//.test(main.outerHTML))
+      throw Error("Unconverted local URL " + p);
     pages.push({
       url: SITE_URL + p,
       title,
