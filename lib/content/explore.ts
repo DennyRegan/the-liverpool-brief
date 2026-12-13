@@ -38,6 +38,7 @@ export function trophies() {
   const years = getYears(),
     reports = getLiveMatchRevisited();
   const finals: Record<string, string[]> = {
+    "League Cup": ["League Cup final"],
     "FA Cup": ["FA Cup final"],
     "UEFA Cup": ["UEFA Cup final"],
     "European Cup / Champions League": [
@@ -108,14 +109,22 @@ const cities = [
     "Liverpool",
     53.41,
     -2.96,
-    "1965-05-04 1977-03-16 1988-04-13 1996-04-03 2004-12-08 2009-03-10 2016-04-14 2019-05-07",
+    "1965-05-04 1977-03-16 1988-04-13 1996-04-03 2004-12-08 2009-03-10 2016-04-14 2019-05-07 1973-04-28 2006-03-25 2018-04-04 2020-02-04 2008-10-18 2023-03-05",
   ],
-  ["London", 51.51, -0.13, "1965-05-01 1974-05-04 1978-05-10 1986-05-10"],
+  ["London", 51.51, -0.13, "1965-05-01 1974-05-04 1978-05-10 1986-05-10 2024-02-25 2022-05-14 2004-10-16 2022-01-20"],
   ["Cardiff", 51.48, -3.18, "2001-05-12 2006-05-13"],
   ["Rome", 41.9, 12.5, "1977-05-25 1984-05-30"],
   ["Paris", 48.86, 2.35, "1981-05-27"],
   ["Dortmund", 51.51, 7.47, "2001-05-16"],
   ["Istanbul", 41.01, 28.98, "2005-05-25"],
+  ["Wolverhampton", 52.59, -2.13, "1947-05-31"],
+  ["Leeds", 53.80, -1.55, "2000-11-04"],
+  ["Norwich", 52.63, 1.30, "1984-08-25"],
+  ["Southampton", 50.91, -1.40, "2014-03-01"],
+  ["Trafford", 53.46, -2.29, "1990-03-18"],
+  ["Manchester", 53.48, -2.24, "1996-05-05 1950-03-25"],
+  ["Birmingham", 52.48, -1.90, "1982-12-18 2006-03-21"],
+  ["Düsseldorf", 51.23, 6.77, "1978-03-29"],
 ] as const;
 export function places() {
   const matches = getLiveMatchRevisited();
@@ -136,6 +145,13 @@ export function places() {
     }))
     .filter((c) => c.games.length);
 }
+// Non-final cup fixtures away from Anfield, including the neutral Maine Road semi-final.
+const cupVenues = new Map<string, "N" | "A">([
+  ["1950-03-25", "N"],
+  ["1978-03-29", "A"],
+  ["2006-03-21", "A"],
+  ["2022-01-20", "A"],
+] as const);
 export function matches() {
   const { seasons, reports } = getResultArchive();
   const league = fixtures(seasons);
@@ -147,15 +163,15 @@ export function matches() {
           {
             date: g.date,
             club: m.opponent,
-            venue: / final$/.test(m.competition)
+            venue: cupVenues.get(m.eventDate) ?? (/ final$/.test(m.competition)
               ? "N"
               : cities[0][3].split(" ").includes(m.eventDate)
                 ? "H"
-                : "",
+                : ""),
             score: m.scoreline,
             alias: "",
             competition: m.competition.split(
-              / (?:final|semi-final|quarter-final|last |group )/,
+              / (?:final|semi-final|quarter-final|fourth-round|last |group )/,
             )[0],
             href: g.href,
           },

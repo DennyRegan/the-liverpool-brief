@@ -45,7 +45,7 @@ test("First-season selection includes the chosen campaign through the last compl
   assert.equal(years[0].id, "1959-60");
   assert.equal(years.at(-1).id, "2025-26");
   assert.equal(years.length, 67);
-  assert.equal(years.flatMap((y) => y.matches).length, 19);
+  assert.equal(years.flatMap((y) => y.matches).length, 37);
   assert.equal(getYears(new Date("2026-02-01T12:00Z")).at(-1).id, "2024-25");
   const later = years.filter((y) => y.id >= "1987-88");
   const tally = honoursFor(later);

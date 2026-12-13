@@ -71,3 +71,9 @@ test("Dated additions respect the London day", () => {
   assert.ok(!getTimeline(new Date("2026-12-08T23:59Z")).moments.some((m) => m.id === "porto"));
   assert.ok(moments.some((m) => m.id === "porto"));
 });
+test("The 2024 League Cup final belongs with Klopp’s farewell and existing milestones keep their reports", () => {
+  const report = slug => moments.filter(m => m.reading.some(r => r.href.endsWith("/"+slug)) && m.match);
+  assert.equal(chapterIndex(report("the-other-left-back-and-the-second-header")[0]), chapterIndex(moments.find(m => m.id === "farewell")));
+  assert.deepEqual(report("what-stubbins-asked-of-priday").map(m=>m.id),["wolves"]);
+  assert.deepEqual(report("the-point-shankly-still-needed").map(m=>m.id),["1972-73-title-clinched-1973"]);
+});

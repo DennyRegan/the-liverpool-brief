@@ -26,7 +26,7 @@ test("Anfield chapters lead to a recorded year and distinct reports", () => {
   const { years } = timeMachineIndex();
   assert(events.every((e) => years.includes(e.year)));
   assert.equal(events.length, 7);
-  assert.equal(new Set(games.map((g) => g.href)).size, 8);
+  assert.equal(new Set(games.map((g) => g.href)).size, 14);
 });
 import { transfers, movement } from "../lib/content/transfers.ts";
 test("Movement filters retain the exact season, deal and named player", () => {

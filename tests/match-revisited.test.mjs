@@ -91,7 +91,9 @@ test('the staged collection has distinct fixtures, resolvable seasons and unique
   assert.equal(new Set(pieces.map(p => p.eventDate + p.opponent)).size, pieces.length);
   for (const p of pieces) {
     const url = history.MATCH_REVISITED_PATH + '/' + p.slug;
-    assert.ok(seasons.has(seasonOf(p.eventDate)), url);
+    const season = seasonOf(p.eventDate);
+    assert.equal(seasons.has(season), !['1946-47', '1949-50'].includes(season), url);
+    assert.equal(sitemap.includes('/looking-back/seasons/' + season), seasons.has(season), url);
     assert.equal(links.find(item => item.href === url)?.season, seasonOf(p.eventDate));
     assert.equal(sitemap.filter(path => path === url).length, 1);
     assert.equal(p.decade, p.eventDate.slice(0, 3) + '0s');

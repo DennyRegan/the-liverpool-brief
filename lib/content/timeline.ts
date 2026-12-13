@@ -216,6 +216,8 @@ export function getTimeline(now = new Date()) {
   }
   // A report and a recorded fixture share a stop. A date alone never joins a non-match milestone.
   const overlaps: Record<string, string> = {
+    "what-stubbins-asked-of-priday": "wolves",
+    "the-point-shankly-still-needed": "1972-73-title-clinched-1973",
     "liverpools-first-fa-cup-and-gerry-byrnes-broken-collarbone": "1964-65-first-fa-cup",
     "the-night-shankly-sent-the-cup-out-first": "1964-65-inter-anfield",
     "liverpool-tsv-munich-8-0-1967": "1967-68-tsv-munich-eight-1967",

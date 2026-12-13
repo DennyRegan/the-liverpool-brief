@@ -42,3 +42,14 @@ test("Selection uses verified names, excludes manager-only records and keeps pla
   assert.equal(list.find((p) => p.id === "kenny-dalglish").player, true);
   assert.equal(list.find((p) => p.id === "bill-shankly").player, false);
 });
+test("New reports keep cup venues, shoot-outs and league reports distinct", () => {
+  const {rows, reports} = matches();
+  for (const [date, venue] of [["1950-03-25","N"],["1978-03-29","A"],["2006-03-21","A"],["2018-04-04","H"],["2020-02-04","H"],["2022-01-20","A"],["2022-05-14","N"],["2024-02-25","N"]]) {
+    assert.equal(rows.find(row => row.date === date)?.venue, venue);
+  }
+  for (const piece of getLiveMatchRevisited()) {
+    const row = rows.find(r => r.date === piece.eventDate);
+    assert.ok(row, piece.title);
+    assert.ok((reports[row.date]?.href ?? row.href).endsWith("/"+piece.slug), piece.title);
+  }
+});

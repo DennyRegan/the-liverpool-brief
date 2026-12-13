@@ -20,7 +20,7 @@ export function chapterIndex(m: Moment) {
   // Summer changes of manager occur after the spring finals.
   if (year === 1974 && m.id.startsWith("1973-74-")) return 4;
   if (year === 1985 && m.id === "heysel") return 5;
-  if (year === 2024 && m.id === "farewell") return 10;
+  if (year === 2024 && m.season === "2023-24") return 10;
   if (year === 1959 && m.id === "1959-60-hunt-debut") return 3;
   return chapters.reduce<number>((at, [start], i) => (year >= start ? i : at), 0);
 }

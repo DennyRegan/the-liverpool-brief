@@ -231,35 +231,42 @@ export function Atlas({
   const [index, pick] = useState(0);
   const active = cities[index];
   if (!active) return null;
+  // Nearby grounds can project to the same point at European scale.
+  const dense = cities.length > 7;
+  const pins = cities.map((city, i) => ({city, i})).sort((a,b) =>
+    Number(a.i === index) - Number(b.i === index)
+  );
+  function selectPin(city: City, i: number) {
+    const nearby = cities.flatMap((other, j) =>
+      Math.hypot(city.x - other.x, city.y - other.y) < 7 ? [j] : []
+    );
+    pick(i === index ? nearby[(nearby.indexOf(i) + 1) % nearby.length] : i);
+  }
   return (
     <>
       <div className="atlas">
         <svg aria-hidden="true" viewBox="55 305 780 490">
           {children}
-          {cities.map((c, i) => (
+          {pins.map(({city: c, i}) => (
             <g
               key={c.name}
               transform={"translate(" + c.x + " " + c.y + ")"}
-              onClick={() => pick(i)}
+              onClick={() => selectPin(c,i)}
             >
-              <circle r="23" fill="transparent" />
+              <title>{c.name}</title>
+              <circle r={dense ? 7 : 14} fill="transparent" />
               <circle
-                r={index === i ? 13 : 8}
+                r={dense ? (index === i ? 6 : 4) : (index === i ? 10 : 7)}
                 stroke="white"
-                strokeWidth="3"
+                strokeWidth={dense ? 1.5 : 3}
                 fill={index === i ? "#b01d26" : "#161c26"}
               />
-              <text
-                textAnchor={i === 2 ? "end" : "middle"}
-                x={i === 2 ? -12 : 0}
-                y={i === 2 ? 9 : -19}
-                fontSize="21"
-                fontWeight="600"
-              >
-                {c.name}
-              </text>
             </g>
           ))}
+          <text x={Math.max(155,Math.min(735, active.x))} y={active.y - 19}
+            textAnchor="middle" fontSize="21" fontWeight="600" pointerEvents="none">
+            {active.name}
+          </text>
         </svg>
       </div>
       <div className="toolbar">

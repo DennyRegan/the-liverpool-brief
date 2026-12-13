@@ -33,8 +33,8 @@ test("Honours link only to the final for that trophy and season", () => {
   const cups = trophies();
   assert.equal(new Set(cups.map((c) => c.key)).size, cups.length);
   const finals = cups.flatMap((c) => c.wins.filter((w) => w.final));
-  assert.equal(finals.length, 11);
-  assert.equal(new Set(finals.map((w) => w.final.href)).size, 11);
+  assert.equal(finals.length, 13);
+  assert.equal(new Set(finals.map((w) => w.final.href)).size, 13);
   assert.equal(
     cups.find((c) => c.label === "FA Cup").wins.find((w) => w.id === "2000-01")
       .final.title,
