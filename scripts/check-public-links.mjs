@@ -1,25 +1,29 @@
 // Run against a local production build. No requests to external destinations.
+import { writeFileSync } from "node:fs";
 import { getTimeline } from "../lib/content/timeline.ts";
 import { modes } from "../lib/daily.ts";
 import { trophies } from "../lib/content/explore.ts";
 import { leagueGames, opponentIndex } from "../lib/content/league.ts";
 import { getSeasonMap } from "../lib/content/season-map.ts";
 import { SITE_URL } from "../lib/site.ts";
+import { getPublicSitemap } from "../lib/content/sitemap.ts";
+import { checkSitemap, unreachable } from "./quality.mjs";
 const base = new URL(process.argv[2] ?? "http://127.0.0.1:3000");
 if (!["localhost", "127.0.0.1"].includes(base.hostname))
   throw Error("Pass a local site URL");
-const xml = await (await fetch(new URL("/sitemap.xml", base))).text();
-const pages = new Set(
-  Array.from(
-    xml.matchAll(/<loc>([^<]+)<\/loc>/g),
-    (m) => new URL(m[1]).pathname,
-  ),
-);
+const sitemap = await fetch(new URL("/sitemap.xml", base), { redirect: "error" });
+if (!sitemap.ok) throw Error("Sitemap status " + sitemap.status);
+const xml = await sitemap.text();
+const locations = Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1]);
+const expected = getPublicSitemap().map(entry => entry.url);
+const pages = new Set(expected.map(url => new URL(url).pathname));
+const edges = new Map();
 if (!pages.size) throw Error("No sitemap entries");
 const todo = [...pages],
   bad = [],
   durations = [];
-const extras = new Map();
+checkSitemap(locations, expected, bad);
+const extras = new Map(), external = new Set();
 let links = 0;
 const identifiers = new Map(),
   anchors = new Map(),
@@ -74,6 +78,12 @@ async function worker() {
       /<script\b[^>]*>[\s\S]*?<\/script>/g,
       "",
     );
+    if (html.match(/<link rel="canonical"/g)?.length !== 1)
+      bad.push([path, "expected one canonical"]);
+    if (!/<title>[^<]*\S[^<]*<\/title>/.test(html) ||
+        !/<meta name="description" content="[^"]*[^"\s][^"]*"/.test(html))
+      bad.push([path, "missing title or description"]);
+    edges.set(path, new Set());
     const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
     if (!canonical || new URL(canonical).href !== new URL(path, SITE_URL).href)
       bad.push([path, "canonical", canonical]);
@@ -90,9 +100,16 @@ async function worker() {
     durations.push([Math.round(performance.now() - start), path]);
     if (!html.includes("<h1")) bad.push([path, "missing heading"]);
     for (const m of html.matchAll(/<a\b[^>]*?\shref="([^"]+)"/g)) {
-      const link = new URL(m[1], new URL(path, base));
-      if (![base.origin, SITE_URL].includes(link.origin)) continue;
+      const link = new URL(m[1].replaceAll("&amp;", "&"), new URL(path, base));
+      if (![base.origin, SITE_URL].includes(link.origin)) {
+        if (["http:", "https:"].includes(link.protocol) && !link.username && !link.password) {
+          link.hash = "";
+          external.add(link.href);
+        }
+        continue;
+      }
       links++;
+      edges.get(path).add(link.pathname);
       if (link.hash && pages.has(link.pathname))
         anchors.set(link.pathname + link.hash, path);
       if (!pages.has(link.pathname)) extras.set(link.pathname, path);
@@ -100,6 +117,10 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: 3 }, worker));
+if (process.env.QA_EXTERNAL_FILE)
+  writeFileSync(process.env.QA_EXTERNAL_FILE, JSON.stringify([...external].sort()), { flag: "wx" });
+const orphans = unreachable(pages, edges);
+console.log("Review pages without a rendered route from home", orphans.length, JSON.stringify(orphans));
 for (const [target, from] of anchors) {
   const [path, id] = target.split("#");
   if (!resolves(path, decodeURIComponent(id)))

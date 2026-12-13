@@ -10,7 +10,8 @@
     "test": "node --test tests/*.test.mjs",
     "preserve": "node --no-warnings scripts/preserve.mjs",
     "validate": "node --no-warnings scripts/check-collection.mjs",
-    "check:links": "node --no-warnings scripts/check-public-links.mjs"
+    "check:links": "node --no-warnings scripts/check-public-links.mjs",
+    "check:browser": "node scripts/check-browser.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
@@ -31,9 +32,11 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "axe-core": "4.14.1",
     "d3-geo": "^3.1.2",
     "eslint": "^9",
     "eslint-config-next": "16.2.11",
+    "playwright": "1.66.0",
     "tailwindcss": "^4",
     "topojson-client": "^3.1.0",
     "typescript": "^5",

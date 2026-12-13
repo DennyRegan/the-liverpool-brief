@@ -4,9 +4,16 @@ import {
   connection,
   seasonOf,
 } from "../lib/content/related.ts";
-import { getSeasons } from "../lib/content/seasons.ts";
+import { auditPieces } from "./quality.mjs";
+import { getArticles } from "../lib/content/articles.ts";
+import { getArchiveFeatures } from "../lib/content/archive.ts";
+import { getLookingBack } from "../lib/content/looking-back.ts";
+import { readFileSync } from "node:fs";
+import { rivals } from "../lib/content/rivals.ts";
+import { getSeasons, SeasonIdSchema } from "../lib/content/seasons.ts";
 import { getPublicSitemap } from "../lib/content/sitemap.ts";
 import {
+  getBiographies, getMatchRevisited, getSeriesParts,
   getLiveMatchRevisited,
   getLiveBiographies,
   getLiveSeriesParts,
@@ -39,33 +46,60 @@ const errors = [],
 function note(key, message) {
   review.push({ key, message });
 }
-function record(date, score, source) {
+function entries(prefix, pieces) {
+  return pieces.map(p => [prefix + (p.seriesSlug ? p.seriesSlug + "/" : "") + p.slug, p]);
+}
+auditPieces([
+  ...entries("/articles/", getArticles()),
+  ...entries("/archive/", getArchiveFeatures()),
+  ...entries("/looking-back/", getLookingBack()),
+  ...entries("/looking-back/biographies/", getBiographies()),
+  ...entries("/looking-back/match-revisited/", getMatchRevisited()),
+  ...entries("/looking-back/series/", getSeriesParts()),
+], errors, note);
+
+const fixtures = new Set();
+function record(date, score, source, opponent) {
+  const key = JSON.stringify([source, date, opponent]);
+  if (fixtures.has(key)) errors.push([date, source, opponent, "duplicate fixture"]);
+  fixtures.add(key);
   const existing = records.get(date);
   if (existing?.score !== undefined && existing.score !== score)
     errors.push([date, existing.score, score, source]);
   records.set(date, { score, source });
 }
 for (const s of getResultArchive().seasons)
-  for (const [date, , , gf, ga] of s.games) {
-    if (records.has(date)) errors.push([date, "duplicate league fixture"]);
+  for (const [date, opponent, , gf, ga] of s.games) {
+    if (records.has(date)) note(date, "Check multiple league opponents on same date");
     if (seasonOf(date) !== s.id) note(date, "Check recorded season " + s.id);
-    record(date, gf + "-" + ga, "league");
+    record(date, gf + "-" + ga, "league", opponent);
   }
-for (const g of cups)
+for (const g of cups) {
+  if (!rivals.has(g.rivalSlug)) errors.push([g.date, "unknown rival", g.rivalSlug]);
   record(
     g.date,
     g.first === "Liverpool" ? g.score : g.score.split("-").reverse().join("-"),
-    "cup",
+    "cup", g.rivalSlug,
   );
-for (const tie of ties)
-  for (const leg of tie.legs) record(leg.date, leg.liverpoolFirst, "Europe");
+}
+for (const tie of ties) {
+  if (!SeasonIdSchema.safeParse(tie.season).success ||
+      !seasons.some(s => s.season === tie.season &&
+        s.competitions.some(c => c.kind === "europe" && c.competitionId === tie.competitionId)))
+    errors.push([tie.season, tie.competitionId, "unlinked European campaign"]);
+  for (const leg of tie.legs) record(leg.date, leg.liverpoolFirst, "Europe", tie.opponent);
+}
 for (const id of getSeasonMapSeasons()) {
   getSeasonMap(id);
   const { default: games } = await import(
     "../content/looking-back/season-maps/" + id + "/games.json",
     { with: { type: "json" } }
   );
-  for (const g of games) record(g.date, g.lfc + "-" + g.opp, "season map");
+  for (const g of games) {
+    record(g.date, g.lfc + "-" + g.opp, "season map", g.opponent);
+    if (g.ht_lfc > g.lfc || g.ht_opp > g.opp)
+      note(g.date, "Check half-time figures against final score and any awarded result");
+  }
 }
 for (const s of seasons) {
   const prior = early.find((x) => x.season === s.season);
@@ -111,6 +145,10 @@ for (const p of pieces)
 // Optional and separate from release validation. A blocked HEAD is inconclusive.
 const external = [];
 if (process.argv.includes("--external")) {
+  if (process.env.QA_EXTERNAL_FILE) {
+    for (const href of JSON.parse(readFileSync(process.env.QA_EXTERNAL_FILE, "utf8")))
+      links.add(href);
+  }
   const limit = process.argv.indexOf("--limit");
   const queue = [...links]
     .sort()
@@ -137,6 +175,8 @@ if (process.argv.includes("--external")) {
     } catch {
       external.push({ href, result: "inconclusive" });
     }
+    if (process.env.CI && external.at(-1).result !== "responded")
+      console.error("Review citation", JSON.stringify(external.at(-1)));
     await new Promise((resolve) => setTimeout(resolve, 350));
   }
 }

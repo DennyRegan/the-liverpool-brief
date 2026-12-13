@@ -92,3 +92,7 @@ At Denny's request a season can have an interactive map at `/looking-back/season
 - No map library or tile service: the base map is drawn once from Natural Earth data by `scripts/build-season-map.mjs` into `lib/season-map/base.json`. One season per page; no season-map index, accounts, comments, sound or autoplay.
 
 See `docs/season-map.md`.
+
+## Team assignments
+
+Use the [team handbook](docs/team/README.md) and the assigned role card under this contract. The read-only [quality workflow](.github/workflows/quality.yml) runs checks only. It grants no editorial or deployment authority. Keep retired publishers disabled.
