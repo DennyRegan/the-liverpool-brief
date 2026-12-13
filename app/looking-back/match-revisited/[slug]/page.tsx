@@ -42,6 +42,7 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
   // The list is newest first, so the next index is the previous (older) piece.
   const older = pieces[index + 1], newer = pieces[index - 1];
   const step = (item: typeof piece | undefined, label: string) => item ? { href: `${MATCH_REVISITED_PATH}/${item.slug}`, label, detail: item.title } : undefined;
+  const previous = step(older, "Earlier"), next = step(newer, "Later");
   return <>
     <SiteHeader active="looking-back" />
     <HistoryArticle
@@ -56,9 +57,9 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
       references={matchReferences(piece.eventDate)}
       body={piece.body}
       scheduledFor={piece.scheduled ? formatDayDate(piece.liveFrom) : undefined}
-      previous={step(older, "Earlier")}
-      next={step(newer, "Later")}
-      related={getRelatedPieces(`${MATCH_REVISITED_PATH}/${piece.slug}`)}
+      previous={previous}
+      next={next}
+      related={getRelatedPieces(`${MATCH_REVISITED_PATH}/${piece.slug}`, { exclude: [previous?.href, next?.href] })}
       links={[...moments.map(m => ({ href: "/looking-back/timeline#" + m.id, label: m.date + " · " + m.title })), ...(season ? [{ href: SEASONS_PATH + "/" + season.season, label: seasonLabel(season.season) + " season" }] : []), { href: MATCH_REVISITED_PATH, label: "All matches" }]}
     />
   </>;

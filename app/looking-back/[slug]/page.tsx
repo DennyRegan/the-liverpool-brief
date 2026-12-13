@@ -32,7 +32,10 @@ export default async function LookingBackPiecePage({ params }: { params: Promise
   // Previous and next by anniversary date, among the pieces this deployment may show.
   const ordered = [...getVisibleLookingBack()].sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug));
   const index = ordered.findIndex(item => item.slug === piece.slug);
-  const [previous, next] = [ordered[index - 1], ordered[index + 1]];
+  const step = (item: typeof piece | undefined, label: string) =>
+    item && { href: `${LOOKING_BACK_PATH}/${item.slug}`, label, detail: item.title };
+  const previous = step(ordered[index - 1], "Previous");
+  const next = step(ordered[index + 1], "Next");
   return <>
     <SiteHeader active="looking-back" />
     <HistoryArticle
@@ -46,10 +49,10 @@ export default async function LookingBackPiecePage({ params }: { params: Promise
       references={anniversaryReferences(piece.eventDate)}
       body={piece.body}
       scheduledFor={piece.scheduled ? formatDayDate(piece.liveFrom) : undefined}
-      previous={previous && { href: `${LOOKING_BACK_PATH}/${previous.slug}`, label: "Previous", detail: previous.title }}
-      next={next && { href: `${LOOKING_BACK_PATH}/${next.slug}`, label: "Next", detail: next.title }}
+      previous={previous}
+      next={next}
       links={[...seasonLinks(seasonOf(piece.eventDate)), { href: ON_THIS_DAY_PREVIOUS_PATH, label: "Previous weeks" }]}
-      related={getRelatedPieces(`${LOOKING_BACK_PATH}/${piece.slug}`)}
+      related={getRelatedPieces(`${LOOKING_BACK_PATH}/${piece.slug}`, { exclude: [previous?.href, next?.href] })}
     >
       <p className="lb-actions">
         <a href={`${LOOKING_BACK_PATH}/${piece.slug}/opengraph-image`} download={`${piece.slug}.png`}>Download image</a>

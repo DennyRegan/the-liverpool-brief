@@ -9,7 +9,7 @@ import remarkGfm from "remark-gfm";
 import { getArticle, getArticles } from "@/lib/content/articles";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { ReganOnFootballMasthead } from "@/app/components/ReganOnFootballMasthead";
-import { isFootballObservedOpinion, isReganOnFootball } from "@/lib/content/regan-on-football";
+import { articleReadingLinks, isFootballObservedOpinion, isReganOnFootball } from "@/lib/content/regan-on-football";
 import { EditionContents } from "@/app/components/EditionContents";
 import { EditionNavigation } from "@/app/components/EditionNavigation";
 import { EDITION_OPENING_ID, remarkEditionHeadings } from "@/lib/edition-contents";
@@ -58,6 +58,7 @@ export default async function ArticlePage({
     notFound();
   }
   const column = isReganOnFootball(article);
+  const { neighbours, suggestions } = articleReadingLinks(getArticles(), article.slug);
   return (
     <div className="min-h-screen">
       <SiteHeader active={column ? "football-observed" : "articles"} />
@@ -121,8 +122,15 @@ export default async function ArticlePage({
         )}
         <PlayerTags players={article.players} />
         {!column && <ContinueReading items={getRelatedPieces(`/articles/${article.slug}`)} />}
-        {column && <EditionNavigation slug={article.slug} />}
-        <aside className="read-next"><p className="eyebrow">Keep reading</p>{getArticles().filter(item => item.slug !== article.slug).slice(0, 2).map(item => <Link key={item.slug} href={`/articles/${item.slug}`}>{item.title} <span aria-hidden="true">↗</span></Link>)}</aside>
+        {column && <EditionNavigation {...neighbours} />}
+        {suggestions.length > 0 && (
+          <aside className="read-next">
+            <p className="eyebrow">Keep reading</p>
+            {suggestions.map(item => (
+              <Link key={item.slug} href={`/articles/${item.slug}`}>{item.title} <span aria-hidden="true">↗</span></Link>
+            ))}
+          </aside>
+        )}
       </main>
     </div>
   );

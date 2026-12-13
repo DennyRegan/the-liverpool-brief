@@ -96,11 +96,18 @@ export function connection(current: ConnectedPiece, other: ConnectedPiece) {
 }
 
 /** Up to `limit` related pieces for the piece at `href`, best connection first, then newest. */
-export function getRelatedPieces(href: string, now = new Date(), root = process.cwd(), limit = 3): RelatedPiece[] {
+export function getRelatedPieces(
+  href: string,
+  options: Date | { now?: Date; exclude: readonly (string | undefined)[] } = new Date(),
+  root = process.cwd(),
+  limit = 3,
+): RelatedPiece[] {
+  const { now = new Date(), exclude = [] } = options instanceof Date ? { now: options } : options;
   const pieces = getConnectedPieces(now, root);
   const current = pieces.find(piece => piece.href === href);
   if (!current) return [];
   return pieces
+    .filter(piece => !exclude.includes(piece.href))
     .map(piece => ({ piece, link: connection(current, piece) }))
     .filter((entry): entry is { piece: ConnectedPiece; link: { score: number; reasons: string[] } } => entry.link !== undefined)
     .sort((a, b) => b.link.score - a.link.score || b.piece.date.localeCompare(a.piece.date) || a.piece.title.localeCompare(b.piece.title))

@@ -36,3 +36,13 @@ export function getEditionNeighbours<T extends { slug: string }>(editions: reado
   if (index < 0) return {};
   return { newer: editions[index - 1], older: editions[index + 1] };
 }
+
+// The chronological controls take precedence over the newest-first reading list.
+export function articleReadingLinks<T extends { slug: string; category: string; tags?: readonly string[] }>(
+  articles: readonly T[], slug: string,
+) {
+  const neighbours = getEditionNeighbours(articles.filter(isWeeklyEdition), slug);
+  const excluded = new Set([slug, neighbours.older?.slug, neighbours.newer?.slug]);
+  const suggestions = articles.filter(item => !excluded.has(item.slug)).slice(0, 2);
+  return { neighbours, suggestions };
+}

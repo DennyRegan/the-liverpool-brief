@@ -66,3 +66,17 @@ test('every piece type shows Continue reading; Football Observed editions do not
   assert.match(fs.readFileSync('app/archive/[slug]/page.tsx', 'utf8'), /<ContinueReading items=\{getRelatedPieces\(/);
   assert.match(fs.readFileSync('app/articles/[slug]/page.tsx', 'utf8'), /\{!column && <ContinueReading items=\{getRelatedPieces\(/);
 });
+
+test('chronological reading links reserve their destinations before the related limit', () => {
+  const href = '/looking-back/match-revisited/four-days-from-wembley-to-rome';
+  const asOf = new Date('2026-12-13T12:00:00Z');
+  const ranked = related.getRelatedPieces(href, asOf, process.cwd(), 100);
+  const earlier = '/looking-back/match-revisited/supersubs-night-against-saint-etienne';
+  const later = '/looking-back/match-revisited/callaghan-and-souness-in-the-same-shirt';
+  assert.ok(ranked.some(item => item.href === earlier));
+  for (const exclude of [[earlier, later], [undefined, ranked[0].href], [ranked[0].href, undefined], ranked.map(item => item.href)]) {
+    const suggestions = related.getRelatedPieces(href, { now: asOf, exclude });
+    assert.deepEqual(suggestions, ranked.filter(item => !exclude.includes(item.href)).slice(0, 3));
+    assert.ok(suggestions.every(item => item.href !== href));
+  }
+});

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { getEditionNeighbours, getFootballObservedOpinions, getReganOnFootballEditions, isReganOnFootball } from '../lib/content/regan-on-football.ts';
+import { articleReadingLinks, getEditionNeighbours, getFootballObservedOpinions, getReganOnFootballEditions, isReganOnFootball } from '../lib/content/regan-on-football.ts';
 import { getWriting } from '../lib/content/writing.ts';
 import { selectHomeLead, selectHomePage } from '../lib/content/homepage.ts';
 import { articleMetadata } from '../lib/social-metadata.ts';
@@ -92,4 +92,21 @@ test('opinion pieces join Football Observed without displacing the weekly column
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }
+});
+
+test('Keep reading skips weekly neighbours before limiting and preserves article order', () => {
+  const weekly = slug => ({ slug, category: 'Opinion', tags: ['regan-on-football'] });
+  const newest = weekly('newest'), middle = weekly('middle'), oldest = weekly('oldest');
+  const opinion = { ...weekly('occasional'), tags: ['regan-on-football', 'football-observed-opinion'] };
+  const ordinary = { slug: 'ordinary', category: 'Opinion' };
+  const articles = [newest, middle, opinion, oldest, ordinary];
+  const links = item => articleReadingLinks(articles, item.slug);
+  assert.deepEqual(links(newest).suggestions, [opinion, oldest]);
+  assert.deepEqual(links(oldest).suggestions, [newest, opinion]);
+  assert.deepEqual(links(middle), { neighbours: { newer: newest, older: oldest }, suggestions: [opinion, ordinary] });
+  for (const item of [opinion, ordinary]) {
+    assert.deepEqual(links(item), { neighbours: {}, suggestions: [newest, middle] });
+  }
+  assert.deepEqual(articleReadingLinks([newest, middle, oldest], middle.slug).suggestions, []);
+  assert.deepEqual(articleReadingLinks([newest, middle, opinion], newest.slug).suggestions, [opinion]);
 });
