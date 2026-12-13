@@ -295,6 +295,17 @@
   font-size: 1.2rem;
   margin-bottom: 20px;
 }
+.ex-kop-print {
+  margin: 16px 0 24px;
+}
+.ex-kop-print img {
+  width: 100%;
+  height: auto;
+}
+.ex-kop-print figcaption {
+  margin-top: 8px;
+  font: 400 0.9375rem/1.45 var(--sans);
+}
 .ex-title,
 .ex-date {
   font: 650 clamp(2.8rem, 6.6vw, 6rem) / 1.02 var(--serif);

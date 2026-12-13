@@ -1,4 +1,5 @@
 import { unavailable } from "./citations";
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Collection } from "@/lib/exhibition/season";
@@ -263,6 +264,20 @@ export function City({ games, c }: Props) {
       <div className="ex-spread">
         <div>
           <p className="ex-tag">City &amp; supporters</p>
+          {c.id === "1976-77" && (
+            <figure className="ex-kop-print">
+              <Image
+                src="/prints/kop-1976-77.webp"
+                width={1672}
+                height={941}
+                sizes="(max-width: 760px) 91vw, (max-width: 1363px) 43vw, 577px"
+                alt="A supporter in a corduroy jacket holds a red and cream scarf above his head as people around him sing."
+              />
+              <figcaption>
+                Before kick-off on the Kop, 1976–77. An AI-generated interpretation of the crowd.
+              </figcaption>
+            </figure>
+          )}
           <Catalogue entries={entries} />
           <Link prefetch={false} className="folio-link" href="/looking-back/anfield">Anfield history ↗</Link>
         </div>
