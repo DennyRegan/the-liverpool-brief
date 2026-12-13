@@ -1,3 +1,5 @@
+import { getVisibleSeries } from "@/lib/content/history";
+import { seriesGuide } from "@/lib/content/series-guide";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { getLibrary } from "@/lib/content/library";
 import { socialMetadata } from "@/lib/social-metadata";
@@ -13,7 +15,10 @@ export default function Library() {
     <>
       <SiteHeader />
       <main id="main-content" className="site-width shelves">
-        <Catalogue rows={getLibrary()} />
+        <Catalogue
+          guides={getVisibleSeries().map(seriesGuide)}
+          rows={getLibrary()}
+        />
       </main>
     </>
   );

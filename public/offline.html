@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en-GB">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <meta name="robots" content="noindex" /><title>
+    Offline reading | The Liverpool Brief
+  </title>
+  <style>
+    body {
+      background: #faf6eb;
+      color: #171f2b;
+      max-width: 690px;
+      margin: 0 auto;
+      padding: 24px;
+      font:
+        20px/1.6 Georgia,
+        serif;
+      overflow-wrap: anywhere;
+    }
+    header {
+      border-block: 3px double;
+      font: bold clamp(24px, 6vw, 40px) Georgia;
+      letter-spacing: -0.06em;
+      padding: 14px 0;
+      text-align: center;
+    }
+    h1 {
+      line-height: 1.1;
+      letter-spacing: -0.045em;
+    }
+    a,
+    em,
+    button {
+      color: #921d23;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    button,
+    a,
+    small {
+      display: inline-block;
+      padding: 12px 0;
+      font: 600 15px/1.45 system-ui;
+    }
+    button {
+      border: none;
+      background: none;
+      cursor: pointer;
+      text-align: left;
+    }
+    section {
+      border-top: 1px solid #aaa;
+      padding: 12px 0;
+    }
+    section button:first-child {
+      display: block;
+      font: bold 24px/1.24 Georgia;
+      color: inherit;
+    }
+    p {
+      white-space: pre-wrap;
+    }
+    p,
+    small {
+      margin: 10px 0;
+    }
+    button:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <header>The Liverpool <em>Brief</em></header>
+  <nav>
+    <button id="list">Offline reading</button
+    ><a href="/my-liverpool">My Liverpool online →</a>
+  </nav>
+  <main></main>
+  <script>
+    const main = document.querySelector("main"),
+      prefix = "tlb.offline.";
+    function add(parent, tag, text) {
+      const el = document.createElement(tag);
+      el.textContent = text;
+      parent.append(el);
+      return el;
+    }
+    function render() {
+      main.replaceChildren();
+      const path =
+        location.hash === "#list"
+          ? ""
+          : location.hash.startsWith("#/")
+            ? location.hash.slice(1)
+            : location.pathname;
+      const items = [];
+      try {
+        for (const key of Object.keys(localStorage).filter((k) =>
+          k.startsWith(prefix),
+        )) {
+          try {
+            const data = JSON.parse(localStorage.getItem(key));
+            if (
+              typeof data?.title === "string" &&
+              Array.isArray(data.blocks) &&
+              /^\/[a-z0-9/-]+$/.test(key.slice(prefix.length))
+            )
+              items.push({ ...data, key, path: key.slice(prefix.length) });
+          } catch {}
+        }
+      } catch {
+        add(main, "p", "Browser storage is unavailable.");
+        return;
+      }
+      const active = items.find((item) => item.path === path);
+      if (active) {
+        add(main, "h1", active.title);
+        add(
+          main,
+          "small",
+          "Text saved " +
+            active.date +
+            " · Images and interactive elements require a connection.",
+        );
+        for (const block of active.blocks)
+          add(main, block.heading ? "h2" : "p", block.text);
+        add(main, "button", "Back to offline reading ↑").onclick = () =>
+          (location.hash = "list");
+      } else {
+        add(main, "h1", "Offline reading");
+        if (!items.length)
+          add(
+            main,
+            "p",
+            "Nothing saved offline yet. When connected, open an article and choose Keep offline.",
+          );
+        for (const item of items.sort((a, b) => b.saved - a.saved)) {
+          const row = add(main, "section", "");
+          add(row, "button", item.title).onclick = () =>
+            (location.hash = item.path);
+          add(row, "small", "Saved " + item.date + " · ");
+          add(row, "button", "Remove").onclick = () => {
+            localStorage.removeItem(item.key);
+            render();
+          };
+        }
+      }
+      window.scrollTo(0, 0);
+    }
+    document.querySelector("#list").onclick = () => (location.hash = "list");
+    window.addEventListener("hashchange", render);
+    window.addEventListener("pageshow", render);
+    render();
+  </script>
+</html>

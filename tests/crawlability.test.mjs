@@ -22,6 +22,11 @@ const newsletter = { SENDER_PUBLIC_ACCOUNT_ID: 'abc123', SENDER_NEWSLETTER_FORM_
 test('sitemap lists only the public pages and retained articles', () => {
   const entries = sitemap();
   const expected = [
+    "/looking-back/anfield","/looking-back/transfers","/looking-back/rivalries","/looking-back/europe","/looking-back/record-book","/library/trails","/players","/looking-back/statistics",
+    ...["everton","arsenal","chelsea","manchester-united","manchester-city","real-madrid","ac-milan","barcelona","borussia-dortmund"].map(slug=>"/looking-back/rivalries/"+slug),
+    "/looking-back/managers",...getSeasons().flatMap(s=>s.managerIds.map(id=>"/looking-back/managers/"+id)),
+    ...Array.from({length:135},(_,i)=>1892+i).filter(y=>!(y>1915&&y<1919||y>1939&&y<1946)).map(y=>"/looking-back/time-machine/"+y),
+    ...['finder','trophies','quiz','lifetime','atlas','connections','xi'].map(k=>'/looking-back/explore/'+k),
     '/', '/about', '/articles', '/regan-on-football', '/matchday', '/looking-back', '/looking-back/results', '/library', '/looking-back/your-years', '/looking-back/timeline', '/looking-back/on-this-day', '/looking-back/on-this-day/previous', '/looking-back/biographies', '/looking-back/series', '/looking-back/match-revisited', '/looking-back/features', '/looking-back/seasons', '/calls',
     ...(getNewsletterConfig() ? ['/newsletter', '/newsletter/privacy'] : []),
     ...getArticles().map(a => `/articles/${a.slug}`),

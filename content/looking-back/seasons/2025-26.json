@@ -180,6 +180,15 @@
         "sourceIds": [
           "lfch-transfers"
         ]
+      },
+      {
+        "personId": "harvey-elliott",
+        "club": "Aston Villa",
+        "deal": "loan",
+        "note": "Loan to Aston Villa announced on 1 September 2025.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
       }
     ]
   },
@@ -269,6 +278,13 @@
       "url": "https://www.reuters.com/sports/soccer/palace-beat-liverpool-penalties-win-community-shield-2025-08-10/",
       "confidence": "high",
       "claims": "Crystal Palace won 3–2 on penalties following a 2–2 draw at Wembley."
+    },
+    {
+      "id": "lfc-departures",
+      "label": "Liverpool FC · Harvey Elliott",
+      "url": "https://www.liverpoolfc.com/news/harvey-elliott-joins-aston-villa-loan",
+      "confidence": "high",
+      "claims": "Harvey Elliott — Loan to Aston Villa announced on 1 September 2025."
     }
   ],
   "researchNotes": [

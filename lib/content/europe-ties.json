@@ -1,0 +1,2450 @@
+[
+  {
+    "season": "1964-65",
+    "competitionId": "european-cup",
+    "opponent": "Knattspyrnufélag Reykjavíkur",
+    "legs": [
+      {
+        "date": "1964-08-17",
+        "liverpoolFirst": "5-0"
+      },
+      {
+        "date": "1964-09-14",
+        "liverpoolFirst": "6-1"
+      }
+    ],
+    "aggregate": "11-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/6"
+  },
+  {
+    "season": "1964-65",
+    "competitionId": "european-cup",
+    "opponent": "Anderlecht",
+    "legs": [
+      {
+        "date": "1964-11-25",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "1964-12-16",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "4-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/6"
+  },
+  {
+    "season": "1964-65",
+    "competitionId": "european-cup",
+    "opponent": "Inter Milan",
+    "legs": [
+      {
+        "date": "1965-05-04",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "1965-05-12",
+        "liverpoolFirst": "0-3"
+      }
+    ],
+    "aggregate": "3-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/6"
+  },
+  {
+    "season": "1965-66",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Juventus",
+    "legs": [
+      {
+        "date": "1965-09-29",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1965-10-13",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/7"
+  },
+  {
+    "season": "1965-66",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Standard Liege",
+    "legs": [
+      {
+        "date": "1965-12-01",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "1965-12-15",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "5-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/7"
+  },
+  {
+    "season": "1965-66",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Honved",
+    "legs": [
+      {
+        "date": "1966-03-01",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "1966-03-08",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "2-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/7"
+  },
+  {
+    "season": "1965-66",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Celtic",
+    "legs": [
+      {
+        "date": "1966-04-14",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1966-04-19",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/7"
+  },
+  {
+    "season": "1966-67",
+    "competitionId": "european-cup",
+    "opponent": "Ajax",
+    "legs": [
+      {
+        "date": "1966-12-07",
+        "liverpoolFirst": "1-5"
+      },
+      {
+        "date": "1966-12-14",
+        "liverpoolFirst": "2-2"
+      }
+    ],
+    "aggregate": "3-7",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/8"
+  },
+  {
+    "season": "1967-68",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Malmo",
+    "legs": [
+      {
+        "date": "1967-09-19",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "1967-10-04",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "4-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/9"
+  },
+  {
+    "season": "1967-68",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "TSV Munich",
+    "legs": [
+      {
+        "date": "1967-11-07",
+        "liverpoolFirst": "8-0"
+      },
+      {
+        "date": "1967-11-14",
+        "liverpoolFirst": "1-2"
+      }
+    ],
+    "aggregate": "9-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/9"
+  },
+  {
+    "season": "1967-68",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Ferencvaros",
+    "legs": [
+      {
+        "date": "1967-11-28",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1968-01-09",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "0-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/9"
+  },
+  {
+    "season": "1969-70",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Dundalk",
+    "legs": [
+      {
+        "date": "1969-09-16",
+        "liverpoolFirst": "10-0"
+      },
+      {
+        "date": "1969-09-30",
+        "liverpoolFirst": "4-0"
+      }
+    ],
+    "aggregate": "14-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/11"
+  },
+  {
+    "season": "1970-71",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Ferencvaros",
+    "legs": [
+      {
+        "date": "1970-09-15",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1970-09-29",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/12"
+  },
+  {
+    "season": "1970-71",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Dinamo Bucharest",
+    "legs": [
+      {
+        "date": "1970-10-21",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "1970-11-04",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "4-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/12"
+  },
+  {
+    "season": "1970-71",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Hibernian",
+    "legs": [
+      {
+        "date": "1970-12-09",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1970-12-22",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "3-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/12"
+  },
+  {
+    "season": "1970-71",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Bayern Munich",
+    "legs": [
+      {
+        "date": "1971-03-10",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "1971-03-24",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "4-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/12"
+  },
+  {
+    "season": "1970-71",
+    "competitionId": "inter-cities-fairs-cup",
+    "opponent": "Leeds United",
+    "legs": [
+      {
+        "date": "1971-04-14",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1971-04-28",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "0-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/12"
+  },
+  {
+    "season": "1972-73",
+    "competitionId": "uefa-cup",
+    "opponent": "Eintracht Frankfurt",
+    "legs": [
+      {
+        "date": "1972-09-12",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "1972-09-26",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "2-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/14"
+  },
+  {
+    "season": "1972-73",
+    "competitionId": "uefa-cup",
+    "opponent": "AEK Athens",
+    "legs": [
+      {
+        "date": "1972-10-24",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "1972-11-07",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "6-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/14"
+  },
+  {
+    "season": "1972-73",
+    "competitionId": "uefa-cup",
+    "opponent": "Dynamo Dresden",
+    "legs": [
+      {
+        "date": "1973-03-07",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "1973-03-21",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "3-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/14"
+  },
+  {
+    "season": "1972-73",
+    "competitionId": "uefa-cup",
+    "opponent": "Tottenham Hotspur",
+    "legs": [
+      {
+        "date": "1973-04-10",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1973-04-25",
+        "liverpoolFirst": "1-2"
+      }
+    ],
+    "aggregate": "2-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/14"
+  },
+  {
+    "season": "1973-74",
+    "competitionId": "european-cup",
+    "opponent": "Jeunesse d'Esch",
+    "legs": [
+      {
+        "date": "1973-09-19",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "1973-10-03",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/15"
+  },
+  {
+    "season": "1973-74",
+    "competitionId": "european-cup",
+    "opponent": "Red Star Belgrade",
+    "legs": [
+      {
+        "date": "1973-10-24",
+        "liverpoolFirst": "1-2"
+      },
+      {
+        "date": "1973-11-06",
+        "liverpoolFirst": "1-2"
+      }
+    ],
+    "aggregate": "2-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/15"
+  },
+  {
+    "season": "1974-75",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Strømsgodset",
+    "legs": [
+      {
+        "date": "1974-09-17",
+        "liverpoolFirst": "11-0"
+      },
+      {
+        "date": "1974-10-01",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "12-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/16"
+  },
+  {
+    "season": "1974-75",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Ferencvaros",
+    "legs": [
+      {
+        "date": "1974-10-23",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "1974-11-05",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "1-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/16"
+  },
+  {
+    "season": "1975-76",
+    "competitionId": "uefa-cup",
+    "opponent": "Hibernian",
+    "legs": [
+      {
+        "date": "1975-09-17",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1975-09-30",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "3-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/17"
+  },
+  {
+    "season": "1975-76",
+    "competitionId": "uefa-cup",
+    "opponent": "Real Sociedad",
+    "legs": [
+      {
+        "date": "1975-10-22",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "1975-11-04",
+        "liverpoolFirst": "6-0"
+      }
+    ],
+    "aggregate": "9-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/17"
+  },
+  {
+    "season": "1975-76",
+    "competitionId": "uefa-cup",
+    "opponent": "Slask Wroclaw",
+    "legs": [
+      {
+        "date": "1975-11-26",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "1975-12-10",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "5-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/17"
+  },
+  {
+    "season": "1975-76",
+    "competitionId": "uefa-cup",
+    "opponent": "Dynamo Dresden",
+    "legs": [
+      {
+        "date": "1976-03-03",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "1976-03-17",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/17"
+  },
+  {
+    "season": "1975-76",
+    "competitionId": "uefa-cup",
+    "opponent": "Barcelona",
+    "legs": [
+      {
+        "date": "1976-03-30",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1976-04-14",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/17"
+  },
+  {
+    "season": "1975-76",
+    "competitionId": "uefa-cup",
+    "opponent": "Club Brugge",
+    "legs": [
+      {
+        "date": "1976-04-28",
+        "liverpoolFirst": "3-2"
+      },
+      {
+        "date": "1976-05-19",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "4-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/17"
+  },
+  {
+    "season": "1976-77",
+    "competitionId": "european-cup",
+    "opponent": "Crusaders",
+    "legs": [
+      {
+        "date": "1976-09-14",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "1976-09-28",
+        "liverpoolFirst": "5-0"
+      }
+    ],
+    "aggregate": "7-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/18"
+  },
+  {
+    "season": "1976-77",
+    "competitionId": "european-cup",
+    "opponent": "Trabzonspor",
+    "legs": [
+      {
+        "date": "1976-10-20",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1976-11-03",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/18"
+  },
+  {
+    "season": "1976-77",
+    "competitionId": "european-cup",
+    "opponent": "Saint-Étienne",
+    "legs": [
+      {
+        "date": "1977-03-02",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1977-03-16",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "3-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/18"
+  },
+  {
+    "season": "1976-77",
+    "competitionId": "european-cup",
+    "opponent": "FC Zürich",
+    "legs": [
+      {
+        "date": "1977-04-06",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "1977-04-20",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "6-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/18"
+  },
+  {
+    "season": "1977-78",
+    "competitionId": "european-cup",
+    "opponent": "Dynamo Dresden",
+    "legs": [
+      {
+        "date": "1977-10-19",
+        "liverpoolFirst": "5-1"
+      },
+      {
+        "date": "1977-11-02",
+        "liverpoolFirst": "1-2"
+      }
+    ],
+    "aggregate": "6-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/19"
+  },
+  {
+    "season": "1977-78",
+    "competitionId": "european-cup",
+    "opponent": "Benfica",
+    "legs": [
+      {
+        "date": "1978-03-01",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "1978-03-15",
+        "liverpoolFirst": "4-1"
+      }
+    ],
+    "aggregate": "6-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/19"
+  },
+  {
+    "season": "1977-78",
+    "competitionId": "european-cup",
+    "opponent": "Borussia Moenchengladbach",
+    "legs": [
+      {
+        "date": "1978-03-29",
+        "liverpoolFirst": "1-2"
+      },
+      {
+        "date": "1978-04-12",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "4-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/19"
+  },
+  {
+    "season": "1978-79",
+    "competitionId": "european-cup",
+    "opponent": "Nottingham Forest",
+    "legs": [
+      {
+        "date": "1978-09-13",
+        "liverpoolFirst": "0-2"
+      },
+      {
+        "date": "1978-09-27",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "0-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/20"
+  },
+  {
+    "season": "1979-80",
+    "competitionId": "european-cup",
+    "opponent": "Dinamo Tbilisi",
+    "legs": [
+      {
+        "date": "1979-09-19",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "1979-10-03",
+        "liverpoolFirst": "0-3"
+      }
+    ],
+    "aggregate": "2-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/21"
+  },
+  {
+    "season": "1980-81",
+    "competitionId": "european-cup",
+    "opponent": "Oulu Palloseura",
+    "legs": [
+      {
+        "date": "1980-09-17",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "1980-10-01",
+        "liverpoolFirst": "10-1"
+      }
+    ],
+    "aggregate": "11-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/22"
+  },
+  {
+    "season": "1980-81",
+    "competitionId": "european-cup",
+    "opponent": "Aberdeen",
+    "legs": [
+      {
+        "date": "1980-10-22",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1980-11-05",
+        "liverpoolFirst": "4-0"
+      }
+    ],
+    "aggregate": "5-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/22"
+  },
+  {
+    "season": "1980-81",
+    "competitionId": "european-cup",
+    "opponent": "CSKA Sofia",
+    "legs": [
+      {
+        "date": "1981-03-04",
+        "liverpoolFirst": "5-1"
+      },
+      {
+        "date": "1981-03-18",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "6-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/22"
+  },
+  {
+    "season": "1980-81",
+    "competitionId": "european-cup",
+    "opponent": "Bayern Munich",
+    "legs": [
+      {
+        "date": "1981-04-08",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "1981-04-22",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "1-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/22"
+  },
+  {
+    "season": "1981-82",
+    "competitionId": "european-cup",
+    "opponent": "Oulu Palloseura",
+    "legs": [
+      {
+        "date": "1981-09-16",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1981-09-30",
+        "liverpoolFirst": "7-0"
+      }
+    ],
+    "aggregate": "8-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/24"
+  },
+  {
+    "season": "1981-82",
+    "competitionId": "european-cup",
+    "opponent": "AZ 67 Alkmaar",
+    "legs": [
+      {
+        "date": "1981-10-21",
+        "liverpoolFirst": "2-2"
+      },
+      {
+        "date": "1981-11-04",
+        "liverpoolFirst": "3-2"
+      }
+    ],
+    "aggregate": "5-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/24"
+  },
+  {
+    "season": "1981-82",
+    "competitionId": "european-cup",
+    "opponent": "CSKA Sofia",
+    "legs": [
+      {
+        "date": "1982-03-03",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1982-03-17",
+        "liverpoolFirst": "0-2"
+      }
+    ],
+    "aggregate": "1-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/24"
+  },
+  {
+    "season": "1982-83",
+    "competitionId": "european-cup",
+    "opponent": "Dundalk",
+    "legs": [
+      {
+        "date": "1982-09-14",
+        "liverpoolFirst": "4-1"
+      },
+      {
+        "date": "1982-09-28",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "5-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/23"
+  },
+  {
+    "season": "1982-83",
+    "competitionId": "european-cup",
+    "opponent": "HJK Helsinki",
+    "legs": [
+      {
+        "date": "1982-10-19",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "1982-11-02",
+        "liverpoolFirst": "5-0"
+      }
+    ],
+    "aggregate": "5-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/23"
+  },
+  {
+    "season": "1982-83",
+    "competitionId": "european-cup",
+    "opponent": "Widzew Lodz",
+    "legs": [
+      {
+        "date": "1983-03-02",
+        "liverpoolFirst": "0-2"
+      },
+      {
+        "date": "1983-03-16",
+        "liverpoolFirst": "3-2"
+      }
+    ],
+    "aggregate": "3-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/23"
+  },
+  {
+    "season": "1983-84",
+    "competitionId": "european-cup",
+    "opponent": "Odense Boldklub",
+    "legs": [
+      {
+        "date": "1983-09-14",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1983-09-28",
+        "liverpoolFirst": "5-0"
+      }
+    ],
+    "aggregate": "6-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/25"
+  },
+  {
+    "season": "1983-84",
+    "competitionId": "european-cup",
+    "opponent": "Athletic Bilbao",
+    "legs": [
+      {
+        "date": "1983-10-19",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "1983-11-02",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "1-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/25"
+  },
+  {
+    "season": "1983-84",
+    "competitionId": "european-cup",
+    "opponent": "Benfica",
+    "legs": [
+      {
+        "date": "1984-03-07",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1984-03-21",
+        "liverpoolFirst": "4-1"
+      }
+    ],
+    "aggregate": "5-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/25"
+  },
+  {
+    "season": "1983-84",
+    "competitionId": "european-cup",
+    "opponent": "Dinamo Bucharest",
+    "legs": [
+      {
+        "date": "1984-04-11",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1984-04-25",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/25"
+  },
+  {
+    "season": "1984-85",
+    "competitionId": "european-cup",
+    "opponent": "Lech Poznan",
+    "legs": [
+      {
+        "date": "1984-09-19",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1984-10-03",
+        "liverpoolFirst": "4-0"
+      }
+    ],
+    "aggregate": "5-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/26"
+  },
+  {
+    "season": "1984-85",
+    "competitionId": "european-cup",
+    "opponent": "Benfica",
+    "legs": [
+      {
+        "date": "1984-10-24",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "1984-11-07",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "3-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/26"
+  },
+  {
+    "season": "1984-85",
+    "competitionId": "european-cup",
+    "opponent": "Austria Vienna",
+    "legs": [
+      {
+        "date": "1985-03-06",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "1985-03-20",
+        "liverpoolFirst": "4-1"
+      }
+    ],
+    "aggregate": "5-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/26"
+  },
+  {
+    "season": "1984-85",
+    "competitionId": "european-cup",
+    "opponent": "Panathinaikos",
+    "legs": [
+      {
+        "date": "1985-04-10",
+        "liverpoolFirst": "4-0"
+      },
+      {
+        "date": "1985-04-24",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "5-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/26"
+  },
+  {
+    "season": "1991-92",
+    "competitionId": "uefa-cup",
+    "opponent": "Kuusysi Lahti",
+    "legs": [
+      {
+        "date": "1991-09-18",
+        "liverpoolFirst": "6-1"
+      },
+      {
+        "date": "1991-10-02",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "6-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/34"
+  },
+  {
+    "season": "1991-92",
+    "competitionId": "uefa-cup",
+    "opponent": "Auxerre",
+    "legs": [
+      {
+        "date": "1991-10-23",
+        "liverpoolFirst": "0-2"
+      },
+      {
+        "date": "1991-11-06",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "3-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/34"
+  },
+  {
+    "season": "1991-92",
+    "competitionId": "uefa-cup",
+    "opponent": "Swarovski Tirol",
+    "legs": [
+      {
+        "date": "1991-11-27",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "1991-12-11",
+        "liverpoolFirst": "4-0"
+      }
+    ],
+    "aggregate": "6-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/34"
+  },
+  {
+    "season": "1991-92",
+    "competitionId": "uefa-cup",
+    "opponent": "Genoa",
+    "legs": [
+      {
+        "date": "1992-03-04",
+        "liverpoolFirst": "0-2"
+      },
+      {
+        "date": "1992-03-18",
+        "liverpoolFirst": "1-2"
+      }
+    ],
+    "aggregate": "1-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/34"
+  },
+  {
+    "season": "1992-93",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Apollon Limassol",
+    "legs": [
+      {
+        "date": "1992-09-16",
+        "liverpoolFirst": "6-1"
+      },
+      {
+        "date": "1992-09-29",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "8-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/33"
+  },
+  {
+    "season": "1992-93",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Spartak Moscow",
+    "legs": [
+      {
+        "date": "1992-10-22",
+        "liverpoolFirst": "2-4"
+      },
+      {
+        "date": "1992-11-04",
+        "liverpoolFirst": "0-2"
+      }
+    ],
+    "aggregate": "2-6",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/33"
+  },
+  {
+    "season": "1995-96",
+    "competitionId": "uefa-cup",
+    "opponent": "Spartak Vladikavkaz",
+    "legs": [
+      {
+        "date": "1995-09-12",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "1995-09-26",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/37"
+  },
+  {
+    "season": "1995-96",
+    "competitionId": "uefa-cup",
+    "opponent": "Brøndby",
+    "legs": [
+      {
+        "date": "1995-10-17",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "1995-10-31",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "0-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/37"
+  },
+  {
+    "season": "1996-97",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Mypa 47",
+    "legs": [
+      {
+        "date": "1996-09-12",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "1996-09-26",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "4-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/39"
+  },
+  {
+    "season": "1996-97",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Sion",
+    "legs": [
+      {
+        "date": "1996-10-17",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "1996-10-31",
+        "liverpoolFirst": "6-3"
+      }
+    ],
+    "aggregate": "8-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/39"
+  },
+  {
+    "season": "1996-97",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Brann",
+    "legs": [
+      {
+        "date": "1997-03-06",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "1997-03-20",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "4-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/39"
+  },
+  {
+    "season": "1996-97",
+    "competitionId": "european-cup-winners-cup",
+    "opponent": "Paris St Germain",
+    "legs": [
+      {
+        "date": "1997-04-10",
+        "liverpoolFirst": "0-3"
+      },
+      {
+        "date": "1997-04-24",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "2-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/39"
+  },
+  {
+    "season": "1997-98",
+    "competitionId": "uefa-cup",
+    "opponent": "Celtic",
+    "legs": [
+      {
+        "date": "1997-09-16",
+        "liverpoolFirst": "2-2"
+      },
+      {
+        "date": "1997-09-30",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "2-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/40"
+  },
+  {
+    "season": "1997-98",
+    "competitionId": "uefa-cup",
+    "opponent": "RC Strasbourg",
+    "legs": [
+      {
+        "date": "1997-10-21",
+        "liverpoolFirst": "0-3"
+      },
+      {
+        "date": "1997-11-04",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "2-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/40"
+  },
+  {
+    "season": "1998-99",
+    "competitionId": "uefa-cup",
+    "opponent": "Kosice",
+    "legs": [
+      {
+        "date": "1998-09-15",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "1998-09-29",
+        "liverpoolFirst": "5-0"
+      }
+    ],
+    "aggregate": "8-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/41"
+  },
+  {
+    "season": "1998-99",
+    "competitionId": "uefa-cup",
+    "opponent": "Valencia",
+    "legs": [
+      {
+        "date": "1998-10-20",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "1998-11-03",
+        "liverpoolFirst": "2-2"
+      }
+    ],
+    "aggregate": "2-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/41"
+  },
+  {
+    "season": "1998-99",
+    "competitionId": "uefa-cup",
+    "opponent": "Celta Vigo",
+    "legs": [
+      {
+        "date": "1998-11-24",
+        "liverpoolFirst": "1-3"
+      },
+      {
+        "date": "1998-12-08",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "1-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/41"
+  },
+  {
+    "season": "2000-01",
+    "competitionId": "uefa-cup",
+    "opponent": "Rapid Bucharest",
+    "legs": [
+      {
+        "date": "2000-09-14",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2000-09-28",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "1-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/42"
+  },
+  {
+    "season": "2000-01",
+    "competitionId": "uefa-cup",
+    "opponent": "Slovan Liberec",
+    "legs": [
+      {
+        "date": "2000-10-26",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2000-11-09",
+        "liverpoolFirst": "3-2"
+      }
+    ],
+    "aggregate": "4-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/42"
+  },
+  {
+    "season": "2000-01",
+    "competitionId": "uefa-cup",
+    "opponent": "Olympiacos",
+    "legs": [
+      {
+        "date": "2000-11-23",
+        "liverpoolFirst": "2-2"
+      },
+      {
+        "date": "2000-12-07",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "4-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/42"
+  },
+  {
+    "season": "2000-01",
+    "competitionId": "uefa-cup",
+    "opponent": "Roma",
+    "legs": [
+      {
+        "date": "2001-02-15",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2001-02-22",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/42"
+  },
+  {
+    "season": "2000-01",
+    "competitionId": "uefa-cup",
+    "opponent": "FC Porto",
+    "legs": [
+      {
+        "date": "2001-03-08",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "2001-03-15",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "2-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/42"
+  },
+  {
+    "season": "2000-01",
+    "competitionId": "uefa-cup",
+    "opponent": "Barcelona",
+    "legs": [
+      {
+        "date": "2001-04-05",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "2001-04-19",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "1-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/42"
+  },
+  {
+    "season": "2001-02",
+    "competitionId": "european-cup",
+    "opponent": "Haka",
+    "legs": [
+      {
+        "date": "2001-08-08",
+        "liverpoolFirst": "5-0"
+      },
+      {
+        "date": "2001-08-21",
+        "liverpoolFirst": "4-1"
+      }
+    ],
+    "aggregate": "9-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/44"
+  },
+  {
+    "season": "2001-02",
+    "competitionId": "european-cup",
+    "opponent": "Bayer Leverkusen",
+    "legs": [
+      {
+        "date": "2002-04-03",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2002-04-09",
+        "liverpoolFirst": "2-4"
+      }
+    ],
+    "aggregate": "3-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/44"
+  },
+  {
+    "season": "2002-03",
+    "competitionId": "uefa-cup",
+    "opponent": "Vitesse Arnhem",
+    "legs": [
+      {
+        "date": "2002-11-28",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2002-12-12",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "2-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/45"
+  },
+  {
+    "season": "2002-03",
+    "competitionId": "uefa-cup",
+    "opponent": "Auxerre",
+    "legs": [
+      {
+        "date": "2003-02-20",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2003-02-27",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "3-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/45"
+  },
+  {
+    "season": "2002-03",
+    "competitionId": "uefa-cup",
+    "opponent": "Celtic",
+    "legs": [
+      {
+        "date": "2003-03-13",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "2003-03-20",
+        "liverpoolFirst": "0-2"
+      }
+    ],
+    "aggregate": "1-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/45"
+  },
+  {
+    "season": "2003-04",
+    "competitionId": "uefa-cup",
+    "opponent": "Olimpija Ljubljana",
+    "legs": [
+      {
+        "date": "2003-09-24",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "2003-10-15",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "4-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/46"
+  },
+  {
+    "season": "2003-04",
+    "competitionId": "uefa-cup",
+    "opponent": "Steaua Bucharest",
+    "legs": [
+      {
+        "date": "2003-11-06",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "2003-11-27",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/46"
+  },
+  {
+    "season": "2003-04",
+    "competitionId": "uefa-cup",
+    "opponent": "Levski Sofia",
+    "legs": [
+      {
+        "date": "2004-02-26",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2004-03-03",
+        "liverpoolFirst": "4-2"
+      }
+    ],
+    "aggregate": "6-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/46"
+  },
+  {
+    "season": "2003-04",
+    "competitionId": "uefa-cup",
+    "opponent": "Marseille",
+    "legs": [
+      {
+        "date": "2004-03-11",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "2004-03-25",
+        "liverpoolFirst": "1-2"
+      }
+    ],
+    "aggregate": "2-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/46"
+  },
+  {
+    "season": "2004-05",
+    "competitionId": "european-cup",
+    "opponent": "Grazer AK",
+    "legs": [
+      {
+        "date": "2004-08-10",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2004-08-24",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/104"
+  },
+  {
+    "season": "2004-05",
+    "competitionId": "european-cup",
+    "opponent": "Bayer Leverkusen",
+    "legs": [
+      {
+        "date": "2005-02-22",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "2005-03-09",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "6-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/104"
+  },
+  {
+    "season": "2004-05",
+    "competitionId": "european-cup",
+    "opponent": "Juventus",
+    "legs": [
+      {
+        "date": "2005-04-05",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "2005-04-13",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/104"
+  },
+  {
+    "season": "2004-05",
+    "competitionId": "european-cup",
+    "opponent": "Chelsea",
+    "legs": [
+      {
+        "date": "2005-04-27",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "2005-05-03",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "1-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/104"
+  },
+  {
+    "season": "2005-06",
+    "competitionId": "european-cup",
+    "opponent": "Total Network Solutions",
+    "legs": [
+      {
+        "date": "2005-07-13",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "2005-07-19",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "6-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/115"
+  },
+  {
+    "season": "2005-06",
+    "competitionId": "european-cup",
+    "opponent": "FBK Kaunas",
+    "legs": [
+      {
+        "date": "2005-07-26",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "2005-08-02",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "5-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/115"
+  },
+  {
+    "season": "2005-06",
+    "competitionId": "european-cup",
+    "opponent": "CSKA Sofia",
+    "legs": [
+      {
+        "date": "2005-08-10",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "2005-08-23",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "3-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/115"
+  },
+  {
+    "season": "2005-06",
+    "competitionId": "european-cup",
+    "opponent": "Benfica",
+    "legs": [
+      {
+        "date": "2006-02-21",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "2006-03-08",
+        "liverpoolFirst": "0-2"
+      }
+    ],
+    "aggregate": "0-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/115"
+  },
+  {
+    "season": "2006-07",
+    "competitionId": "european-cup",
+    "opponent": "Maccabi Haifa",
+    "legs": [
+      {
+        "date": "2006-08-09",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "2006-08-22",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "3-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/116"
+  },
+  {
+    "season": "2006-07",
+    "competitionId": "european-cup",
+    "opponent": "Barcelona",
+    "legs": [
+      {
+        "date": "2007-02-21",
+        "liverpoolFirst": "2-1"
+      },
+      {
+        "date": "2007-03-06",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "2-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/116"
+  },
+  {
+    "season": "2006-07",
+    "competitionId": "european-cup",
+    "opponent": "PSV Eindhoven",
+    "legs": [
+      {
+        "date": "2007-04-03",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "2007-04-11",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "4-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/116"
+  },
+  {
+    "season": "2006-07",
+    "competitionId": "european-cup",
+    "opponent": "Chelsea",
+    "legs": [
+      {
+        "date": "2007-04-25",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "2007-05-01",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "1-1",
+    "penalties": "4-1",
+    "source": "https://www.lfchistory.net/season-archive/games/116"
+  },
+  {
+    "season": "2007-08",
+    "competitionId": "european-cup",
+    "opponent": "Toulouse",
+    "legs": [
+      {
+        "date": "2007-08-15",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2007-08-28",
+        "liverpoolFirst": "4-0"
+      }
+    ],
+    "aggregate": "5-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/117"
+  },
+  {
+    "season": "2007-08",
+    "competitionId": "european-cup",
+    "opponent": "Inter Milan",
+    "legs": [
+      {
+        "date": "2008-02-19",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2008-03-11",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "3-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/117"
+  },
+  {
+    "season": "2007-08",
+    "competitionId": "european-cup",
+    "opponent": "Arsenal",
+    "legs": [
+      {
+        "date": "2008-04-02",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "2008-04-08",
+        "liverpoolFirst": "4-2"
+      }
+    ],
+    "aggregate": "5-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/117"
+  },
+  {
+    "season": "2007-08",
+    "competitionId": "european-cup",
+    "opponent": "Chelsea",
+    "legs": [
+      {
+        "date": "2008-04-22",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "2008-04-30",
+        "liverpoolFirst": "2-3"
+      }
+    ],
+    "aggregate": "3-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/117"
+  },
+  {
+    "season": "2008-09",
+    "competitionId": "european-cup",
+    "opponent": "Standard Liege",
+    "legs": [
+      {
+        "date": "2008-08-13",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "2008-08-27",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "1-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/118"
+  },
+  {
+    "season": "2008-09",
+    "competitionId": "european-cup",
+    "opponent": "Real Madrid",
+    "legs": [
+      {
+        "date": "2009-02-25",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2009-03-10",
+        "liverpoolFirst": "4-0"
+      }
+    ],
+    "aggregate": "5-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/118"
+  },
+  {
+    "season": "2008-09",
+    "competitionId": "european-cup",
+    "opponent": "Chelsea",
+    "legs": [
+      {
+        "date": "2009-04-08",
+        "liverpoolFirst": "1-3"
+      },
+      {
+        "date": "2009-04-14",
+        "liverpoolFirst": "4-4"
+      }
+    ],
+    "aggregate": "5-7",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/118"
+  },
+  {
+    "season": "2009-10",
+    "competitionId": "uefa-cup",
+    "opponent": "Unirea Urziceni",
+    "legs": [
+      {
+        "date": "2010-02-18",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2010-02-25",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "4-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/119"
+  },
+  {
+    "season": "2009-10",
+    "competitionId": "uefa-cup",
+    "opponent": "Lille",
+    "legs": [
+      {
+        "date": "2010-03-11",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "2010-03-18",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/119"
+  },
+  {
+    "season": "2009-10",
+    "competitionId": "uefa-cup",
+    "opponent": "Benfica",
+    "legs": [
+      {
+        "date": "2010-04-01",
+        "liverpoolFirst": "1-2"
+      },
+      {
+        "date": "2010-04-08",
+        "liverpoolFirst": "4-1"
+      }
+    ],
+    "aggregate": "5-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/119"
+  },
+  {
+    "season": "2009-10",
+    "competitionId": "uefa-cup",
+    "opponent": "Atletico Madrid",
+    "legs": [
+      {
+        "date": "2010-04-22",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "2010-04-29",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "2-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/119"
+  },
+  {
+    "season": "2010-11",
+    "competitionId": "uefa-cup",
+    "opponent": "Rabotnicki",
+    "legs": [
+      {
+        "date": "2010-07-29",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2010-08-05",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "4-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/120"
+  },
+  {
+    "season": "2010-11",
+    "competitionId": "uefa-cup",
+    "opponent": "Trabzonspor",
+    "legs": [
+      {
+        "date": "2010-08-19",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2010-08-26",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/120"
+  },
+  {
+    "season": "2010-11",
+    "competitionId": "uefa-cup",
+    "opponent": "Sparta Prague",
+    "legs": [
+      {
+        "date": "2011-02-17",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "2011-02-24",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "1-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/120"
+  },
+  {
+    "season": "2010-11",
+    "competitionId": "uefa-cup",
+    "opponent": "Braga",
+    "legs": [
+      {
+        "date": "2011-03-10",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "2011-03-17",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "0-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/120"
+  },
+  {
+    "season": "2012-13",
+    "competitionId": "uefa-cup",
+    "opponent": "Gomel",
+    "legs": [
+      {
+        "date": "2012-08-02",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2012-08-09",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "4-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/122"
+  },
+  {
+    "season": "2012-13",
+    "competitionId": "uefa-cup",
+    "opponent": "Heart Of Midlothian",
+    "legs": [
+      {
+        "date": "2012-08-23",
+        "liverpoolFirst": "1-0"
+      },
+      {
+        "date": "2012-08-30",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/122"
+  },
+  {
+    "season": "2012-13",
+    "competitionId": "uefa-cup",
+    "opponent": "Zenit Saint Petersburg",
+    "legs": [
+      {
+        "date": "2013-02-14",
+        "liverpoolFirst": "0-2"
+      },
+      {
+        "date": "2013-02-21",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "3-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/122"
+  },
+  {
+    "season": "2015-16",
+    "competitionId": "uefa-cup",
+    "opponent": "Augsburg",
+    "legs": [
+      {
+        "date": "2016-02-18",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "2016-02-25",
+        "liverpoolFirst": "1-0"
+      }
+    ],
+    "aggregate": "1-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/125"
+  },
+  {
+    "season": "2015-16",
+    "competitionId": "uefa-cup",
+    "opponent": "Manchester United",
+    "legs": [
+      {
+        "date": "2016-03-10",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2016-03-17",
+        "liverpoolFirst": "1-1"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/125"
+  },
+  {
+    "season": "2015-16",
+    "competitionId": "uefa-cup",
+    "opponent": "Borussia Dortmund",
+    "legs": [
+      {
+        "date": "2016-04-07",
+        "liverpoolFirst": "1-1"
+      },
+      {
+        "date": "2016-04-14",
+        "liverpoolFirst": "4-3"
+      }
+    ],
+    "aggregate": "5-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/125"
+  },
+  {
+    "season": "2015-16",
+    "competitionId": "uefa-cup",
+    "opponent": "Villarreal",
+    "legs": [
+      {
+        "date": "2016-04-28",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "2016-05-05",
+        "liverpoolFirst": "3-0"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/125"
+  },
+  {
+    "season": "2017-18",
+    "competitionId": "european-cup",
+    "opponent": "FC Porto",
+    "legs": [
+      {
+        "date": "2018-02-14",
+        "liverpoolFirst": "5-0"
+      },
+      {
+        "date": "2018-03-06",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "5-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/127"
+  },
+  {
+    "season": "2017-18",
+    "competitionId": "european-cup",
+    "opponent": "Manchester City",
+    "legs": [
+      {
+        "date": "2018-04-04",
+        "liverpoolFirst": "3-0"
+      },
+      {
+        "date": "2018-04-10",
+        "liverpoolFirst": "2-1"
+      }
+    ],
+    "aggregate": "5-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/127"
+  },
+  {
+    "season": "2017-18",
+    "competitionId": "european-cup",
+    "opponent": "Roma",
+    "legs": [
+      {
+        "date": "2018-04-24",
+        "liverpoolFirst": "5-2"
+      },
+      {
+        "date": "2018-05-02",
+        "liverpoolFirst": "2-4"
+      }
+    ],
+    "aggregate": "7-6",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/127"
+  },
+  {
+    "season": "2018-19",
+    "competitionId": "european-cup",
+    "opponent": "Bayern Munich",
+    "legs": [
+      {
+        "date": "2019-02-19",
+        "liverpoolFirst": "0-0"
+      },
+      {
+        "date": "2019-03-13",
+        "liverpoolFirst": "3-1"
+      }
+    ],
+    "aggregate": "3-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/128"
+  },
+  {
+    "season": "2018-19",
+    "competitionId": "european-cup",
+    "opponent": "FC Porto",
+    "legs": [
+      {
+        "date": "2019-04-09",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2019-04-17",
+        "liverpoolFirst": "4-1"
+      }
+    ],
+    "aggregate": "6-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/128"
+  },
+  {
+    "season": "2018-19",
+    "competitionId": "european-cup",
+    "opponent": "Barcelona",
+    "legs": [
+      {
+        "date": "2019-05-01",
+        "liverpoolFirst": "0-3"
+      },
+      {
+        "date": "2019-05-07",
+        "liverpoolFirst": "4-0"
+      }
+    ],
+    "aggregate": "4-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/128"
+  },
+  {
+    "season": "2019-20",
+    "competitionId": "european-cup",
+    "opponent": "Atletico Madrid",
+    "legs": [
+      {
+        "date": "2020-02-18",
+        "liverpoolFirst": "0-1"
+      },
+      {
+        "date": "2020-03-11",
+        "liverpoolFirst": "2-3"
+      }
+    ],
+    "aggregate": "2-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/129"
+  },
+  {
+    "season": "2020-21",
+    "competitionId": "european-cup",
+    "opponent": "RasenBallsport Leipzig",
+    "legs": [
+      {
+        "date": "2021-02-16",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2021-03-10",
+        "liverpoolFirst": "2-0"
+      }
+    ],
+    "aggregate": "4-0",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/130"
+  },
+  {
+    "season": "2020-21",
+    "competitionId": "european-cup",
+    "opponent": "Real Madrid",
+    "legs": [
+      {
+        "date": "2021-04-06",
+        "liverpoolFirst": "1-3"
+      },
+      {
+        "date": "2021-04-14",
+        "liverpoolFirst": "0-0"
+      }
+    ],
+    "aggregate": "1-3",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/130"
+  },
+  {
+    "season": "2021-22",
+    "competitionId": "european-cup",
+    "opponent": "Inter Milan",
+    "legs": [
+      {
+        "date": "2022-02-16",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2022-03-08",
+        "liverpoolFirst": "0-1"
+      }
+    ],
+    "aggregate": "2-1",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/131"
+  },
+  {
+    "season": "2021-22",
+    "competitionId": "european-cup",
+    "opponent": "Benfica",
+    "legs": [
+      {
+        "date": "2022-04-05",
+        "liverpoolFirst": "3-1"
+      },
+      {
+        "date": "2022-04-13",
+        "liverpoolFirst": "3-3"
+      }
+    ],
+    "aggregate": "6-4",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/131"
+  },
+  {
+    "season": "2021-22",
+    "competitionId": "european-cup",
+    "opponent": "Villarreal",
+    "legs": [
+      {
+        "date": "2022-04-27",
+        "liverpoolFirst": "2-0"
+      },
+      {
+        "date": "2022-05-03",
+        "liverpoolFirst": "3-2"
+      }
+    ],
+    "aggregate": "5-2",
+    "penalties": null,
+    "source": "https://www.lfchistory.net/season-archive/games/131"
+  }
+]

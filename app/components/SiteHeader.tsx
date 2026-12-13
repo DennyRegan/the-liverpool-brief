@@ -21,6 +21,7 @@ export function SiteHeader({ active }: { active?: typeof sections[number][2] | "
       <nav aria-label="Main navigation">
         {sections.map(([href, label, key]) => <Link key={href} href={href} aria-current={active === key ? "page" : undefined}>{label}</Link>)}
       </nav>
+      <details className="quick-tools"><summary>My Liverpool &amp; tools</summary><div><Link href="/my-liverpool">My Liverpool</Link><Link href="/library/research">Search full text</Link><Link href="/looking-back/transfers">Transfers</Link><Link href="/looking-back/rivalries">Rivalries</Link><Link href="/looking-back/europe">In Europe</Link><Link href="/looking-back/record-book">Record book</Link><a href="/offline.html">Offline reading</a></div></details>
     </div>
   </header>;
 }

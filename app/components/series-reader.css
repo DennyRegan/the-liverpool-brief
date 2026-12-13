@@ -1,0 +1,141 @@
+.chapter-desk,
+.chapter-list,
+.chapter-shortcut,
+.chapter-mark {
+  font: 500 14px/1.45 var(--font-geist-sans);
+  overflow-wrap: anywhere;
+}
+.chapter-desk {
+  padding: 22px 0;
+  border-bottom: 3px double var(--foreground);
+}
+.chapter-desk > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.chapter-desk p {
+  font: 650 clamp(19px, 2.3vw, 26px) / 1.3 var(--book);
+  letter-spacing: -0.02em;
+}
+.chapter-action,
+.chapter-shortcut {
+  display: block;
+  background: var(--foreground);
+  color: var(--background);
+  padding: 13px 18px;
+  font-weight: 650;
+}
+.chapter-action:hover,
+.chapter-shortcut:hover {
+  background: var(--accent-dark);
+  color: white;
+}
+.chapter-desk nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(44px, 1fr));
+  gap: 5px;
+  margin: 18px 0 10px;
+}
+.chapter-desk nav a {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  height: 44px;
+  font-weight: 650;
+}
+.chapter-desk nav [data-state="next"] {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+.chapter-desk nav [data-state="read"] {
+  background: var(--accent);
+  color: white;
+}
+.chapter-desk nav a:hover,
+.chapter-list h2 a:hover,
+.chapter-mark button:hover {
+  text-decoration: underline;
+}
+.chapter-desk small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.chapter-list li {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 22px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 24px;
+}
+.chapter-no {
+  font: italic 600 46px/1 var(--book);
+  color: var(--accent);
+  letter-spacing: -0.06em;
+}
+.chapter-list h2 {
+  font: 700 clamp(26px, 3vw, 36px) / 1.1 var(--book);
+  margin: 6px 0 10px;
+  letter-spacing: -0.035em;
+}
+.chapter-list h2 + p {
+  font: 400 18px/1.52 var(--book);
+  max-width: 64ch;
+  color: var(--muted);
+}
+.chapter-meta,
+.chapter-resume {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 650;
+}
+.chapter-resume,
+.chapter-mark button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.chapter-mark button {
+  gap: 8px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  min-width: 122px;
+  justify-content: center;
+}
+.chapter-mark [aria-pressed="true"] {
+  color: var(--accent);
+  border-color: currentColor;
+}
+.chapter-mark span,
+.chapter-shortcut small {
+  display: block;
+  font-size: 13px;
+}
+.chapter-shortcut {
+  margin: 10px 0;
+  font: 600 21px/1.4 var(--book);
+}
+.chapter-shortcut small {
+  font: 500 13px var(--font-geist-sans);
+  margin-bottom: 6px;
+}
+@media (max-width: 680px) {
+  .chapter-list li {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 22px 0;
+  }
+  .chapter-no {
+    display: none;
+  }
+  .chapter-desk nav:has(a:nth-child(13)) {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+  .chapter-desk nav {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}

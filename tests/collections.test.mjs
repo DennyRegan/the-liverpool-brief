@@ -1,0 +1,82 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { managers } from "../lib/content/managers.ts";
+test("Manager records separate caretaker and joint seasons", () => {
+  const all = managers(),
+    find = (id) => all.find((m) => m.id === id);
+  assert.equal(find("bob-paisley").titles, 6);
+  assert.equal(find("bob-paisley").record.played, 378);
+  assert.equal(find("phil-thompson").record.played, 0);
+  assert.equal(find("jurgen-klopp").record.played, 304);
+  for (const m of all)
+    assert(m.campaigns.every((c) => c.managers.length === 1 || c.note));
+});
+import { directory } from "../lib/content/directory.ts";
+import { filterPlayers } from "../lib/content/directory-filter.ts";
+test("Directory links Liverpool players only and filters scorers within a season", () => {
+  const rows = directory();
+  assert.equal(new Set(rows.map((p) => p.id)).size, rows.length);
+  assert(
+    !rows.some((p) => p.id === "ronald-araujo" || p.id === "jurgen-klopp"),
+  );
+  assert(
+    filterPlayers(rows, "suarez", "", "bio").some(
+      (p) => p.id === "luis-suarez",
+    ),
+  );
+  assert(filterPlayers(rows, "salah", "2017-18", "top").length);
+  assert(!filterPlayers(rows, "salah", "1985-86", "top").length);
+  console.log(rows.length, "player entries");
+});
+import { trophies } from "../lib/content/explore.ts";
+test("Honours link only to the final for that trophy and season", () => {
+  const cups = trophies();
+  assert.equal(new Set(cups.map((c) => c.key)).size, cups.length);
+  const finals = cups.flatMap((c) => c.wins.filter((w) => w.final));
+  assert.equal(finals.length, 11);
+  assert.equal(new Set(finals.map((w) => w.final.href)).size, 11);
+  assert.equal(
+    cups.find((c) => c.label === "FA Cup").wins.find((w) => w.id === "2000-01")
+      .final.title,
+    "Owen turns the final in five minutes",
+  );
+});
+import { passages } from "../lib/reading-guide.ts";
+test("Reading guide preserves actual block indices, headings and opening", () => {
+  const blocks = Array.from({ length: 30 }, (_, i) => ({
+    heading: false,
+    text: ("paragraph " + i + " ").repeat(50),
+  }));
+  const parts = passages(blocks);
+  assert(parts.length >= 4 && parts.length <= 7);
+  assert(parts.every((p) => p.label.startsWith("paragraph " + p.i + " ")));
+  for (const i of [5, 11, 17]) blocks[i].heading = true;
+  assert.deepEqual(
+    passages(blocks).map((p) => p.i),
+    [0, 5, 11, 17],
+  );
+});
+import { trails } from "../lib/content/trails.ts";
+import { connection, getConnectedPieces } from "../lib/content/related.ts";
+test("Every trail has three distinct live pieces with explicit links", () => {
+  const pieces = getConnectedPieces(),
+    paths = trails();
+  assert(paths.length > 0);
+  console.log(paths.length, "trails");
+  for (const path of paths) {
+    assert.equal(new Set(path.map((p) => p.href)).size, 3);
+    const live = path.map((p) => pieces.find((b) => p.href === b.href));
+    for (const n of [1, 2])
+      assert.deepEqual(
+        connection(live[n - 1], live[n]).reasons,
+        path[n].reasons,
+      );
+  }
+});
+import { annual } from "../lib/content/annual.ts";
+test("The annual uses eight distinct published pieces from 2026", () => {
+  const articles = annual(new Date("2026-12-13T12:00Z"));
+  assert.equal(new Set(articles.map((a) => a.href)).size, 8);
+  assert(!annual(new Date("2026-01-01")).length);
+  assert(articles.every((a) => a.body && a.date.startsWith("2026-")));
+});

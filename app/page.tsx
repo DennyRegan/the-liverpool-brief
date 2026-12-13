@@ -1,4 +1,5 @@
 import Image from "next/image";
+import {tools,explorePath} from "@/lib/explore";
 import Link from "next/link";
 import "./homepage.css";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -52,11 +53,14 @@ export default function Home() {
       <section className="directory">
         <h2>Looking Back</h2>
         <div>
+          <Link href="/looking-back/time-machine/1988">Liverpool Time Machine →</Link>
           <Link href="/looking-back/timeline">Club timeline →</Link>
           <Link href="/looking-back/your-years">Your Liverpool years →</Link>
+          <Link href="/looking-back/statistics">Statistics centre →</Link>
           <Link href="/looking-back/results">League results →</Link>
           <Link href="/looking-back/results#day">Find a date →</Link>
           {maps.map(id => <Link href={seasonMapPath(id)} key={id}>{seasonLabel(id)} on the map →</Link>)}
+          {Object.entries(tools).map(([k,[title]])=><Link key={k} href={explorePath(k)}>{title} →</Link>)}
           <Link href="/looking-back/series">Series →</Link>
           <Link href="/looking-back/biographies">Biographies →</Link>
           <Link href="/looking-back/on-this-day">On This Day →</Link>

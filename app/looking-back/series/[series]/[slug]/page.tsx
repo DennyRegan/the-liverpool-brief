@@ -1,3 +1,4 @@
+import { MarkRead } from "@/app/components/SeriesReader";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -38,6 +39,7 @@ export default async function SeriesPartPage({ params }: { params: Promise<{ ser
       standfirst={part.excerpt}
       dateline={[formatDayMonthYear(part.date), "Series", readTime(part.body)]}
       body={part.body}
+      extras={!part.scheduled && <MarkRead number={part.partNumber} href={seriesPath+"/"+part.slug} />}
       scheduledFor={part.scheduled ? formatDayDate(part.liveFrom) : undefined}
       previous={previous && { href: `${seriesPath}/${previous.slug}`, label: `Part ${previous.partNumber}`, detail: previous.title }}
       next={next && { href: `${seriesPath}/${next.slug}`, label: `Part ${next.partNumber}`, detail: next.title }}

@@ -1,3 +1,4 @@
+import {managerIds, managersPath} from "@/lib/content/managers";
 import {Career} from "@/app/components/Records";
 import "../../history.css";
 import type { Metadata } from "next";
@@ -39,7 +40,7 @@ export default async function BiographyPage({ params }: { params: Promise<{ slug
       dateline={[person.historicalPeriod, person.role ?? "Biography", readTime(person.body)]}
       body={person.body}
       scheduledFor={person.scheduled ? formatDayDate(person.liveFrom) : undefined}
-      links={[{ href: BIOGRAPHIES_PATH, label: "All biographies" }]}
+      links={[...(managerIds().includes(person.slug)?[{href:managersPath+"/"+person.slug,label:"Manager record"}]:[]),{ href: BIOGRAPHIES_PATH, label: "All biographies" }]}
       related={getRelatedPieces(`${BIOGRAPHIES_PATH}/${person.slug}`)}
     />
   </>;

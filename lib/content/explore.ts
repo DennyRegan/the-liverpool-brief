@@ -1,0 +1,168 @@
+import { seasonOf } from "./related.ts";
+import { getSeasons, getSeasonNames } from "./seasons.ts";
+import {
+  getLiveBiographies,
+  getLiveMatchRevisited,
+  MATCH_REVISITED_PATH,
+} from "./history.ts";
+import { getResultArchive } from "./league.ts";
+import { fixtures, type Match } from "../explore.ts";
+import { gamePath, seasonName } from "../league.ts";
+import { getYears } from "./years.ts";
+import { honoursFor } from "../years.ts";
+export function people() {
+  const names = getSeasonNames(),
+    bios = new Set(getLiveBiographies().map((b) => b.slug));
+  const seasons = getSeasons().map((s) => ({
+    id: s.season,
+    managers: s.managerIds,
+    players: [
+      ...new Set([...s.keyPlayerIds, ...s.topScorers.map((p) => p.personId)]),
+    ],
+    top: s.topScorers.map((p) => p.personId),
+  }));
+  return {
+    seasons,
+    list: [...new Set(seasons.flatMap((s) => [...s.players, ...s.managers]))]
+      .map((id) => ({
+        id,
+        name: names[id],
+        bio: bios.has(id),
+        player: seasons.some((s) => s.players.includes(id)),
+      }))
+      .sort((a, b) => a.name.localeCompare(b.name, "en-GB")),
+  };
+}
+export function trophies() {
+  const records = getSeasons();
+  const years = getYears(),
+    reports = getLiveMatchRevisited();
+  const finals: Record<string, string[]> = {
+    "FA Cup": ["FA Cup final"],
+    "UEFA Cup": ["UEFA Cup final"],
+    "European Cup / Champions League": [
+      "Champions League final",
+      "European Cup final",
+    ],
+  };
+  const cups = honoursFor(getYears())
+    .filter((h) => !["titles", "second-division"].includes(h.key))
+    .map((h) => ({
+      label: h.label,
+      wins: h.wins.map((y) => ({
+        id: y.id,
+        href: "/looking-back/seasons/" + y.id + "#record",
+        detail:
+          records
+            .find((s) => s.season === y.id)
+            ?.competitions.find((c) => c.competitionId === h.key)?.result ??
+          y.title,
+      })),
+    }));
+  const { seasons } = getResultArchive();
+  return [
+    ...["League titles", "Second Division"].map((label) => ({
+      label,
+      wins: seasons
+        .filter(
+          (s) =>
+            s.position === 1 &&
+            (label === "Second Division"
+              ? s.division === label
+              : ["First Division", "Premier League"].includes(s.division)),
+        )
+        .map((s) => ({
+          id: s.id,
+          detail: s.division,
+          href: s.href || gamePath(s.id),
+        })),
+    })),
+    ...cups,
+  ].map((c) => ({
+    ...c,
+    key: c.label.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+    wins: c.wins.reverse().map((w) => {
+      const y = years.find((y) => y.id === w.id);
+      const final = reports.find(
+        (m) =>
+          seasonOf(m.eventDate) === w.id &&
+          finals[c.label]?.includes(m.competition),
+      );
+      return {
+        ...w,
+        season: seasonName(w.id),
+        managers: y?.managers ?? [],
+        title: y?.title,
+        final: final
+          ? {
+              href: MATCH_REVISITED_PATH + "/" + final.slug,
+              title: final.headline,
+            }
+          : undefined,
+      };
+    }),
+  }));
+}
+const cities = [
+  [
+    "Liverpool",
+    53.41,
+    -2.96,
+    "1965-05-04 1977-03-16 1988-04-13 1996-04-03 2004-12-08 2009-03-10 2016-04-14 2019-05-07",
+  ],
+  ["London", 51.51, -0.13, "1965-05-01 1974-05-04 1978-05-10 1986-05-10"],
+  ["Cardiff", 51.48, -3.18, "2001-05-12 2006-05-13"],
+  ["Rome", 41.9, 12.5, "1977-05-25 1984-05-30"],
+  ["Paris", 48.86, 2.35, "1981-05-27"],
+  ["Dortmund", 51.51, 7.47, "2001-05-16"],
+  ["Istanbul", 41.01, 28.98, "2005-05-25"],
+] as const;
+export function places() {
+  const matches = getLiveMatchRevisited();
+  return cities
+    .map(([name, lat, lng, dates]) => ({
+      name,
+      lat,
+      lng,
+      games: matches
+        .filter((m) => dates.split(" ").includes(m.eventDate))
+        .map((m) => ({
+          title: m.title,
+          date: m.eventDate,
+          href: MATCH_REVISITED_PATH + "/" + m.slug,
+          detail:
+            m.competition + " · Liverpool " + m.scoreline + " " + m.opponent,
+        })),
+    }))
+    .filter((c) => c.games.length);
+}
+export function matches() {
+  const { seasons, reports } = getResultArchive();
+  const league = fixtures(seasons);
+  const cups: Match[] = getLiveMatchRevisited().flatMap((m) => {
+    const g = { date: m.eventDate, href: MATCH_REVISITED_PATH + "/" + m.slug };
+    return league.some((l) => l.date === g.date)
+      ? []
+      : [
+          {
+            date: g.date,
+            club: m.opponent,
+            venue: / final$/.test(m.competition)
+              ? "N"
+              : cities[0][3].split(" ").includes(m.eventDate)
+                ? "H"
+                : "",
+            score: m.scoreline,
+            alias: "",
+            competition: m.competition.split(
+              / (?:final|semi-final|quarter-final|last |group )/,
+            )[0],
+            href: g.href,
+          },
+        ];
+  });
+  return {
+    rows: [...league, ...cups].sort((a, b) => b.date.localeCompare(a.date)),
+    reports,
+  };
+}

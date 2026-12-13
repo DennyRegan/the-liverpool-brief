@@ -1,0 +1,138 @@
+.annual {
+  max-width: 840px;
+  padding: 26px 0 80px;
+  overflow-wrap: anywhere;
+}
+.annual-tools,
+.annual article footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 22px;
+}
+.annual-tools button {
+  background: var(--foreground);
+  color: var(--background);
+  padding: 14px;
+}
+.annual > header {
+  --jacket: #921d23;
+  background: var(--jacket);
+  color: #fff1d4;
+  padding: 9% 5%;
+  text-align: center;
+}
+.annual small {
+  font: 600 13px/1.45 var(--font-geist-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.annual h1 {
+  font: 700 clamp(48px, 10vw, 120px) / 1 var(--book);
+  letter-spacing: -0.065em;
+  margin-top: 24px;
+}
+.annual h1 em {
+  font-size: 1.35em;
+}
+.annual nav,
+.annual article {
+  margin: 64px auto;
+  max-width: 680px;
+  font: 400 20px/1.62 var(--book);
+  scroll-margin-top: 20px;
+}
+.annual nav > a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.3;
+}
+.annual nav b,
+.annual article small {
+  color: var(--accent);
+}
+.annual h2 {
+  font: 700 clamp(32px, 5vw, 54px) / 1.08 var(--book);
+  letter-spacing: -0.045em;
+  margin: 12px 0 24px;
+}
+.annual article h2 ~ h2,
+.annual article h3 {
+  font: 650 26px/1.2 var(--book);
+}
+.annual p {
+  margin: 0 0 1em;
+}
+.annual article a {
+  text-decoration: underline;
+}
+.annual article footer {
+  margin-top: 30px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-geist-sans);
+}
+@media print {
+  body:has(.annual) {
+    display: block;
+    background: white;
+    color: black;
+  }
+  body:has(.annual) > :not(main),
+  .annual-tools,
+  .annual article footer {
+    display: none !important;
+  }
+  main.annual {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+  .annual > header {
+    print-color-adjust: exact;
+    height:230mm;display:flex;flex-direction:column;justify-content:center;padding:15mm 5mm;
+  }
+  .annual h1 {
+    font-size: 70pt;
+  }
+  .annual nav,
+  .annual article {
+    break-before: page;
+    margin: 0;
+    max-width: none;
+    font:
+      11pt/1.4 Georgia,
+      serif;
+  }
+  .annual article p {
+    margin-bottom:.78em;widows: 3;
+    orphans: 3;
+  }
+  .annual h2,
+  .annual article h2 ~ h2,
+  .annual article h3 {
+    break-after: avoid;
+  }
+  .annual h2 {
+    font-size: 25pt;
+  }
+  .annual nav > a {
+    padding: 9pt 0;
+  }
+  .annual small {
+    font-size: 9pt;
+  }
+}
+@media print {
+  .annual article#piece-2 {font-size:10.75pt;line-height:1.34}
+}

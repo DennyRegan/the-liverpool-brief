@@ -48,7 +48,7 @@ export function HistoryArticle({ record, masthead, back, kicker, title, scorelin
   return (
     <main id="main-content" className={`ha-page ${historyFonts}${masthead ? " ha-edition" : ""}`}>
       {masthead && <p className="ha-masthead">{masthead}</p>}
-      <div className="ha-backline book-actions"><p><Link href={back.href}>{back.label} <span aria-hidden="true">→</span></Link></p><div className="book-actions"><TypeSize/>{!scheduledFor&&<Save title={title}/>}</div></div>
+      <div className="ha-backline book-actions"><p><Link href={back.href}>{back.label} <span aria-hidden="true">→</span></Link></p><div className="book-actions"><TypeSize offline={!scheduledFor}/>{!scheduledFor&&<Save title={title}/>}</div></div>
       {scheduledFor && <p className="ha-scheduled" role="note">Scheduled for {scheduledFor}</p>}
       <article aria-labelledby="ha-headline">
         <div className={masthead?"story-title match-title":"story-title"}><header className="ha-head">

@@ -1,0 +1,100 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { research, results, similar } from "../lib/content/research.ts";
+test("Full text preserves publication boundaries, word order and accents", () => {
+  const all = research();
+  console.log(all.length, "records");
+  assert(results(all, "kenny dalglish").some((h) => h.kind === "Managers"));
+  assert(
+    results(all, "shareholders", "Series").some((h) =>
+      h.href.endsWith("/the-reluctant-successor"),
+    ),
+  );
+  assert(
+    !results(research(new Date("2026-11-01")), "shareholders", "Series").some(
+      (h) => h.href.includes("paisley"),
+    ),
+  );
+  assert(results(all, "jurgen klopp", "Biographies", true).length);
+  assert(similar("Dalglsih", "Dalglish"));
+  assert(!results(all, "!!!").length);
+});
+import { ground } from "../lib/content/ground.ts";
+import { timeMachineIndex } from "../lib/content/time-machine.ts";
+test("Anfield chapters lead to a recorded year and distinct reports", () => {
+  const { events, games } = ground();
+  const { years } = timeMachineIndex();
+  assert(events.every((e) => years.includes(e.year)));
+  assert.equal(events.length, 7);
+  assert.equal(new Set(games.map((g) => g.href)).size, 8);
+});
+import { transfers, movement } from "../lib/content/transfers.ts";
+test("Movement filters retain the exact season, deal and named player", () => {
+  const rows = transfers();
+  assert(rows.every((r) => r.name && r.sourceIds.length));
+  assert.equal(
+    movement(rows, "Celtic", "1977-78", "in", "permanent")[0].personId,
+    "kenny-dalglish",
+  );
+  assert.equal(
+    movement(rows, "", "", "in").length + movement(rows, "", "", "out").length,
+    rows.length,
+  );
+});
+import { rivals, rivalry } from "../lib/content/rivals.ts";
+test("League splits recombine and European reports never count as league games", () => {
+  for (const slug of rivals.keys()) {
+    const a = rivalry(slug);
+    assert(a.all.length || a.matches.length);
+    assert.equal(
+      a.total.played,
+      rivalry(slug, "H").total.played + rivalry(slug, "A").total.played,
+    );
+  }
+  assert.equal(rivalry("real-madrid").total.played, 0);
+  assert.equal(rivalry("unknown"), undefined);
+});
+import { europe } from "../lib/content/europe.ts";
+test("European reports map once and match the right competition", () => {
+  const { campaigns, cities } = europe();
+  assert.equal(
+    campaigns.filter((c) => c.id === "european-cup" && c.won).length,
+    6,
+  );
+  assert.deepEqual(
+    campaigns.flatMap((c) => c.reports.map((r) => r.href)).sort(),
+    cities.flatMap((c) => c.games.map((g) => g.href)).sort(),
+  );
+  assert.equal(
+    campaigns.find((c) => c.season === "2004-05" && c.won).reports.length,
+    2,
+  );
+});
+import { recordBook } from "../lib/content/record-book.ts";
+test("Scoring table and milestone counts include all ties and completed intervals", () => {
+  const { total: t, scorers, marks, leaders } = recordBook();
+  assert.equal(scorers[0].goals, 47);
+  assert.equal(scorers[0].id, "ian-rush");
+  assert.equal(leaders.flatMap((p) => p.rows).length, scorers.length);
+  assert.equal(
+    marks.length,
+    Math.floor(t.played / 500) +
+      Math.floor(t.wins / 500) +
+      Math.floor(t.scored / 1000),
+  );
+  console.log(t.played, marks.length);
+});
+import { chosen, personalYears } from "../lib/personal.ts";
+test("Dashboard rejects stale or external entries and totals from the selected season", () => {
+  const rows = [
+    { id: "a", titles: 0, honours: 1 },
+    { id: "b", titles: 1, honours: 2 },
+  ];
+  assert.deepEqual(chosen("b\nb\nhttps://other.example", rows), [rows[1]]);
+  assert.deepEqual(personalYears("b", rows), {
+    seasons: 1,
+    honours: 2,
+    titles: 1,
+  });
+  assert.equal(personalYears("unknown", rows), undefined);
+});

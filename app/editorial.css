@@ -242,3 +242,41 @@ body .site-footer p span {font:14px/1.6 var(--font-geist-sans);letter-spacing:0}
  body .featured-article {padding:24px 0}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after {transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Publication navigation and touch targets. */
+body .site-footer .colophon {
+ display:grid;grid-template-columns:1.75fr repeat(3,minmax(0,1fr));align-items:start;gap:18px 28px;font-size:14px;
+}
+.colophon nav {display:grid;align-items:start;justify-items:start}
+.colophon nav b {font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin:5px 0 10px}
+.colophon nav a {display:inline-flex;align-items:center;min-height:38px;font-weight:500}
+.colophon a:hover{text-decoration:underline}
+body .skip-link:focus{z-index:99;outline-offset:1px}
+@media(max-width:900px){
+ body .site-footer .colophon {grid-template-columns:repeat(3,minmax(0,1fr))}
+ .colophon p {grid-column:1/-1}
+ .colophon nav a {min-height:44px}
+}
+@media(max-width:590px){
+ body .site-footer .colophon{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .colophon nav:last-child {grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 18px;border-top:1px solid var(--line);padding-top:12px}
+ .colophon nav:last-child b {width:100%;margin-bottom:2px}
+ .book-actions button:not(.reader-jump),.annual-tools a{min-height:44px;display:inline-flex;align-items:center}
+ body .ha-backline.book-actions{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ html:focus-within{scroll-behavior:auto}
+ .reg-grid a,.hub a,.reader-line,.book-actions button{transition:none}
+}
+.found-passage{background:color-mix(in srgb,#edb738 22%,transparent);box-shadow:-4px 0 var(--accent);scroll-margin:15vh 0}
+.tool-link+.tool-link{margin-left:16px}
+.keep-local{font:600 13px var(--font-geist-sans);min-height:44px}
+.keep-local[aria-pressed=true]{color:var(--accent)}
+.quick-tools{display:none}
+@media(max-width:720px),(display-mode:standalone){
+.quick-tools{display:block;border-bottom:1px solid var(--line);font-size:14px}
+.quick-tools summary{cursor:pointer;font-weight:600;padding:12px 0;color:var(--accent)}
+.quick-tools div{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.quick-tools a{min-height:44px;padding:10px 0}
+}
+@media print{.quick-tools,.keep-local{display:none}}

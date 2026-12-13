@@ -119,6 +119,24 @@
         "sourceIds": [
           "lfch-transfers"
         ]
+      },
+      {
+        "personId": "joel-matip",
+        "club": "Free agency",
+        "deal": "released",
+        "note": "Left on expiry of contract.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
+      },
+      {
+        "personId": "thiago-alcantara",
+        "club": "Free agency",
+        "deal": "released",
+        "note": "Left on expiry of contract.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
       }
     ]
   },
@@ -180,6 +198,13 @@
       "url": "https://www.lfchistory.net/games/5986",
       "confidence": "high",
       "claims": "Liverpool beat Chelsea 1–0 after extra time; Virgil van Dijk scored the winner."
+    },
+    {
+      "id": "lfc-departures",
+      "label": "Liverpool FC · Contract expiries",
+      "url": "https://www.liverpoolfc.com/news/lfc-confirms-premier-league-retained-list-and-departures",
+      "confidence": "high",
+      "claims": "Joël Matip, Thiago Alcântara — Left on expiry of contract."
     }
   ],
   "researchNotes": [

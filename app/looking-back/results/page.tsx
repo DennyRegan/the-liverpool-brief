@@ -36,6 +36,8 @@ export default function Results() {
             {seasonName(seasons[0].id)} to {seasonName(last.id)}
           </p>
         </header>
+        <Link className="tool-link" href="/looking-back/explore/finder">Search matches by score, club and date →</Link>
+        <Link className="tool-link" href="/looking-back/statistics">Explore league records and rankings →</Link>
         <Book {...data} />
         <footer>
           <details>

@@ -114,6 +114,8 @@ export function getTimeline(now = new Date()) {
         .strict(),
     )
     .parse(early)
+    // A published full season supersedes its earlier summary.
+    .filter(row => !records.some(s => s.season === row.season))
     .map((row) => ({ ...row, source: sources.record }));
   const entries: { item: Moment; order: string }[] = [];
   // Ordering keys never double as event dates. Season recaps close their campaign.

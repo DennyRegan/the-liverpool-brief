@@ -68,7 +68,7 @@ export default async function SeasonPage({ params }: Params) {
       <div className="season-cover"><header>
       <p className="rubric">{name(season.league.competitionId)} · {leagueFinish(season.league.position)}</p>
       <h1>Liverpool <em>{seasonLabel(season.season)}</em></h1>
-      <p>Managed by {season.managerIds.map((id,i)=><span key={id}>{i>0?" and ":""}{person(id)}</span>)}.{season.managerNote?" "+season.managerNote:""}</p>
+      <p>Managed by {season.managerIds.map((id,i)=><span key={id}>{i>0?" and ":""}<Link href={"/looking-back/managers/"+id}>{name(id)}</Link></span>)}.{season.managerNote?" "+season.managerNote:""}</p>
       </header><RecordStrip rows={all} index={index}/></div>
       {hasMap && <p className="season-map-link"><Link href={seasonMapPath(season.season)}>The season on a map, game by game <span aria-hidden="true">→</span></Link></p>}
 
@@ -80,6 +80,7 @@ export default async function SeasonPage({ params }: Params) {
         {(season.transfers.in.length > 0 || season.transfers.out.length > 0) && <a href="#transfers">Transfers</a>}
         <a href="#sources">Sources</a>
         {reading.length > 0 && <a href="#reading">Further reading</a>}
+        <Link href={`/looking-back/time-machine/${Number(season.season.slice(0,4))+1}`}>Time Machine →</Link>
         <Link href={`/looking-back/timeline#${season.season}`}>Club timeline →</Link>
       </nav>
       <section aria-labelledby="overview">

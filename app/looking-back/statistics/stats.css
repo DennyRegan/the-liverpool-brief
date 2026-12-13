@@ -1,0 +1,467 @@
+.stats {
+  margin-block: 36px 70px;
+  --ink: #171f2c;
+  --gold: #e8c488;
+  --mono: var(--font-geist-mono), monospace;
+}
+.stats header,
+.stats-caption,
+.stats-band,
+.stats-select,
+.stats-tools,
+.stats-shortcuts,
+.stats-more,
+.stats-focus,
+.finish-chart div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.stats h1,
+.stats h2,
+.stats h3,
+.stats-score strong,
+.stats-stamp strong {
+  font: 650 clamp(42px, 6.4vw, 86px) / 1.04 var(--book);
+  letter-spacing: -0.055em;
+}
+.stats h1 {
+  margin: 12px 0 24px;
+}
+.stats h1 em,
+.stats a,
+.stats button,
+.stats-table b {
+  color: var(--accent);
+}
+.stats-stamp {
+  border-left: 1px solid var(--line);
+  padding-left: 26px;
+  text-align: right;
+  font: 500 12px/1.5 var(--mono);
+  text-transform: uppercase;
+}
+.stats-stamp strong {
+  display: block;
+  font-size: 29px;
+  text-transform: none;
+  margin-bottom: 6px;
+}
+.stats nav {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  border-block: 1px solid var(--ink);
+}
+.stats nav a {
+  font-weight: 600;
+  text-align: center;
+  font-size: 15px;
+  padding: 15px 3px;
+  color: var(--ink);
+}
+.stats a:hover,
+.stats button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.stats nav [aria-current] {
+  background: var(--accent);
+  color: white;
+}
+.stats-select,
+.stats-tools {
+  align-items: end;
+  flex-wrap: wrap;
+  padding: 20px 0 10px;
+}
+.stats label,
+.stats-caption,
+.stats-score span,
+.stats-table thead,
+.stats-game time {
+  font: 500 12px/1.45 var(--mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.stats label {
+  flex: 1;
+  min-width: 0;
+}
+.stats select,
+.stats input[type="search"] {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  background: var(--background);
+  border: 1px solid #8c8678;
+  border-radius: 0;
+  padding: 9px 7px;
+  font: 500 16px/1.3 var(--font-geist-sans);
+  margin-top: 6px;
+  min-height: 44px;
+}
+.stats button,
+.stats-more a,
+.stats-focus a {
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 0;
+  min-height: 44px;
+}
+.stats-shortcuts {
+  gap: 13px;
+}
+.stats-caption {
+  margin-bottom: 8px;
+  letter-spacing: 0;
+}
+.stats-score {
+  background: var(--ink);
+  color: var(--background);
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  padding: 26px 10px;
+}
+.stats-score div {
+  text-align: center;
+  border-left: 1px solid #ffffff3b;
+}
+.stats-score div:first-child {
+  border: 0;
+}
+.stats-score strong {
+  display: block;
+  font-size: clamp(24px, 3vw, 41px);
+  margin-bottom: 6px;
+  font-variant-numeric: lining-nums;
+}
+.stats-score span {
+  color: var(--gold);
+}
+.stats h2 {
+  font-size: clamp(30px, 3.3vw, 43px);
+  margin-bottom: 10px;
+}
+.stats h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+.stats p,
+.stats footer {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+.stats-split {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  align-items: center;
+  border-bottom: 3px double var(--ink);
+  padding: 28px 0 16px;
+  gap: 26px;
+}
+.stats-band {
+  align-items: start;
+  font-size: 14px;
+}
+.stats-band strong {
+  min-width: 48px;
+}
+.stats-band b {
+  font: 600 14px var(--mono);
+  min-width: 92px;
+  text-align: right;
+}
+.stats-band > div {
+  flex: 1;
+}
+.stats-band p {
+  font-size: 13px;
+  margin: 5px 0 15px;
+}
+.stats-track,
+.stats-form {
+  display: flex;
+  gap: 2px;
+  height: 17px;
+  margin-top: 3px;
+}
+.stats-track i,
+.stats-form i {
+  background: var(--accent);
+}
+.stats-track i:nth-child(2),
+.stats-form [data-outcome="D"] {
+  background: #ae925c;
+}
+.stats-track i:nth-child(3),
+.stats-form [data-outcome="L"] {
+  background: var(--ink);
+}
+.stats-pair,
+.stats-runs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin: 26px 0 36px;
+}
+.stats-game {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  align-items: baseline;
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  font: 600 18px/1.35 var(--book);
+}
+.stats-game time {
+  color: var(--muted);
+}
+.stats-runs section {
+  border-top: 3px solid var(--accent);
+  padding-top: 16px;
+}
+.stats summary {
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 600;
+}
+.stats-runs summary strong {
+  font: 650 28px var(--book);
+  color: var(--accent);
+  padding-right: 12px;
+}
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.stats-table thead {
+  background: var(--panel);
+}
+.stats-table td,
+.stats-table th {
+  text-align: right;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.stats-table th:first-child,
+.stats-table tbody th {
+  text-align: left;
+}
+.stats-table tbody tr:hover {
+  background: var(--panel);
+}
+.stats-form {
+  height: 9px;
+  max-width: 180px;
+}
+.stats-form i {
+  flex: 1;
+}
+.stats-more {
+  border-block: 1px solid var(--ink);
+  padding: 10px 0;
+  margin: 30px 0 15px;
+  flex-wrap: wrap;
+}
+.finish-chart {
+  background: var(--ink);
+  padding: 18px;
+  margin: 20px 0;
+  color: #fff6dd;
+  font: 500 15px var(--mono);
+}
+.finish-chart svg {
+  width: 100%;
+  cursor: crosshair;
+}
+.finish-chart text {
+  fill: var(--gold);
+}
+.finish-chart input {
+  width: 92%;
+  margin: 0 3% 0 5%;
+  height: 38px;
+  accent-color: var(--gold);
+}
+.finish-chart input:focus-visible {
+  outline-color: white;
+}
+.stats-focus {
+  text-align: center;
+}
+.stats-focus button {
+  border: 1px solid var(--line);
+  font-size: 22px;
+  min-width: 46px;
+}
+.stats-focus button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.stats-focus a {
+  display: inline-block;
+  margin-inline: 5px;
+}
+@media (max-width: 920px) {
+  .stats nav {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .stats-score {
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 22px;
+  }
+  .stats-score div:nth-child(5) {
+    border-left: 0;
+  }
+  .stats-shortcuts {
+    width: 100%;
+    justify-content: start;
+  }
+  .stats-select {
+    gap: 10px;
+  }
+  .stats-split {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .stats-pair,
+  .stats-runs {
+    gap: 20px;
+  }
+  .stats-game {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 680px) {
+  .stats {
+    margin-top: 20px;
+  }
+  .stats-stamp {
+    display: none;
+  }
+  .stats nav a {
+    font-size: 13px;
+    display: grid;
+    align-items: center;
+    padding: 12px 2px;
+  }
+  .stats-select,
+  .stats-tools {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .stats-select label:nth-child(3),
+  .stats-shortcuts,
+  .stats-tools label:only-child,
+  .stats-tools label:has(input) {
+    grid-column: 1/-1;
+  }
+  .stats-shortcuts {
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .stats-caption {
+    font-size: 11px;
+  }
+  .stats-caption button,
+  .stats-shortcuts button {
+    font-size: 12px;
+  }
+  .stats-score {
+    padding: 18px 0;
+  }
+  .stats-score span {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+  .stats-score strong {
+    font-size: clamp(19px, 5.8vw, 30px);
+  }
+  .stats-pair,
+  .stats-runs {
+    grid-template-columns: 1fr;
+  }
+  .stats-game {
+    grid-template-columns: 96px 1fr;
+    font-size: 16px;
+  }
+  .stats-game time {
+    font-size: 11px;
+  }
+  .stats-band {
+    gap: 6px;
+    font-size: 13px;
+  }
+  .stats-band b {
+    font-size: 12px;
+    min-width: 78px;
+  }
+  .stats-band p {
+    font-size: 12px;
+  }
+  .stats-table td,
+  .stats-table th {
+    font-size: clamp(11px, 3vw, 14px);
+    padding: 12px 2px;
+  }
+  .stats-table tbody th {
+    max-width: 28vw;
+    overflow-wrap: anywhere;
+  }
+  .stats-table thead {
+    letter-spacing: 0;
+  }
+  .stats-form {
+    gap: 1px;
+  }
+  .stats-more {
+    display: grid;
+    gap: 0;
+  }
+  .finish-chart {
+    padding: 10px 4px;
+    font-size: 12px;
+  }
+  .finish-chart svg {
+    font-size: 15px;
+  }
+  .stats-focus h3 {
+    font-size: 21px;
+  }
+  .stats-focus {
+    gap: 4px;
+  }
+}
+
+.stats-caption button {
+  white-space: nowrap;
+}
+.stats-table:has(.stats-form) thead th:nth-child(2) {
+  text-align: left;
+}
+.stats-table:has(.stats-form) td:first-child {
+  text-align: left;
+}
+.stats-table tbody tr:focus-within {
+  background: var(--panel);
+}
+@media (max-width: 430px) {
+  .stats-caption {
+    gap: 5px;
+    font-size: 10px;
+  }
+  .stats-table:has(.stats-form) th:nth-child(2) {
+    width: 25%;
+  }
+  .stats-form {
+    max-width: 21vw;
+    overflow: hidden;
+  }
+  .stats-form i {
+    min-width: 0;
+  }
+}

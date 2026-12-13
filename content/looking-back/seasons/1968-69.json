@@ -139,6 +139,15 @@
           "lfch-transfers",
           "lfc-arrowsmith"
         ]
+      },
+      {
+        "personId": "john-ogston",
+        "club": "Doncaster Rovers",
+        "deal": "loan",
+        "note": "Joined Doncaster Rovers on loan in August 1968.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
       }
     ]
   },
@@ -401,6 +410,13 @@
       "url": "https://www.lfchistory.net/games/508",
       "confidence": "high",
       "claims": "Match date, result, line-ups and confirmation that Leeds clinched the title at Anfield."
+    },
+    {
+      "id": "lfc-departures",
+      "label": "Liverpool FC · John Ogston",
+      "url": "https://www.liverpoolfc.com/john-ogston",
+      "confidence": "high",
+      "claims": "John Ogston — Joined Doncaster Rovers on loan in August 1968."
     }
   ],
   "researchNotes": [

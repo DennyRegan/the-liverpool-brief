@@ -1,3 +1,8 @@
+import {rivals} from "./rivals.ts";
+import {managerIds,managersPath} from "./managers.ts";
+import {timeMachineIndex} from "./time-machine.ts";
+import {machinePath} from "../machine-path.ts";
+import {tools, explorePath} from "../explore.ts";
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "../site.ts";
 import { getArticles } from "./articles.ts";
@@ -18,6 +23,11 @@ function liveSeriesPaths(root: string) {
 /** Mirror public page selectors; never scan editorial folders for destinations. */
 export function getPublicSitemap(root = process.cwd(), env = process.env): MetadataRoute.Sitemap {
   const paths = [
+    "/looking-back/anfield","/looking-back/transfers","/looking-back/rivalries","/looking-back/europe","/looking-back/record-book","/library/trails","/players","/looking-back/statistics",
+    ...Array.from(rivals.keys(),slug=>"/looking-back/rivalries/"+slug),
+    managersPath,...managerIds(root).map(id=>managersPath+"/"+id),
+    ...timeMachineIndex().years.map(machinePath),
+    ...Object.keys(tools).map(explorePath),
     "/", "/about", "/articles", "/regan-on-football", "/matchday", "/looking-back", "/looking-back/results", "/library", "/looking-back/your-years", "/looking-back/timeline", "/looking-back/on-this-day", "/looking-back/on-this-day/previous", "/looking-back/biographies", "/looking-back/series", "/looking-back/match-revisited", "/looking-back/features", "/looking-back/seasons", "/calls",
     // The newsletter pages are public only while signup is configured.
     ...(getNewsletterConfig(env) ? ["/newsletter", "/newsletter/privacy"] : []),

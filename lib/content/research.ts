@@ -1,0 +1,143 @@
+import { getWriting } from "./writing.ts";
+import { getLiveLookingBack } from "./looking-back.ts";
+import {
+  getLiveBiographies,
+  getLiveMatchRevisited,
+  getLiveSeriesParts,
+} from "./history.ts";
+import { getSeasons, getSeasonNames } from "./seasons.ts";
+import { managerIds } from "./managers.ts";
+import { getLondonToday } from "./homepage.ts";
+import { fold } from "../library-search.ts";
+import { unified } from "unified";
+import remarkParse from "remark-parse";
+import remarkGfm from "remark-gfm";
+import type { Nodes } from "mdast";
+function plain(n: Nodes): string {
+  return "value" in n
+    ? n.value
+    : "children" in n
+      ? n.children.map(plain).join("")
+      : "";
+}
+const parser = unified().use(remarkParse).use(remarkGfm);
+export function research(now = new Date()) {
+  const today = getLondonToday(now);
+  const text = [
+    ...getWriting()
+      .filter((a) => a.date <= today)
+      .map((a) => ({ ...a, kind: "Articles" })),
+    ...getLiveBiographies(now).map((a) => ({
+      ...a,
+      href: "/looking-back/biographies/" + a.slug,
+      kind: "Biographies",
+    })),
+    ...getLiveLookingBack(now).map((a) => ({
+      ...a,
+      href: "/looking-back/" + a.slug,
+      kind: "On This Day",
+    })),
+    ...getLiveSeriesParts(now).map((a) => ({
+      ...a,
+      href: "/looking-back/series/" + a.seriesSlug + "/" + a.slug,
+      kind: "Series",
+    })),
+    ...getLiveMatchRevisited(now).map((a) => ({
+      ...a,
+      href: "/looking-back/match-revisited/" + a.slug,
+      kind: "Matches",
+    })),
+  ].map(({ title, href, kind, body, date }) => ({
+    title,
+    href,
+    kind,
+    date,
+    lines: parser.parse(body).children.map(plain).filter(Boolean),
+  }));
+  const names = getSeasonNames();
+  return [
+    ...text,
+    ...getSeasons().map((s) => ({
+      title: "Liverpool " + s.season.replace("-", "–"),
+      kind: "Seasons",
+      date: "",
+      href: "/looking-back/seasons/" + s.season,
+      lines: [
+        ...s.overview,
+        ...s.events.flatMap((e) => [e.title, e.detail]),
+        ...s.competitions.map((c) => c.result),
+      ],
+    })),
+    ...managerIds().map((id) => ({
+      title: names[id],
+      kind: "Managers",
+      date: "",
+      href: "/looking-back/managers/" + id,
+      lines: [] as string[],
+    })),
+  ];
+}
+export type DocumentRow = ReturnType<typeof research>[number];
+let stored: { day: string; docs: DocumentRow[] } | undefined;
+export function index() {
+  const day = getLondonToday(new Date());
+  if (stored?.day !== day) stored = { day, docs: research() };
+  return stored.docs;
+}
+export function similar(word: string, name: string) {
+  let a = fold(word),
+    b = fold(name);
+  if (a.length < 4 || Math.abs(a.length - b.length) > 1) return false;
+  if (a.length > b.length) [a, b] = [b, a];
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  return a.length === b.length
+    ? a.slice(i + 1) === b.slice(i + 1) ||
+        (a[i] === b[i + 1] &&
+          a[i + 1] === b[i] &&
+          a.slice(i + 2) === b.slice(i + 2))
+    : a.slice(i) === b.slice(i + 1);
+}
+export function results(
+  docs: DocumentRow[],
+  q: string,
+  kind = "",
+  exact = false,
+) {
+  const phrase = fold(q),
+    words = phrase.split(" ");
+  if (!phrase) return [];
+  const match = (s: string) =>
+    exact ? s.includes(phrase) : words.every((w) => s.includes(w));
+  return docs
+    .flatMap((doc) => {
+      if (kind && doc.kind !== kind) return [];
+      const title = fold(doc.title);
+      let line = "",
+        score = 0;
+      for (const l of doc.lines) {
+        const s = fold(l);
+        if (match(s)) {
+          line = l;
+          score = 1;
+          if (s.includes(phrase)) {
+            score = 2;
+            break;
+          }
+        }
+      }
+      if (!score && !match(title)) return [];
+      return [
+        {
+          title: doc.title,
+          href: doc.href,
+          kind: doc.kind,
+          date: doc.date,
+          line,
+          score:
+            score + (match(title) ? 4 : 0) + (title.startsWith(phrase) ? 4 : 0),
+        },
+      ];
+    })
+    .sort((a, b) => b.score - a.score || b.date.localeCompare(a.date));
+}

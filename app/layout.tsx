@@ -1,3 +1,4 @@
+import {Passage} from "./components/Passage";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Geist, Geist_Mono, Source_Serif_4 } from "next/font/google";
@@ -47,7 +48,33 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         {children}
         {popup && <SenderNewsletterPopup {...popup} />}
-        <footer className="site-footer"><div className="site-width"><p>The Liverpool Brief<span>Independent writing by Denny Regan.</span><span>Artwork includes AI illustrations.</span></p><div className="footer-links"><Link href="/library">Library</Link><Link href="/looking-back/timeline">Timeline</Link><Link href="/about">About</Link><Link href="/calls">Calls</Link>{getNewsletterConfig() && <a href="/newsletter">The Sunday Brief</a>}<a href="mailto:theliverpoolbrief@gmail.com">Get in touch ↗</a></div></div></footer>
+        <footer className="site-footer">
+          <div className="site-width colophon">
+            <p>The Liverpool Brief<span>Independent writing by Denny Regan.</span><span>Artwork includes AI illustrations.</span></p>
+            <nav aria-label="Reading"><b>Reading</b>
+              <Link href="/my-liverpool">My Liverpool</Link>
+              <a href="/offline.html">Offline reading</a>
+              <Link href="/library/research">Full-text search</Link>
+              <Link href="/library">Library</Link>
+              <Link href="/library/trails">Reading trails</Link>
+              <Link href="/library/annual">The 2026 annual</Link>
+              <Link href="/calls">Calls</Link>
+            </nav>
+            <nav aria-label="Club records"><b>Club records</b>
+              <Link href="/looking-back/timeline">Timeline</Link>
+              <Link href="/looking-back/managers">Managers</Link>
+              <Link href="/players">Player directory</Link>
+              <Link href="/looking-back/explore/trophies">Trophy room</Link>
+            </nav>
+            <nav aria-label="Publication"><b>The publication</b>
+              <Link href="/about">About</Link>
+              {getNewsletterConfig() && <a href="/newsletter">The Sunday Brief</a>}
+              <a href="mailto:theliverpoolbrief@gmail.com">Get in touch ↗</a>
+              <a href="#main-content">Back to top ↑</a>
+            </nav>
+          </div>
+        </footer>
+        <Passage/>
         <Analytics />
       </body>
     </html>

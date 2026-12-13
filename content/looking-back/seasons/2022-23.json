@@ -148,6 +148,42 @@
         "sourceIds": [
           "lfch-transfers"
         ]
+      },
+      {
+        "personId": "roberto-firmino",
+        "club": "Free agency",
+        "deal": "released",
+        "note": "Left on expiry of contract.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
+      },
+      {
+        "personId": "naby-keita",
+        "club": "Free agency",
+        "deal": "released",
+        "note": "Left on expiry of contract.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
+      },
+      {
+        "personId": "james-milner",
+        "club": "Free agency",
+        "deal": "released",
+        "note": "Left on expiry of contract.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
+      },
+      {
+        "personId": "alex-oxlade-chamberlain",
+        "club": "Free agency",
+        "deal": "released",
+        "note": "Left on expiry of contract.",
+        "sourceIds": [
+          "lfc-departures"
+        ]
       }
     ]
   },
@@ -230,6 +266,13 @@
       "url": "https://www.liverpoolfc.com/info/mohamed-salah",
       "confidence": "high",
       "claims": "2021–22 league Golden Boot with 23 goals and Playmaker award with 13 assists; scored twice in the March 2023 win over Manchester United."
+    },
+    {
+      "id": "lfc-departures",
+      "label": "Liverpool FC · Contract expiries",
+      "url": "https://www.liverpoolfc.com/news/first-team/461056-liverpool-confirm-premier-league-retained-list-and-departures",
+      "confidence": "high",
+      "claims": "Roberto Firmino, Naby Keïta, James Milner, Alex Oxlade-Chamberlain — Left on expiry of contract."
     }
   ],
   "researchNotes": [

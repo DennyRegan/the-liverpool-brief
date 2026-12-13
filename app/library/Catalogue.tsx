@@ -1,4 +1,8 @@
 "use client";
+import type { SeriesGuide } from "@/lib/series-progress";
+import { SeriesShortcut } from "../components/SeriesReader";
+import { ReadingShelf } from "./ReadingShelf";
+import { usePreference } from "@/app/components/TypeSize";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useReadingList, Save } from "@/app/components/Save";
@@ -18,8 +22,16 @@ const groups = [
   "Timeline",
   "Saved",
 ];
-export function Catalogue({ rows }: { rows: LibraryRow[] }) {
-  const saved = useReadingList().filter((url) => rows.some((r) => r.href === url));
+export function Catalogue({
+  rows,
+  guides,
+}: {
+  rows: LibraryRow[];
+  guides: SeriesGuide[];
+}) {
+  const saved = useReadingList().filter((url) =>
+    rows.some((r) => r.href === url),
+  );
   const [query, setQuery] = useState(""),
     [group, setGroup] = useState("All"),
     [limit, setLimit] = useState(20);
@@ -45,6 +57,19 @@ export function Catalogue({ rows }: { rows: LibraryRow[] }) {
     if (g !== "All") url.searchParams.set("section", g);
     history.replaceState(null, "", url.href);
   }
+  const [raw, store] = usePreference("tlb.topics");
+  const topics = raw.split("\n").filter(Boolean);
+  const term = query.trim();
+  const following = topics.includes(term);
+  const recommended = topics.length
+    ? rows
+        .filter(
+          (row) =>
+            !saved.includes(row.href) &&
+            topics.some((t) => findRows([row], t).length),
+        )
+        .slice(0, 5)
+    : [];
   const entries = findRows(rows, query);
   const results =
     group === "Saved"
@@ -77,6 +102,15 @@ export function Catalogue({ rows }: { rows: LibraryRow[] }) {
               onChange={(e) => change(e.target.value, group)}
             />
           </label>
+          <Link className="tool-link" href="/looking-back/explore/finder">
+            Search match results →
+          </Link>
+          <Link
+            className="tool-link"
+            href={"/library/research?q=" + encodeURIComponent(query)}
+          >
+            Search full text →
+          </Link>
           <div className="subjects">
             Try{" "}
             {["Dalglish", "Istanbul", "1976–77"].map((q) => (
@@ -88,9 +122,60 @@ export function Catalogue({ rows }: { rows: LibraryRow[] }) {
         </div>
         <Print plate="annuals" />
       </div>
+      <div className="shelf-topics">
+        {term && (
+          <button
+            aria-pressed={following}
+            onClick={() =>
+              store(
+                (following
+                  ? topics.filter((t) => t !== term)
+                  : [term, ...topics]
+                ).join("\n"),
+              )
+            }
+          >
+            {following ? "Unfollow" : "Follow"} “{term}” on this browser
+          </button>
+        )}
+        {topics.length > 0 && (
+          <>
+            <p>
+              Following ·{" "}
+              {topics.map((t) => (
+                <button key={t} onClick={() => change(t, "All")}>
+                  {t} →
+                </button>
+              ))}
+            </p>
+            {!!recommended.length && (
+              <details>
+                <summary>From your interests</summary>
+                {recommended.map((r) => (
+                  <p key={r.href}>
+                    <Link href={r.href}>{r.title} →</Link>
+                  </p>
+                ))}
+              </details>
+            )}
+          </>
+        )}
+      </div>
+      {!term && group === "All" && (
+        <>
+          <ReadingShelf rows={rows} />
+          {guides.map((g) => (
+            <SeriesShortcut key={g.href} guide={g} />
+          ))}
+        </>
+      )}
       <nav aria-label="Library sections" className="library-tabs">
         {groups.map((g) => (
-          <button key={g} aria-pressed={group === g} onClick={() => change(query, g)}>
+          <button
+            key={g}
+            aria-pressed={group === g}
+            onClick={() => change(query, g)}
+          >
             {g}
             {g === "Saved" ? " (" + saved.length + ")" : ""}
           </button>
@@ -128,7 +213,12 @@ export function Catalogue({ rows }: { rows: LibraryRow[] }) {
           )}
         </div>
         <aside>
-          <h2>Ways into the archive</h2>
+          <h2>Explore the collection</h2>
+          <Link href="/my-liverpool">My Liverpool →</Link>
+          <Link href="/looking-back/managers">Managers →</Link>
+          <Link href="/players">Player directory →</Link>
+          <Link href="/library/trails">Reading trails →</Link>
+          <Link href="/library/annual">The 2026 annual →</Link>
           <Link href="/looking-back/your-years">
             <Print plate="family" small />
             Your Liverpool years →

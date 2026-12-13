@@ -1,3 +1,4 @@
+import { Today } from "@/app/components/Today";
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { HistoryHeader } from "@/app/components/HistoryHeader";
@@ -34,6 +35,7 @@ export default function OnThisDayPage() {
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
       <HistoryHeader plate="annuals" title="On This Day" standfirst={thisWeek.length ? `This week · ${week.range}` : "Anniversaries from Liverpool’s history."} />
+      <Today/>
       {thisWeek.length ? <PieceList pieces={thisWeek} /> : previousWeeks.slice(0, 2).map(group =>
         <section className="history-decade" key={group.sunday}>
           <h2 className="history-decade-heading">{group.heading}</h2>

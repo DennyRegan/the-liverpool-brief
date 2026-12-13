@@ -125,7 +125,8 @@ export function Years({ rows }: { rows: Year[] }) {
         </button>
         <button onClick={() => window.print()}>Print keepsake</button>
       </div>
-      <Link className="birthday-link" href="/looking-back/results#day">Find the league game closest to your birthday →</Link>
+      <Link className="tool-link" href="/looking-back/explore/lifetime">Calculate my lifetime league record →</Link>
+        <Link className="birthday-link" href="/looking-back/results#day">Find the league game closest to your birthday →</Link>
       <div className="year-spread">
         <section>
           <h2>{cursor === start ? "Where you came in" : "Your season book"}</h2>
