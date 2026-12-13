@@ -115,8 +115,15 @@ body main:has(.type-size[aria-pressed="true"]) :is(.ha-body, .article-body, .art
 }
 .book-search input {
   font-size: 17px;
-  width: 100%;
+  flex: 1 1 0;
   min-width: 0;
+}
+.book-search svg,
+.book-search button {
+  flex: none;
+}
+.book-search button {
+  white-space: nowrap;
 }
 .subjects,
 .library-tabs {
@@ -448,6 +455,9 @@ body .ha-page .match-title .ha-headline {
 }
 .scorecard a:hover {
   color: #f1cd94;
+}
+.scorecard a:focus-visible {
+  outline-color: currentColor;
 }
 .career {
   margin: 24px auto 0;
@@ -830,6 +840,12 @@ body .ha-page:not(.sm-sheet) .story-title + .ha-body {
 body:has(.night-read[aria-pressed=true]),body:has(.night-read[aria-pressed=true]) main{--background:#171d24;--foreground:#f4eee0;--line:#52585f;--panel:#26303b;--muted:#c7c5bf;--accent:#ff9999;--accent-dark:#ffacac;--ha-rule:#59616a;color-scheme:dark;background:var(--background);color:var(--foreground)}
 body:has(.night-read[aria-pressed=true]) :is(.ha-body,.ha-headline,.article-body,.article-body p,.ha-body p,.ha-standfirst,.ha-body h2,.ha-body h3,.ha-dateline,.ha-head,.ha-kicker,.longread h1){color:var(--foreground)}
 body:has(.night-read[aria-pressed=true]) .night-read[aria-pressed=true]{text-decoration:underline}
+body:has(.night-read[aria-pressed=true]) .scorecard :is(small, a:hover, a:focus-visible) {
+  color: inherit;
+}
+body:has(.night-read[aria-pressed=true]) .scorecard a:hover {
+  text-decoration-thickness: 2px;
+}
 }
 .shelf-topics{margin-block:12px;font-size:14px}
 .shelf-topics button,.shelf-topics a{color:var(--accent);padding:8px 10px 8px 0;font-weight:600}

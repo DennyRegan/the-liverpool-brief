@@ -91,7 +91,7 @@
 .back-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-dark); font-size: 12px; }
 .reading-page h1 { font-size: var(--headline-reading); line-height: 1.15; margin-bottom: 16px; }
 .reading-page > .article-meta { margin-bottom: 28px; }
-.historical-date { color: var(--muted); font-size: 12px; line-height: 1.6; margin: -16px 0 26px; }
+.historical-date { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 8px 0 26px; }
 .article-body { font-size: 19px; line-height: 1.8; }
 .article-body p { margin-bottom: 22px; }
 .article-body h2 { font-size: 27px; line-height: 1.3; margin-top: 34px; }

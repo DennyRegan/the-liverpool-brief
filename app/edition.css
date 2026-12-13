@@ -651,6 +651,9 @@ main.hub #records nav a {
     margin: 0 0 18px;
     gap: 0;
   }
+  .people-edition .edition-title {
+    gap: 6px 16px;
+  }
   main.hub #records nav {
     gap: 0 12px;
   }
