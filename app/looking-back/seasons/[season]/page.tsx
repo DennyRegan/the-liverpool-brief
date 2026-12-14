@@ -1,4 +1,5 @@
-import {exhibitionEnabled} from "@/lib/exhibition/season";
+import { featuredMuseum } from "@/lib/exhibition/published";
+import { MuseumEntrance } from "@/app/components/MuseumInvitation";
 import { directoryPlayerIds } from "@/lib/content/directory";
 import {LeagueRun} from "@/app/components/LeagueRun";
 import { BIOGRAPHIES_PATH, getLiveBiographies } from "@/lib/content/history";
@@ -66,6 +67,7 @@ export default async function SeasonPage({ params }: Params) {
     ...getLiveBiographies().filter(b => season.managerIds.includes(b.slug))
       .map(b => ({ href: BIOGRAPHIES_PATH + "/" + b.slug, title: b.title })),
   ];
+  const museum = featuredMuseum();
   const hasMap = getSeasonMapSeasons().includes(season.season);
   const dealLabel = { permanent: "", loan: "loan", free: "free transfer", released: "released", retired: "retired" } as const;
   const transferLine = (t: LookingBackSeason["transfers"]["in"][number]) =>
@@ -80,7 +82,7 @@ export default async function SeasonPage({ params }: Params) {
       <h1>Liverpool <em>{seasonLabel(season.season)}</em></h1>
       <p>Managed by {season.managerIds.map((id,i)=><span key={id}>{i>0?" and ":""}<Link href={"/looking-back/managers/"+id}>{name(id)}</Link></span>)}.{season.managerNote?" "+season.managerNote:""}</p>
       </header><RecordStrip rows={all} index={index}/></div>
-      {exhibitionEnabled(slug)&&<p className="season-map-link"><a href={SEASONS_PATH+"/"+slug+"/exhibition"}>Enter the season exhibition →</a></p>}
+      {museum?.id === slug && <MuseumEntrance museum={museum} />}
       {hasMap && <p className="season-map-link"><Link href={seasonMapPath(season.season)}>The season on a map, game by game <span aria-hidden="true">→</span></Link></p>}
 
       <nav className="season-contents" aria-label="In this season">

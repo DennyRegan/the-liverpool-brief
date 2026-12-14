@@ -6,6 +6,7 @@ import { seasonName } from "@/lib/league";
 type Person = { name: string; slug: string; profile: boolean };
 export type IndexRow = {
   id: string;
+  museum?: string;
   managers: Person[];
   note?: string;
   division: string;
@@ -198,6 +199,11 @@ export function Index({ rows }: { rows: IndexRow[] }) {
                   </span>
                   <span aria-hidden="true">→</span>
                 </Link>
+                {row.museum && (
+                  <Link className="campaign-museum" href={row.museum}>
+                    Enter the {seasonName(row.id)} Museum <span aria-hidden="true">→</span>
+                  </Link>
+                )}
                 {manager && row.note && <p className="roles-note">{row.note}</p>}
               </li>
             ))}

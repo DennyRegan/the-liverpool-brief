@@ -1,3 +1,5 @@
+import { MuseumInvitation } from "@/app/components/MuseumInvitation";
+import { featuredMuseum } from "@/lib/exhibition/published";
 import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -59,6 +61,7 @@ export default function Home() {
             alt="An illustrated view of supporters walking between terraced houses towards Anfield"
           />
         </section>
+        <MuseumInvitation museum={featuredMuseum()} illustrated />
         <nav className="home-fold" aria-label="Explore the club">
           {sections.slice(1).map((s, i) => (
             <Link key={s.href} href={s.href}>

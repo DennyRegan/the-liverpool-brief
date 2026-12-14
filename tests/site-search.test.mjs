@@ -1,8 +1,18 @@
+import { cpSync, mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { featuredMuseum } from "../lib/exhibition/published.ts";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { research } from "../lib/content/research.ts";
 import { siteSearch, destinations } from "../lib/content/site-search.ts";
-import { searchDate, finderFilters, quoted } from "../lib/library-search.ts";
+import { getLibrary, museumRows } from "../lib/content/library.ts";
+import {
+  findRows,
+  searchDate,
+  finderFilters,
+  quoted,
+} from "../lib/library-search.ts";
 
 const now = new Date("2026-12-13T12:00:00Z");
 const docs = research(now);
@@ -82,4 +92,57 @@ test("Finder splits combined supporter queries without losing the club", () => {
   );
   assert.equal(query("Everton 1986").until, "1986-12-31");
   assert.equal(query("Munich 1860").club, "Munich 1860");
+});
+
+test("The released museum leads Library and destination searches once", () => {
+  const rows = getLibrary(now);
+  const href = "/looking-back/seasons/1976-77/exhibition";
+
+  for (const q of [
+    "Museum",
+    "Liverpool Museum",
+    "The Liverpool Brief Museum",
+    "1976–77 Museum",
+    "1976-77",
+    "1977 European Cup",
+    "“Liverpool Museum”",
+  ]) {
+    assert.equal(findRows(rows, q)[0].href, href, q);
+    assert.equal(destinations(q)[0][0], href, q);
+    const links = [
+      ...destinations(q).map(([url]) => url),
+      ...search(q).map((h) => h.href),
+    ];
+    assert.equal(links.filter((url) => url === href).length, 1, q);
+  }
+  assert.ok(
+    destinations("Museum").some(([url]) => url === "/looking-back/transfers"),
+  );
+  assert.equal(
+    destinations("Transfer museum")[0][0],
+    "/looking-back/transfers",
+  );
+  assert.deepEqual(destinations(""), []);
+  assert.deepEqual(destinations("museum-xyz-no-match"), []);
+});
+
+test("A partial or withdrawn release has no entrance or search record", (t) => {
+  const root = mkdtempSync(join(tmpdir(), "museum-visibility-"));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const folder = "content/exhibitions/1976-77/";
+  const games = "content/looking-back/season-maps/1976-77/games.json";
+  const copy = (file) => cpSync(file, join(root, file));
+  const hidden = () => {
+    assert.equal(featuredMuseum(root), undefined);
+    assert.deepEqual(museumRows(root), []);
+  };
+  hidden();
+  copy(folder + "release.json");
+  hidden();
+  copy(folder + "approved.json");
+  hidden();
+  copy(games);
+  assert.equal(museumRows(root).length, 1);
+  rmSync(join(root, folder, "release.json"));
+  hidden();
 });

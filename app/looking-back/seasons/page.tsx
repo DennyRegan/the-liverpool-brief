@@ -1,3 +1,5 @@
+import { featuredMuseum } from "@/lib/exhibition/published";
+import { MuseumEntrance } from "@/app/components/MuseumInvitation";
 import { Index } from "./Index";
 import { getLiveBiographies } from "@/lib/content/history";
 import Link from "next/link";
@@ -16,6 +18,7 @@ export const metadata = socialMetadata(
 );
 
 export default function SeasonsPage() {
+  const museum = featuredMuseum();
   const seasons = getSeasons();
   const names = getSeasonNames();
   const profiles = new Set(getLiveBiographies().map((b) => b.slug));
@@ -30,6 +33,7 @@ export default function SeasonsPage() {
           standfirst="Liverpool season by season."
           count={plural(seasons.length, "season")}
         />
+        {museum && <MuseumEntrance museum={museum} />}
         <Link className="first-memory" href="/looking-back/your-years">
           <span>Your Liverpool years</span>
           <span>Explore the honours, players and matches since your first season →</span>
@@ -41,6 +45,7 @@ export default function SeasonsPage() {
         <Index
           rows={seasons.map((s) => ({
             id: s.season,
+            museum: museum?.id === s.season ? museum.href : undefined,
             managers: s.managerIds.map(person),
             note: s.managerNote,
             division: names[s.league.competitionId],

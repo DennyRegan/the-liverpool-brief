@@ -1,9 +1,15 @@
 import { sections } from "../navigation.ts";
 import { getNewsletterConfig } from "../newsletter-config.ts";
-import { findRows, fold, quoted, searchDate } from "../library-search.ts";
+import {
+  findRows,
+  fold,
+  isDestinationAlias,
+  quoted,
+  searchDate,
+} from "../library-search.ts";
 import { gamePath } from "../league.ts";
 import { directory } from "./directory.ts";
-import { getLibrary } from "./library.ts";
+import { getLibrary, museumRows } from "./library.ts";
 import { getLondonToday } from "./homepage.ts";
 import { getResultArchive } from "./league.ts";
 import { results, type DocumentRow } from "./research.ts";
@@ -45,6 +51,11 @@ export function destinations(q: string, exact = quoted(q)) {
       ? text.includes(phrase)
       : phrase.split(" ").every((w) => text.includes(w));
   });
+  for (const row of findRows(museumRows(), q, exact)) {
+    const link = [row.href, row.title];
+    if (isDestinationAlias(row, phrase)) tools.unshift(link);
+    else tools.push(link);
+  }
   return [...tools, ...playerLinks(phrase)];
 }
 
@@ -84,7 +95,8 @@ export function siteSearch(
     }
   }
   for (const row of findRows(catalogue(now), q, exact)) {
-    if (seen.has(row.href)) continue;
+    // Catalogue destinations already appear above the passages.
+    if (row.destinationAliases || seen.has(row.href)) continue;
     hits.push({
       title: row.title,
       kind: row.group + " · " + row.detail,

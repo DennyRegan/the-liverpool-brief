@@ -1,3 +1,4 @@
+import { featuredMuseum } from "../exhibition/published.ts";
 import { opponentIndex } from "./league.ts";
 import { gamePath, rivalPath, seasonName } from "../league.ts";
 import { getConnectedPieces } from "./related.ts";
@@ -10,13 +11,39 @@ import { getLondonToday } from "./homepage.ts";
 import { playerName } from "./player-names.ts";
 import { opponentName } from "./opponents.ts";
 
+export type LibraryRow = {
+  group: string;
+  title: string;
+  href: string;
+  detail: string;
+  keywords: string;
+  destinationAliases?: string[];
+};
+
+export function museumRows(root = process.cwd()): LibraryRow[] {
+  const museum = featuredMuseum(root);
+  if (!museum) return [];
+  const detail = "1977 European Cup";
+  return [{
+    group: "Seasons",
+    title: museum.name + " · " + museum.title,
+    href: museum.href,
+    detail,
+    keywords: "season exhibition Kop Wembley Rome",
+    destinationAliases: [
+      "Museum", "Liverpool Museum", museum.name, museum.title,
+      museum.year + " Museum", museum.year, detail,
+    ],
+  }];
+}
+
 export function getLibrary(now = new Date()) {
   const people = getSeasonNames();
   const matches = new Map(getLiveMatchRevisited(now).map((m) => [m.slug, m]));
   const bios = new Map(getLiveBiographies(now).map((b) => [b.slug, b]));
   const records = new Map(getSeasons().map((s) => [s.season, s]));
   const { moments, league } = getTimeline(now);
-  const rows = getConnectedPieces(now).map((p) => {
+  const rows: LibraryRow[] = getConnectedPieces(now).map((p) => {
     const id = p.href.split("/").at(-1)!;
     const match = p.kind === "Match Revisited" ? matches.get(id) : undefined;
     const bio = p.kind === "Biography" ? bios.get(id) : undefined;
@@ -104,6 +131,5 @@ export function getLibrary(now = new Date()) {
       detail: r.division,
       keywords: "fixtures scores",
     });
-  return rows;
+  return rows.concat(museumRows());
 }
-export type LibraryRow = ReturnType<typeof getLibrary>[number];

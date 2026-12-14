@@ -123,7 +123,7 @@ function Cover({
     <>
       <div className="ex-cover">
         <div className="ex-cover-type">
-          <p className="ex-tag">The Liverpool Brief · Season museum</p>
+          <p className="ex-tag">The Liverpool Brief Museum</p>
           <h1>
             Liverpool <em>1976–77</em>
           </h1>
@@ -232,7 +232,7 @@ export function Exhibition({
       case "contents":
         return (
           <>
-            <h1 className="ex-title">Exhibition index</h1>
+            <h1 className="ex-title">Museum index</h1>
             <Resume c={c} />
             <Index c={c} />
           </>
@@ -271,14 +271,14 @@ export function Exhibition({
   return (
     <div className="ex">
       <a href="#main-content" className="skip-link">
-        Skip to exhibition
+        Skip to museum
       </a>
       <header className="ex-head">
         <Link prefetch={false} className="ex-brand" href="/">
           The Liverpool <em>Brief</em>
         </Link>
         <a className="ex-year" href={target("cover")}>
-          {season.replace("-", "–")}
+          <span className="sr-only">Museum cover · Liverpool </span>{season.replace("-", "–")}
         </a>
         {seq ? (
           <a href={target("match", String(current))}>Show full record ↗</a>
@@ -287,7 +287,7 @@ export function Exhibition({
             <a className="ex-original" href={"/looking-back/seasons/" + season}>
               Season page ↗
             </a>
-            <a href={target("contents")}>Exhibition index</a>
+            <a href={target("contents")}>Museum index</a>
           </>
         )}
       </header>
@@ -300,8 +300,8 @@ export function Exhibition({
         {c && view === "read" && entry?.id === "c10" && <ReadingLinks entries={c.pack.entries.filter(e => e.id === "u16")} />}
       </main>
       {c && view !== "cover" && view !== "contents" && view !== "read" && (
-        <nav aria-label="Exhibition" className="ex-bottom">
-          <a href={target("contents")}>← Exhibition index</a>
+        <nav aria-label="Museum" className="ex-bottom">
+          <a href={target("contents")}>← Museum index</a>
           <Resume c={c} />
           <a href={target("cover")}>Cover ↑</a>
         </nav>

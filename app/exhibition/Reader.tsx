@@ -276,7 +276,7 @@ function Page({ entry, pack, names }: Props) {
               {next.title}
             </a>
           ) : (
-            <a href={link("contents")}>Exhibition index ↑</a>
+            <a href={link("contents")}>Museum index ↑</a>
           )}
         </nav>
       )}

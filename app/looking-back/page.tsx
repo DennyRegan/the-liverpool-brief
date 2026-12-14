@@ -1,3 +1,5 @@
+import { MuseumInvitation } from "@/app/components/MuseumInvitation";
+import { featuredMuseum } from "@/lib/exhibition/published";
 import Link from "next/link";
 import { Plate, Pages } from "../components/Edition";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -33,6 +35,7 @@ export const metadata = socialMetadata(
 export default function LookingBackHub() {
   const now = new Date(),
     day = getLondonToday(now);
+  const museum = featuredMuseum();
   const books = hubBooks(now);
   const people = getLiveBiographies(now);
   const matchRevisited = getLiveMatchRevisited(now);
@@ -64,6 +67,7 @@ export default function LookingBackHub() {
             <Pages
               label="Explore club history"
               items={[
+                ...(museum ? [[museum.href, "The Museum"] as const] : []),
                 [SEASONS_PATH, "Season by season"],
                 ["/looking-back/time-machine/1988", "Liverpool Time Machine"],
                 ["/looking-back/managers", "Managerial eras"],
@@ -81,6 +85,7 @@ export default function LookingBackHub() {
           <a href="#matches">Match Revisited</a>
           <a href="#today">On This Day</a>
         </nav>
+        <MuseumInvitation museum={museum} />
         <section id="books">
           <div className="hub-head">
             <h2>Featured series</h2>

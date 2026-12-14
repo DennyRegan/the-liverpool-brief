@@ -49,6 +49,10 @@ export function datePhrases(day: string) {
   ];
 }
 
+export function isDestinationAlias(row: LibraryRow, phrase: string) {
+  return row.destinationAliases?.some((alias) => fold(alias) === phrase);
+}
+
 export function findRows(
   rows: LibraryRow[],
   query: string,
@@ -71,6 +75,7 @@ export function findRows(
         ? 1
         : 0;
     }
+    if (isDestinationAlias(row, phrase)) return 6;
     if (title.startsWith(phrase)) return 5;
     if (title.includes(phrase)) return 4;
     if (detail.includes(phrase)) return 3;

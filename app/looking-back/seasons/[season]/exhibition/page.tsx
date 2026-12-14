@@ -23,7 +23,7 @@ export async function generateMetadata({
   if (!exhibitionEnabled(season)) notFound();
   const { view, id, panel } = await searchParams;
   const labels: Record<string, string> = {
-    contents: "Exhibition index",
+    contents: "Museum index",
     record: "Fixtures and timeline",
     race: "Championship race",
     europe: "European Cup route",
@@ -32,7 +32,7 @@ export async function generateMetadata({
     people: "Squad and transfers",
     museum: "Collection and evidence",
   };
-  let title = Object.hasOwn(labels, view) ? labels[view] : "Season exhibition";
+  let title = Object.hasOwn(labels, view) ? labels[view] : "";
   if (view === "read" || view === "person") {
     const c = collection(season, fixtures(season));
     title =
@@ -50,7 +50,7 @@ export async function generateMetadata({
   if (view === "days" && /^1977-05-2[1-5]$/.test(id))
     title += " · " + id.slice(-2) + " May";
   const path = "/looking-back/seasons/" + season + "/exhibition";
-  const metadata = socialMetadata(title + " · Liverpool 1976–77 | The Liverpool Brief",
+  const metadata = socialMetadata((title ? title + " · " : "") + "Liverpool 1976–77 | The Liverpool Brief Museum",
     "Explore Liverpool’s 1976–77 season through ten chapters, all 62 fixtures, the championship race and the journey from Wembley to Rome.", path);
   return view && view !== "cover" ? { ...metadata, robots: { index: false, follow: true } } : metadata;
 }

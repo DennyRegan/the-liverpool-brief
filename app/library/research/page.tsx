@@ -106,7 +106,7 @@ export default async function Research({
         {tools.length > 0 && (
           <nav aria-label="Matching destinations">
             {tools.map(([href, label]) => (
-              <a key={href} href={href}>
+              <a key={href} href={href} className="text-balance">
                 {label} →
               </a>
             ))}
