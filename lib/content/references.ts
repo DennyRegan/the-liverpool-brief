@@ -90,6 +90,20 @@ export function chapterReferences(
   slug: string,
   id?: string,
 ): Reference[] {
+  if (series === "the-shankly-revolution") {
+    switch (slug) {
+      case "who-picks-the-team":
+        return profileReference("bill-shankly");
+      case "a-place-in-the-first-division":
+        return [...seasonRecords("1962-63"), ...seasonRecords("1963-64")];
+      case "a-club-in-colour":
+        return [...seasonRecords("1963-64"), ...seasonRecords("1964-65")];
+      case "what-the-fog-concealed":
+        return [...seasonRecords("1966-67"), ...seasonRecords("1967-68")];
+      case "the-man-to-replace":
+        return [...seasonRecords(id), ...seasonRecords("1974-75")];
+    }
+  }
   if (series === "klopps-liverpool") {
     if (slug === "the-inheritance")
       return [
