@@ -6,6 +6,7 @@ import {
   readingShelf,
   type Place,
 } from "@/lib/reading-progress";
+import { readingRow } from "@/lib/library-search";
 import { readPreference } from "../components/preferences";
 import type { LibraryRow } from "@/lib/content/library";
 
@@ -16,7 +17,8 @@ export function ReadingShelf({ rows }: { rows: LibraryRow[] }) {
   const [message, say] = useState("");
   useEffect(() => {
     function refresh() {
-      setItems(readingShelf(rows, readPreference));
+      const shelf = readingShelf(rows, readPreference);
+      setItems(shelf.map(({ row, place }) => ({ row: readingRow(row), place })));
       setPaused(!!readPreference(pauseKey));
     }
     refresh();

@@ -1,3 +1,4 @@
+import { momentReports } from "@/lib/content/season-moments";
 import { featuredMuseum } from "@/lib/exhibition/published";
 import { MuseumEntrance } from "@/app/components/MuseumInvitation";
 import { directoryPlayerIds } from "@/lib/content/directory";
@@ -67,6 +68,7 @@ export default async function SeasonPage({ params }: Params) {
     ...getLiveBiographies().filter(b => season.managerIds.includes(b.slug))
       .map(b => ({ href: BIOGRAPHIES_PATH + "/" + b.slug, title: b.title })),
   ];
+  const reports = momentReports(season, names);
   const museum = featuredMuseum();
   const hasMap = getSeasonMapSeasons().includes(season.season);
   const dealLabel = { permanent: "", loan: "loan", free: "free transfer", released: "released", retired: "retired" } as const;
@@ -122,10 +124,18 @@ export default async function SeasonPage({ params }: Params) {
       {season.events.length > 0 && <section aria-labelledby="events">
         <h2 id="events" className="season-heading">Moments</h2>
         <ul className="season-list">
-          {season.events.map(e => <li key={e.id}>
-            <strong>{e.title}</strong>{e.date && <span className="season-date"> · {formatDate(e.date)}</span>}
-            <span className="season-detail">{e.detail}{citations(e.sourceIds)}</span>
-          </li>)}
+          {season.events.map(e => {
+            const report = reports.get(e.id);
+            return <li key={e.id}>
+              <strong>{e.title}</strong>{e.date && <span className="season-date"> · {formatDate(e.date)}</span>}
+              <span className="season-detail">{e.detail}{citations(e.sourceIds)}</span>
+              {report && (
+                <Link className="moment-report" href={report.href}>
+                  Match Revisited · {report.title} <span aria-hidden="true">→</span>
+                </Link>
+              )}
+            </li>;
+          })}
         </ul>
       </section>}
 

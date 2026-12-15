@@ -1,4 +1,9 @@
 import type { LibraryRow } from "./content/library.ts";
+// Keep catalogue and search titles intact outside personal reading lists.
+export function readingRow(row: LibraryRow): LibraryRow {
+  return row.reading ? { ...row, ...row.reading } : row;
+}
+
 export function fold(s: string) {
   return s
     .normalize("NFD")

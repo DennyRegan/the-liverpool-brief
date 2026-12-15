@@ -2,7 +2,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Year } from "@/lib/content/years";
-import { honoursFor } from "@/lib/years";
+import { usePreference } from "@/app/components/preferences";
+import { firstSeasonKey, honoursFor, openingSeason } from "@/lib/years";
 import { Print } from "@/app/components/Print";
 
 function Person({ person }: { person: Year["managers"][number] }) {
@@ -13,17 +14,14 @@ function Person({ person }: { person: Year["managers"][number] }) {
   );
 }
 export function Years({ rows }: { rows: Year[] }) {
-  const initial = Math.max(
-    0,
-    rows.findIndex((y) => y.id === "1987-88"),
-  );
+  const [saved] = usePreference(firstSeasonKey);
+  const initial = openingSeason(rows);
   const [start, setStart] = useState(initial),
     [cursor, setCursor] = useState(initial);
   const [copied, setCopied] = useState(false);
   useEffect(() => {
     function restore() {
-      const index = rows.findIndex((y) => y.id === location.hash.slice(1));
-      const i = index < 0 ? initial : index;
+      const i = openingSeason(rows, location.hash.slice(1), saved);
       setStart(i);
       setCursor(i);
       setCopied(false);
@@ -31,7 +29,7 @@ export function Years({ rows }: { rows: Year[] }) {
     restore();
     window.addEventListener("hashchange", restore);
     return () => window.removeEventListener("hashchange", restore);
-  }, [rows, initial]);
+  }, [rows, saved]);
   const years = rows.slice(start),
     first = rows[start],
     focus = rows[cursor],

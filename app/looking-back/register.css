@@ -160,7 +160,22 @@
 .goal-line span{color:var(--foreground)}
 @media(max-width:620px){.goal-line{grid-template-columns:22px 1fr 68px 22px;font-size:14px;gap:6px}.goal-line i{display:none}}
 .personal-band{background:#171f2b;color:#faf6eb;padding:clamp(18px,3vw,40px);margin-bottom:25px}
-.register .personal-band :is(a,small){color:#f1ca8d}
+.register .personal-band small { color: #f1ca8d; }
+.register.personal-edition .personal-band a {
+  color: var(--background);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  display: inline-block;
+  padding-block: 10px;
+}
+.register .personal-band a:hover { text-decoration-thickness: 2px; }
+.register .personal-band a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.personal-edition .saved-fixture {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
 .register .reg-grid button{font-size:14px;text-decoration:underline;min-height:44px}
 .register .reg-controls label{min-width:0}
 .register .reg-controls select{max-width:100%;text-overflow:ellipsis}

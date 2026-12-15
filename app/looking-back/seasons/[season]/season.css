@@ -10,6 +10,14 @@
 .season-list { list-style: none; margin: 0; padding: 0; }
 .season-list li { border-bottom: 1px solid var(--line); padding: 10px 0; font: 400 18px/1.5 var(--lb-body); max-width: 62ch; overflow-wrap: anywhere; }
 .season-list a { color: var(--accent-dark); text-underline-offset: 3px; }
+.season-list .moment-report {
+  display: inline-block;
+  padding-block: 10px;
+  min-height: 44px;
+  font: 600 15px/1.5 var(--font-geist-sans);
+  text-decoration: underline;
+}
+.season-list .moment-report:hover { text-decoration-thickness: 2px; }
 .season-date { color: var(--muted); }
 .season-detail { display: block; margin-top: 2px; }
 .season-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 36px 0 8px; border-top: 1px solid var(--foreground); padding-top: 8px; }

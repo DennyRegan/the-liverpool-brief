@@ -7,7 +7,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useReadingList, Save } from "@/app/components/Save";
 import { Print } from "@/app/components/Print";
-import { findRows } from "@/lib/library-search";
+import { findRows, readingRow } from "@/lib/library-search";
 import type { LibraryRow } from "@/lib/content/library";
 
 const groups = [
@@ -75,7 +75,9 @@ export function Catalogue({
   const entries = findRows(rows, query);
   const results =
     group === "Saved"
-      ? saved.flatMap((url) => entries.filter((r) => r.href === url))
+      ? saved
+          .flatMap((url) => entries.filter((r) => r.href === url))
+          .map(readingRow)
       : entries.filter((r) => group === "All" || group === r.group);
   return (
     <>

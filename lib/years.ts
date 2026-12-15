@@ -1,4 +1,14 @@
 import type { Year } from "./content/years.ts";
+export const firstSeasonKey = "tlb.firstSeason";
+
+export function openingSeason(rows: Pick<Year, "id">[], fragment = "", saved = "") {
+  for (const id of [fragment, saved, "1987-88"]) {
+    const index = rows.findIndex((row) => row.id === id);
+    if (index !== -1) return index;
+  }
+  return 0;
+}
+
 export function honoursFor(years: Year[]) {
   const honours = new Map<string, { key: string; label: string; wins: Year[] }>();
   for (const year of years)

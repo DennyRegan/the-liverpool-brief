@@ -1,6 +1,6 @@
 import { featuredMuseum } from "../exhibition/published.ts";
 import { opponentIndex } from "./league.ts";
-import { gamePath, rivalPath, seasonName } from "../league.ts";
+import { dateName, gamePath, rivalPath, seasonName } from "../league.ts";
 import { getConnectedPieces } from "./related.ts";
 import { getArticles } from "./articles.ts";
 import { isReganOnFootball } from "./regan-on-football.ts";
@@ -18,6 +18,7 @@ export type LibraryRow = {
   detail: string;
   keywords: string;
   destinationAliases?: string[];
+  reading?: { title: string; detail: string };
 };
 
 export function museumRows(root = process.cwd()): LibraryRow[] {
@@ -56,18 +57,23 @@ export function getLibrary(now = new Date()) {
           : p.kind === "On This Day"
             ? "On This Day"
             : "Writing";
+    const fixture = match
+      ? [match.competition, "Liverpool " + match.scoreline + " " + match.opponent]
+      : [];
     const detail = match
-      ? [
-          match.eventDate.slice(0, 4),
-          match.competition,
-          "Liverpool " + match.scoreline + " " + match.opponent,
-        ].join(" · ")
+      ? [match.eventDate.slice(0, 4), ...fixture].join(" · ")
       : bio
         ? [bio.historicalPeriod, bio.role].filter(Boolean).join(" · ")
         : [p.kind, p.season?.replace("-", "–")].filter(Boolean).join(" · ");
     return {
       group,
       title: p.title,
+      reading: match
+        ? {
+            title: match.headline ?? match.title,
+            detail: [dateName(match.eventDate), ...fixture].join(" · "),
+          }
+        : undefined,
       href: p.href,
       detail,
       keywords: [

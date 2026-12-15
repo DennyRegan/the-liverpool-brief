@@ -6,7 +6,8 @@ import { ReadingShelf } from "../library/ReadingShelf";
 import { chosen, personalYears } from "@/lib/personal";
 import type { Entry } from "@/lib/content/directory-filter";
 import type { LibraryRow } from "@/lib/content/library";
-import { findRows } from "@/lib/library-search";
+import { findRows, readingRow } from "@/lib/library-search";
+import { firstSeasonKey } from "@/lib/years";
 import { seasonName } from "@/lib/league";
 export function Dashboard({
   players,
@@ -17,7 +18,7 @@ export function Dashboard({
   rows: LibraryRow[];
   years: { id: string; honours: number; titles: number }[];
 }) {
-  const [year, start] = usePreference("tlb.firstSeason"),
+  const [year, start] = usePreference(firstSeasonKey),
     [ids, pick] = usePreference("tlb.favourites"),
     [games, remember] = usePreference("tlb.memories"),
     [topics] = usePreference("tlb.topics");
@@ -119,8 +120,8 @@ export function Dashboard({
       <div className="reg-grid">
         {favourites.map((p) => (
           <article key={p.id}>
-            <h3>{p.name}</h3>
-            <nav>
+            <h3 id={"favourite-" + p.id}>{p.name}</h3>
+            <nav aria-labelledby={"favourite-" + p.id}>
               {p.bio && (
                 <a href={"/looking-back/biographies/" + p.id}>Biography →</a>
               )}
@@ -170,9 +171,16 @@ export function Dashboard({
       </div>
       <h2 id="saved">Saved reading</h2>
       {saved.length === 0 && <p>Use Save beside a piece to keep it here.</p>}
-      {saved.map((s) => (
+      {saved.map(readingRow).map((s) => (
         <div className="book-actions" key={s.href}>
-          <a href={s.href}>{s.title}</a>
+          <a href={s.href}>
+            {s.reading ? (
+              <>
+                <small className="saved-fixture">{s.detail}</small>
+                <strong>{s.title}</strong>
+              </>
+            ) : s.title}
+          </a>
           <Save href={s.href} title={s.title} />
         </div>
       ))}
