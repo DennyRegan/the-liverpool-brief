@@ -431,11 +431,11 @@
   color: var(--red);
   margin-top: 14px;
 }
-.day-ticket h3,
-.sample-dates h3 {
+.day-ticket h2,
+.sample-dates h2 {
   margin-block: 10px;
 }
-.day-finder h2,
+.day-finder > h2,
 .sample-dates {
   margin-top: 36px;
 }

@@ -157,7 +157,7 @@ function Games({
   return (
     <>
       <div className="form-heading">
-        <h3>{club ? "Meetings, latest first" : "The campaign"}</h3>
+        <h2>{club ? "Meetings, latest first" : "The campaign"}</h2>
         {filter}
       </div>
       <Totals games={rows.map((x) => x.game)} />
@@ -264,7 +264,7 @@ function Compare({ a, b }: { a: SeasonGames; b: SeasonGames }) {
   return (
     <div className="compare-book">
       <div className="form-heading">
-        <h3>Points after each game</h3>
+        <h2>Points after each game</h2>
         <label>
           <input type="checkbox" checked={modern} onChange={(e) => setModern(e.target.checked)} /> Three
           points for every win
@@ -396,7 +396,7 @@ function DayFinder({ fixtures, reports, cupReading }: Pick<Data, "reports" | "cu
       </div>
       {!day ? (
         <div className="sample-dates">
-          <h3>Try a date</h3>
+          <h2>Try a date</h2>
           {["1893-09-02", "1988-04-13", "2019-11-10"].map((d) => (
             <button key={d} onClick={() => setDay(d)}>
               {dateName(d)} →
@@ -415,7 +415,7 @@ function DayFinder({ fixtures, reports, cupReading }: Pick<Data, "reports" | "cu
           <div className="day-ticket" aria-live="polite">
             <div>
               <small>{day === nearest.game[0] ? "On your date" : "Closest league game"}</small>
-              <h3>{dateName(nearest.game[0])}</h3>
+              <h2>{dateName(nearest.game[0])}</h2>
               {day !== nearest.game[0] && (
                 <p>
                   {Math.abs(Date.parse(day) - Date.parse(nearest.game[0])) / 86400000}{" "}

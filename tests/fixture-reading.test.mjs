@@ -1,3 +1,4 @@
+import { dateName } from "../lib/league.ts";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { getLiveMatchRevisited } from "../lib/content/history.ts";
@@ -69,4 +70,8 @@ test("European campaign anchors distinguish competitions even in the same season
     const c = campaigns.find(c => c.id === id && c.season === seasonOf(p.eventDate));
     assert.ok(c.reports.some(r => r.href.endsWith("/" + p.slug)));
   }
+});
+
+test("The September date printed on the server is stable across browsers", () => {
+  assert.equal(dateName("1987-09-05"), "5 Sept 1987");
 });

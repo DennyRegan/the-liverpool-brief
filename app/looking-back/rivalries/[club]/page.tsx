@@ -54,7 +54,7 @@ export default async function Rival({ params, searchParams }: Props) {
           : "Selected cup meetings and match reports."
       }
     >
-      <nav>
+      <nav aria-label="Opponent and venue">
         <Link href="/looking-back/rivalries">All opponents →</Link>
         <a href="#cups">Cup meetings ↓</a>
         {all.length > 0 &&
@@ -90,15 +90,15 @@ export default async function Rival({ params, searchParams }: Props) {
           />
           <div className="reg-grid">
             <article>
-              <h3>Biggest wins</h3>
-              <nav>
+              <h2>Biggest wins</h2>
+              <nav aria-label="Biggest wins">
                 {record.wins.map((f) => (
                   <Game key={f.game[0]} f={f} />
                 ))}
               </nav>
             </article>
             <article>
-              <h3>Longest unbeaten run</h3>
+              <h2>Longest unbeaten run</h2>
               {record.streaks[0].spans.map((span) => (
                 <p key={span[0].game[0]}>
                   {span.length} games · {dateName(span[0].game[0])} to{" "}
@@ -108,7 +108,7 @@ export default async function Rival({ params, searchParams }: Props) {
             </article>
           </div>
           <h2>Last ten in the league</h2>
-          <nav>
+          <nav aria-label="Last ten in the league">
             {games
               .slice(-10)
               .reverse()
@@ -181,7 +181,7 @@ export default async function Rival({ params, searchParams }: Props) {
           ))}
         </>
       )}
-      <nav>
+      <nav aria-label="Related reading">
         {reading.map((w) => (
           <a href={w.href} key={w.href}>
             {w.title} →
