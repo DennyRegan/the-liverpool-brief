@@ -122,7 +122,11 @@ export function Fixture({
       <footer>
         {season && <Link href={SEASONS_PATH + "/" + season.season}>{seasonLabel(season.season)} season</Link>}
         {profiles.map((id) => (
-          <Link key={id} href={biographies.has(id) ? BIOGRAPHIES_PATH + "/" + id : "/players#" + id}>
+          <Link
+            key={id}
+            href={biographies.has(id) ? BIOGRAPHIES_PATH + "/" + id : "/players#" + id}
+            aria-label={biographies.has(id) ? biographies.get(id) + " biography" : names.get(id) + " in the player directory"}
+          >
             {biographies.get(id) ?? names.get(id)}
           </Link>
         ))}

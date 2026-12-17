@@ -10,6 +10,8 @@
 .season-list { list-style: none; margin: 0; padding: 0; }
 .season-list li { border-bottom: 1px solid var(--line); padding: 10px 0; font: 400 18px/1.5 var(--lb-body); max-width: 62ch; overflow-wrap: anywhere; }
 .season-list a { color: var(--accent-dark); text-underline-offset: 3px; }
+.season-list li > a { text-decoration: underline; }
+.season-list .reading-kind { display: block; font: 550 14px/1.5 var(--font-geist-sans); color: var(--muted); margin-bottom: 3px; }
 .season-list .moment-report {
   display: inline-block;
   padding-block: 10px;
