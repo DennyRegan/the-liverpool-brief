@@ -11,7 +11,7 @@ import { getSeasons } from "../lib/content/seasons.ts";
 const now = new Date("2026-12-12T12:00:00Z");
 const rows = getLibrary(now),
   years = getYears(now);
-test("Library entries are unique, eligible destinations", () => {
+function verifyInventory(rows) {
   const listed = new Set(getPublicSitemap().map((p) => new URL(p.url).pathname));
   const links = new Set(rows.map((r) => r.href));
   assert.equal(links.size, rows.length);
@@ -19,7 +19,24 @@ test("Library entries are unique, eligible destinations", () => {
   for (const path of listed)
     if (/^\/(articles|archive|looking-back\/(seasons|biographies|match-revisited))\/[^/]+$/.test(path))
       assert.ok(links.has(path), path);
+}
+
+test("Library entries are unique, eligible destinations", (t) => {
+  // The sitemap reads the system clock. Freeze it at the original Library snapshot.
+  t.mock.timers.enable({ apis: ["Date"], now: now.getTime() });
+  verifyInventory(rows);
+  const paths = () => getPublicSitemap().map(p => new URL(p.url).pathname)
+    .filter(p => p.startsWith("/looking-back/match-revisited/"));
+  assert.equal(paths().length, 39);
+  t.mock.timers.setTime(Date.parse("2026-12-17T12:00:00Z"));
+  verifyInventory(getLibrary(new Date("2026-12-17T12:00:00Z")));
+  assert.equal(paths().length, 50);
 });
+
+test("The current Library and production sitemap agree in both directions", () => {
+  verifyInventory(getLibrary());
+});
+
 test("Every timeline bookmark resolves to a catalogue entry", () => {
   for (const m of getTimeline(now).moments) {
     const href =
