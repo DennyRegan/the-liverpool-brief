@@ -6,7 +6,7 @@ import { isRecent, onlyLive, withGoLive } from "./go-live.ts";
 import { currentWeek } from "./looking-back.ts";
 import { getArchiveFeatures } from "./archive.ts";
 import { assertKnownTags } from "./opponents.ts";
-import { getSeasonsSummary } from "./seasons.ts";
+import { getSeasonNames, getSeasonsSummary } from "./seasons.ts";
 
 // Biographies and Series are sections of Looking Back (the hub at /looking-back).
 // Content files stay in content/biographies and content/series.
@@ -52,9 +52,17 @@ export function getLiveBiographies(now = new Date(), root = process.cwd()) {
   return onlyLive(getBiographies(root), now);
 }
 
+/** Narrative headlines keep their full title. Use only an exact registry match for labels. */
+export function biographyLabel(b: { slug: string; title: string }, names: Record<string, string>) {
+  const name = names[b.slug];
+  if (!b.title.includes(":") && name && b.title.startsWith(name + " ")) return name;
+  return b.title.split(":")[0];
+}
+
 /** The ID is the join key. A pre-1959 biography need not have a full season record. */
 export function biographyNames(now = new Date(), root = process.cwd()) {
-  return new Map(getLiveBiographies(now, root).map(b => [b.slug, b.title.split(":")[0]]));
+  const names = getSeasonNames(root);
+  return new Map(getLiveBiographies(now, root).map(b => [b.slug, biographyLabel(b, names)]));
 }
 
 export function getVisibleBiography(slug: string, now = new Date(), env: Env = process.env, root = process.cwd()) {

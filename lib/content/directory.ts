@@ -1,4 +1,4 @@
-import { getLiveBiographies } from "./history.ts";
+import { biographyLabel, getLiveBiographies } from "./history.ts";
 import { getPlayerPageSlugs } from "./players.ts";
 import { getConnectedPieces } from "./related.ts";
 import { getSeasonNames, getSeasons } from "./seasons.ts";
@@ -16,7 +16,7 @@ export function directoryNames(seasons = getSeasons()) {
     (b) => b.role !== "Manager" && b.role !== "Secretary-manager",
   );
   for (const b of bios)
-    if (!names.has(b.slug)) names.set(b.slug, b.title.split(":")[0]);
+    if (!names.has(b.slug)) names.set(b.slug, biographyLabel(b, labels));
   return { names, bios };
 }
 
