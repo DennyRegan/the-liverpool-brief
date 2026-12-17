@@ -26,7 +26,9 @@ test("Anfield chapters lead to a recorded year and distinct reports", () => {
   const { years } = timeMachineIndex();
   assert(events.every((e) => years.includes(e.year)));
   assert.equal(events.length, 7);
-  assert.equal(new Set(games.map((g) => g.href)).size, 14);
+  assert.equal(new Set(games.map((g) => g.href)).size, 20);
+  for (const date of ["1962-01-06", "1962-04-21", "1969-04-28", "1997-03-10", "2002-03-19", "2015-12-13"])
+    assert.ok(games.some(g => g.date === date), date);
 });
 import { transfers, movement } from "../lib/content/transfers.ts";
 test("Movement filters retain the exact season, deal and named player", () => {
