@@ -9,7 +9,7 @@ scoreline: "4–3"
 competition: "Premier League"
 decade: "1990s"
 excerpt: "Newcastle came to Anfield needing to win to keep pace with Manchester United. They led twice. Stan Collymore scored twice, the second in stoppage time."
-players: ["stan-collymore","robbie-fowler"]
+players: ["stan-collymore","robbie-fowler", "steve-mcmanaman"]
 opponents: ["newcastle-united"]
 ---
 In January 1996 the Premier League title looked settled. By the 20th of that month Kevin Keegan's Newcastle were 12 points clear of Manchester United. By the end of March the lead was gone. United had won 1–0 at St James' Park in early March, and on 23 March Newcastle lost 2–0 at Arsenal. Going into April, United led the table on 67 points from 32 games; Newcastle had 64 from 30.

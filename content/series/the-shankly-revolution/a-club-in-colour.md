@@ -5,7 +5,7 @@ title: "A club in colour"
 slug: "a-club-in-colour"
 date: "2026-12-15"
 excerpt: "Gerry Marsden could remember what the Kop wanted to know when his record dropped out of the top ten. A question about the colour of Ron Yeats’s socks has taken considerably longer to settle."
-players: ["gordon-wallace", "ron-yeats"]
+players: ["gordon-wallace", "ron-yeats", "roger-hunt"]
 opponents: ["arsenal"]
 ---
 

@@ -5,7 +5,7 @@ title: "Two finals and eighth place"
 slug: "two-finals-and-eighth-place"
 date: "2026-11-06"
 excerpt: "Jürgen Klopp's first season brought wins at Chelsea and Manchester City, two cup finals and the night against Dortmund. It also showed how far the squad he inherited could be pushed, and where it gave way."
-players: ["roberto-firmino", "divock-origi", "philippe-coutinho"]
+players: ["roberto-firmino", "divock-origi", "philippe-coutinho", "daniel-sturridge", "simon-mignolet", "adam-lallana"]
 opponents: ["borussia-dortmund"]
 season: "2015-16"
 ---

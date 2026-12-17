@@ -5,7 +5,7 @@ title: "The rise of a contender"
 slug: "the-rise-of-a-contender"
 date: "2026-11-06"
 excerpt: "In 2017–18 Liverpool scored more goals in a Champions League season than any club before them and reached their first European Cup final in eleven years. In October they had been ninth. This is the story of how the attack carried them to Kyiv, and what the final revealed."
-players: ["mohamed-salah", "sadio-mane"]
+players: ["mohamed-salah", "sadio-mane", "roberto-firmino", "alex-oxlade-chamberlain"]
 opponents: ["real-madrid"]
 season: "2017-18"
 ---

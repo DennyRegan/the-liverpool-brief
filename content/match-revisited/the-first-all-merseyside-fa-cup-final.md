@@ -9,7 +9,7 @@ scoreline: "3–1"
 competition: "FA Cup final"
 decade: "1980s"
 excerpt: "A week after winning the league, Liverpool went a goal down to Everton at Wembley and were close to being two behind. Then Jan Molby took over, Ian Rush scored twice, and Kenny Dalglish had the double in his first season as player-manager."
-players: ["kenny-dalglish","ian-rush"]
+players: ["kenny-dalglish","ian-rush", "jan-molby"]
 opponents: ["everton"]
 ---
 Kenny Dalglish became Liverpool's player-manager in the summer of 1985, at 34, with no coaching experience. A year later his side were one game from the league and FA Cup double, which Liverpool had never won.

@@ -9,7 +9,7 @@ scoreline: "3–1 (3–2 agg)"
 competition: "European Cup quarter-final, second leg"
 decade: "1970s"
 excerpt: "Saint-Étienne had reached the European Cup final the year before and came to Anfield a goal up. Liverpool needed two goals after the French scored, and found the second six minutes from time."
-players: ["kevin-keegan","david-fairclough"]
+players: ["kevin-keegan","david-fairclough", "ray-kennedy"]
 opponents: ["saint-etienne"]
 ---
 In March 1977 Liverpool had not reached a European Cup semi-final for 12 years. The last time, in 1965, they had gone out to Inter Milan. Bob Paisley's side were league champions and UEFA Cup holders, and this was the club's fourth attempt at the European Cup.

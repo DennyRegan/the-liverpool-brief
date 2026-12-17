@@ -9,7 +9,7 @@ scoreline: "1–0 (aet)"
 competition: "League Cup final"
 decade: "2020s"
 excerpt: "Andy Robertson put the ball on Virgil van Dijk’s head and the goal was disallowed. With two minutes of extra time left, his replacement had a go."
-players: ["kostas-tsimikas", "andy-robertson", "virgil-van-dijk"]
+players: ["kostas-tsimikas", "andy-robertson", "virgil-van-dijk", "caoimhin-kelleher"]
 opponents: ["chelsea"]
 ---
 In the space of four minutes towards the end of the League Cup final, Kostas Tsimikas had a shot at goal, put a cross on Harvey Elliott’s head and took a corner. Of the three, the one Chelsea had most difficulty dealing with before the ball reached a Liverpool player was the cross. It went over the lot of them. Elliott, coming in behind, had practically the whole goal to aim at.

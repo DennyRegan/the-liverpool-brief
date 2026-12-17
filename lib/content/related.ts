@@ -1,4 +1,4 @@
-import { managerSeries } from "./series-subject.ts";
+import { chapterSeasons, managerSeries } from "./series-subject.ts";
 import { getArticles } from "./articles.ts";
 import { getArchiveFeatures } from "./archive.ts";
 import { getLiveLookingBack, LOOKING_BACK_PATH } from "./looking-back.ts";
@@ -15,7 +15,7 @@ import { getLondonToday } from "./homepage.ts";
 //   season     same season, history pieces only ("1985-86")        5 points
 //   opponents  a shared opponent (content/opponents.json)          3 points
 // Pieces that share nothing are never suggested. The top three show, highest
-// score first, then newest. Live, published pieces only; Football Observed (the
+// score first, then same campaign, then newest. Live, published pieces only; Football Observed (the
 // general-football column) and other parts of the same series are left out.
 
 export type ConnectedPiece = {
@@ -25,6 +25,8 @@ export type ConnectedPiece = {
   history: boolean;
   /** Series slug, so parts of one series don't suggest each other (they have previous/next). */
   series?: string;
+  chapterSeasons?: string[];
+  competition?: string;
   /** Only the biography of the manager whose career is the subject of a series. */
   subjectOf?: string;
 };
@@ -61,7 +63,7 @@ export function getConnectedPieces(now = new Date(), root = process.cwd()): Conn
       players: p.players ?? [], opponents: p.opponents ?? [], history: true, season: seasonOf(p.eventDate),
     })),
     ...getLiveMatchRevisited(now, root).map(m => ({
-      href: `${MATCH_REVISITED_PATH}/${m.slug}`, title: m.title, kind: "Match Revisited", date: m.date,
+      href: `${MATCH_REVISITED_PATH}/${m.slug}`, title: m.title, kind: "Match Revisited", competition: m.competition, date: m.date,
       players: m.players ?? [], opponents: m.opponents ?? [], history: true, season: seasonOf(m.eventDate),
     })),
     ...getLiveBiographies(now, root).map(b => ({
@@ -73,9 +75,15 @@ export function getConnectedPieces(now = new Date(), root = process.cwd()): Conn
       return {
         href: `${SERIES_PATH}/${p.seriesSlug}/${p.slug}`, title: p.title, kind: `${series.title} · Part ${p.partNumber}`, date: p.date,
         players: p.players ?? [], opponents: p.opponents ?? [], history: true, season: p.season, series: p.seriesSlug,
+        chapterSeasons: chapterSeasons(p.seriesSlug, p.slug, p.season),
       };
     }),
   ];
+}
+
+/** Reading coverage may span more than one season. Ranking uses only the primary one. */
+export function coversSeason(piece: ConnectedPiece, id: string) {
+  return piece.history && (piece.season === id || !!piece.chapterSeasons?.includes(id));
 }
 
 const shared = (a: readonly string[], b: readonly string[]) => a.filter(x => b.includes(x));
@@ -106,11 +114,21 @@ export function getRelatedPieces(
   const pieces = getConnectedPieces(now, root);
   const current = pieces.find(piece => piece.href === href);
   if (!current) return [];
+  const sameSeason = (p: ConnectedPiece) => current.season && p.season === current.season ? 1 : 0;
   return pieces
     .filter(piece => !exclude.includes(piece.href))
     .map(piece => ({ piece, link: connection(current, piece) }))
     .filter((entry): entry is { piece: ConnectedPiece; link: { score: number; reasons: string[] } } => entry.link !== undefined)
-    .sort((a, b) => b.link.score - a.link.score || b.piece.date.localeCompare(a.piece.date) || a.piece.title.localeCompare(b.piece.title))
+    // A shared opponent alone is a poor reason to recommend an entire chapter.
+    .filter(({ piece, link }) => !(current.series || piece.series) || link.score > 3)
+    .sort((a, b) => b.link.score - a.link.score ||
+      sameSeason(b.piece) - sameSeason(a.piece) ||
+      b.piece.date.localeCompare(a.piece.date) || a.piece.title.localeCompare(b.piece.title))
     .slice(0, limit)
-    .map(({ piece, link }) => ({ href: piece.href, title: piece.title, kind: piece.kind, reasons: link.reasons }));
+    .map(({ piece, link }) => ({
+      href: piece.href, title: piece.title, kind: piece.kind,
+      reasons: piece.competition && piece.season
+        ? [piece.competition, piece.season.replace("-", "–"), ...link.reasons.filter(r => !r.endsWith(" season"))]
+        : link.reasons,
+    }));
 }

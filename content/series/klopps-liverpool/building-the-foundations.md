@@ -5,7 +5,7 @@ title: "Building the foundations"
 slug: "building-the-foundations"
 date: "2026-11-06"
 excerpt: "In the summer of 2016 Liverpool sold more than they bought, had no European football to play and gave their manager a six-year contract. This is the story of the season in which Jürgen Klopp began to make the squad his own."
-players: ["sadio-mane", "philippe-coutinho"]
+players: ["sadio-mane", "philippe-coutinho", "georginio-wijnaldum", "emre-can"]
 season: "2016-17"
 ---
 

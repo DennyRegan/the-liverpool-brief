@@ -6,7 +6,7 @@ slug: "the-king-and-the-crown"
 date: "2026-12-13"
 excerpt: "Liverpool needed a successor to Kevin Keegan. By the time Kenny Dalglish scored the goal that kept the European Cup at Anfield, Bob Paisley had also found him a new team-mate at Middlesbrough."
 season: "1977-78"
-players: ["kenny-dalglish", "kevin-keegan"]
+players: ["kenny-dalglish", "kevin-keegan", "graeme-souness"]
 opponents: ["nottingham-forest", "club-brugge"]
 ---
 

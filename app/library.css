@@ -494,6 +494,7 @@ body .ha-page .match-title .ha-headline {
 .player-index {
   margin: 24px 0;
 }
+.career.chapter-people a { display: block; overflow-wrap: anywhere; }
 .player-index + .career {
   margin: 20px 0;
 }

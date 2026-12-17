@@ -9,7 +9,7 @@ scoreline: "3–0"
 competition: "Premier League"
 decade: "2010s"
 excerpt: "Brendan Rodgers left Raheem Sterling out to make room for a fourth midfield player. When he sent him on, Liverpool were a goal up and in some difficulty."
-players: ["steven-gerrard", "raheem-sterling"]
+players: ["steven-gerrard", "raheem-sterling", "luis-suarez"]
 opponents: ["southampton"]
 ---
 Philippe Coutinho’s last kick at Southampton was a corner from the left which went out of play on the right. The first kick of the man who replaced him gave Liverpool a two-goal lead.

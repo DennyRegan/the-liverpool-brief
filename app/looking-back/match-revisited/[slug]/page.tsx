@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { HistoryArticle } from "@/app/components/HistoryArticle";
-import { getVisibleMatchRevisited, getVisibleMatchRevisitedPiece, MATCH_REVISITED_PATH } from "@/lib/content/history";
+import { BIOGRAPHIES_PATH, getVisibleMatchRevisited, getVisibleMatchRevisitedPiece, MATCH_REVISITED_PATH } from "@/lib/content/history";
 import { formatDayDate } from "@/lib/content/go-live";
 import { formatDayMonthYear, readTime } from "@/lib/content/history-article";
 import { getRelatedPieces, seasonOf } from "@/lib/content/related";
@@ -42,11 +42,12 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
   // The list is newest first, so the next index is the previous (older) piece.
   const older = pieces[index + 1], newer = pieces[index - 1];
   const step = (item: typeof piece | undefined, label: string) => item ? { href: `${MATCH_REVISITED_PATH}/${item.slug}`, label, detail: item.title } : undefined;
+  const profiles = [...(piece.players ?? []), ...(season?.managerIds ?? [])];
   const previous = step(older, "Earlier"), next = step(newer, "Later");
   return <>
     <SiteHeader active="looking-back" />
     <HistoryArticle
-      record={<Fixture eventDate={piece.eventDate} score={piece.scoreline} opponent={piece.opponent} day={formatDayMonthYear(piece.eventDate)} players={piece.players??[]} season={season}/>}
+      record={<Fixture eventDate={piece.eventDate} score={piece.scoreline} opponent={piece.opponent} day={formatDayMonthYear(piece.eventDate)} profileIds={profiles} season={season}/>}
       masthead="The Liverpool Brief"
       back={{ href: MATCH_REVISITED_PATH, label: "Back to Match Revisited" }}
       kicker={`Match Revisited · ${piece.competition} · ${piece.eventDate.slice(0, 4)}`}
@@ -59,7 +60,9 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
       scheduledFor={piece.scheduled ? formatDayDate(piece.liveFrom) : undefined}
       previous={previous}
       next={next}
-      related={getRelatedPieces(`${MATCH_REVISITED_PATH}/${piece.slug}`, { exclude: [previous?.href, next?.href] })}
+      related={getRelatedPieces(`${MATCH_REVISITED_PATH}/${piece.slug}`, {
+        exclude: [previous?.href, next?.href, ...profiles.map(id => BIOGRAPHIES_PATH + "/" + id)],
+      })}
       links={[...moments.map(m => ({ href: "/looking-back/timeline#" + m.id, label: m.date + " · " + m.title })), ...(season ? [{ href: SEASONS_PATH + "/" + season.season, label: seasonLabel(season.season) + " season" }] : []), { href: MATCH_REVISITED_PATH, label: "All matches" }]}
     />
   </>;

@@ -5,3 +5,18 @@ export const managerSeries: Readonly<Record<string, string>> = {
   "bob-paisley": "the-paisley-era",
   "jurgen-klopp": "klopps-liverpool",
 };
+
+// The same reviewed campaigns supply chapter sources and reading links.
+// A chapter spanning seasons still has no single season for ranking.
+export function chapterSeasons(series: string, slug: string, season?: string) {
+  const primary = season ? [season] : [];
+  if (series === "the-shankly-revolution") {
+    switch (slug) {
+      case "a-place-in-the-first-division": return ["1962-63", "1963-64"];
+      case "a-club-in-colour": return ["1963-64", "1964-65"];
+      case "what-the-fog-concealed": return ["1966-67", "1967-68"];
+      case "the-man-to-replace": return [...primary, "1974-75"];
+    }
+  }
+  return primary;
+}

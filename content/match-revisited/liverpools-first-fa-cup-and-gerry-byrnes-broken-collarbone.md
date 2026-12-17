@@ -9,7 +9,7 @@ scoreline: "2–1 (aet)"
 competition: "FA Cup final"
 decade: "1960s"
 excerpt: "Liverpool had lost two FA Cup finals and never won the trophy. In May 1965, in the rain at Wembley, they finally did, with their left-back playing almost two hours with a broken collarbone."
-players: ["gerry-byrne","ian-st-john"]
+players: ["gerry-byrne","ian-st-john", "roger-hunt"]
 opponents: ["leeds-united"]
 ---
 Before 1965 the FA Cup was the one major trophy Liverpool had never won. They had reached the final twice and lost both times, to Burnley in 1914 and to Arsenal in 1950. Bill Shankly had arrived in December 1959, the year Liverpool lost an FA Cup tie to non-league Worcester City, and by 1964 he had taken the club from the Second Division to the league title.

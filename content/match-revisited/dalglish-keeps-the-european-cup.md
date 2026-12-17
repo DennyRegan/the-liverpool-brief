@@ -9,7 +9,7 @@ scoreline: "1–0"
 competition: "European Cup final"
 decade: "1970s"
 excerpt: "A year after Rome, Liverpool reached the European Cup final again, this time at Wembley. Club Brugge came to defend. Kenny Dalglish, signed to replace Kevin Keegan, settled it with a chip."
-players: ["kenny-dalglish"]
+players: ["kenny-dalglish", "graeme-souness"]
 opponents: ["club-brugge"]
 ---
 In the summer of 1977 Kevin Keegan left for Hamburg, and Bob Paisley replaced him with Kenny Dalglish from Celtic. A year later Liverpool were back in the European Cup final, defending the trophy they had won in Rome.

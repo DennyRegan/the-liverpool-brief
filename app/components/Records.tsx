@@ -18,7 +18,7 @@ import {
 } from "@/lib/content/seasons";
 import { getTimeline } from "@/lib/content/timeline";
 
-export function Career({ id }: { id: string }) {
+export function Career({ id, recommended = [] }: { id: string; recommended?: string[] }) {
   const rows = getSeasons()
     .reverse()
     .flatMap((s) => {
@@ -33,12 +33,25 @@ export function Career({ id }: { id: string }) {
       return roles.length ? [{ label: roles.join(" · "), season: s.season }] : [];
     });
   const reports = getLiveMatchRevisited()
-    .filter((m) => m.players?.includes(id))
+    .filter((m) => m.players?.includes(id) && !recommended.includes(MATCH_REVISITED_PATH + "/" + m.slug))
     .sort((a, b) => a.eventDate.localeCompare(b.eventDate));
   const events = getTimeline().moments.filter(
     (m) => m.topic !== "Season" && !m.id.startsWith("story-") && m.reading.some((r) => r.href === BIOGRAPHIES_PATH + "/" + id),
   );
   if (!rows.length && !reports.length && !events.length) return null;
+  // Early careers can predate all published seasons. Only pair biographies
+  // credited together in more than one sourced timeline entry.
+  const peers = new Map<string, string>();
+  if (!rows.length && !reports.length) {
+    const seen = new Set<string>();
+    for (const event of events) {
+      for (const { href, label } of event.reading) {
+        if (!href.startsWith(BIOGRAPHIES_PATH + "/") || href === BIOGRAPHIES_PATH + "/" + id || recommended.includes(href)) continue;
+        if (seen.has(href)) peers.set(href, label);
+        seen.add(href);
+      }
+    }
+  }
   return (
     <details className="career">
       <summary>
@@ -60,6 +73,9 @@ export function Career({ id }: { id: string }) {
           {r.title} →
         </Link>
       ))}
+      {[...peers].map(([href, label]) => (
+        <Link key={href} href={href}><strong>Shared timeline</strong>{label} · Biography →</Link>
+      ))}
       {events.map((r) => (
         <Link key={r.id} href={"/looking-back/timeline#" + r.id}>
           <strong>{r.date}</strong>
@@ -75,19 +91,19 @@ export function Fixture({
   eventDate,
   opponent,
   day,
-  players,
+  profileIds,
   season,
 }: {
   score: string;
   eventDate: string;
   opponent: string;
   day: string;
-  players: string[];
+  profileIds: string[];
   season?: LookingBackSeason;
 }) {
   const biographies = biographyNames();
   const { names } = directoryNames();
-  const profiles = [...new Set([...players, ...(season?.managerIds ?? [])])].filter(
+  const profiles = [...new Set(profileIds)].filter(
     id => biographies.has(id) || names.has(id),
   );
   const fixture = leagueGames(seasonOf(eventDate)).find(

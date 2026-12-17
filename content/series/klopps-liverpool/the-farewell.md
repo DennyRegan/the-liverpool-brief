@@ -5,7 +5,7 @@ title: "Third, that's alright"
 slug: "the-farewell"
 date: "2026-11-10"
 excerpt: "Liverpool began the last four months of Jürgen Klopp's time in charge chasing four trophies with a squad that kept losing players. This is the story of a team that led the league with eight games to go, and of what the last month showed about it."
-players: ["darwin-nunez", "mohamed-salah"]
+players: ["darwin-nunez", "mohamed-salah", "caoimhin-kelleher"]
 season: "2023-24"
 ---
 

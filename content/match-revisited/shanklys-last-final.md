@@ -9,7 +9,7 @@ scoreline: "3–0"
 competition: "FA Cup final"
 decade: "1970s"
 excerpt: "Malcolm Macdonald arrived at Wembley promising goals. Phil Thompson made sure he hardly touched the ball, Kevin Keegan scored twice, and Bill Shankly's last competitive match as Liverpool manager ended in the most one-sided final in years."
-players: ["kevin-keegan"]
+players: ["kevin-keegan", "steve-heighway"]
 opponents: ["newcastle-united"]
 ---
 Liverpool needed replays to get past Doncaster Rovers and Carlisle United on the way to the 1974 FA Cup final, and another to beat Leicester City in the semi-final. They had finished second in the league, behind Leeds United.

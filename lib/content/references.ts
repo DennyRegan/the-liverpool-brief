@@ -1,3 +1,4 @@
+import { chapterSeasons } from "./series-subject.ts";
 // Keep review files outside the application. Only expose a specific public record
 // and the question it answers. Article frontmatter stays strict.
 import { gamePath } from "../league.ts";
@@ -90,20 +91,8 @@ export function chapterReferences(
   slug: string,
   id?: string,
 ): Reference[] {
-  if (series === "the-shankly-revolution") {
-    switch (slug) {
-      case "who-picks-the-team":
-        return profileReference("bill-shankly");
-      case "a-place-in-the-first-division":
-        return [...seasonRecords("1962-63"), ...seasonRecords("1963-64")];
-      case "a-club-in-colour":
-        return [...seasonRecords("1963-64"), ...seasonRecords("1964-65")];
-      case "what-the-fog-concealed":
-        return [...seasonRecords("1966-67"), ...seasonRecords("1967-68")];
-      case "the-man-to-replace":
-        return [...seasonRecords(id), ...seasonRecords("1974-75")];
-    }
-  }
+  if (series === "the-shankly-revolution" && slug === "who-picks-the-team")
+    return profileReference("bill-shankly");
   if (series === "klopps-liverpool") {
     if (slug === "the-inheritance")
       return [
@@ -120,7 +109,7 @@ export function chapterReferences(
       ];
     if (slug === "what-he-left-behind") return profileReference("jurgen-klopp");
   }
-  return seasonRecords(id);
+  return chapterSeasons(series, slug, id).flatMap(seasonRecords);
 }
 
 export function anniversaryReferences(date: string): Reference[] {

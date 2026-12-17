@@ -9,7 +9,7 @@ scoreline: "3–3 (3–1 pens)"
 competition: "FA Cup final"
 decade: "2000s"
 excerpt: "A year after Istanbul, Liverpool went 2–0 down in the FA Cup final and were still behind as the board went up for stoppage time. Steven Gerrard took the game to extra time from 35 yards."
-players: ["steven-gerrard"]
+players: ["steven-gerrard", "pepe-reina"]
 opponents: ["west-ham-united"]
 ---
 Rafael Benítez's side had beaten Manchester United and Chelsea on the way to the 2006 FA Cup final, and had come from 3–1 down to beat Luton 5–3 in the third round. Their opponents in Cardiff were West Ham United, newly promoted and managed by Alan Pardew.

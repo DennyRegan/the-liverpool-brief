@@ -5,7 +5,7 @@ title: "A place in the First Division"
 slug: "a-place-in-the-first-division"
 date: "2026-12-15"
 excerpt: "Jim Furnell had waited years to get a regular game in the First Division. He remembered losing it in a five-a-side at Liverpool when he caught a finger in the ground."
-players: ["jim-furnell", "tommy-lawrence", "jimmy-melia"]
+players: ["jim-furnell", "tommy-lawrence", "jimmy-melia", "peter-thompson"]
 opponents: ["arsenal", "leicester-city"]
 ---
 

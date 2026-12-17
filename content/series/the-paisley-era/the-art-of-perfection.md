@@ -6,7 +6,7 @@ slug: "the-art-of-perfection"
 date: "2026-12-13"
 excerpt: "Ray Clemence kept 28 clean sheets in the league in 1978–79. The making of the defence in front of him began with a problem for Alan Kennedy, who had to learn to play a much shorter pass."
 season: "1978-79"
-players: ["alan-kennedy", "terry-mcdermott", "kenny-dalglish"]
+players: ["alan-kennedy", "terry-mcdermott", "kenny-dalglish", "ray-clemence"]
 opponents: ["nottingham-forest"]
 ---
 

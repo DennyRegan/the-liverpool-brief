@@ -4,7 +4,7 @@ import { MuseumEntrance } from "@/app/components/MuseumInvitation";
 import { directoryPlayerIds } from "@/lib/content/directory";
 import {LeagueRun} from "@/app/components/LeagueRun";
 import { BIOGRAPHIES_PATH, getLiveBiographies } from "@/lib/content/history";
-import { getConnectedPieces } from "@/lib/content/related";
+import { coversSeason, getConnectedPieces } from "@/lib/content/related";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -64,16 +64,18 @@ export default async function SeasonPage({ params }: Params) {
     return href ? <Link key={id} href={href}>{name(id)}</Link> : <span key={id}>{name(id)}</span>;
   };
   const reading = [
-    ...getConnectedPieces().filter(p => p.history && p.season === slug),
+    ...getConnectedPieces().filter(p => coversSeason(p, slug)),
     ...getLiveBiographies().filter(b => season.managerIds.includes(b.slug))
-      .map(b => ({ href: BIOGRAPHIES_PATH + "/" + b.slug, title: b.title })),
+      .map(b => ({ href: BIOGRAPHIES_PATH + "/" + b.slug, title: b.title, kind: "Manager biography" })),
   ];
   const reports = momentReports(season, names);
   const museum = featuredMuseum();
   const hasMap = getSeasonMapSeasons().includes(season.season);
   const dealLabel = { permanent: "", loan: "loan", free: "free transfer", released: "released", retired: "retired" } as const;
-  const transferLine = (t: LookingBackSeason["transfers"]["in"][number]) =>
-    [name(t.personId), [t.club, dealLabel[t.deal], t.fee].filter(Boolean).join(", "), t.note].filter(Boolean).join(" — ");
+  const transferLine = (t: LookingBackSeason["transfers"]["in"][number]) => {
+    const detail = [[t.club, dealLabel[t.deal], t.fee].filter(Boolean).join(", "), t.note].filter(Boolean).join(" — ");
+    return <>{bios.has(t.personId) ? person(t.personId) : name(t.personId)}{detail && " — " + detail}</>;
+  };
 
   return <>
     <SiteHeader active="looking-back" />
@@ -162,7 +164,7 @@ export default async function SeasonPage({ params }: Params) {
       {reading.length > 0 && <section aria-labelledby="reading">
         <h2 id="reading" className="season-heading">Further reading</h2>
         <ul className="season-list">{reading.map(item => <li key={item.href}>
-          <Link href={item.href}>{item.title} →</Link>
+          <small>{item.kind} · </small><Link href={item.href}>{item.title} →</Link>
         </li>)}</ul>
       </section>}
       <nav className="season-nav" aria-label="Other seasons">

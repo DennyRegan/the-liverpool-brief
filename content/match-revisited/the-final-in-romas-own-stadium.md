@@ -9,7 +9,7 @@ scoreline: "1–1 (4–2 pens)"
 competition: "European Cup final"
 decade: "1980s"
 excerpt: "Liverpool's fourth European Cup final was played at the Stadio Olimpico, home of their opponents. It went to penalties, Bruce Grobbelaar put Francesco Graziani off with a wobble of his legs, and Alan Kennedy scored the winner, as he had in 1981."
-players: ["bruce-grobbelaar","alan-kennedy"]
+players: ["bruce-grobbelaar","alan-kennedy", "phil-neal", "graeme-souness"]
 opponents: ["roma"]
 ---
 Joe Fagan had been on Liverpool's coaching staff for more than 20 years when he replaced Bob Paisley as manager in the summer of 1983. In his first season the side won the league and the League Cup, beating Everton in a replay. On 30 May 1984 they played in the European Cup final for the fourth time, chasing a treble.

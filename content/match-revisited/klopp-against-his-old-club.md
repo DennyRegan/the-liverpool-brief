@@ -9,7 +9,7 @@ scoreline: "4–3 (5–4 agg)"
 competition: "Europa League quarter-final, second leg"
 decade: "2010s"
 excerpt: "Six months into the job, Jürgen Klopp faced the club he had left the previous summer. Dortmund led 2–0 after nine minutes and 3–1 after an hour. Liverpool needed three goals in the last half-hour, and Dejan Lovren headed the last one in stoppage time."
-players: ["dejan-lovren"]
+players: ["dejan-lovren", "divock-origi"]
 opponents: ["borussia-dortmund"]
 ---
 Jürgen Klopp managed Borussia Dortmund for seven years. He won the Bundesliga twice with them and took them to a Champions League final. He left in the summer of 2015 and became Liverpool manager that October.

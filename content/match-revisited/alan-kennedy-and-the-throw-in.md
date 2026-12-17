@@ -9,7 +9,7 @@ scoreline: "1–0"
 competition: "European Cup final"
 decade: "1980s"
 excerpt: "Liverpool went to Paris fifth in the league, with a left-back just back from a broken wrist and Kenny Dalglish short of fitness. The left-back scored the only goal."
-players: ["kenny-dalglish","alan-kennedy"]
+players: ["kenny-dalglish","alan-kennedy", "ray-kennedy"]
 opponents: ["real-madrid"]
 ---
 By the spring of 1981 some critics thought Liverpool's time had passed. Bob Paisley's side finished fifth in the First Division, and the only way back into the European Cup the following season was to win it. They had won the League Cup for the first time, beating West Ham after a replay, but the league form had been patchy all year.

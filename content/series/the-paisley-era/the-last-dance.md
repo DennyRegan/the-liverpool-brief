@@ -6,7 +6,7 @@ slug: "the-last-dance"
 date: "2026-12-13"
 excerpt: "In Bob Paisley’s last season Liverpool won the League Cup at Wembley and built such a lead in the First Division that they could have lost their last seven games and still finished nine points clear."
 season: "1982-83"
-players: ["ian-rush", "kenny-dalglish"]
+players: ["ian-rush", "kenny-dalglish", "phil-neal"]
 opponents: ["everton"]
 ---
 

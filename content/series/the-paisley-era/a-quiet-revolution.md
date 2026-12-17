@@ -6,7 +6,7 @@ slug: "a-quiet-revolution"
 date: "2026-12-13"
 excerpt: "Phil Neal and Terry McDermott made their Liverpool debuts together in a derby at Goodison Park. Their places in the side offer a clue to what Bob Paisley wanted to change in his first season."
 season: "1974-75"
-players: ["terry-mcdermott", "kevin-keegan"]
+players: ["terry-mcdermott", "kevin-keegan", "phil-neal", "ray-kennedy"]
 opponents: ["everton"]
 ---
 

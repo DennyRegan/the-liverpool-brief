@@ -5,7 +5,7 @@ title: "The arithmetic of almost"
 slug: "the-arithmetic-of-almost"
 date: "2026-11-10"
 excerpt: "In 2021–22 Liverpool played 63 matches and were still in contention for four trophies entering the final week of their season. This is the season measured in the only way that settles arguments: point by point, kick by kick, save by save."
-players: ["sadio-mane", "mohamed-salah"]
+players: ["sadio-mane", "mohamed-salah", "luis-diaz", "caoimhin-kelleher"]
 season: "2021-22"
 ---
 

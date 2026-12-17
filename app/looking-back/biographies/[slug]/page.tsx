@@ -34,7 +34,7 @@ export default async function BiographyPage({ params }: { params: Promise<{ slug
   if (!person) notFound();
   return <>
     <SiteHeader active="looking-back" />
-    <HistoryArticle record={<Career id={person.slug}/>}
+    <HistoryArticle record={related => <Career id={person.slug} recommended={related.map(item => item.href)} />}
       back={{ href: BIOGRAPHIES_PATH, label: "Back to Biographies" }}
       kicker={`Biography · ${person.decade}`}
       title={person.title}

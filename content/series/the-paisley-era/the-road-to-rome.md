@@ -6,7 +6,7 @@ slug: "the-road-to-rome"
 date: "2026-12-13"
 excerpt: "Ian Callaghan was Liverpool’s only substitute at Wembley. Four days after the FA Cup final, Bob Paisley put him in the starting eleven for Liverpool’s first European Cup final."
 season: "1976-77"
-players: ["david-fairclough", "kevin-keegan"]
+players: ["david-fairclough", "kevin-keegan", "ian-callaghan", "phil-neal"]
 opponents: ["saint-etienne", "borussia-monchengladbach", "everton"]
 ---
 

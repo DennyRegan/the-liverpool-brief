@@ -27,7 +27,7 @@ export type HistoryLink = { href: string; label: string; detail?: string };
  */
 export function HistoryArticle({ references, record, masthead, back, kicker, title, scoreline, standfirst, byline, dateline, body, scheduledFor, previous, next, links, related = [], extras, children }: {
   /** Optional season links or match result alongside the opening. */
-  record?: ReactNode;
+  record?: ReactNode | ((related: RelatedPiece[]) => ReactNode);
   references?: Reference[];
   masthead?: string;
   back: HistoryLink;
@@ -60,7 +60,7 @@ export function HistoryArticle({ references, record, masthead, back, kicker, tit
           <p className="ha-standfirst">{standfirst}</p>
           {byline && <p className="ha-byline">{byline}</p>}
           <p className="ha-dateline">{dateline.map((part, index) => <span key={part}>{index > 0 && <span aria-hidden="true"> · </span>}<Caps text={part} /></span>)}</p>
-        </header>{record}</div>
+        </header>{typeof record === "function" ? record(related) : record}</div>
         <div className="ha-body"><ReactMarkdown remarkPlugins={[remarkGfm]}>{body}</ReactMarkdown></div>
         {references?.length ? <details className="record-references" id="references">
           <summary>Sources and records</summary>

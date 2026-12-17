@@ -1,4 +1,5 @@
-import { seasonLinks } from "@/lib/content/seasons";
+import Link from "next/link";
+import { chapterReading } from "@/lib/content/chapter-reading";
 import { chapterReferences } from "@/lib/content/references";
 import { MarkRead } from "@/app/components/SeriesReader";
 import type { Metadata } from "next";
@@ -31,6 +32,7 @@ export default async function SeriesPartPage({ params }: { params: Promise<{ ser
   const found = getVisibleSeriesPart(seriesSlug, slug);
   if (!found) notFound();
   const { series, part, previous, next } = found;
+  const { profiles, seasons, exclude } = chapterReading(part);
   const seriesPath = `${SERIES_PATH}/${series.slug}`;
   return <>
     <SiteHeader active="looking-back" />
@@ -40,14 +42,20 @@ export default async function SeriesPartPage({ params }: { params: Promise<{ ser
       title={part.title}
       standfirst={part.excerpt}
       dateline={[formatDayMonthYear(part.date), "Series", readTime(part.body)]}
+      record={profiles.length > 0 && (
+        <details className="career chapter-people">
+          <summary>Player biographies <span>{profiles.length}</span></summary>
+          {profiles.map(p => <Link key={p.href} href={p.href}>{p.label} →</Link>)}
+        </details>
+      )}
       references={chapterReferences(series.slug, part.slug, part.season)}
       body={part.body}
       extras={!part.scheduled && <MarkRead number={part.partNumber} href={seriesPath+"/"+part.slug} />}
       scheduledFor={part.scheduled ? formatDayDate(part.liveFrom) : undefined}
       previous={previous && { href: `${seriesPath}/${previous.slug}`, label: `Part ${previous.partNumber}`, detail: previous.title }}
       next={next && { href: `${seriesPath}/${next.slug}`, label: `Part ${next.partNumber}`, detail: next.title }}
-      links={[...seasonLinks(part.season), { href: seriesPath, label: "All parts" }]}
-      related={getRelatedPieces(`${seriesPath}/${part.slug}`)}
+      links={[...seasons, { href: seriesPath, label: "All parts" }]}
+      related={getRelatedPieces(`${seriesPath}/${part.slug}`, { exclude })}
     />
   </>;
 }

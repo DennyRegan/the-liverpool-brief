@@ -9,7 +9,7 @@ scoreline: "5–4 (golden goal)"
 competition: "UEFA Cup final"
 decade: "2000s"
 excerpt: "Four days after winning the FA Cup, Liverpool played the UEFA Cup final against a club in its first European season. They led 3–1 at half-time, were caught twice, and won it with three minutes of extra time left."
-players: ["gary-mcallister"]
+players: ["gary-mcallister", "michael-owen"]
 opponents: ["alaves"]
 ---
 Four days after beating Arsenal in the FA Cup final in Cardiff, Liverpool were in Dortmund for the UEFA Cup final on Wednesday 16 May 2001. They had already won the League Cup in February. One more win would complete a treble of cups that no English club had managed.

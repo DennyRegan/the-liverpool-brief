@@ -5,7 +5,7 @@ title: "Kings of Europe"
 slug: "kings-of-europe"
 date: "2026-11-07"
 excerpt: "Liverpool lost the 2018–19 title by a single point, and less than three weeks later they were champions of Europe. The two campaigns ran side by side. This is how the European one survived three away defeats, Bayern Munich and a 3–0 loss in Barcelona to end in Madrid."
-players: ["roberto-firmino", "divock-origi", "mohamed-salah"]
+players: ["roberto-firmino", "divock-origi", "mohamed-salah", "trent-alexander-arnold", "georginio-wijnaldum"]
 opponents: ["barcelona"]
 season: "2018-19"
 ---

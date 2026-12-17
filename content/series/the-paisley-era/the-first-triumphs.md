@@ -6,7 +6,7 @@ slug: "the-first-triumphs"
 date: "2026-12-13"
 excerpt: "Queens Park Rangers had to wait ten days for Liverpool to play their last league game. By the time Bob Paisley took his side to Molineux, they were halfway through a UEFA Cup final."
 season: "1975-76"
-players: ["kevin-keegan", "david-fairclough"]
+players: ["kevin-keegan", "david-fairclough", "jimmy-case", "ray-kennedy", "john-toshack"]
 opponents: ["barcelona", "club-brugge"]
 ---
 

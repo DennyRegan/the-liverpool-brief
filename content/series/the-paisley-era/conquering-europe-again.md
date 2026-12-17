@@ -6,7 +6,7 @@ slug: "conquering-europe-again"
 date: "2026-12-13"
 excerpt: "Liverpool finished fifth in the league in 1980–81. At Wembley, Villa Park, Munich and Paris, a side that had lost its hold on the championship found a way to win two cups."
 season: "1980-81"
-players: ["alan-kennedy", "kenny-dalglish"]
+players: ["alan-kennedy", "kenny-dalglish", "sammy-lee", "ray-kennedy"]
 opponents: ["real-madrid", "west-ham-united"]
 ---
 

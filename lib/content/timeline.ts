@@ -11,7 +11,7 @@ import {
   BIOGRAPHIES_PATH,
 } from "./history.ts";
 import { getLiveLookingBack, LOOKING_BACK_PATH } from "./looking-back.ts";
-import { getConnectedPieces, seasonOf } from "./related.ts";
+import { coversSeason, getConnectedPieces, seasonOf } from "./related.ts";
 import { getSeasonNames, getSeasons, leagueFinish, SeasonIdSchema, SEASONS_PATH } from "./seasons.ts";
 import { getSeasonMapSeasons, seasonMapPath } from "./season-map.ts";
 import { getLondonToday } from "./homepage.ts";
@@ -162,7 +162,7 @@ export function getTimeline(now = new Date()) {
       position: s.league.position,
       source: href + "#sources",
     });
-    const reading = pieces.filter((p) => p.season === season).map((p) => ({ label: p.title, href: p.href }));
+    const reading = pieces.filter((p) => coversSeason(p, season)).map((p) => ({ label: p.title, href: p.href }));
     if (maps.has(season))
       reading.unshift({ label: "Travel the season on the map", href: seasonMapPath(season) });
     reading.push(...people([...s.managerIds, ...s.topScorers.map((p) => p.personId)]));

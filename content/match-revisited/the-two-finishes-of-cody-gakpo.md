@@ -9,7 +9,7 @@ scoreline: "7–0"
 competition: "Premier League"
 decade: "2020s"
 excerpt: "Between the 43rd and 50th minutes, Liverpool’s centre-forward beat David de Gea from opposite sides of the penalty area. There was still time for four more at the Kop end."
-players: ["cody-gakpo"]
+players: ["cody-gakpo", "mohamed-salah", "roberto-firmino"]
 opponents: ["manchester-united"]
 ---
 When Andy Robertson played the ball through to Cody Gakpo, Liverpool had a centre-forward outside Manchester United’s right-back. That was in the 43rd minute. In the 50th they had him running beyond Mohamed Salah down the right. David de Gea had the interval in between to think about the first finish. It would have been very little help to him with the second.

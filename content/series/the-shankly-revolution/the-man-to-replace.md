@@ -6,7 +6,7 @@ slug: "the-man-to-replace"
 date: "2026-12-15"
 excerpt: "Chris Lawler scored both Liverpool goals in their last European Cup tie under Bill Shankly. Six months later, when Liverpool played Newcastle United in the FA Cup final, he spent the afternoon watching the man who had taken his place."
 season: "1973-74"
-players: ["chris-lawler", "alec-lindsay", "ian-callaghan"]
+players: ["chris-lawler", "alec-lindsay", "ian-callaghan", "kevin-keegan"]
 opponents: ["newcastle-united", "leeds-united"]
 ---
 

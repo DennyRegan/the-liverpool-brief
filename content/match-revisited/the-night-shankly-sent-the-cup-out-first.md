@@ -9,7 +9,7 @@ scoreline: "3–1"
 competition: "European Cup semi-final, first leg"
 decade: "1960s"
 excerpt: "Three days after winning the FA Cup, Liverpool faced the European and world club champions at Anfield. Bill Shankly let Inter Milan walk out first, then sent the Cup round the ground."
-players: ["roger-hunt"]
+players: ["roger-hunt", "ian-st-john"]
 opponents: ["inter-milan"]
 ---
 Liverpool's first season in Europe had already been eventful. They had beaten KR Reykjavík and Anderlecht, and needed three matches to get past Cologne, the third a 2–2 draw in Rotterdam settled on the toss of a coin. That put them in the semi-final of the European Cup against Internazionale of Milan.
