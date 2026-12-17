@@ -30,15 +30,10 @@ export function getResultArchive(now = new Date()) {
   const dates = new Map(seasons.flatMap(s => s.games.map(game => [game[0], { game, division: s.division }] as const)));
   const reports: Record<string, { title: string; href: string; kind: "Match Revisited" | "On This Day" }> = {};
   const cupReading: Record<string, { title: string; href: string }> = {};
-  const live = getLiveMatchRevisited(now);
-  const seen = new Set<string>();
-  const ambiguous = new Set<string>();
-  for (const { eventDate } of live) {
-    if (seen.has(eventDate)) ambiguous.add(eventDate);
-    seen.add(eventDate);
-  }
-  for (const r of live) {
-    if (ambiguous.has(r.eventDate)) continue;
+  const byDate = Map.groupBy(getLiveMatchRevisited(now), r => r.eventDate);
+  for (const candidates of byDate.values()) {
+    if (candidates.length !== 1) continue;
+    const [r] = candidates;
     const row = dates.get(r.eventDate);
     const href = MATCH_REVISITED_PATH + "/" + r.slug;
     if (row && matchesLeagueGame(row.game, row.division, r))
@@ -47,11 +42,8 @@ export function getResultArchive(now = new Date()) {
       cupReading[r.eventDate] = { title: r.competition + " · " + r.opponent, href };
   }
   for (const r of getLiveLookingBack(now)) {
-    if (
-      !reports[r.eventDate] && dates.has(r.eventDate) &&
-      r.scoreline &&
-      seasons.some((s) => s.games.some((g) => g[0] === r.eventDate && r.scoreline?.includes(g[1])))
-    )
+    const row = dates.get(r.eventDate);
+    if (!reports[r.eventDate] && row && r.scoreline?.includes(row.game[1]))
       reports[r.eventDate] = { title: r.title, kind: "On This Day", href: LOOKING_BACK_PATH + "/" + r.slug };
   }
   return { seasons, reports, cupReading };

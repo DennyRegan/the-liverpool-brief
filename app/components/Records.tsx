@@ -132,8 +132,9 @@ export function Fixture({
       {rest.length > 0 && <p>{rest.join(" ")}</p>}
       <footer>
         {season && <Link href={SEASONS_PATH + "/" + season.season}>{seasonLabel(season.season)} season</Link>}
-        {fixture && <Link href={gamePath(id, eventDate)}>League result</Link>}
-        {campaign && <Link href={campaign}>European campaign</Link>}
+        {/* Use native navigation so a previous results fragment cannot be restored over the new target. */}
+        {fixture && <a href={gamePath(id, eventDate)}>League result</a>}
+        {campaign && <a href={campaign}>European campaign</a>}
         {profiles.map((id) => (
           <Link
             key={id}
