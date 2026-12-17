@@ -163,6 +163,7 @@ export function matches() {
           {
             date: g.date,
             club: m.opponent,
+            reportCompetition: m.competition,
             venue: cupVenues.get(m.eventDate) ?? (/ final$/.test(m.competition)
               ? "N"
               : cities[0][3].split(" ").includes(m.eventDate)

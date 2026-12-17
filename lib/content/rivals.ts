@@ -39,6 +39,25 @@ export function rivalry(slug: string, venue = "") {
 }
 
 import cups from "./cup-games.json" with { type: "json" };
+// The source lists teams in fixture order. Only compare scores after
+// converting to Liverpool first. Penalties never count as match goals.
+export function cupReport(row: (typeof cups)[number], matches: ReturnType<typeof getLiveMatchRevisited>) {
+  const home = row.first === "Liverpool";
+  if (!home && row.second !== "Liverpool") return;
+  const opponent = home ? row.second : row.first;
+  const goals = row.score.split("-");
+  const score = (home ? goals : goals.reverse()).join("–");
+  const competition = row.competition.replace(/^UEFA (Champions League|Europa League)$/, "$1");
+  const candidates = matches.filter(m => m.eventDate === row.date);
+  if (candidates.length !== 1) return;
+  const [m] = candidates;
+  if (m.opponent !== opponent || !m.competition.startsWith(competition + " ") ||
+      m.scoreline.split(" ")[0] !== score) return;
+  const pens = row.shootoutLiverpoolFirst?.replace("-", "–");
+  if (pens !== m.scoreline.match(/\((\d+–\d+) pens\)/)?.[1]) return;
+  return m;
+}
+
 export function cupMeetings(club: string, requested = "") {
   const rows = cups.filter((r) => r.rivalSlug === club);
   const choices = [...new Set(rows.map((r) => r.competition))].sort();

@@ -137,14 +137,14 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
       {found.slice(0, limit).map((m) => (
         <div className="ledger" key={m.date}>
           <span>
-            {dateName(m.date)} · {m.competition}
+            {dateName(m.date)} · {m.reportCompetition ?? m.competition}
           </span>
           <Link id={`match-${m.date}`} href={m.href}>
-            Liverpool {m.score} {m.alias || m.club}{" "}
+            {m.reportCompetition && <small>Match Revisited · </small>}Liverpool {m.score} {m.alias || m.club}{" "}
             {m.venue && "(" + m.venue + ")"} →
           </Link>
           {reports[m.date] && (
-            <Link href={reports[m.date].href}>Read report →</Link>
+            <Link href={reports[m.date].href}>{reports[m.date].kind} · {reports[m.date].title} →</Link>
           )}
         </div>
       ))}

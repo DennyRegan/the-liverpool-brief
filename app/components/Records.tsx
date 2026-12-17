@@ -1,5 +1,7 @@
 import { directoryNames } from "@/lib/content/directory";
-import { leagueGames } from "@/lib/content/league";
+import { getResultArchive } from "@/lib/content/league";
+import { campaignAnchor, europeanCompetition } from "@/lib/content/europe";
+import { gamePath } from "@/lib/league";
 import { seasonOf } from "@/lib/content/related";
 import Link from "next/link";
 import {
@@ -88,6 +90,8 @@ export function Career({ id, recommended = [] }: { id: string; recommended?: str
 
 export function Fixture({
   score,
+  slug,
+  competition,
   eventDate,
   opponent,
   day,
@@ -95,6 +99,8 @@ export function Fixture({
   season,
 }: {
   score: string;
+  slug: string;
+  competition: string;
   eventDate: string;
   opponent: string;
   day: string;
@@ -106,9 +112,14 @@ export function Fixture({
   const profiles = [...new Set(profileIds)].filter(
     id => biographies.has(id) || names.has(id),
   );
-  const fixture = leagueGames(seasonOf(eventDate)).find(
-    game => game[0] === eventDate && game[1] === opponent && game[3] + "–" + game[4] === score,
-  );
+  const id = seasonOf(eventDate);
+  const { seasons, reports } = getResultArchive();
+  const fixture = reports[eventDate]?.href === MATCH_REVISITED_PATH + "/" + slug
+    ? seasons.find(s => s.id === id)?.games.find(game => game[0] === eventDate)
+    : undefined;
+  const cup = europeanCompetition(competition);
+  const campaign = cup && season?.competitions.some(c => c.kind === "europe" && c.competitionId === cup)
+    ? "/looking-back/europe#" + campaignAnchor(id, cup) : undefined;
   const [result, ...rest] = score.split(" ");
   return (
     <aside className="scorecard">
@@ -121,6 +132,8 @@ export function Fixture({
       {rest.length > 0 && <p>{rest.join(" ")}</p>}
       <footer>
         {season && <Link href={SEASONS_PATH + "/" + season.season}>{seasonLabel(season.season)} season</Link>}
+        {fixture && <Link href={gamePath(id, eventDate)}>League result</Link>}
+        {campaign && <Link href={campaign}>European campaign</Link>}
         {profiles.map((id) => (
           <Link
             key={id}

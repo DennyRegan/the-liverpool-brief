@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { cupMeetings, rivalry, rivals } from "@/lib/content/rivals";
+import { cupReport, cupMeetings, rivalry, rivals } from "@/lib/content/rivals";
 import { CollectionPage, Figures } from "../../CollectionPage";
 import { dateName, gamePath, rivalPath, type Fixture } from "@/lib/league";
 import { socialMetadata } from "@/lib/social-metadata";
@@ -42,6 +42,8 @@ export default async function Rival({ params, searchParams }: Props) {
     matches,
   } = rivalry(club, venue) ?? notFound();
   const { choices, competition, fixtures } = cupMeetings(club, cup);
+  const meetings = fixtures.map(row => ({ row, report: cupReport(row, matches) }));
+  const otherMatches = matches.filter(m => !meetings.some(item => item.report === m));
   return (
     <CollectionPage
       title={"Liverpool v " + name}
@@ -138,7 +140,7 @@ export default async function Rival({ params, searchParams }: Props) {
       <p>
         {fixtures.length} {fixtures.length === 1 ? "meeting" : "meetings"}
       </p>
-      {fixtures.map((f) => (
+      {meetings.map(({ row: f, report }) => (
         <section className="reg-season" key={f.date}>
           <div>
             <small>{f.competition}</small>
@@ -155,14 +157,19 @@ export default async function Rival({ params, searchParams }: Props) {
                 ? " · Penalties " + f.shootoutLiverpoolFirst.replace("-", "–")
                 : ""}
             </p>
+            {report && (
+              <p><Link href={"/looking-back/match-revisited/" + report.slug}>
+                Match Revisited · {report.headline ?? report.title} →
+              </Link></p>
+            )}
             <a href={f.source}>Match source ↗</a>
           </div>
         </section>
       ))}
-      {matches.length > 0 && (
+      {otherMatches.length > 0 && (
         <>
           <h2>Match Revisited</h2>
-          {matches.map((m) => (
+          {otherMatches.map((m) => (
             <div className="reg-season" key={m.slug}>
               <small>
                 {dateName(m.eventDate)} · {m.competition}

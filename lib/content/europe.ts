@@ -3,12 +3,19 @@ import { getSeasons, getSeasonNames } from "./seasons.ts";
 import { places } from "./explore.ts";
 import { getLiveMatchRevisited } from "./history.ts";
 import { seasonOf } from "./related.ts";
+export function europeanCompetition(competition: string) {
+  if (/^(European Cup|Champions League) /.test(competition)) return "european-cup";
+  if (/^(Europa League|UEFA Cup) /.test(competition)) return "uefa-cup";
+}
+
+export function campaignAnchor(season: string, id: string) {
+  return id + "-" + season;
+}
+
 export function europe() {
   const names = getSeasonNames();
   const reports = getLiveMatchRevisited().filter((m) =>
-    /^(European Cup|Champions League|Europa League|UEFA Cup) /.test(
-      m.competition,
-    ),
+    europeanCompetition(m.competition),
   );
   const cities = places()
     .map((c) => ({
@@ -49,12 +56,11 @@ export function europe() {
             .filter(
               (r) =>
                 seasonOf(r.eventDate) === s.season &&
-                (/^(European Cup|Champions League)/.test(r.competition)
-                  ? "european-cup"
-                  : "uefa-cup") === id,
+                europeanCompetition(r.competition) === id,
             )
             .map((m) => ({
-              title: m.headline,
+              title: m.headline ?? m.title,
+              detail: m.competition + " · " + m.opponent,
               href: "/looking-back/match-revisited/" + m.slug,
             })),
         };

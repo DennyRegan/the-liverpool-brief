@@ -47,7 +47,7 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
   return <>
     <SiteHeader active="looking-back" />
     <HistoryArticle
-      record={<Fixture eventDate={piece.eventDate} score={piece.scoreline} opponent={piece.opponent} day={formatDayMonthYear(piece.eventDate)} profileIds={profiles} season={season}/>}
+      record={<Fixture slug={slug} competition={piece.competition} eventDate={piece.eventDate} score={piece.scoreline} opponent={piece.opponent} day={formatDayMonthYear(piece.eventDate)} profileIds={profiles} season={season}/>}
       masthead="The Liverpool Brief"
       back={{ href: MATCH_REVISITED_PATH, label: "Back to Match Revisited" }}
       kicker={`Match Revisited · ${piece.competition} · ${piece.eventDate.slice(0, 4)}`}
