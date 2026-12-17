@@ -1,0 +1,486 @@
+{
+  "season": "1953-54",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "don-welsh"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 22,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "sammy-smyth",
+      "goals": 13,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup third round. Bolton Wanderers won 1–0 at Burnden Park.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "sammy-smyth",
+    "louis-bimpson",
+    "billy-liddell",
+    "bill-jones",
+    "laurie-hughes",
+    "brian-jackson",
+    "geoff-twentyman",
+    "bob-paisley"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "fred-tomley",
+        "club": "Litherland",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "September 1953."
+      },
+      {
+        "personId": "barry-wilkinson",
+        "club": "Bishop Auckland",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "September 1953."
+      },
+      {
+        "personId": "tony-rowley",
+        "club": "Stourbridge",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "17 October 1953."
+      },
+      {
+        "personId": "keith-burkinshaw",
+        "club": "Denaby United",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "16 November 1953."
+      },
+      {
+        "personId": "dave-underwood",
+        "club": "Watford",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "16 December 1953."
+      },
+      {
+        "personId": "geoff-twentyman",
+        "club": "Carlisle United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "17 December 1953."
+      },
+      {
+        "personId": "frank-lock",
+        "club": "Charlton Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "25 December 1953."
+      },
+      {
+        "personId": "john-evans",
+        "club": "Charlton Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "25 December 1953."
+      },
+      {
+        "personId": "tom-mcnulty",
+        "club": "Manchester United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "22 February 1954."
+      }
+    ],
+    "out": [
+      {
+        "personId": "john-heydon",
+        "club": "Millwall",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "27 May 1953."
+      },
+      {
+        "personId": "mervyn-jones",
+        "club": "Scunthorpe United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "July 1953."
+      },
+      {
+        "personId": "bryan-williams",
+        "club": "South Liverpool",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "July 1953."
+      },
+      {
+        "personId": "albert-stubbins",
+        "club": "Ashington",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "3 September 1953."
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool won four league matches in April 1954. They had won five in the previous eight months. Even after taking eight points from a possible fourteen in the final month of the season, Don Welsh’s side finished bottom of the First Division, five points short of Sheffield United in twentieth place.",
+    "There had been afternoons at Anfield when a shortage of goals seemed the least of Liverpool’s problems. In August, Louis Bimpson scored twice in four minutes against Manchester United to put Liverpool 4–2 ahead. Eddie Lewis pulled one back almost immediately and Tommy Taylor equalised with six minutes left. In September Bimpson had a hat-trick against Burnley after 22 minutes and added a fourth before half-time. The following Saturday Liverpool went to The Valley and lost 6–0 to Charlton Athletic.",
+    "In October Aston Villa led at Anfield through Dave Walsh. Billy Liddell equalised and with a little over twenty minutes left the score was still 1–1. Then Sammy Smyth scored twice, Bob Paisley and Jimmy Payne got one apiece and Danny Blanchflower put through his own goal. Liverpool had beaten Villa 6–1. By the end of November they were bottom.",
+    "The last win of 1953 came against Blackpool at Anfield on 5 December. Liverpool scored five that day and then conceded five in each of their next three matches, at Portsmouth, Manchester United and West Bromwich Albion. They came home from those three trips with four goals and no points.",
+    "Welsh brought in goalkeeper Dave Underwood from Watford and Geoff Twentyman from Carlisle United on successive days in December. Frank Lock and John Evans joined from Charlton Athletic over Christmas. In the first fortnight of January Bolton Wanderers beat Liverpool twice, first in the league at Anfield and then in the FA Cup at Burnden Park, where Willie Moir scored the only goal just after half-time.",
+    "Paisley played his last game for Liverpool at Bramall Lane on 13 March. Liddell put them ahead from the penalty spot but Sheffield United led by half-time and an own goal from Twentyman made it 3–1. A draw with Chelsea a week later left Liverpool still waiting for their first win of the year.",
+    "It came against Sunderland on 3 April. Brian Jackson equalised just before half-time and Evans, Liddell and Eric Anderson scored after the interval in a 4–3 win. Four days later Jackson scored both goals at Manchester City. It had taken until the first Wednesday in April for Liverpool to win away from home in the league.",
+    "They managed it again at Middlesbrough on Good Friday. Between that 1–0 win and a 4–1 victory over the same opponents at Anfield on Easter Monday came a home defeat by Cardiff City. Tommy Northcott scored for Cardiff and Liddell missed a penalty.",
+    "Liverpool’s last afternoon in the First Division ended in a 3–0 defeat at Blackpool. They had scored 68 league goals, 49 of them at Anfield. Away from home they had conceded 59 and taken six points from 21 matches. Middlesbrough went down with them."
+  ],
+  "events": [
+    {
+      "id": "match-1953-08-22",
+      "title": "United draw level",
+      "date": "1953-08-22",
+      "detail": "Louis Bimpson scored twice before Manchester United recovered to draw 4–4.",
+      "personIds": [
+        "louis-bimpson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-2"
+      ]
+    },
+    {
+      "id": "match-1953-09-19",
+      "title": "Four before the interval",
+      "date": "1953-09-19",
+      "detail": "Louis Bimpson scored all four goals against Burnley.",
+      "personIds": [
+        "louis-bimpson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-10"
+      ]
+    },
+    {
+      "id": "match-1953-10-10",
+      "title": "Five in the closing stages",
+      "date": "1953-10-10",
+      "detail": "Sammy Smyth scored twice in the 6–1 victory over Aston Villa.",
+      "personIds": [
+        "sammy-smyth"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-13"
+      ]
+    },
+    {
+      "id": "match-1954-01-09",
+      "title": "Bolton end the cup campaign",
+      "date": "1954-01-09",
+      "detail": "Willie Moir scored just after half-time.",
+      "personIds": [],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-27"
+      ]
+    },
+    {
+      "id": "match-1954-03-13",
+      "title": "Paisley’s last appearance",
+      "date": "1954-03-13",
+      "detail": "Liverpool lost 3–1 at Sheffield United in Bob Paisley’s final match as a Liverpool player.",
+      "personIds": [
+        "bob-paisley"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-35"
+      ]
+    },
+    {
+      "id": "match-1954-04-03",
+      "title": "A first victory since December",
+      "date": "1954-04-03",
+      "detail": "Eric Anderson scored the decisive fourth against Sunderland.",
+      "personIds": [
+        "eric-anderson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-37"
+      ]
+    },
+    {
+      "id": "match-1954-04-07",
+      "title": "An away win at last",
+      "date": "1954-04-07",
+      "detail": "Brian Jackson scored twice at Maine Road.",
+      "personIds": [
+        "brian-jackson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-38"
+      ]
+    },
+    {
+      "id": "match-1954-04-17",
+      "title": "Cardiff win at Anfield",
+      "date": "1954-04-17",
+      "detail": "Tommy Northcott scored the only goal and Billy Liddell missed a penalty.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-41"
+      ]
+    },
+    {
+      "id": "match-1954-04-19",
+      "title": "A double over Middlesbrough",
+      "date": "1954-04-19",
+      "detail": "Sammy Smyth scored twice in a 4–1 win three days after Liverpool had won at Ayresome Park.",
+      "personIds": [
+        "sammy-smyth"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-42"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1953-54",
+      "url": "https://www.lfchistory.net/season-archive/games/54",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1953-54",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1954/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1953-54",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/54",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1953-54",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1954/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1953-54",
+      "url": "https://www.lfchistory.net/season-archive/appearances/54",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1953-54",
+      "url": "https://www.lfchistory.net/season-archive/league-table/54",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1953-54",
+      "url": "https://www.rsssf.org/engpaul/FLA/1953-54.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1953-54",
+      "url": "https://www.lfchistory.net/season-archive/transfers/54",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "bimpson",
+      "label": "Liverpool FC · Louis Bimpson",
+      "url": "https://www.liverpoolfc.com/info/louis-bimpson",
+      "confidence": "high",
+      "claims": "The 1953–54 paragraph gives 12 goals in 24 league games."
+    },
+    {
+      "id": "paisley",
+      "label": "LFChistory · Bob Paisley",
+      "url": "https://www.lfchistory.net/players/785",
+      "confidence": "high",
+      "claims": "Last competitive appearance on 13 March 1954."
+    },
+    {
+      "id": "prior",
+      "label": "LFChistory · 1952–53 transfers",
+      "url": "https://www.lfchistory.net/season-archive/transfers/53",
+      "confidence": "medium",
+      "claims": "Heydon moved after the final match."
+    },
+    {
+      "id": "game-2",
+      "label": "LFChistory · Manchester United · 1953-08-22",
+      "url": "https://www.lfchistory.net/games/2627",
+      "confidence": "high",
+      "claims": "Louis Bimpson scored twice before Manchester United recovered to draw 4–4."
+    },
+    {
+      "id": "game-10",
+      "label": "LFChistory · Burnley · 1953-09-19",
+      "url": "https://www.lfchistory.net/games/2635",
+      "confidence": "high",
+      "claims": "Louis Bimpson scored all four goals against Burnley."
+    },
+    {
+      "id": "game-13",
+      "label": "LFChistory · Aston Villa · 1953-10-10",
+      "url": "https://www.lfchistory.net/games/2638",
+      "confidence": "high",
+      "claims": "Sammy Smyth scored twice in the 6–1 victory over Aston Villa."
+    },
+    {
+      "id": "game-27",
+      "label": "LFChistory · Bolton Wanderers · 1954-01-09",
+      "url": "https://www.lfchistory.net/games/4809",
+      "confidence": "high",
+      "claims": "Willie Moir scored just after half-time."
+    },
+    {
+      "id": "game-35",
+      "label": "LFChistory · Sheffield United · 1954-03-13",
+      "url": "https://www.lfchistory.net/games/2659",
+      "confidence": "high",
+      "claims": "Liverpool lost 3–1 at Sheffield United in Bob Paisley’s final match as a Liverpool player."
+    },
+    {
+      "id": "game-37",
+      "label": "LFChistory · Sunderland · 1954-04-03",
+      "url": "https://www.lfchistory.net/games/2661",
+      "confidence": "high",
+      "claims": "Eric Anderson scored the decisive fourth against Sunderland."
+    },
+    {
+      "id": "game-38",
+      "label": "LFChistory · Manchester City · 1954-04-07",
+      "url": "https://www.lfchistory.net/games/2662",
+      "confidence": "high",
+      "claims": "Brian Jackson scored twice at Maine Road."
+    },
+    {
+      "id": "game-41",
+      "label": "LFChistory · Cardiff City · 1954-04-17",
+      "url": "https://www.lfchistory.net/games/2665",
+      "confidence": "high",
+      "claims": "Tommy Northcott scored the only goal and Billy Liddell missed a penalty."
+    },
+    {
+      "id": "game-42",
+      "label": "LFChistory · Middlesbrough · 1954-04-19",
+      "url": "https://www.lfchistory.net/games/2666",
+      "confidence": "high",
+      "claims": "Sammy Smyth scored twice in a 4–1 win three days after Liverpool had won at Ayresome Park."
+    }
+  ],
+  "researchNotes": []
+}

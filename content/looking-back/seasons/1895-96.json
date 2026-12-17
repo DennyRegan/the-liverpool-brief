@@ -1,0 +1,204 @@
+{
+  "season": "1895-96",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "john-mckenna"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 1,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "george-allan",
+      "goals": 28,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round · lost 2–0 to Wolverhampton.",
+      "sourceIds": [
+        "games"
+      ]
+    },
+    {
+      "competitionId": "test-matches",
+      "kind": "other",
+      "result": "Promoted after two wins, a draw and a defeat against Small Heath and West Bromwich Albion.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "second-division"
+  ],
+  "keyPlayerIds": [
+    "george-allan",
+    "jimmy-ross",
+    "frank-becton",
+    "harry-bradshaw",
+    "joe-mcque"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "fred-geary",
+        "club": "Everton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "george-allan",
+        "club": "Leith Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "john-drummond",
+        "club": "Barnsley",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "james-cameron",
+        "club": "Pollokshields",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool scored 106 goals in thirty Second Division matches and finished level on points with a side who scored 63. Manchester City, unbeaten at home like Liverpool, had won 21 matches to Liverpool’s 22. Each club had 46 points. Dividing goals scored by goals conceded gave Liverpool a goal average of 3.31 against City’s 1.66 and the championship went to Anfield.",
+    "George Allan came from Leith Athletic and Fred Geary came from Everton. Allan and Jimmy Ross scored 48 league goals between them. In January Liverpool went to Rotherham Town and won 5–0. When the clubs met at Anfield on 18 February, Malcolm McVean had a hat-trick inside the opening eighteen minutes. Allan scored four times, Ross twice and Frank Becton once. Liverpool won 10–1.",
+    "Liverpool finished their league programme against City in Manchester on 3 April. Liverpool had won 3–1 at Anfield on New Year’s Day. This time they drew 1–1. There was still the business of winning a place in the First Division.",
+    "A single test match had taken Liverpool up in 1894 and another had sent them down in 1895. This time they had four matches in ten days. They beat Small Heath 4–0 at Anfield and drew 0–0 at Coventry Road. West Bromwich Albion lost 2–0 at Anfield and won by the same score at Stoney Lane. Liverpool had done enough to go up. John McKenna’s last season before the arrival of Tom Watson had brought a second Football League promotion in three years."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Notts County 2–3 Liverpool",
+      "date": "1895-09-07",
+      "detail": "The first of five successive wins on returning to the Second Division.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Liverpool 10–1 Rotherham Town",
+      "date": "1896-02-18",
+      "detail": "Malcolm McVean scored three and George Allan four.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Manchester City 1–1 Liverpool",
+      "date": "1896-04-03",
+      "detail": "The draw at Hyde Road left Liverpool unbeaten in both meetings with their nearest challengers.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/99",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/99",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/99",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/99",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/99",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1895-96.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/1",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Rotherham Town",
+      "url": "https://www.lfchistory.net/games/4535",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "Liverpool group Barclay and McKenna together in their managerial history. McKenna succeeded Barclay as secretary in 1895."
+}

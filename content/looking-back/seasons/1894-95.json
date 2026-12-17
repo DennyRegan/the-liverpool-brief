@@ -1,0 +1,214 @@
+{
+  "season": "1894-95",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "w-e-barclay",
+    "john-mckenna"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 16,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "harry-bradshaw",
+      "goals": 18,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round · lost 2–0 to Nottingham Forest.",
+      "sourceIds": [
+        "games"
+      ]
+    },
+    {
+      "competitionId": "test-matches",
+      "kind": "other",
+      "result": "Relegated after losing 1–0 to Bury.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "harry-bradshaw",
+    "jimmy-ross",
+    "malcolm-mcvean",
+    "joe-mcque"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "jimmy-ross",
+        "club": "Preston North End",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "james-cameron",
+        "club": "Rangers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "douglas-dick",
+        "club": "Third Lanark",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "billy-mcowen",
+        "club": "Blackpool",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool’s first league fixture and the test match that decided their future in the First Division were both at Ewood Park. On 1 September they drew 1–1 with Blackburn Rovers. On 27 April they lost 1–0 to Bury. The first match earned them a point in the First Division. The second cost them their place in it.",
+    "After an entire Second Division programme without defeat, Liverpool had to wait until their tenth match in the First to win. A draw at Burnley followed the point at Blackburn. Aston Villa and Bolton Wanderers each won 2–1 at Anfield and West Bromwich Albion put five past Liverpool. The ninth match, at Goodison Park on 13 October, was the first League meeting of Liverpool and Everton. Tom McInnes, Alex Latta and Jack Bell scored for Everton in a 3–0 win.",
+    "Stoke were beaten 2–0 at Anfield a week later. The return derby in November ended 2–2. Harry Bradshaw scored seventeen league goals over the season and Jimmy Ross, signed from Preston North End, another twelve. They could make little impression on the table while Liverpool were taking only six points from fifteen away matches.",
+    "In January Liverpool beat Nottingham Forest 5–0 at Anfield. In February Forest returned in the FA Cup and won 2–0. The last two league fixtures were both against Preston, a 2–2 draw at Deepdale and a 5–2 defeat at Anfield. Liverpool finished sixteenth and last. The test match at Blackburn gave the Second Division champions, Bury, the opportunity to take their place. One goal settled it."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Blackburn Rovers 1–1 Liverpool",
+      "date": "1894-09-01",
+      "detail": "Liverpool took a point on their First Division debut at the ground where their place would be decided in April.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Everton 3–0 Liverpool",
+      "date": "1894-10-13",
+      "detail": "Tom McInnes, Alex Latta and Jack Bell scored in the first league derby.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Liverpool 2–5 Preston North End",
+      "date": "1895-04-20",
+      "detail": "Preston took three points from the final two fixtures against Liverpool. Bury awaited in the test match.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "bury",
+      "title": "Bury take Liverpool’s place",
+      "date": "1895-04-27",
+      "detail": "Bury won the test match 1–0 at Ewood Park.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "test-matches"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/98",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/98",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/98",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/98",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/98",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1894-95.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/1",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Everton",
+      "url": "https://www.lfchistory.net/games/4489",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "Liverpool group Barclay and McKenna together in their managerial history. McKenna succeeded Barclay as secretary in 1895."
+}

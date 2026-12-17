@@ -1,0 +1,222 @@
+{
+  "season": "1893-94",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "w-e-barclay",
+    "john-mckenna"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 1,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jimmy-stott",
+      "goals": 14,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round · lost 3–0 to Bolton Wanderers.",
+      "sourceIds": [
+        "games"
+      ]
+    },
+    {
+      "competitionId": "test-matches",
+      "kind": "other",
+      "result": "Promoted after beating Newton Heath 2–0.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "second-division"
+  ],
+  "keyPlayerIds": [
+    "jimmy-stott",
+    "david-henderson",
+    "hugh-mcqueen",
+    "duncan-mclean",
+    "matt-mcqueen"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "patrick-gordon",
+        "club": "Everton",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jimmy-stott",
+        "club": "Middlesbrough",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "david-henderson",
+        "club": "King's Park",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harry-bradshaw",
+        "club": "Northwich Vict.",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "tom-wyllie",
+        "club": "Bury",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "sydney-ross",
+        "club": "Cambuslang",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool played fourteen Second Division matches at Anfield in their first Football League season. They won all fourteen. There was some encouragement for the rest of the division in the discovery that Liverpool could be held to a draw on their travels. They drew six of their fourteen away matches. Nobody managed to beat them.",
+    "The first two points were earned at Paradise Field on 2 September when Middlesbrough Ironopolis were beaten 2–0. Lincoln City came to Anfield the following Saturday and lost 4–0. Liverpool then beat Ardwick 1–0 at Hyde Road and Small Heath 3–1 at home. Notts County were the first to take a point off them, on the last Saturday in September.",
+    "Jimmy Stott scored fourteen league goals, Hugh McQueen eleven and David Henderson ten. There were two more for Henderson in the FA Cup. Liverpool beat Grimsby Town 3–0 and Preston North End 3–2, both at Anfield, before a 3–0 defeat by Bolton Wanderers at Pikes Lane in the third round.",
+    "Burslem Port Vale provided the opposition for the last two league matches. A 2–2 draw away and a 2–1 win at Anfield left Liverpool on fifty points, eight ahead of Small Heath. There was no automatic promotion for the champions. Liverpool had to play Newton Heath, who had finished bottom of the First Division, on neutral ground at Blackburn.",
+    "On 28 April Patrick Gordon, who had come from Everton, and Harry Bradshaw scored the goals at Ewood Park. Liverpool won 2–0. In the space of two seasons the new club at Anfield had gone from the Lancashire League to the First Division."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Middlesbrough Ironopolis 0–2 Liverpool",
+      "date": "1893-09-02",
+      "detail": "Liverpool’s first Football League fixture brought two points away from home.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Liverpool 2–1 Burslem Port Vale",
+      "date": "1894-04-14",
+      "detail": "Liverpool completed a perfect home record and an unbeaten league campaign.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Liverpool 2–0 Newton Heath",
+      "date": "1894-04-28",
+      "detail": "Patrick Gordon and Harry Bradshaw scored in the test match that took Liverpool up.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "test-matches"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/97",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/97",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/97",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/97",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/97",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1893-94.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/1",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Newton Heath",
+      "url": "https://www.lfchistory.net/games/4855",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "Liverpool group Barclay and McKenna together in their managerial history. McKenna succeeded Barclay as secretary in 1895."
+}

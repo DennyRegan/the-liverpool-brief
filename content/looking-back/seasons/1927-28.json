@@ -1,0 +1,401 @@
+{
+  "season": "1927-28",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "matt-mcqueen",
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 16,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "gordon-hodgson",
+      "goals": 23,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat Darlington 1–0 before losing 2–1 at Cardiff City.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Blackburn Rovers and Southport before losing 3–2 at Manchester City.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "gordon-hodgson",
+    "dick-edmed",
+    "tom-reid",
+    "willie-devlin",
+    "tom-bromilow",
+    "james-jackson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "bill-murray",
+        "club": "Clydebank",
+        "deal": "permanent",
+        "note": "28 Nov 1927",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bob-clark",
+        "club": "Newcastle United",
+        "deal": "permanent",
+        "note": "26 Jan 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-morrison",
+        "club": "St. Mirren",
+        "deal": "permanent",
+        "note": "8 Feb 1928",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "harry-race",
+        "club": "Raby United",
+        "deal": "permanent",
+        "note": "10 Feb 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "neil-mcbain",
+        "club": "St. Johnstone",
+        "deal": "permanent",
+        "note": "8 Mar 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "billy-millar",
+        "club": "Linfield",
+        "deal": "permanent",
+        "note": "26 Mar 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-lindsay",
+        "club": "Rhyl Athletic",
+        "deal": "permanent",
+        "note": "12 Apr 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jimmy-mcdougall",
+        "club": "Partick Thistle",
+        "deal": "permanent",
+        "note": "23 Apr 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "david-pratt",
+        "club": "Bury",
+        "deal": "permanent",
+        "note": "30 Nov 1927",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "willie-devlin",
+        "club": "Hearts",
+        "deal": "permanent",
+        "note": "27 Dec 1927",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harry-chambers",
+        "club": "WBA",
+        "deal": "permanent",
+        "note": "8 Mar 1928",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "A week before the end of the season Liverpool were eleventh. On the last day they lost 6–1 at Old Trafford, dropped five places and finished a point above Tottenham Hotspur, who went down. The two clubs had met at Anfield the previous Saturday.",
+    "Spurs were a goal behind in the first minute. Tom Bromilow scored it and Gordon Hodgson added the second late on. Liverpool had won only once in their previous ten league games. The two points took them to 39, a total shared by seven clubs in the final table. Only goal average separated The Wednesday in fourteenth place from Portsmouth in twentieth.",
+    "In the autumn Portsmouth had been on the receiving end of the most remarkable performance by a Liverpool forward line that season. Willie Devlin scored twice in the opening five minutes at Anfield on 1 October. George Pither made it three, Hodgson got the next two and Devlin completed his hat-trick before half-time. Portsmouth pulled two back. Hodgson then completed a hat-trick of his own and Devlin scored his fourth. Liverpool won 8–2.",
+    "It was the second time in little more than a month that Devlin had scored four in a game. He had done it against Bury on the last day of August, with Hodgson again getting on the scoresheet. By the time Liverpool went to Fratton Park in February, Devlin was a Hearts player. Portsmouth won 1–0.",
+    "Another forward to leave Matt McQueen’s side was Harry Chambers. He scored the only goal of the FA Cup third round tie against Darlington in January. Cardiff City put Liverpool out in the next round. Chambers made his last appearance for Liverpool at Highbury on 7 March and joined West Bromwich Albion the following day.",
+    "McQueen stood down in February. His successor in March was George Patterson, who had already spent twenty years at Anfield. In the middle of that change came a derby which seemed to have been settled by Dixie Dean. Fred Hopkin had given Liverpool the lead at Anfield but Dean scored twice before the interval and again afterwards. Bromilow and Hodgson brought Liverpool back from 3–1 down. The clubs had drawn at Goodison in October too.",
+    "Liverpool beat Bolton Wanderers 4–2 on 3 March and then lost four games running. They slipped from eighth to eighteenth in the course of the month. Arsenal scored six at Highbury and The Wednesday four at Hillsborough. On successive days over Easter Liverpool drew 2–2 at Burnley and beat Huddersfield Town 4–2 at Leeds Road. It was only their third away win, after victories at Aston Villa in January and Derby County in February.",
+    "Dick Edmed and Bromilow played in every league and FA Cup game. Hodgson led the scoring with 23, all in the league, and Tom Reid and Edmed got fifteen each in the two competitions. Devlin’s fourteen goals came in only eighteen appearances. Eight of them had come in those two afternoons against Bury and Portsmouth, sides who between them took four points off Liverpool in the return fixtures."
+  ],
+  "events": [
+    {
+      "id": "lfc-1927-08-31-willie-devlin",
+      "date": "1927-08-31",
+      "title": "Devlin puts four past Bury",
+      "detail": "Willie Devlin scored four of Liverpool’s five goals.",
+      "personIds": [
+        "willie-devlin"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "bury",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1927-10-01-willie-devlin",
+      "date": "1927-10-01",
+      "title": "Two Anfield hat-tricks",
+      "detail": "Devlin scored four and Hodgson three in an 8–2 win over Portsmouth.",
+      "personIds": [
+        "willie-devlin",
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1928-02-25-tom-bromilow",
+      "date": "1928-02-25",
+      "title": "Two goals down to Everton",
+      "detail": "Bromilow and Hodgson salvaged a point after Dean’s third.",
+      "personIds": [
+        "tom-bromilow",
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1928-04-28-tom-bromilow",
+      "date": "1928-04-28",
+      "title": "Spurs beaten at Anfield",
+      "detail": "Bromilow opened the scoring in the first minute.",
+      "personIds": [
+        "tom-bromilow"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "spurs",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1927-1928 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/77",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1928",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1928/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1927/28",
+      "url": "https://www.rsssf.org/engpaul/FLA/1927-28.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1927-1928 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/77",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1927-1928 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/77",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1927-1928 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/77",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1928",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1928/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1927-1928 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/77",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Tom Morrison - 254 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/773",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Harry Chambers - 339 appearances, 151 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/572",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 8-2 Portsmouth, 1st Division, 1 October 1927 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3725",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 3-3 Everton, 1st Division, 25 February 1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3746",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Managerial sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1927-28",
+      "url": "https://www.liverweb.org.uk/season_season-192728.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "February 1928",
+      "url": "https://bluecorrespondent.co.uk/February%201928.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "mcqueen",
+      "label": "Matt McQueen - Liverpool manager 1923–1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/4",
+      "claims": "McQueen’s tenure, previous championships and season finishes",
+      "confidence": "high"
+    },
+    {
+      "id": "patterson",
+      "label": "George Patterson - Liverpool manager 1928–1936 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/5",
+      "claims": "Patterson’s second appointment and first recorded game",
+      "confidence": "high"
+    },
+    {
+      "id": "spurs",
+      "label": "Liverpool 2-0 Tottenham Hotspur, 1st Division, 28 April 1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3758",
+      "claims": "Decisive home win over Tottenham",
+      "confidence": "high"
+    },
+    {
+      "id": "bury",
+      "label": "Liverpool 5-1 Bury, 1st Division, 31 August 1927 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3719",
+      "claims": "Devlin’s first four-goal game of the season",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "George Patterson succeeded Matt McQueen in March 1928."
+}

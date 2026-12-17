@@ -1,0 +1,201 @@
+{
+  "season": "1901-02",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 11,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "sam-raybould",
+      "goals": 16,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round · lost 4–1 to Southampton.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "sam-raybould",
+    "andy-mcguigan",
+    "tommy-robertson",
+    "bill-goldie",
+    "billy-dunlop"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "bill-white",
+        "club": "QPR",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "george-bowen",
+        "club": "Wolves",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "rab-howell",
+        "club": "Preston North End",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "charlie-satterthwaite",
+        "club": "New Brompton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Everton beat the champions 4–0 at Goodison Park on 11 January. Nineteen days later, on the same ground, Liverpool put Everton out of the FA Cup. In between the two visits the clubs had drawn 2–2 at Anfield, precisely the score when they had met there in the League in September.",
+    "It was a free-kick from Alex Raisbeck shortly before half-time which gave Liverpool the lead in the replay. The identity of the scorer has been less easily settled. The Liverpool Mercury had Everton’s William Balmer heading the ball into his own net. John Hunter got the other goal and Liverpool won 2–0. Their interest in the competition lasted another nine days. Southampton beat them 4–1 at The Dell.",
+    "The afternoon at Goodison in the League had itself followed one of Liverpool’s best performances of the season. On 4 January they put seven past Stoke at Anfield without reply. A sixth of their league goals came in those ninety minutes. Sam Raybould scored sixteen over the course of the campaign, only one fewer than in the championship season. The side as a whole scored seventeen fewer.",
+    "Liverpool were particularly hard to separate from their opponents away from home. Nine of their seventeen visits ended all square. Only twice did they leave with both points. The final trip, to Blackburn Rovers on 26 April, ended 1–1. A year after finishing two points ahead of Sunderland, Liverpool were eleventh, twelve points behind them. Sunderland took their title and Everton finished second."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Small Heath 0–0 Liverpool",
+      "date": "1901-09-02",
+      "detail": "The champions drew the first of nine away league matches in which they shared the points.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Everton 0–2 Liverpool",
+      "date": "1902-01-30",
+      "detail": "The Liverpool Mercury credited an own goal to William Balmer. John Hunter also scored in the replay.",
+      "sourceIds": [
+        "games",
+        "match",
+        "mercury"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Blackburn Rovers 1–1 Liverpool",
+      "date": "1902-04-26",
+      "detail": "The ninth away draw of the season left Liverpool eleventh.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/87",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/87",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/87",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/87",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/87",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1901-02.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Everton",
+      "url": "https://www.lfchistory.net/games/4681",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    },
+    {
+      "id": "mercury",
+      "label": "Liverpool Mercury · Goodison replay",
+      "url": "https://www.lfchistory.net/articles/3347",
+      "claims": "Liverpool Mercury · Goodison replay",
+      "confidence": "medium"
+    }
+  ],
+  "researchNotes": []
+}

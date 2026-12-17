@@ -1,0 +1,422 @@
+{
+  "season": "1928-29",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 5,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "gordon-hodgson",
+      "goals": 32,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat Bristol City 2–0 before a goalless draw with Bolton Wanderers and a 5–2 replay defeat.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Bolton Wanderers won the replay 7–2 after a 2–2 draw.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "gordon-hodgson",
+    "dick-edmed",
+    "bob-clark",
+    "harry-race",
+    "james-jackson",
+    "tom-morrison"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "albert-whitehurst",
+        "club": "Rochdale",
+        "deal": "permanent",
+        "note": "May 1928",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "david-davidson",
+        "club": "Forfar Athletic",
+        "deal": "permanent",
+        "note": "6 Jul 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bill-salisbury",
+        "club": "Partick Thistle",
+        "deal": "permanent",
+        "note": "25 Oct 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harold-barton",
+        "club": "Whitegate Juniors",
+        "deal": "free",
+        "note": "Nov 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-mcfarlane",
+        "club": "Aberdeen",
+        "deal": "permanent",
+        "note": "15 Nov 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "alan-scott",
+        "club": "Liverpool Pembians",
+        "deal": "free",
+        "note": "Apr 1929",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "norman-james",
+        "club": "Braby's Athletic",
+        "deal": "free",
+        "note": "Apr 1929",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "george-pither",
+        "club": "Crewe",
+        "deal": "permanent",
+        "note": "26 May 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "danny-shone",
+        "club": "West Ham United",
+        "deal": "permanent",
+        "note": "10 Jun 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jimmy-walsh",
+        "club": "Hull City",
+        "deal": "permanent",
+        "note": "14 Jun 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jock-mcnab",
+        "club": "QPR",
+        "deal": "permanent",
+        "note": "14 Jun 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "david-mcmullan",
+        "club": "New York Giants",
+        "deal": "free",
+        "note": "30 Jun 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bill-cockburn",
+        "club": "QPR",
+        "deal": "permanent",
+        "note": "Jul 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "cyril-oxley",
+        "club": "Southend",
+        "deal": "permanent",
+        "note": "7 Sept 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-scott",
+        "club": "Bristol City",
+        "deal": "permanent",
+        "note": "25 Oct 1928",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "neil-mcbain",
+        "club": "Watford",
+        "deal": "permanent",
+        "note": "23 Nov 1928",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-reid",
+        "club": "Manchester United",
+        "deal": "permanent",
+        "note": "31 Jan 1929",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "albert-whitehurst",
+        "club": "Bradford City",
+        "deal": "permanent",
+        "note": "11 Feb 1929",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "On 9 March Arsenal won 4–2 at Anfield and left Liverpool seventeenth in the First Division. Six weeks later Sunderland came to the same ground, Harry Race scored three times and Liverpool ended the afternoon in fourth place. In between, George Patterson’s side had played nine league games without losing one of them.",
+    "There had been some indication of what Liverpool could do as early as September. Leicester City, who would finish a point short of the championship, conceded six at Anfield. Dick Edmed opened the scoring and Gordon Hodgson got two. Two days later Edmed scored twice himself in a 3–1 win at Sheffield United, reversing a home defeat of the previous week.",
+    "Patterson had brought Albert Whitehurst from Rochdale and Whitehurst scored against Bury on the opening day. By February he had moved on to Bradford City. Bill Salisbury, signed from Partick Thistle in October, joined an attack which put four past Arsenal at Highbury. Hodgson got three that afternoon and Liverpool still had to share the points.",
+    "Over Christmas they scored ten times against Burnley for the same return in points as a single victory. Burnley won 3–2 at Turf Moor on Christmas Day. In the return at Anfield on Boxing Day Salisbury, Edmed, Bob Clark and Hodgson all scored. Edmed and Clark got two each and Hodgson another hat-trick. The final score was 8–0. By the Saturday Liverpool were away at Bury, where two more from Hodgson earned a draw.",
+    "The new year began with a 4–0 win over Aston Villa. Salisbury and Hodgson then scored at Ashton Gate to put Bristol City out of the FA Cup. Bolton Wanderers held Liverpool to a goalless draw at Anfield in the fourth round and won the replay 5–2 at Burnden Park. It was the second time that season Bolton had taken Liverpool back there after a draw at Anfield. In November they had won a Lancashire Senior Cup replay 7–2.",
+    "Hodgson was missing from the February derby at Anfield, where Race equalised in the second half and Tommy White promptly put Everton back in front. Near the end Everton’s goalkeeper was penalised for carrying the ball too far. After a long wait over a free kick only a few yards out, Liverpool managed to get a corner. Everton cleared it and completed the double.",
+    "The recovery began four days after the Arsenal defeat. John Lindsay and David Davidson scored against West Ham United and Liverpool kept clean sheets in the next three games. At Easter they took five points from three matches in four days, beating Cardiff City twice either side of a goalless draw at Bolton.",
+    "April brought a 3–2 win over the eventual champions, The Wednesday, followed by victories at Huddersfield and Derby. Race scored twice at the Baseball Ground before his hat-trick against Sunderland a week later. A defeat at Blackburn and a draw with Manchester City left Liverpool fifth, six points behind the champions. James Jackson and Tom Morrison had played in all 45 league and FA Cup fixtures. Of Liverpool’s 90 league goals, Hodgson scored thirty and Edmed sixteen."
+  ],
+  "events": [
+    {
+      "id": "lfc-1928-12-26-gordon-hodgson",
+      "date": "1928-12-26",
+      "title": "Eight against Burnley",
+      "detail": "Gordon Hodgson scored three at Anfield a day after defeat at Turf Moor.",
+      "personIds": [
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1929-02-09-harry-race",
+      "date": "1929-02-09",
+      "title": "A brief equaliser",
+      "detail": "Harry Race drew Liverpool level before Tommy White won the derby for Everton.",
+      "personIds": [
+        "harry-race"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1929-04-20-harry-race",
+      "date": "1929-04-20",
+      "title": "Race and Hodgson share five",
+      "detail": "Harry Race hit three and Gordon Hodgson two against Sunderland.",
+      "personIds": [
+        "harry-race",
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1928-1929 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/78",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1929",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1929/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1928/29",
+      "url": "https://www.rsssf.org/engpaul/FLA/1928-29.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1928-1929 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/78",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1928-1929 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/78",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1928-1929 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/78",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1929",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1929/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1928-1929 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/78",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Albert Whitehurst - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/883",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Tom Scott - 18 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/835",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 8-0 Burnley, 1st Division, 26 December 1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3781",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 1-2 Everton, 1st Division, 9 February 1929 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3786",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Second spell of George Patterson",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1928-29",
+      "url": "https://www.liverweb.org.uk/season_season-192829.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "February 1929",
+      "url": "https://bluecorrespondent.co.uk/February%201929.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "hodgson",
+      "label": "LFC's 30-goal club: Gordon Hodgson - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/announcements/290694-lfc-s-30-goal-club-gordon-hodgson",
+      "claims": "Club retrospective on the two scoring totals",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

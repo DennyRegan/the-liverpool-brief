@@ -1,0 +1,501 @@
+{
+  "season": "1914-15",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "trophyIds": [],
+  "transfers": {
+    "in": [
+      {
+        "personId": "phil-bratley",
+        "club": "Barnsley",
+        "deal": "permanent",
+        "note": "May 1914",
+        "sourceIds": [
+          "transfers",
+          "tr59"
+        ]
+      },
+      {
+        "personId": "charlie-hafekost",
+        "club": "Gillingham",
+        "deal": "permanent",
+        "note": "May 1914",
+        "sourceIds": [
+          "transfers",
+          "tr60"
+        ]
+      },
+      {
+        "personId": "wilf-bartrop",
+        "club": "Barnsley",
+        "deal": "permanent",
+        "note": "13 May 1914",
+        "sourceIds": [
+          "transfers",
+          "tr61"
+        ]
+      },
+      {
+        "personId": "fred-pagnam",
+        "club": "Blackpool",
+        "deal": "permanent",
+        "note": "21 May 1914",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "arthur-goddard",
+        "club": "Cardiff City",
+        "deal": "permanent",
+        "note": "May 1914",
+        "sourceIds": [
+          "transfers",
+          "goddard"
+        ]
+      },
+      {
+        "personId": "ernest-peake",
+        "club": "Third Lanark",
+        "deal": "free",
+        "note": "1 May 1914",
+        "sourceIds": [
+          "transfers",
+          "tr64"
+        ]
+      },
+      {
+        "personId": "tom-gracie",
+        "club": "Hearts",
+        "deal": "permanent",
+        "note": "13 May 1914",
+        "sourceIds": [
+          "transfers",
+          "tr65"
+        ]
+      },
+      {
+        "personId": "ralph-holden",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "note": "Jun 1914",
+        "sourceIds": [
+          "transfers",
+          "tr66"
+        ]
+      },
+      {
+        "personId": "jack-parkinson",
+        "club": "Bury",
+        "deal": "free",
+        "note": "21 Aug 1914",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Everton had already put five past Liverpool at Anfield by the time Fred Pagnam played his first league game for the club. By the end of April he had scored the two goals at Boundary Park which helped Everton win the championship.",
+    "The season began in September, with Britain already at war. Tom Watson was starting his nineteenth campaign in charge of Liverpool. One of his longest-serving forwards, Jack Parkinson, had gone to Bury in August. Pagnam had come from Blackpool in May but it was October before he got his chance at centre-forward.",
+    "Liverpool had opened with a 4–3 win over Bolton Wanderers and taken six points from the first four games. Then in thirteen days they conceded thirteen goals to Blackburn Rovers, West Bromwich Albion and Everton. Pagnam scored on his debut at Stamford Bridge on 10 October. Chelsea got three and Liverpool had lost four in a row.",
+    "Four weeks after the derby, Anfield saw nine goals in an afternoon. Tottenham Hotspur were still in the game when a penalty from Tommy Clay brought them back to 3–2. Pagnam, who already had two, scored twice more and Jackie Sheldon supplied the last two in a 7–2 win. Between then and Christmas Day Liverpool failed to win another league game.",
+    "The FA Cup had occupied them until the last week of April the previous season. This time they were out before the end of January. Pagnam scored twice against Stockport County at Anfield in the first round. A single goal at Bramall Lane took Sheffield United through at Liverpool’s expense in the second.",
+    "A week later Joe Clennell gave Everton a half-time lead at Goodison. Sheldon equalised from the spot, Jimmy Nicholl put Liverpool ahead five minutes later and Pagnam made it 3–1. Back at Anfield against Chelsea, Pagnam gave Liverpool the lead three times before the interval. Harold Halse brought Chelsea level again, and it took a late penalty save from Elisha Scott to keep the score at 3–3.",
+    "On Good Friday, 2 April, Liverpool lost 2–0 to Manchester United at Old Trafford. George Anderson scored both goals. In December the commission investigating betting on the match found that players from the two clubs had arranged the result. Four Liverpool men, Jackie Sheldon, Bob Pursell, Tom Miller and Tom Fairfoul, were among those suspended for life. The Liverpool players were subsequently pardoned.",
+    "The day after the Old Trafford game Liverpool went to Villa Park and lost 6–2. They won all four of their remaining fixtures, beginning with Blackburn’s visit on Easter Monday. Home wins over Sheffield United and Bradford Park Avenue followed. That left a trip to Oldham, whose challenge for the championship had survived into the last week of Liverpool’s season.",
+    "It was goalless at half-time. Pagnam scored straight after the interval and again with seventeen minutes left. Oldham finished a point behind Everton. Liverpool, with only their third away win in nineteen attempts, finished thirteenth. Pagnam had scored 24 league goals in 29 appearances, with two more in the Cup.",
+    "Boundary Park was the last ground at which Watson took charge of a league match. He died on 6 May, twelve days after the win at Oldham. It would be more than four years before Liverpool played in the First Division again."
+  ],
+  "events": [
+    {
+      "id": "lfc-1914-10-31-fred-pagnam",
+      "date": "1914-10-31",
+      "title": "Four against Spurs",
+      "detail": "Fred Pagnam scored four and Jackie Sheldon the last two as Liverpool won 7–2.",
+      "personIds": [
+        "fred-pagnam",
+        "jackie-sheldon"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "spurs"
+      ]
+    },
+    {
+      "id": "lfc-1915-02-06-jackie-sheldon",
+      "date": "1915-02-06",
+      "title": "From a goal down at Goodison",
+      "detail": "Sheldon equalised from the spot before Nicholl and Pagnam made it 3–1.",
+      "personIds": [
+        "jackie-sheldon",
+        "jimmy-nicholl",
+        "fred-pagnam"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby"
+      ]
+    },
+    {
+      "id": "lfc-1915-04-02-jackie-sheldon",
+      "date": "1915-04-02",
+      "title": "Good Friday at Old Trafford",
+      "detail": "The 2–0 defeat was subsequently found to have been fixed. Four Liverpool players were suspended.",
+      "personIds": [
+        "jackie-sheldon",
+        "tom-miller",
+        "bob-pursell",
+        "tom-fairfoul"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "good",
+        "case",
+        "thomas",
+        "wfa",
+        "paper"
+      ]
+    },
+    {
+      "id": "lfc-1915-04-24-fred-pagnam",
+      "date": "1915-04-24",
+      "title": "Two at Boundary Park",
+      "detail": "Fred Pagnam scored twice in Tom Watson’s final league game.",
+      "personIds": [
+        "fred-pagnam",
+        "tom-watson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "closing",
+        "pat"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1914-1915 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/84",
+      "claims": "Dates, grounds, league placings after games and county results",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1915",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1915/",
+      "claims": "National match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1914/15",
+      "url": "https://www.rsssf.org/engpaul/FLA/1914-15.html",
+      "claims": "Final league table and both splits",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1914-1915 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/84",
+      "claims": "Final standings and goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1914-1915 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/84",
+      "claims": "National appearances by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1914-1915 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/84",
+      "claims": "National scoring split",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1915",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1915/",
+      "claims": "Alternate names and national player totals",
+      "confidence": "high"
+    },
+    {
+      "id": "pat",
+      "label": "Tom Watson - Liverpool manager 1896–1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Tom Watson’s career dates and death",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of managers",
+      "confidence": "high"
+    },
+    {
+      "id": "facup",
+      "label": "England - FA Challenge Cup Finals",
+      "url": "https://www.rsssf.org/tablese/engcuphist.html",
+      "claims": "Finalists and tournament hiatus",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1914-1915 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/84",
+      "claims": "Season allocation, direction and club, checked against individual entries",
+      "confidence": "medium"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1914-15",
+      "url": "https://www.liverweb.org.uk/season_season-191415.html",
+      "claims": "Independent check on scoring sequence",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County winners for cross-check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "derby",
+      "label": "Everton 1-3 Liverpool, 1st Division, 6 February 1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4019",
+      "claims": "Goodison score and second-half goals",
+      "confidence": "high"
+    },
+    {
+      "id": "first",
+      "label": "Chelsea 3-1 Liverpool, 1st Division, 10 October 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4003",
+      "claims": "Debut goal at Chelsea",
+      "confidence": "high"
+    },
+    {
+      "id": "spurs",
+      "label": "Liverpool 7-2 Tottenham Hotspur, 1st Division, 31 October 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4006",
+      "claims": "Scorers and order against Tottenham",
+      "confidence": "high"
+    },
+    {
+      "id": "chelsea",
+      "label": "Liverpool 3-3 Chelsea, 1st Division, 13 February 1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4020",
+      "claims": "Hat-trick before half-time, Halse equaliser and late Scott penalty save",
+      "confidence": "high"
+    },
+    {
+      "id": "good",
+      "label": "Manchester United 2-0 Liverpool, 1st Division, 2 April 1915 - LFChistory.net",
+      "url": "https://lfchistory.net/games/4028",
+      "claims": "Old Trafford teams, result and scorer",
+      "confidence": "high"
+    },
+    {
+      "id": "closing",
+      "label": "Oldham Athletic 0-2 Liverpool, 1st Division, 24 April 1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4033",
+      "claims": "Pagnam’s second-half goals at Oldham",
+      "confidence": "high"
+    },
+    {
+      "id": "cup",
+      "label": "Liverpool 3-0 Stockport County, FA Cup 1st round, 9 January 1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4719",
+      "claims": "First round against Stockport",
+      "confidence": "high"
+    },
+    {
+      "id": "thomas",
+      "label": "Thomas Fairfoul - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/thomas-fairfoul",
+      "claims": "Club account of the finding and lifting of the ban",
+      "confidence": "high"
+    },
+    {
+      "id": "caretaker",
+      "label": "George Patterson (First Spell) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/george-patterson-first-spell",
+      "claims": "Return to national football in 1919",
+      "confidence": "high"
+    },
+    {
+      "id": "case",
+      "label": "The Good Friday scandal - LFChistory.net",
+      "url": "https://www.lfchistory.net/articles/3633",
+      "claims": "Verdict transcription and subsequent pardons",
+      "confidence": "medium"
+    },
+    {
+      "id": "wfa",
+      "label": "The Manchester United v Liverpool match fixing scandal of 1915 | The Western Front Association",
+      "url": "https://www.westernfrontassociation.com/world-war-i-articles/2021/may/the-manchester-united-v-liverpool-match-fixing-scandal-of-1915/",
+      "claims": "Independent account identifying the four Liverpool players, no reliance on penalty or odds",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "The New York Times/1915/12/27/British Football Scandal - Wikisource, the free online library",
+      "url": "https://en.wikisource.org/wiki/The_New_York_Times/1915/12/27/British_Football_Scandal",
+      "claims": "Contemporary New York Times dispatch about the betting finding",
+      "confidence": "medium"
+    },
+    {
+      "id": "lanc",
+      "label": "Lancashire Cup – Page 2 – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/category/lancashire-cup/page/2/",
+      "claims": "County final won by Burnley",
+      "confidence": "medium"
+    },
+    {
+      "id": "prior",
+      "label": "Liverpool 0-1 Burnley, FA Cup Final, 25 April 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4718",
+      "claims": "Preceding Cup final in April 1914",
+      "confidence": "high"
+    },
+    {
+      "id": "tr59",
+      "label": "Phil Bratley - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/548",
+      "claims": "Career comparison for Phil Bratley",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr60",
+      "label": "Charlie Hafekost - 1 appearance for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/647",
+      "claims": "Career comparison for Charlie Hafekost",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr61",
+      "label": "Wilf Bartrop - 3 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/533",
+      "claims": "Career comparison for Wilf Bartrop",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Fred Pagnam - 39 appearances, 30 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/784",
+      "claims": "Career comparison for Fred Pagnam",
+      "confidence": "medium"
+    },
+    {
+      "id": "goddard",
+      "label": "Arthur Goddard - 414 appearances, 77 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/634",
+      "claims": "Career comparison for Arthur Goddard",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr64",
+      "label": "Ernest Peake - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/794",
+      "claims": "Career comparison for Ernest Peake",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr65",
+      "label": "Tom Gracie - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/640",
+      "claims": "Career comparison for Tom Gracie",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr66",
+      "label": "Ralph Holden - 2 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/670",
+      "claims": "Career comparison for Ralph Holden",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Jack Parkinson - 219 appearances, 128 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/788",
+      "claims": "Career comparison for Jack Parkinson",
+      "confidence": "medium"
+    }
+  ],
+  "keyPlayerIds": [
+    "fred-pagnam",
+    "tom-miller",
+    "jackie-sheldon",
+    "jimmy-nicholl",
+    "ephraim-longworth"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 13,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "fred-pagnam",
+      "goals": 26,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round. Beat Stockport County 3–0 and lost 1–0 at Sheffield United.",
+      "sourceIds": [
+        "games",
+        "matches",
+        "cup"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Manchester City 6–3 and lost 5–1 at Burnley.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "researchNotes": []
+}

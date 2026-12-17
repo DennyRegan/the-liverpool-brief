@@ -1,0 +1,272 @@
+{
+  "season": "1939-40",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "managerNote": "George Kay managed Liverpool. Second in the regional competition only. The three First Division results were expunged and the scoring figure covers the West competition alone.",
+  "league": {
+    "competitionId": "west-regional-championship",
+    "position": 2,
+    "sourceIds": [
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "berry-nieuwenhuys",
+      "goals": 18,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "first-division",
+      "kind": "other",
+      "result": "Abandoned after three games. Results expunged, no final position.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "league-war-cup",
+      "kind": "other",
+      "result": "Lost both legs against Barrow, 1–4 on aggregate.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Bolton and New Brighton before a 4–1 defeat at Everton.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "liverpool-senior-cup",
+      "kind": "other",
+      "result": "Runners-up. Lost 6–3 to Everton at Goodison Park on 13 May 1940.",
+      "sourceIds": [
+        "independent-55dca3dcbc"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "berry-nieuwenhuys",
+    "willie-fagan",
+    "billy-liddell",
+    "matt-busby",
+    "jack-balmer",
+    "cyril-done"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "bob-paisley",
+        "club": "Bishop Auckland",
+        "deal": "free",
+        "note": "8 May 1939.",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "george-poland",
+        "club": "Wrexham",
+        "deal": "permanent",
+        "note": "29 June 1939.",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "stan-palk",
+        "club": "South Liverpool",
+        "deal": "free",
+        "note": "Professional terms on 21 March 1940.",
+        "sourceIds": [
+          "palk",
+          "next",
+          "palk-professional"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "ted-harston",
+        "club": "Shorts",
+        "deal": "free",
+        "note": "7 August 1939.",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-browning",
+        "club": "Gillingham",
+        "deal": "permanent",
+        "note": "16 August 1939.",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Cyril Done was eighteen when he scored the only goal against Chelsea at Anfield on 2 September 1939. It was his first game for Liverpool in the First Division. By the time he could begin to put together a league scoring record, the goal had been struck out.",
+    "George Kay’s side had played three times in eight days. They had lost 2–1 at Sheffield United on the opening Saturday and beaten Middlesbrough 4–1 at Anfield on the Wednesday, Phil Taylor scoring twice. The win against Chelsea left them with four points. Britain declared war on Germany the following day. All three results went when the Football League abandoned the season.",
+    "Seven weeks after Done’s goal, Liverpool began again at Edgeley Park. Stockport County were among the eleven clubs they would play home and away in a western regional competition. Jack Balmer put Liverpool ahead after a quarter of an hour. There were only two minutes left when he scored again and Willie Fagan added a third a minute later.",
+    "Balmer scored against Port Vale the following Saturday and Liverpool won at Tranmere and beat Manchester United at Anfield. Fagan’s penalty settled the United match. He scored from the spot again against Everton in December, a minute after Berry Nieuwenhuys had scored in a 2–2 draw. Liverpool had to wait until two days before Christmas for their next win in the competition. New Brighton came to Anfield and lost 6–2.",
+    "Liverpool scored seven in each of their next two regional matches with a different player getting a hat-trick in each. On New Year’s Day it was Nieuwenhuys against Crewe Alexandra. Matt Busby and Billy Liddell were among the other scorers. Five days later at Maine Road, Liddell got three and Nieuwenhuys and Fagan two apiece. Manchester City, like Crewe, scored three themselves.",
+    "Fagan got four when Liverpool went to Port Vale in February and three more at Crewe on Good Friday. Two of the three at Crewe came from the penalty spot. The following afternoon at Anfield, Wrexham became the first side to keep Liverpool from scoring at home in the regional competition.",
+    "At Goodison Park a week later, Nieuwenhuys scored in the 28th and 29th minutes and Liddell got the other goal in a 3–1 win. Within a fortnight Liverpool were back at Goodison in the Lancashire Senior Cup. Everton won 4–1. The next two Saturdays took Liverpool out of the War Cup as well. Barrow won 2–0 at home and 2–1 at Anfield, where Fagan scored Liverpool’s only goal of the tie from a penalty.",
+    "There was still almost a quarter of the western programme to play. Nieuwenhuys scored three against Stockport and two against Tranmere in an 8–3 win at Anfield. In the separate Liverpool Senior Cup final on 13 May, Everton won 6–3 at Goodison Park. Liverpool finished their Western Division programme with a goalless draw at New Brighton on 1 June. They had scored 66 goals in 22 games and finished a point ahead of Everton and both Manchester clubs. Stoke City, who had beaten Liverpool home and away, won the competition by two points."
+  ],
+  "events": [
+    {
+      "id": "match-1939-10-21",
+      "title": "Two for Balmer",
+      "date": "1939-10-21",
+      "detail": "Jack Balmer scored twice in the opening regional match at Stockport.",
+      "personIds": [
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "west-regional-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1940-01-06",
+      "title": "Seven at Maine Road",
+      "date": "1940-01-06",
+      "detail": "Billy Liddell scored three in a 7–3 win at Manchester City.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "west-regional-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1940-04-27",
+      "title": "Barrow complete the double",
+      "date": "1940-04-27",
+      "detail": "Barrow won 2–1 at Anfield to go through 4–1 on aggregate.",
+      "personIds": [],
+      "competitionIds": [
+        "league-war-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Games 1939-40",
+      "url": "https://www.lfchistory.net/season-archive/games/105",
+      "confidence": "high",
+      "claims": "Dates, venues, results and competition labels."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goalscorers 1939-40",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/105",
+      "confidence": "medium",
+      "claims": "Scoring within the published categories."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1939-40",
+      "url": "https://www.lfchistory.net/season-archive/appearances/105",
+      "confidence": "medium",
+      "claims": "Participation and guest player context."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1939-40",
+      "url": "https://www.lfchistory.net/season-archive/transfers/105",
+      "confidence": "medium",
+      "claims": "Recorded moves. Guest matches do not establish transfers."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · England 1939-40",
+      "url": "https://www.rsssf.org/tablese/eng40.html",
+      "confidence": "high",
+      "claims": "The separate standings and their scoring conventions."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Years of formal managerial appointments only."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-193940.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "done",
+      "label": "Liverpool FC · Cyril Done",
+      "url": "https://www.liverpoolfc.com/cyril-done",
+      "confidence": "high",
+      "claims": "Age, date, Chelsea goal and suspension."
+    },
+    {
+      "id": "palk",
+      "label": "LFChistory · Stan Palk",
+      "url": "https://lfchistory.net/players/903",
+      "confidence": "medium",
+      "claims": "Professional terms."
+    },
+    {
+      "id": "next",
+      "label": "LFChistory · Following ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/108",
+      "confidence": "medium",
+      "claims": "Palk, former club and free move."
+    },
+    {
+      "id": "independent-55dca3dcbc",
+      "label": "Contemporary May 1940 reports transcribed: Everton 6–3 Liverpool in Liverpool Senior Cup final, 13 May, Goodison.",
+      "url": "https://www.bluecorrespondent.co.uk/May%201940.htm",
+      "confidence": "medium",
+      "claims": "Contemporary May 1940 reports transcribed: Everton 6–3 Liverpool in Liverpool Senior Cup final, 13 May, Goodison."
+    },
+    {
+      "id": "palk-professional",
+      "label": "LFChistory · 21 March",
+      "url": "https://www.lfchistory.net/history/03-21",
+      "claims": "Stan Palk signed professional terms on 21 March 1940.",
+      "confidence": "medium"
+    }
+  ],
+  "researchNotes": []
+}

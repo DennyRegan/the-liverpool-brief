@@ -981,3 +981,48 @@ body:has(.reader-guide[open], .reading-settings[open]){overflow:hidden}
 @media print {
   .reading-options, .reading-settings { display: none; }
 }
+
+.season-jump {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px 20px;
+  border-block:1px solid var(--line);
+  padding:12px 0;
+  margin:16px 0;
+  font:600 19px/1.4 var(--book);
+}
+.season-jump select { max-width:100%; min-height:44px; padding:6px; background:var(--panel); color:var(--foreground) }
+.season-jump :is(a, button) { color:var(--accent-dark); padding-block:10px; text-decoration:underline; text-underline-offset:4px }
+.season-jump a:last-child { margin-inline-start:auto; font:550 15px/1.6 var(--font-geist-sans) }
+.season-index .season-marks { gap:1px }
+.season-index .campaigns li, #season-tools { scroll-margin-top:6rem }
+.season-index .campaigns li:target { border-top:2px solid var(--accent-dark) }
+.season-index .campaigns span, .season-filter-meta strong { min-width:0; overflow-wrap:anywhere }
+@media(max-width:36rem) {
+  .season-jump { gap:4px 12px }
+  .season-jump label { flex-basis:100% }
+  .season-jump a:last-child { margin-inline-start:0 }
+  .season-index .campaigns h2 { font-size:clamp(21px,6.6vw,29px) }
+}
+
+/* The native control retains keyboard and assistive technology behaviour.
+   Its selected label needs more than a single line for historic competitions. */
+.honour-choice { position:relative; display:block; border-bottom:1px solid var(--line) }
+.honour-choice span {
+  display:block; padding:10px 24px 10px 2px; min-height:44px;
+  font:550 17px/1.35 var(--book); color:var(--foreground);
+  overflow-wrap:anywhere; text-transform:none; letter-spacing:normal;
+}
+.honour-choice::after { content:"⌄"; position:absolute; right:4px; top:8px; font:700 18px var(--book); pointer-events:none }
+.honour-choice select { position:absolute; inset:0; opacity:0; height:100% }
+.honour-choice:focus-within { outline:2px solid var(--accent-dark); outline-offset:3px }
+@media(max-width:840px) { .honour-choice span { font-size:16px } }
+
+.season-mode { min-height:44px; color:var(--accent-dark); cursor:pointer }
+.season-mode:hover { text-decoration:underline }
+.season-jump .season-mode { margin-left:auto }
+.season-index .season-jump a { margin-left:0 }
+.season-page .book-actions { gap:8px 16px }
+.season-page .book-actions .season-mode { margin-inline-start:auto }
+.season-page .archive-cover .season-note { max-width:65ch }

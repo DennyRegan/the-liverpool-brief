@@ -1,0 +1,352 @@
+{
+  "season": "1947-48",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 11,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "albert-stubbins",
+      "goals": 27,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup fourth round. After a 4–1 win over Nottingham Forest, Liverpool lost 3–0 to Manchester United at Goodison Park.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "albert-stubbins",
+    "jack-balmer",
+    "billy-liddell",
+    "ray-lambert",
+    "bob-paisley",
+    "cyril-sidlow",
+    "ken-brierley",
+    "willie-fagan"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "alex-muir",
+        "club": "Lochgelly Violet",
+        "deal": "permanent",
+        "note": "July 1947.",
+        "sourceIds": [
+          "transfers",
+          "muir"
+        ]
+      },
+      {
+        "personId": "ken-brierley",
+        "club": "Oldham Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "25 Feb 1948."
+      },
+      {
+        "personId": "doug-mcavoy",
+        "club": "Kilmarnock",
+        "deal": "permanent",
+        "sourceIds": [
+          "prior",
+          "profile"
+        ],
+        "note": "Signed on 12 December 1947 and made his debut on 3 January 1948."
+      }
+    ],
+    "out": [
+      {
+        "personId": "bernard-ramsden",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 Mar 1948."
+      }
+    ]
+  },
+  "overview": [
+    "In the last three weeks of January 1948 Liverpool lost 3–0 at Turf Moor, 3–0 at Goodison Park and 3–0 at Anfield. The middle game was against Manchester United. Liverpool’s two meetings with Everton that season, by contrast, brought them seven goals, four points and two clean sheets.",
+    "At Goodison in September the sides had been level at half-time. Jack Balmer scored five minutes after the restart and Albert Stubbins added a second a minute later. With ten minutes left Stubbins made the third for Willie Fagan. When Liverpool returned to the ground for the fourth round of the FA Cup, it was United who scored in a rush. Between the 30th and 36th minutes Jack Rowley, John Morris and Charlie Mitten put Liverpool out.",
+    "George Kay’s side had begun the defence of their league title by beating Preston North End 3–1 at Anfield. By the time they went to Highbury two days after Christmas they were fourteenth, having lost at home to Arsenal on Christmas Day. Stubbins put Liverpool ahead in London from a pass by Billy Liddell and Liddell got the second himself. Reg Lewis pulled one back for the side who would succeed Liverpool as champions.",
+    "The first Saturday of January brought a debut for Doug McAvoy, signed from Kilmarnock in December. The goalless draw with Stoke City at Anfield was his only first-team appearance that season. A week later Liverpool put four past Nottingham Forest in the Cup. Then came those three defeats by the same score, followed by a fourth, at Bolton on 7 February.",
+    "By the end of February Liverpool were twentieth. They had gone through the first two months of the year without winning a league game and had scored once in their last five. On 6 March, against Huddersfield Town at Anfield, Stubbins scored after three minutes. He had two by the interval, completed his hat-trick nine minutes into the second half and got his fourth on the hour.",
+    "Liverpool played four more league games in March. They beat Blackpool 2–0 and Sheffield United 4–0 at Anfield, went to Grimsby the day after the Sheffield United game and won 2–0, then finished the month with a 4–0 win at Derby County. At the Baseball Ground Stubbins again scored in the third minute. Balmer got two in three minutes and Fagan finished the scoring. In five matches Liverpool had scored sixteen goals without conceding one.",
+    "By the time Everton came to Anfield on 21 April the unbeaten run had stretched to eight games. Stubbins scored after fourteen minutes and for more than an hour that was the only goal. Then Balmer supplied Liddell, Liddell supplied Ken Brierley and Brierley returned the favour to Balmer. In three minutes Liverpool had scored as many as they had in the whole of the first derby.",
+    "The run ended at Aston Villa three days later. Liverpool beat Wolves 2–1 at Anfield on 1 May, repeating their December win at Molineux, and finished eleventh, with sixteen wins, sixteen defeats and ten draws."
+  ],
+  "events": [
+    {
+      "id": "match-1947-09-27",
+      "title": "Three at Goodison",
+      "date": "1947-09-27",
+      "detail": "Jack Balmer and Albert Stubbins scored a minute apart before Willie Fagan added a third.",
+      "personIds": [
+        "jack-balmer",
+        "albert-stubbins",
+        "willie-fagan"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-10"
+      ]
+    },
+    {
+      "id": "match-1947-12-27",
+      "title": "The return at Highbury",
+      "date": "1947-12-27",
+      "detail": "Goals from Albert Stubbins and Billy Liddell beat Arsenal.",
+      "personIds": [
+        "albert-stubbins",
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-24"
+      ]
+    },
+    {
+      "id": "match-1948-01-24",
+      "title": "United win at Goodison",
+      "date": "1948-01-24",
+      "detail": "Manchester United scored three times in six minutes in the fourth round.",
+      "personIds": [],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-29"
+      ]
+    },
+    {
+      "id": "match-1948-03-06",
+      "title": "All four for Stubbins",
+      "date": "1948-03-06",
+      "detail": "Albert Stubbins scored four in an hour against Huddersfield Town.",
+      "personIds": [
+        "albert-stubbins"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-34"
+      ]
+    },
+    {
+      "id": "match-1948-03-31",
+      "title": "Five in a row",
+      "date": "1948-03-31",
+      "detail": "Liverpool won 4–0 at Derby County without conceding for the fifth league match running.",
+      "personIds": [
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-38"
+      ]
+    },
+    {
+      "id": "match-1948-04-21",
+      "title": "A second derby win",
+      "date": "1948-04-21",
+      "detail": "Three late goals took the score from 1–0 to 4–0 against Everton.",
+      "personIds": [
+        "ken-brierley",
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-42"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1947-48",
+      "url": "https://www.lfchistory.net/season-archive/games/48",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1947-48",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1948/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1947-48",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/48",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1947-48",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1948/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1947-48",
+      "url": "https://www.lfchistory.net/season-archive/league-table/48",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1947-48",
+      "url": "https://www.rsssf.org/engpaul/FLA/1947-48.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1947-48",
+      "url": "https://www.lfchistory.net/season-archive/transfers/48",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "echo",
+      "label": "LFChistory · Blundell Park match notes",
+      "url": "https://lfchistory.net/games/2954",
+      "confidence": "medium",
+      "claims": "Saturday and Monday Liverpool Echo attribution of a disputed goal."
+    },
+    {
+      "id": "profile",
+      "label": "LFChistory · Doug McAvoy",
+      "url": "https://lfchistory.net/players/729",
+      "confidence": "high",
+      "claims": "December transfer and January debut."
+    },
+    {
+      "id": "stubbins",
+      "label": "LFChistory · Albert Stubbins",
+      "url": "https://lfchistory.net/players/863",
+      "confidence": "high",
+      "claims": "Goal split in the season table."
+    },
+    {
+      "id": "index",
+      "label": "Historical season register",
+      "url": "https://www.lfchistory.co.uk/liverpool-season-stats.html",
+      "confidence": "medium",
+      "claims": "Alternative total for the leading scorer."
+    },
+    {
+      "id": "prior",
+      "label": "LFChistory · Previous transfer ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/47",
+      "confidence": "medium",
+      "claims": "Preparatory summer moves after the preceding campaign."
+    },
+    {
+      "id": "game-10",
+      "label": "LFChistory · Everton · 1947-09-27",
+      "url": "https://www.lfchistory.net/games/2929",
+      "confidence": "high",
+      "claims": "Jack Balmer and Albert Stubbins scored a minute apart before Willie Fagan added a third."
+    },
+    {
+      "id": "game-24",
+      "label": "LFChistory · Arsenal · 1947-12-27",
+      "url": "https://www.lfchistory.net/games/2943",
+      "confidence": "high",
+      "claims": "Goals from Albert Stubbins and Billy Liddell beat Arsenal."
+    },
+    {
+      "id": "game-29",
+      "label": "LFChistory · Manchester United · 1948-01-24",
+      "url": "https://www.lfchistory.net/games/4792",
+      "confidence": "high",
+      "claims": "Manchester United scored three times in six minutes in the fourth round."
+    },
+    {
+      "id": "game-34",
+      "label": "LFChistory · Huddersfield Town · 1948-03-06",
+      "url": "https://www.lfchistory.net/games/2951",
+      "confidence": "high",
+      "claims": "Albert Stubbins scored four in an hour against Huddersfield Town."
+    },
+    {
+      "id": "game-38",
+      "label": "LFChistory · Derby County · 1948-03-31",
+      "url": "https://www.lfchistory.net/games/2955",
+      "confidence": "high",
+      "claims": "Liverpool won 4–0 at Derby County without conceding for the fifth league match running."
+    },
+    {
+      "id": "game-42",
+      "label": "LFChistory · Everton · 1948-04-21",
+      "url": "https://www.lfchistory.net/games/2959",
+      "confidence": "high",
+      "claims": "Three late goals took the score from 1–0 to 4–0 against Everton."
+    },
+    {
+      "id": "muir",
+      "label": "LFChistory · Alex Muir",
+      "url": "https://www.lfchistory.net/players/774",
+      "confidence": "medium",
+      "claims": "July 1947 and spelling of Lochgelly Violet."
+    }
+  ],
+  "researchNotes": []
+}

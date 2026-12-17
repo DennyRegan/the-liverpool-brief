@@ -1,0 +1,368 @@
+{
+  "season": "1933-34",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 18,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "gordon-hodgson",
+      "goals": 25,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fifth round. Beat Fulham after a replay and Tranmere Rovers at Anfield before losing 3–0 to Bolton Wanderers.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "gordon-hodgson",
+    "sam-english",
+    "alf-hanson",
+    "berry-nieuwenhuys",
+    "tiny-bradshaw",
+    "willie-steel",
+    "tommy-johnson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "jack-tennant",
+        "club": "Torquay United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "8 May 1933."
+      },
+      {
+        "personId": "john-roberts",
+        "club": "Southport",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "27 May 1933."
+      },
+      {
+        "personId": "sam-english",
+        "club": "Rangers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "24 Jul 1933."
+      },
+      {
+        "personId": "lance-carr",
+        "club": "Boksburg",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "11 Sept 1933."
+      },
+      {
+        "personId": "berry-nieuwenhuys",
+        "club": "Germiston Callies",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "11 Sept 1933."
+      },
+      {
+        "personId": "tommy-johnson",
+        "club": "Everton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "2 Mar 1934."
+      },
+      {
+        "personId": "bob-glassey",
+        "club": "Horden Colliery Welfare",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "9 Mar 1934."
+      },
+      {
+        "personId": "john-browning",
+        "club": "Dunoon Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "13 Mar 1934."
+      },
+      {
+        "personId": "vic-wright",
+        "club": "Rotherham United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "14 Mar 1934."
+      },
+      {
+        "personId": "ernie-blenkinsop",
+        "club": "Sheffield Wednesday",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 Mar 1934."
+      },
+      {
+        "personId": "jim-harley",
+        "club": "Hearts O' Beath",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "30 Apr 1934."
+      }
+    ],
+    "out": [
+      {
+        "personId": "norman-james",
+        "club": "Bradford City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "10 May 1933."
+      },
+      {
+        "personId": "tommy-lucas",
+        "club": "Clapton Orient",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "11 Jul 1933."
+      },
+      {
+        "personId": "ted-crawford",
+        "club": "Clapton Orient",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "12 Jul 1933."
+      },
+      {
+        "personId": "alastair-henderson",
+        "club": "Clapton Orient",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "18 Jul 1933."
+      },
+      {
+        "personId": "les-bruton",
+        "club": "Leamington Town",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "19 Jul 1933."
+      },
+      {
+        "personId": "danny-mcrorie",
+        "club": "Rochdale",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "12 Oct 1933."
+      }
+    ]
+  },
+  "overview": [
+    "Newcastle United did the double over Liverpool in nine days. They won 2–1 at Anfield on 23 December and 9–2 at St James’ Park on New Year’s Day. Liverpool managed to fit three other matches in between, playing Portsmouth twice over Christmas and drawing with Wolves on the last Saturday of the year.",
+    "At the end of it Liverpool were eighteenth. They would finish there too, four points clear of Newcastle, who went down with Sheffield United.",
+    "There had been little to suggest as much on the afternoon in November when Liverpool beat Leeds United 4–3 at Anfield to go fifth. Sam English, signed from Rangers in July, scored twice against Leeds. He had already scored the third against Everton in a 3–2 win and the first at Birmingham, where Gordon Hodgson won the game in the last minute. English scored again at Derby and at home to West Bromwich Albion. Those two games brought Liverpool one point between them.",
+    "They lost on each of the first four Saturdays in December. By the time they went to Bramall Lane five days after the defeat at Newcastle, Liverpool had gone ten league games without winning. Syd Roberts and Alf Hanson scored a minute apart late in the game to earn a 2–2 draw.",
+    "Roberts was later still at Craven Cottage. Fulham had drawn 1–1 at Anfield in the third round of the FA Cup. In the replay Hanson scored on the hour and Tiny Bradshaw two minutes from the end of normal time. It took until the 116th minute for Roberts to settle the tie. English scored twice against Tranmere Rovers in the next round before Bolton Wanderers won 3–0 at Anfield in February.",
+    "The first league win since Leeds came against Tottenham Hotspur on 3 February. Hodgson scored from the penalty spot and Berry Nieuwenhuys got two in three minutes. Liverpool drew 0–0 at Goodison the following Saturday. By the end of February they were twentieth.",
+    "In March George Patterson signed Tommy Johnson from Everton, Vic Wright from Rotherham United and Ernie Blenkinsop from Sheffield Wednesday. The goals that month came largely from a man who had been at Anfield for years. Hodgson got three against Middlesbrough, one at Blackburn, all four against Birmingham and Liverpool’s only goal at Leeds.",
+    "Johnson scored against Huddersfield on Good Friday and again against Derby County the following day. Against Derby, Nieuwenhuys scored in the 14th and 16th minutes and Johnson in the 19th. Hodgson added a fourth a minute from time. Three days later Hodgson and Nieuwenhuys scored within three minutes of each other at Huddersfield to give Liverpool their first away league win since November.",
+    "Hanson scored in the last minute at Hillsborough on 21 April to beat Sheffield Wednesday. Liverpool had one game left, against Manchester City at Anfield on 2 May. Hanson and Hodgson shared the three goals that won it. Newcastle and Sheffield United, who had scored eleven against Liverpool in the first week of January, occupied the bottom two places."
+  ],
+  "events": [
+    {
+      "id": "match-1933-09-30",
+      "title": "English against Everton",
+      "date": "1933-09-30",
+      "detail": "Sam English scored Liverpool’s third in a 3–2 win.",
+      "personIds": [
+        "sam-english"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1934-01-17",
+      "title": "Extra time at Craven Cottage",
+      "date": "1934-01-17",
+      "detail": "Syd Roberts scored in the 116th minute.",
+      "personIds": [
+        "syd-roberts"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1934-03-17",
+      "title": "Four for Hodgson",
+      "date": "1934-03-17",
+      "detail": "Gordon Hodgson scored all four against Birmingham.",
+      "personIds": [
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1934-05-02",
+      "title": "The last two for Hodgson",
+      "date": "1934-05-02",
+      "detail": "Gordon Hodgson scored twice against Manchester City.",
+      "personIds": [
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1933-34",
+      "url": "https://www.lfchistory.net/season-archive/games/64",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1933-34",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1934/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1933-34",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/64",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1933-34",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1934/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1933-34",
+      "url": "https://www.lfchistory.net/season-archive/appearances/64",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1933-34",
+      "url": "https://www.lfchistory.net/season-archive/league-table/64",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1933-34",
+      "url": "https://www.rsssf.org/engpaul/FLA/1933-34.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1933-34",
+      "url": "https://lfchistory.net/season-archive/transfers/64",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-193334.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "echo",
+      "label": "Blue Correspondent · Liverpool Football Echo, 10 February",
+      "url": "https://bluecorrespondent.co.uk/February%201934.htm",
+      "confidence": "medium",
+      "claims": "Goodison date and goalless result. Transcription."
+    }
+  ],
+  "researchNotes": []
+}

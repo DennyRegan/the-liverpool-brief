@@ -1,0 +1,370 @@
+{
+  "season": "1924-25",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "matt-mcqueen"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 4,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "dick-forshaw",
+      "goals": 19,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat Leeds United, Bristol City and Birmingham before a 1–0 defeat at Southampton.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Lost 4–1 at Preston North End after beating Manchester United in a replay.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "dick-forshaw",
+    "danny-shone",
+    "archie-rawlings",
+    "harry-chambers",
+    "elisha-scott"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "bill-cockburn",
+        "club": "Stockport County",
+        "deal": "permanent",
+        "note": "27 May 1924",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-jones",
+        "club": "Holyhead",
+        "deal": "free",
+        "note": "Sept 1924",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "albert-shears",
+        "club": "Aberdare Athletic",
+        "deal": "permanent",
+        "note": "17 Sept 1924",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "fred-baron",
+        "club": "Mid-Rhondda United",
+        "deal": "permanent",
+        "note": "5 Feb 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-scott",
+        "club": "Darlington",
+        "deal": "permanent",
+        "note": "6 Feb 1925",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "bill-lacey",
+        "club": "New Brighton",
+        "deal": "permanent",
+        "note": "Jun 1924",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harold-wadsworth",
+        "club": "Leicester City",
+        "deal": "permanent",
+        "note": "21 Jun 1924",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harry-beadles",
+        "club": "Cardiff City",
+        "deal": "permanent",
+        "note": "8 Aug 1924",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "dick-johnson",
+        "club": "Stoke City",
+        "deal": "permanent",
+        "note": "19 Feb 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Archie Rawlings was still inside his own half when Tommy Lucas found him with a volley in the second half of the derby at Anfield. Everton had pushed up in search of an equaliser. Rawlings went past McDonald, drew Raitt across and passed inside to Dick Johnson. Rather than shoot, Johnson squared the ball to the unmarked Fred Hopkin. The goalkeeper got his hands to the shot but Liverpool were two up.",
+    "Rawlings had scored the only goal of the match at Goodison in October. Here, on 7 February, Danny Shone had given Liverpool the lead and Harry Chambers added a third after Hopkin’s goal. Wilf Chadwick got one back from a free kick. Liverpool had taken all four points from Everton a season after losing both derbies.",
+    "Matt McQueen’s side were fourth by then. It had taken until the middle of September to get a point, after an opening defeat at home to Aston Villa and another away to Arsenal. Manchester City were the first team Liverpool beat, 5–3 at Anfield. The return in January would cost them another five goals, this time without reply.",
+    "Between those meetings Dick Forshaw had given the Anfield crowd one of the best afternoons of the season. He opened the scoring against Sheffield United on 18 October, Billy Gillespie equalised and Forshaw scored another three after the interval. In December he scored in successive draws against West Bromwich Albion and Tottenham Hotspur. Two days after the game at White Hart Lane he got two more at Cardiff. Bolton Wanderers held Liverpool to a goalless draw before Forshaw scored both goals in the Christmas Day win at Notts County.",
+    "Chambers settled the return with County on Boxing Day and both men scored in a 2–1 win against Arsenal to start the new year. Then came the defeat at Maine Road. Four days later Liverpool won 4–1 at Villa Park and the following Saturday they put four past Bury. Shone and Jimmy Walsh each scored three across the two games.",
+    "Shone was also McQueen’s most productive forward in the FA Cup. He scored twice when Leeds United came to Anfield in the first round. Rawlings got the only goal at Bristol City and the pair shared the goals against Birmingham in the third round. The run ended at Southampton on 7 March. A year after bringing Southampton back to Anfield for a replay, Liverpool lost 1–0 at The Dell.",
+    "The next three away games in the league brought a 4–0 defeat at Preston, a 1–0 win at Sheffield United and another four goals against at Leeds. April was another matter. Liverpool played West Ham twice in four days, with a visit to West Bromwich Albion in between, and took five points without conceding. A goal from Fred Baron beat Tottenham the following Saturday and took Liverpool back to fourth.",
+    "They stayed there despite defeats by Bolton and Cardiff. A draw at champions Huddersfield Town left Liverpool on fifty points, one ahead of Bury. Forshaw had nineteen goals, all in the league. Shone, who played in every league and cup match, finished with fifteen and Rawlings with nine."
+  ],
+  "events": [
+    {
+      "id": "lfc-1924-10-04-archie-rawlings",
+      "date": "1924-10-04",
+      "title": "Rawlings at Goodison",
+      "detail": "Archie Rawlings scored the winner against Everton.",
+      "personIds": [
+        "archie-rawlings"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "away",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1924-10-18-dick-forshaw",
+      "date": "1924-10-18",
+      "title": "All four for Forshaw",
+      "detail": "Dick Forshaw scored every Liverpool goal against Sheffield United.",
+      "personIds": [
+        "dick-forshaw"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1925-02-07-danny-shone",
+      "date": "1925-02-07",
+      "title": "The derby double",
+      "detail": "Shone, Hopkin and Chambers scored in a 3–1 win.",
+      "personIds": [
+        "danny-shone",
+        "fred-hopkin",
+        "harry-chambers"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "press",
+        "echo"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1924-1925 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/74",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1925",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1925/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1924/25",
+      "url": "https://www.rsssf.org/engpaul/FLA/1924-25.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1924-1925 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/74",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1924-1925 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/74",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1924-1925 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/74",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1925",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1925/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1924-1925 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/74",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Tom Scott - 18 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/835",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Harry Beadles - 18 appearances, 6 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/535",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 4-1 Sheffield United, 1st Division, 18 October 1924 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3601",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 3-1 Everton, 1st Division, 7 February 1925 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3619",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Managerial sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1924-25",
+      "url": "https://www.liverweb.org.uk/season_season-192425.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "February 1925",
+      "url": "https://bluecorrespondent.co.uk/February%201925.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "mcqueen",
+      "label": "Matt McQueen - Liverpool manager 1923–1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/4",
+      "claims": "McQueen’s tenure, previous championships and season finishes",
+      "confidence": "high"
+    },
+    {
+      "id": "press",
+      "label": "The Daily Courier report - LFChistory.net",
+      "url": "https://www.lfchistory.net/articles/3374",
+      "claims": "Daily Courier account of the second goal at Anfield",
+      "confidence": "high"
+    },
+    {
+      "id": "leeds",
+      "label": "Leeds United 4-1 Liverpool, 1st Division, 28 March 1925 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3625",
+      "claims": "The two Scotts at Elland Road",
+      "confidence": "high"
+    },
+    {
+      "id": "away",
+      "label": "Everton 0-1 Liverpool, 1st Division, 4 October 1924 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3598",
+      "claims": "Rawlings at Goodison",
+      "confidence": "high"
+    },
+    {
+      "id": "prior",
+      "label": "Games for the 1923-1924 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/73",
+      "claims": "Previous FA Cup visit to Southampton",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

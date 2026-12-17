@@ -1,0 +1,206 @@
+{
+  "season": "1940-41",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "managerNote": "George Kay managed Liverpool. Northern positions were decided on goal average. Totals include regional and cup fixtures, counting each game once.",
+  "league": {
+    "competitionId": "north-regional-championship",
+    "position": 16,
+    "sourceIds": [
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "berry-nieuwenhuys",
+      "goals": 15,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Lost 2–6 on aggregate to Everton. Both games also counted in the league.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "games2",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "league-war-cup",
+      "kind": "other",
+      "result": "Lost 4–5 on aggregate to Southport.",
+      "sourceIds": [
+        "games",
+        "southport"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "berry-nieuwenhuys",
+    "ray-lambert",
+    "cyril-done",
+    "bob-paisley",
+    "billy-liddell",
+    "eddie-spicer",
+    "dennis-westcott"
+  ],
+  "transfers": {
+    "in": [],
+    "out": []
+  },
+  "overview": [
+    "In the course of a month Liverpool went to Bloomfield Road twice. The first time they scored four and lost by two. The second time neither side scored. In between, Blackpool came to Anfield and put six past Liverpool for the second Saturday running.",
+    "Willie Fagan scored twice from the penalty spot in the first game at Blackpool on 15 March. Bob Paisley and Cyril Done got the other two. A week later Richard Dorsett scored both Liverpool goals in a 6–2 defeat. The goalless draw on Easter Saturday was the only one of Liverpool’s 37 northern league fixtures in which neither goalkeeper was beaten.",
+    "There was a particular cost to conceding twelve goals to one club in eight days. The teams in the northern championship played widely differing numbers of matches. Preston North End finished first having played 29, eight fewer than Liverpool. What decided their places was the number of goals they scored divided by the number they let in. Preston scored 81, ten fewer than Liverpool, and conceded 37. Liverpool conceded 82 and finished sixteenth.",
+    "Early in the season George Kay’s side had been doing rather better out of the return fixtures. Dennis Westcott scored both goals at Chester in September. When Chester came to Anfield a week later he got four more. Berry Nieuwenhuys scored three and Paisley was among the scorers in a 9–1 win. Stockport County beat Liverpool 2–0 at Edgeley Park in October and lost 5–0 at Anfield on the first Saturday in November.",
+    "By Christmas Nieuwenhuys had gone one better than his three against Chester. He scored four against New Brighton at Anfield, Billy Liddell adding a penalty and Paisley the other goal in a 6–4 win. On Christmas Day Len Carney scored twice against Everton, with a goal from Nieuwenhuys in between. All three came in the last twenty minutes.",
+    "Everton were back at Anfield ten days later. Paisley scored but Everton won 2–1 and followed it with a 4–1 win at Goodison. The two games counted in the northern table and together took Everton through in the Lancashire Senior Cup. By the time Southport came to Anfield in the League War Cup in February, Liverpool had lost a third time to Everton since Christmas.",
+    "Southport took a 3–2 lead home to Haig Avenue. A 2–2 draw there was enough to put Liverpool out. It was Southport again, on Easter Monday, who beat Liverpool two days after the goalless draw at Blackpool.",
+    "Done and Liddell scored against Manchester United at Anfield in April. Done scored again in the return, a 1–1 draw, and got three in a 6–1 win at Chester towards the end of May. Fourteen days later Liverpool were on the receiving end of the same score at Preston. They had begun the season against North End at Anfield on the last day of August. That afternoon Nieuwenhuys had scored in a 3–3 draw. He ended it with fifteen goals, two more than Done and three ahead of Liddell."
+  ],
+  "events": [
+    {
+      "id": "match-1940-10-05",
+      "title": "Four for Westcott",
+      "date": "1940-10-05",
+      "detail": "Dennis Westcott scored four against Chester.",
+      "personIds": [
+        "dennis-westcott"
+      ],
+      "competitionIds": [
+        "north-regional-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1940-12-14",
+      "title": "Ten goals at Anfield",
+      "date": "1940-12-14",
+      "detail": "Berry Nieuwenhuys scored four against New Brighton.",
+      "personIds": [
+        "berry-nieuwenhuys"
+      ],
+      "competitionIds": [
+        "north-regional-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1941-02-22",
+      "title": "Southport go through",
+      "date": "1941-02-22",
+      "detail": "A draw at Haig Avenue left Southport a goal ahead on aggregate.",
+      "personIds": [],
+      "competitionIds": [
+        "league-war-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1941-04-12",
+      "title": "A clean sheet at Blackpool",
+      "date": "1941-04-12",
+      "detail": "Liverpool drew 0–0 at Bloomfield Road.",
+      "personIds": [],
+      "competitionIds": [
+        "north-regional-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Games 1940-41",
+      "url": "https://www.lfchistory.net/season-archive/games/108",
+      "confidence": "high",
+      "claims": "Dates, venues, results and competition labels."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goalscorers 1940-41",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/108",
+      "confidence": "medium",
+      "claims": "Scoring within the published categories."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1940-41",
+      "url": "https://www.lfchistory.net/season-archive/appearances/108",
+      "confidence": "medium",
+      "claims": "Participation and guest player context."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1940-41",
+      "url": "https://www.lfchistory.net/season-archive/transfers/108",
+      "confidence": "medium",
+      "claims": "Recorded moves. Guest matches do not establish transfers."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · England 1940-41",
+      "url": "https://www.rsssf.org/tablese/eng41.html",
+      "confidence": "high",
+      "claims": "The separate standings and their scoring conventions."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Years of formal managerial appointments only."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-194041.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "games2",
+      "label": "11v11 · North Region",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1941/comp/1037/",
+      "confidence": "high",
+      "claims": "League scope and overlap."
+    },
+    {
+      "id": "southport",
+      "label": "Southport Central · Season summary",
+      "url": "https://www.southportcentral.co.uk/season-summary/194041-season-summary/",
+      "confidence": "medium",
+      "claims": "Cup result from opposing side."
+    },
+    {
+      "id": "palk",
+      "label": "LFChistory · Stan Palk",
+      "url": "https://lfchistory.net/players/903",
+      "confidence": "medium",
+      "claims": "Professional date, earlier campaign."
+    }
+  ],
+  "researchNotes": []
+}

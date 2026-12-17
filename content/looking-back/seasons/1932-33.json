@@ -1,0 +1,327 @@
+{
+  "season": "1932-33",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 14,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "gordon-hodgson",
+      "goals": 24,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round. Lost 2–0 at West Bromwich Albion.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Winners. Beat Bolton Wanderers 2–1 at Anfield.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "lancashire-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "gordon-hodgson",
+    "dave-wright",
+    "harold-barton",
+    "syd-roberts",
+    "willie-steel",
+    "tiny-bradshaw"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "ted-crawford",
+        "club": "Halifax Town",
+        "deal": "permanent",
+        "note": "25 May 1932",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "ben-dabbs",
+        "club": "Oakengates Town",
+        "deal": "free",
+        "note": "4 Jun 1932",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harold-taylor",
+        "club": "Stoke City",
+        "deal": "permanent",
+        "note": "27 Jul 1932",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-bush",
+        "club": "Shrewsbury Town",
+        "deal": "free",
+        "note": "10 Mar 1933",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "fred-rogers",
+        "club": "Helsby Athletic",
+        "deal": "permanent",
+        "note": "15 Mar 1933",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "alan-scott",
+        "club": "Swindon Town",
+        "deal": "permanent",
+        "note": "15 Jun 1932",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "jimmy-smith",
+        "club": "Tunbridge Wells Rangers",
+        "deal": "free",
+        "note": "18 Jun 1932",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "ted-hancock",
+        "club": "Burnley",
+        "deal": "permanent",
+        "note": "2 Feb 1933",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Gordon Hodgson had already put three past Portsmouth and another three past Derby County at Anfield when Everton came across Stanley Park in February. Liverpool picked a forward line of Harold Barton, Syd Roberts, Dave Wright, Archie McPherson and Alf Hanson. In the absence of their leading scorer they put seven past Everton.",
+    "The first of the eleven goals that afternoon belonged to Dixie Dean. He had Everton ahead inside ten minutes, but by half-time Barton, Hanson and Tom Morrison had all beaten the visiting defence. Tommy Johnson made it 3–2 just before the interval. There was still time in the second half for Dean to score again and find his side further behind than when he went in.",
+    "Harold Taylor and Barton had taken Liverpool to five by then. Almost as soon as Dean got his second, Roberts answered it. Barton completed his hat-trick with Liverpool’s seventh and Jimmy Stein scored the last goal of the game. Everton had beaten Liverpool 3–1 at Goodison in October. Everton had scored seven over the two games and Liverpool eight. Each club took two points.",
+    "George Patterson had begun the season with quite a different set of forwards competing for places. Ted Crawford, signed from Halifax Town in May, scored twice on his debut against Wolverhampton Wanderers in a 5–1 win. He scored again at Bramall Lane on the Monday and at St James’ Park the following Saturday. Liverpool lost those two games 6–2 and 4–3. In eight days Crawford had scored all four goals he would ever get for Liverpool.",
+    "By Christmas the side had won successive league games only once, against Leicester City and Portsmouth in October. The holiday programme gave them two more wins in as many days. Barton scored against Chelsea at Anfield on Boxing Day and again at Stamford Bridge the next afternoon. Liverpool kept a clean sheet in both games, having conceded three at Sheffield Wednesday on Christmas Eve.",
+    "West Bromwich Albion ended Liverpool’s FA Cup campaign at the first attempt in January. The 2–0 defeat at The Hawthorns reversed the score when the sides met at Anfield in December. Liverpool went another three league games without a win before the derby, then lost to Leicester and Portsmouth on the two Saturdays after it.",
+    "The trip to Highbury on 4 March looked an unlikely place to find two points. Arsenal were on their way to the championship and would score 70 league goals on their own ground. Hodgson scored after twenty minutes and Liverpool defended that single goal for the rest of the afternoon. It was their fourth away win in the league and their last.",
+    "Hodgson finished with 24 goals, Wright with 14 and Barton with 13. Willie Steel played in all 42 league games and the cup tie. Liverpool finished fourteenth with 39 points, six clear of both relegated clubs, Bolton Wanderers and Blackpool. They had conceded 51 of their 84 goals away from Anfield.",
+    "There was one more Saturday at home after the league programme ended. Liverpool had beaten Blackpool in the Lancashire Senior Cup in April. On 13 May they beat Bolton 2–1 at Anfield to take the county cup."
+  ],
+  "events": [
+    {
+      "id": "lfc-1932-08-27-ted-crawford",
+      "date": "1932-08-27",
+      "title": "Crawford starts with two",
+      "detail": "Ted Crawford scored twice on his debut in a 5–1 home win over Wolves.",
+      "personIds": [
+        "ted-crawford"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "profile",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1933-02-11-harold-barton",
+      "date": "1933-02-11",
+      "title": "Eleven goals at Anfield",
+      "detail": "Harold Barton scored three as Liverpool beat Everton 7–4.",
+      "personIds": [
+        "harold-barton"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1933-03-04-gordon-hodgson",
+      "date": "1933-03-04",
+      "title": "One goal at Highbury",
+      "detail": "Gordon Hodgson scored the only goal away to Arsenal.",
+      "personIds": [
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1932-1933 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/63",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1933",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1933/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1932/33",
+      "url": "https://www.rsssf.org/engpaul/FLA/1932-33.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1932-1933 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/63",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1932-1933 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/63",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1932-1933 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/63",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1933",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1933/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1932-1933 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/63",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Ted Crawford - 8 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/588",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Alan Scott - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/832",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Arsenal 0-1 Liverpool, 1st Division, 4 March 1933 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3160",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 7-4 Everton, 1st Division, 11 February 1933 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3157",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Second spell of George Patterson",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1932-33",
+      "url": "https://www.liverweb.org.uk/season_season-193233.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "February 1933",
+      "url": "https://bluecorrespondent.co.uk/February%201933.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    }
+  ],
+  "researchNotes": []
+}

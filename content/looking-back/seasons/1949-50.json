@@ -1,0 +1,342 @@
+{
+  "season": "1949-50",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "george-kay"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 8,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "billy-liddell",
+      "goals": 19,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup runners-up. Blackburn Rovers were beaten in a replay, followed by Exeter City, Stockport County, Blackpool and Everton. Arsenal won the final 2–0 at Wembley.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "billy-liddell",
+    "willie-fagan",
+    "cyril-sidlow",
+    "bob-paisley",
+    "laurie-hughes",
+    "ray-lambert",
+    "kevin-baron",
+    "jimmy-payne",
+    "albert-stubbins"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "jack-haigh",
+        "club": "Gainsborough Town",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "28 Oct 1949."
+      },
+      {
+        "personId": "sam-shields",
+        "club": "Cowdenbeath",
+        "deal": "free",
+        "sourceIds": [
+          "prior"
+        ],
+        "note": "3 May 1949."
+      }
+    ],
+    "out": [
+      {
+        "personId": "doug-mcavoy",
+        "club": "Queen of the South",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "16 Sept 1949."
+      },
+      {
+        "personId": "les-shannon",
+        "club": "Burnley",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "2 Nov 1949."
+      }
+    ]
+  },
+  "overview": [
+    "Arsenal had two opportunities to beat Liverpool in the league in 1949–50 and took neither. Liverpool won 2–1 at Highbury in September and 2–0 at Anfield on New Year’s Eve. The third meeting was at Wembley on 29 April. This time Reg Lewis scored once in each half and Arsenal took the FA Cup back to London.",
+    "It was Liverpool’s first appearance in a Wembley final. Bob Paisley, who had helped put them there, was left out. Laurie Hughes came back into the side that had beaten Everton in the semi-final at Maine Road, where Paisley had opened the scoring after 29 minutes. Billy Liddell added the second just after the hour. In three meetings with Everton that season Liverpool had won twice and drawn once.",
+    "For much of the winter George Kay’s team had been at the head of the First Division as well. From the opening 4–2 win over Sunderland at Anfield they went 19 league matches without defeat. Manchester City came to Anfield on 5 November and lost 4–0, a result that put Liverpool top. Ken Brierley and Kevin Baron scored that day as well as Liddell, who got two. A month later Portsmouth, who would finish the season as champions, drew 2–2 there.",
+    "Huddersfield Town were the first side to beat Liverpool. Willie Fagan and Ken Brierley had given Liverpool a 2–1 half-time lead at Leeds Road on 10 December but Huddersfield won 3–2. Sunderland beat them by the same score a week later. Liverpool were still top when they beat Everton 3–1 at Anfield on Christmas Eve.",
+    "It took a replay against Blackburn Rovers to get the Cup run going in January. Exeter City and Stockport County followed, then Blackpool visited Anfield in the quarter-final. Jimmy Payne made the first goal for Fagan and, after Stan Mortensen had equalised, the winner for Liddell with nine minutes left. Four days later Blackpool came back to Anfield and won the league game 1–0. Liverpool went through the rest of March without winning a league game at Anfield.",
+    "Four days after the semi-final Liverpool were back at Maine Road, this time to play Manchester City. A 2–1 win there, a single goal against Charlton Athletic and a 2–0 victory at Burnley on Good Friday put them back on top with five league games left.",
+    "They took one point from those five. Newcastle United scored five at St James’ Park the next afternoon and Burnley won the return on Easter Monday. A draw with Fulham and defeat at Portsmouth took Liverpool into the final at Wembley without a win in four games.",
+    "Liddell had scored in both the quarter-final and the semi-final. He finished as Liverpool’s leading scorer across the two competitions. There was one more fixture after Wembley. At Anfield on 3 May Fagan scored against Huddersfield again and Liddell made it 2–2 early in the second half. Vic Metcalfe settled it. The first team to beat Liverpool had also been the last, by the same 3–2 score. Liverpool finished eighth, five points behind Portsmouth."
+  ],
+  "events": [
+    {
+      "id": "match-1949-11-05",
+      "title": "Top of the league",
+      "date": "1949-11-05",
+      "detail": "Liverpool beat Manchester City 4–0 at Anfield.",
+      "personIds": [],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-15"
+      ]
+    },
+    {
+      "id": "match-1949-12-10",
+      "title": "The unbeaten run ends",
+      "date": "1949-12-10",
+      "detail": "Huddersfield Town inflicted Liverpool’s first league defeat.",
+      "personIds": [],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-20"
+      ]
+    },
+    {
+      "id": "match-1950-03-04",
+      "title": "Liddell settles the quarter-final",
+      "date": "1950-03-04",
+      "detail": "Billy Liddell scored the winner against Blackpool with nine minutes left.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-35"
+      ]
+    },
+    {
+      "id": "match-1950-03-25",
+      "title": "A derby at Maine Road",
+      "date": "1950-03-25",
+      "detail": "Bob Paisley and Billy Liddell scored in the FA Cup semi-final against Everton.",
+      "personIds": [
+        "bob-paisley",
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-40"
+      ]
+    },
+    {
+      "id": "match-1950-04-29",
+      "title": "Liverpool at Wembley",
+      "date": "1950-04-29",
+      "detail": "Reg Lewis scored both goals for Arsenal in the final.",
+      "personIds": [],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-48"
+      ]
+    },
+    {
+      "id": "match-1950-05-03",
+      "title": "Huddersfield complete the double",
+      "date": "1950-05-03",
+      "detail": "Liverpool lost their last league match 3–2.",
+      "personIds": [],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-49"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1949-50",
+      "url": "https://www.lfchistory.net/season-archive/games/50",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1949-50",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1950/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1949-50",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/50",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1949-50",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1950/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1949-50",
+      "url": "https://www.lfchistory.net/season-archive/appearances/50",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1949-50",
+      "url": "https://www.lfchistory.net/season-archive/league-table/50",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1949-50",
+      "url": "https://www.rsssf.org/engpaul/FLA/1949-50.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1949-50",
+      "url": "https://www.lfchistory.net/season-archive/transfers/50",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "hughes",
+      "label": "Liverpool FC · Laurie Hughes",
+      "url": "https://www.liverpoolfc.com/info/laurie-hughes/",
+      "confidence": "high",
+      "claims": "Selection at Wembley and Paisley’s semi-final role."
+    },
+    {
+      "id": "sidlow",
+      "label": "Liverpool FC · Cyril Sidlow",
+      "url": "https://www.liverpoolfc.com/info/cyril-sidlow/",
+      "confidence": "high",
+      "claims": "First Wembley FA Cup final."
+    },
+    {
+      "id": "totals",
+      "label": "Liverpool season records · 1949–50 row",
+      "url": "https://www.lfchistory.co.uk/liverpool-season-stats.html",
+      "confidence": "medium",
+      "claims": "Cross-check on Liddell and final placing."
+    },
+    {
+      "id": "prior",
+      "label": "LFChistory · Previous transfer ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/49",
+      "confidence": "medium",
+      "claims": "Preparatory summer moves after the preceding campaign."
+    },
+    {
+      "id": "shields",
+      "label": "LFChistory · Sam Shields",
+      "url": "https://www.lfchistory.net/players/842",
+      "confidence": "high",
+      "claims": "Signing and debut dates."
+    },
+    {
+      "id": "game-15",
+      "label": "LFChistory · Manchester City · 1949-11-05",
+      "url": "https://www.lfchistory.net/games/3018",
+      "confidence": "high",
+      "claims": "Liverpool beat Manchester City 4–0 at Anfield."
+    },
+    {
+      "id": "game-20",
+      "label": "LFChistory · Huddersfield Town · 1949-12-10",
+      "url": "https://www.lfchistory.net/games/3023",
+      "confidence": "high",
+      "claims": "Huddersfield Town inflicted Liverpool’s first league defeat."
+    },
+    {
+      "id": "game-35",
+      "label": "LFChistory · Blackpool · 1950-03-04",
+      "url": "https://www.lfchistory.net/games/4801",
+      "confidence": "high",
+      "claims": "Billy Liddell scored the winner against Blackpool with nine minutes left."
+    },
+    {
+      "id": "game-40",
+      "label": "LFChistory · Everton · 1950-03-25",
+      "url": "https://www.lfchistory.net/games/4802",
+      "confidence": "high",
+      "claims": "Bob Paisley and Billy Liddell scored in the FA Cup semi-final against Everton."
+    },
+    {
+      "id": "game-48",
+      "label": "LFChistory · Arsenal · 1950-04-29",
+      "url": "https://www.lfchistory.net/games/4803",
+      "confidence": "high",
+      "claims": "Reg Lewis scored both goals for Arsenal in the final."
+    },
+    {
+      "id": "game-49",
+      "label": "LFChistory · Huddersfield Town · 1950-05-03",
+      "url": "https://www.lfchistory.net/games/3045",
+      "confidence": "high",
+      "claims": "Liverpool lost their last league match 3–2."
+    }
+  ],
+  "researchNotes": []
+}

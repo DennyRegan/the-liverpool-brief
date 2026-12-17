@@ -1,0 +1,358 @@
+{
+  "season": "1954-55",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "don-welsh"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 11,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "john-evans",
+      "goals": 33,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup fifth round. A replay against Lincoln City and a 4–0 win at Everton took Liverpool through to a home tie with Huddersfield Town, who won 2–0.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "john-evans",
+    "billy-liddell",
+    "eric-anderson",
+    "geoff-twentyman",
+    "alan-acourt",
+    "brian-jackson",
+    "doug-rudham",
+    "laurie-hughes"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "doug-rudham",
+        "club": "Johannesburg Rangers",
+        "deal": "free",
+        "sourceIds": [
+          "rudham",
+          "independent-2d7cee92c1"
+        ],
+        "note": "The specialist transfer register records a free transfer on 17 October 1954."
+      },
+      {
+        "personId": "alex-south",
+        "club": "Brighton & Hove Albion",
+        "deal": "permanent",
+        "sourceIds": [
+          "south"
+        ],
+        "note": "Signed on 10 December 1954. First played on 12 January 1955."
+      }
+    ],
+    "out": [
+      {
+        "personId": "kevin-baron",
+        "club": "Southend United",
+        "deal": "permanent",
+        "sourceIds": [
+          "independent-2d7cee92c1"
+        ],
+        "note": "12 May 1954."
+      },
+      {
+        "personId": "jack-smith",
+        "club": "Torquay United",
+        "deal": "permanent",
+        "sourceIds": [
+          "independent-2d7cee92c1"
+        ],
+        "note": "13 May 1954."
+      },
+      {
+        "personId": "bill-jones",
+        "club": "Ellesmere Port Town",
+        "deal": "free",
+        "sourceIds": [
+          "independent-2d7cee92c1"
+        ],
+        "note": "25 May 1954."
+      }
+    ]
+  },
+  "overview": [
+    "Brian Jackson was on Liverpool’s right wing at Goodison Park on 29 January 1955. Laurie Hughes captained the side, with Roy Saunders and Geoff Twentyman alongside him in the half-back line. Jackson had a hand in three of the four goals Liverpool scored that afternoon and the two he made for John Evans could scarcely have been more different.",
+    "For the first, Jackson beat Everton’s left-back George Rankin and shot from about 20 yards. Jimmy O’Neill got his hands to the ball but couldn’t hold it and Evans followed in. For the second, Jackson went down the right again and this time crossed for Evans to head in. There were still fifteen minutes to play and the Second Division side were four up.",
+    "Jackson had also picked out Billy Liddell for the opening goal after 18 minutes. Liddell beat Tommy Jones and scored with his left foot. Alan A’Court got the second before half-time. In a season in which Liverpool conceded 96 league goals, Doug Rudham, the South African goalkeeper who had joined in October, kept a clean sheet away to Everton in the fourth round of the FA Cup.",
+    "Little more than a fortnight earlier Liverpool had needed extra time at Anfield to get past Lincoln City. The first game at Sincil Bank had finished 1–1 and another 90 minutes in the replay had failed to separate the sides. Liddell provided the pass for Evans to score in the 100th minute. After Goodison came a home tie against Huddersfield Town. Liverpool lost 2–0.",
+    "Evans and Liddell spent much of the season keeping pace with one another. Liddell scored 30 in the league to Evans’s 29. The four goals Evans scored in the Cup took him past Liddell by two in all competitions. Between them they accounted for 59 of Liverpool’s 92 league goals, exactly as many as the whole team conceded away from Anfield.",
+    "Nine of those went in at St Andrew’s on 11 December. Birmingham City had scored three in the first 16 minutes when Liddell pulled one back. By half-time it was 4–1 and Eddie Brown completed his hat-trick with Birmingham’s ninth. The following Saturday Liverpool lost 4–1 at Doncaster. On Christmas Day Liddell scored four himself in a 6–2 win over Ipswich Town. Two days later Ipswich won the return game 2–0.",
+    "Even a two-goal lead at Anfield could disappear quickly. Against Luton Town in April, Evans scored twice in the first 22 minutes to help Liverpool into a 3–1 lead. Luton pulled one back before half-time and Bob Morton scored twice in three minutes to put them ahead. Alex South, signed from Brighton in December, equalised with five minutes left.",
+    "Birmingham, Luton and Rotherham United finished level on 54 points at the top of the Second Division. Liverpool played two of them in their last two matches. They drew 2–2 with Birmingham at Anfield on the Saturday and lost 6–1 at Rotherham on the Monday. Don Welsh’s side finished eleventh, with as many defeats as victories and four more goals conceded than scored."
+  ],
+  "events": [
+    {
+      "id": "match-1954-12-11",
+      "title": "Nine at St Andrew’s",
+      "date": "1954-12-11",
+      "detail": "Billy Liddell scored Liverpool’s only goal in a 9–1 defeat.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-21"
+      ]
+    },
+    {
+      "id": "match-1954-12-25",
+      "title": "Four for Liddell",
+      "date": "1954-12-25",
+      "detail": "Billy Liddell scored four of the six against Ipswich Town.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-23"
+      ]
+    },
+    {
+      "id": "match-1955-01-12",
+      "title": "Extra time against Lincoln",
+      "date": "1955-01-12",
+      "detail": "John Evans settled the replay in the 100th minute.",
+      "personIds": [
+        "john-evans"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-27"
+      ]
+    },
+    {
+      "id": "match-1955-01-29",
+      "title": "Four at Goodison",
+      "date": "1955-01-29",
+      "detail": "Billy Liddell and Alan A’Court scored before half-time and John Evans added two more.",
+      "personIds": [
+        "billy-liddell",
+        "alan-acourt",
+        "john-evans"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-29"
+      ]
+    },
+    {
+      "id": "match-1955-04-02",
+      "title": "South earns a draw",
+      "date": "1955-04-02",
+      "detail": "Alex South equalised against Luton in a 4–4 draw.",
+      "personIds": [
+        "alex-south"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-38"
+      ]
+    },
+    {
+      "id": "match-1955-05-02",
+      "title": "The last afternoon",
+      "date": "1955-05-02",
+      "detail": "Rotherham United scored six at Millmoor.",
+      "personIds": [],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-46"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1954-55",
+      "url": "https://www.lfchistory.net/season-archive/games/55",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1954-55",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1955/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1954-55",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/55",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1954-55",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1955/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1954-55",
+      "url": "https://www.lfchistory.net/season-archive/appearances/55",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1954-55",
+      "url": "https://www.lfchistory.net/season-archive/league-table/55",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1954-55",
+      "url": "https://www.rsssf.org/engpaul/FLA/1954-55.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "echo",
+      "label": "Liverpool Football Echo · Ranger, 29 January 1955",
+      "url": "https://lfchistory.net/articles/4119",
+      "confidence": "high",
+      "claims": "Contemporary account of Jackson’s part in the goals and Laurie Hughes’s captaincy."
+    },
+    {
+      "id": "south",
+      "label": "LFChistory · Alex South",
+      "url": "https://www.lfchistory.net/players/852",
+      "confidence": "high",
+      "claims": "Joined from Brighton in December. Debut in January and goal against Luton."
+    },
+    {
+      "id": "rudham",
+      "label": "LFChistory · Doug Rudham",
+      "url": "https://www.lfchistory.net/players/402",
+      "confidence": "high",
+      "claims": "October signing from Johannesburg Rangers."
+    },
+    {
+      "id": "prior",
+      "label": "LFChistory · 1953–54 transfers",
+      "url": "https://www.lfchistory.net/season-archive/transfers/54",
+      "confidence": "medium",
+      "claims": "May 1954 exits after the final fixture."
+    },
+    {
+      "id": "welsh",
+      "label": "LFChistory · Don Welsh",
+      "url": "https://www.lfchistory.net/managers/7",
+      "confidence": "high",
+      "claims": "Management and Birmingham defeat."
+    },
+    {
+      "id": "game-21",
+      "label": "LFChistory · Birmingham City · 1954-12-11",
+      "url": "https://www.lfchistory.net/games/2688",
+      "confidence": "high",
+      "claims": "Billy Liddell scored Liverpool’s only goal in a 9–1 defeat."
+    },
+    {
+      "id": "game-23",
+      "label": "LFChistory · Ipswich Town · 1954-12-25",
+      "url": "https://www.lfchistory.net/games/2690",
+      "confidence": "high",
+      "claims": "Billy Liddell scored four of the six against Ipswich Town."
+    },
+    {
+      "id": "game-27",
+      "label": "LFChistory · Lincoln City · 1955-01-12",
+      "url": "https://www.lfchistory.net/games/4811",
+      "confidence": "high",
+      "claims": "John Evans settled the replay in the 100th minute."
+    },
+    {
+      "id": "game-29",
+      "label": "LFChistory · Everton · 1955-01-29",
+      "url": "https://www.lfchistory.net/games/4812",
+      "confidence": "high",
+      "claims": "Billy Liddell and Alan A’Court scored before half-time and John Evans added two more."
+    },
+    {
+      "id": "game-38",
+      "label": "LFChistory · Luton Town · 1955-04-02",
+      "url": "https://www.lfchistory.net/games/2701",
+      "confidence": "high",
+      "claims": "Alex South equalised against Luton in a 4–4 draw."
+    },
+    {
+      "id": "game-46",
+      "label": "LFChistory · Rotherham United · 1955-05-02",
+      "url": "https://www.lfchistory.net/games/2709",
+      "confidence": "high",
+      "claims": "Rotherham United scored six at Millmoor."
+    },
+    {
+      "id": "independent-2d7cee92c1",
+      "label": "1954–55 transfer register lists Rudham as free, dated 17 October 1954.",
+      "url": "https://www.lfchistory.net/season-archive/transfers/55",
+      "confidence": "medium",
+      "claims": "1954–55 transfer register lists Rudham as free, dated 17 October 1954."
+    }
+  ],
+  "researchNotes": []
+}

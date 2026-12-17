@@ -1,0 +1,179 @@
+{
+  "season": "1903-04",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 17,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jack-cox",
+      "goals": 9,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "First round · lost 3–1 to Blackburn Rovers.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "jack-cox",
+    "arthur-goddard",
+    "jack-parkinson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "fred-buck",
+        "club": "WBA",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-chadburn",
+        "club": "WBA",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "thomas-green",
+        "club": "Swindon Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "george-livingstone",
+        "club": "Manchester City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Before the last match of the season Liverpool had won once away from Anfield in the League. On the last Saturday they went to Ewood Park, scored three times and beat Blackburn Rovers. Blackburn stayed in the First Division. Liverpool went down.",
+    "There had been little to choose between the two clubs at home. Each had won seven, drawn five and lost five. On their travels Blackburn had managed four wins to Liverpool’s two. When the points were added up Blackburn had 28, Stoke 27 and Liverpool 26. Only West Bromwich Albion finished below Tom Watson’s side, three years after Liverpool had won the championship.",
+    "Five successive defeats at the start left Liverpool to make up ground almost from the first week of September. The contrast in front of goal was particularly sharp. Sam Raybould had scored 31 league goals the previous season. This time Jack Cox headed the list with nine. Arthur Goddard and Jack Parkinson scored six apiece. Liverpool conceded 42 goals away from home, more than twice as many as at Anfield.",
+    "Blackburn had already put Liverpool out of the FA Cup at Ewood Park in February, winning 3–1. On their return on 23 April Liverpool went three goals up through Raybould, Cox and Goddard. Jack Dewhurst got one back and Bob Crompton scored from the penalty spot. Liverpool held on to win 3–2. Added to a 3–0 win over Bury the previous Saturday it gave them four points from their last two matches. Their previous away win had been at Small Heath on 3 October."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Nottingham Forest 2–1 Liverpool",
+      "date": "1903-09-05",
+      "detail": "Liverpool’s first five fixtures all ended in defeat. They won at Small Heath two days after the fifth.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Blackburn Rovers 2–3 Liverpool",
+      "date": "1904-04-23",
+      "detail": "Sam Raybould, Jack Cox and Arthur Goddard put Liverpool three up before Blackburn pulled two back.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/89",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/89",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/89",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/89",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/89",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1903-04.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Blackburn Rovers",
+      "url": "https://www.lfchistory.net/games/4211",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

@@ -1,0 +1,284 @@
+{
+  "season": "1918-19",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "managerNote": "George Patterson was club secretary. The club dates his first spell to 1918–19. Individual wartime team selections are not attributed.",
+  "league": {
+    "competitionId": "lancashire-section-principal-tournament",
+    "position": 3,
+    "sourceIds": [
+      "war",
+      "rsssf",
+      "games"
+    ]
+  },
+  "competitions": [
+    {
+      "competitionId": "lancashire-section-subsidiary-competition",
+      "kind": "other",
+      "result": "Winners. First in Group D, then beat Blackpool 1–0 and Oldham Athletic 3–0.",
+      "sourceIds": [
+        "subs",
+        "games",
+        "semi",
+        "final"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "lancashire-section-subsidiary-competition"
+  ],
+  "topScorers": [
+    {
+      "personId": "harry-lewis",
+      "goals": 19,
+      "sourceIds": [
+        "goalscorers",
+        "games",
+        "final"
+      ]
+    }
+  ],
+  "keyPlayerIds": [
+    "harry-lewis",
+    "john-miller-1918",
+    "john-bamber",
+    "donald-mckinlay",
+    "harold-wadsworth",
+    "walter-wadsworth",
+    "tom-bennett"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "john-miller-1918",
+        "club": "Hamilton Academical",
+        "deal": "permanent",
+        "note": "Listed in 1918. Exact date unknown.",
+        "sourceIds": [
+          "miller",
+          "transfers",
+          "independent-1be00e2f29"
+        ]
+      }
+    ],
+    "out": []
+  },
+  "overview": [
+    "When Liverpool went to Goodison Park on New Year’s Day they had already played Everton twice and lost 4–2 both times. There was still a return match at Anfield to come. The four derbies belonged to two different competitions, and it would be more than three months before Liverpool played a second game in the one they started that afternoon.",
+    "The Football League’s national programme remained suspended. Liverpool played in the Lancashire Section, where a principal tournament of thirty matches ran alongside a shorter subsidiary competition. The latter began for Liverpool with a 2–1 win at Goodison. Arthur Metcalf and Harry Lewis got the goals, Lewis from the penalty spot. Everton would finish fourteen points ahead of Liverpool in the main table but bottom of their four-team group in the other competition.",
+    "In September Liverpool had taken all eight points from four matches against Rochdale and Preston North End. The first of the Preston games brought eight goals at Anfield. Tom Bennett scored three in the second half, Donald McKinlay two. A week later Bennett and Lewis scored at Deepdale. The two October defeats by Everton followed, one at each ground.",
+    "November brought five wins without a goal conceded. Liverpool beat Port Vale twice and Manchester City twice before going to Boundary Park and beating Oldham Athletic 2–0. Thomas Green scored both goals and another two in the return at Anfield a week later. There were two more wins against Blackburn Rovers before Burnley came to Anfield on 28 December.",
+    "By then Liverpool had a forward line which included John Miller, who had come from Hamilton Academical. Miller scored three in the 7–0 win over Burnley, Harry Lewis got two and Reginald Phillips also scored. It was Liverpool’s ninth consecutive victory in the principal tournament.",
+    "The run ended in January after one more win, at home to Southport Vulcan. Liverpool lost the return and in February took only one point from two games with Stoke. A 5–3 defeat at Burnley in April left them with 42 points, one short of Stoke in second place. Their thirty matches had produced 82 goals for and 33 against.",
+    "By then the other competition was under way again. Liverpool beat Southport Vulcan at home two days before going to Burnley and away five days afterwards. Albert Pearson scored in the Good Friday draw with Everton. The following day both Harold and Walter Wadsworth were in the side against Stockport County, who lost 3–1 at Anfield. A draw at Stockport completed an unbeaten group programme.",
+    "The semi-final took Liverpool to Blackpool on 24 May. Miller scored the only goal. A week later at Old Trafford he scored the last of three against Oldham in the final. Harold Wadsworth had opened the scoring and Lewis had added a penalty. Lewis played in all 38 matches across the two competitions, scoring sixteen in the principal tournament and three in the subsidiary. He had begun the season with a goal against Rochdale at Anfield and ended it on the scoresheet again, this time in a final against a side Liverpool had already beaten in both November and December."
+  ],
+  "events": [
+    {
+      "id": "lfc-1918-09-21-tom-bennett",
+      "date": "1918-09-21",
+      "title": "Bennett scores three",
+      "detail": "Tom Bennett completed a second-half hat-trick in an 8–0 win over Preston.",
+      "personIds": [
+        "tom-bennett"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "derby"
+      ]
+    },
+    {
+      "id": "lfc-1919-01-01-harry-lewis",
+      "date": "1919-01-01",
+      "title": "A new competition at Goodison",
+      "detail": "Harry Lewis scored from the spot in a 2–1 win.",
+      "personIds": [
+        "harry-lewis"
+      ],
+      "competitionIds": [
+        "lancashire-section-subsidiary-competition"
+      ],
+      "sourceIds": [
+        "games",
+        "feature"
+      ]
+    },
+    {
+      "id": "lfc-1919-05-24-john-miller",
+      "date": "1919-05-24",
+      "title": "Miller at Bloomfield Road",
+      "detail": "John Miller scored the only goal of the semi-final.",
+      "personIds": [
+        "john-miller-1918"
+      ],
+      "competitionIds": [
+        "lancashire-section-subsidiary-competition"
+      ],
+      "sourceIds": [
+        "games",
+        "semi",
+        "independent-1be00e2f29",
+        "miller"
+      ]
+    },
+    {
+      "id": "lfc-1919-05-31-harold-wadsworth",
+      "date": "1919-05-31",
+      "title": "The final at Old Trafford",
+      "detail": "Harold Wadsworth, Harry Lewis and John Miller scored against Oldham Athletic.",
+      "personIds": [
+        "harold-wadsworth"
+      ],
+      "competitionIds": [
+        "lancashire-section-subsidiary-competition"
+      ],
+      "sourceIds": [
+        "games",
+        "final"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1918-1919 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/107",
+      "confidence": "high",
+      "claims": "Wartime list and separate benefit fixtures"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1918-19",
+      "url": "https://www.liverweb.org.uk/season_season-191819.html",
+      "confidence": "medium",
+      "claims": "Independent dates, venues and goals through the group stage"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1918/19",
+      "url": "https://www.rsssf.org/tablese/eng19.html",
+      "confidence": "high",
+      "claims": "Principal standings and Group D"
+    },
+    {
+      "id": "subs",
+      "label": "Football League Lancashire Section Subsidiary Tables 1918/19",
+      "url": "https://footballandthefirstworldwar.org/football-league-lancashire-section-subsidiary-tables-1918-19/",
+      "confidence": "high",
+      "claims": "Subsidiary Group D results table"
+    },
+    {
+      "id": "war",
+      "label": "LFC during WWI - LFChistory.net",
+      "url": "https://www.lfchistory.net/articles/4681",
+      "confidence": "medium",
+      "claims": "Wartime organisation, guests and both tables"
+    },
+    {
+      "id": "caretaker",
+      "label": "George Patterson (First Spell) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/george-patterson-first-spell",
+      "confidence": "medium",
+      "claims": "First spell and national competition hiatus"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Patterson’s first term"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1918-1919 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/107",
+      "confidence": "high",
+      "claims": "Regional appearances"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1918-1919 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/107",
+      "confidence": "high",
+      "claims": "Regional scoring totals"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1918-1919 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/107",
+      "confidence": "medium",
+      "claims": "Wartime registrations, limited dating"
+    },
+    {
+      "id": "miller",
+      "label": "John Miller - 8 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/767",
+      "confidence": "medium",
+      "claims": "Hamilton Academical and wartime appearances"
+    },
+    {
+      "id": "profile",
+      "label": "Albert Pearson - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/795",
+      "confidence": "medium",
+      "claims": "Pearson’s arrival and conflicting club history"
+    },
+    {
+      "id": "metcalf",
+      "label": "Arthur Metcalf - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/763",
+      "confidence": "medium",
+      "claims": "Move to Stockport, year only"
+    },
+    {
+      "id": "bennett",
+      "label": "Tom Bennett - 1 appearance for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/538",
+      "confidence": "medium",
+      "claims": "Post-war appearance in October 1919"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 8-0 Preston North End, Lancashire Section Principal Tournament, 21 September 1918 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8829",
+      "confidence": "high",
+      "claims": "Preston match and scoring"
+    },
+    {
+      "id": "feature",
+      "label": "Matchdetails from Everton - Liverpool played on Wednesday 1 January 1919 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8970",
+      "confidence": "high",
+      "claims": "New Year’s Day derby"
+    },
+    {
+      "id": "semi",
+      "label": "Blackpool 0-1 Liverpool, Lancashire Section Subsidiary Competition, 24 May 1919 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/9313",
+      "confidence": "medium",
+      "claims": "Blackpool semi-final"
+    },
+    {
+      "id": "final",
+      "label": "Oldham Athletic 0-3 Liverpool, Lancashire Section Subsidiary Competition, 31 May 1919 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/9314",
+      "confidence": "medium",
+      "claims": "Final line-up, goals and competition terminology"
+    },
+    {
+      "id": "independent-1be00e2f29",
+      "label": "Official profile of later John Miller, born 1897; distinct from 1892 player.",
+      "url": "https://www.liverpoolfc.com/john-miller-0",
+      "confidence": "high",
+      "claims": "Official profile of later John Miller, born 1897; distinct from 1892 player."
+    }
+  ],
+  "researchNotes": []
+}

@@ -1,0 +1,288 @@
+{
+  "season": "1917-18",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "trophyIds": [],
+  "transfers": {
+    "in": [],
+    "out": []
+  },
+  "overview": [
+    "For fifteen Saturdays in succession, from the opening day of September to the second week in December, Tom Bennett scored for Liverpool. At Port Vale on 1 September John Bamber scored in the eightieth minute and Bennett followed two minutes later to give Liverpool a 3–2 win. A week later the same opponents came to Anfield. Bennett scored twice more.",
+    "Rochdale had the worst of it. On 8 December Bennett scored all five Liverpool goals against them at Anfield. A week later the two sides met again at Rochdale. For the first time that season Liverpool failed to score and for the first time they lost. The side beaten 5–1 at Anfield had won the return 1–0.",
+    "Liverpool played their thirty games in the Lancashire Section’s principal tournament in pairs, home and away against the same side on successive Saturdays. Everton had a week to think over an escape at Goodison. On 29 September Bennett and Arthur Metcalf had both scored by the fifth minute of the second half. Everton got back into the game through Gault and with five minutes left Joe Clennell drew them level.",
+    "At Anfield on 6 October, Everton were three down by half-time. Donald McKinlay opened the scoring and Harry Lewis got two in quick succession. Lewis went on to score four, Bennett got his customary goal and Liverpool won 6–0. A fortnight earlier Lewis and Bennett had shared six equally against Bolton Wanderers. A week later Liverpool went to Preston and won by six clear goals again.",
+    "By the time Stoke came to Anfield on 2 March, Liverpool had won six on the run, beating Manchester United, Southport Central and Burnley twice apiece. Bennett had scored five against Burnley before the interval. In the space of those six games Liverpool had put another 26 goals on their account.",
+    "Against Stoke they could manage only one at either ground. A penalty from Lewis earned a point at Anfield. George Schofield scored in the return but Stoke won 3–1. Liverpool drew at home to Bury before Metcalf settled the last match of the tournament with the only goal at Gigg Lane.",
+    "Liverpool had won 21 games and lost just three. They had gone through the whole competition unbeaten at Anfield and scored 101 goals in all. Yet Stoke, level with them on 48 points, had scored 109 and conceded only one more than Liverpool’s 26. Goal average gave Stoke first place.",
+    "There was still a second wartime competition to settle. Liverpool had made a start on their subsidiary group on New Year’s Day, beating Everton 4–1. They lost the return at Goodison on Good Friday and went to Southport the following day. Bennett scored four and Thomas Green three in an 8–0 win. Green, a wartime guest, scored another three at Stockport a fortnight later.",
+    "John Bamber played in all 36 games across the two competitions. Bennett missed one and finished with 48 goals, seven of them in the subsidiary matches. In that smaller table Liverpool and Everton each won five of their six fixtures and each conceded seven. Liverpool had scored 24 to Everton’s 19. This time goal average put Liverpool first."
+  ],
+  "events": [
+    {
+      "id": "lfc-1917-10-06-harry-lewis",
+      "date": "1917-10-06",
+      "title": "Lewis scores four",
+      "detail": "Harry Lewis scored four in the 6–0 derby win at Anfield.",
+      "personIds": [
+        "harry-lewis"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m66"
+      ]
+    },
+    {
+      "id": "lfc-1917-12-08-tom-bennett",
+      "date": "1917-12-08",
+      "title": "Five for Bennett",
+      "detail": "Bennett scored all five against Rochdale, his fifteenth consecutive scoring game.",
+      "personIds": [
+        "tom-bennett"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m75",
+        "roch"
+      ]
+    },
+    {
+      "id": "lfc-1918-02-16-tom-bennett",
+      "date": "1918-02-16",
+      "title": "Five before the break",
+      "detail": "Tom Bennett scored five first-half goals against Burnley.",
+      "personIds": [
+        "tom-bennett"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m86"
+      ]
+    },
+    {
+      "id": "lfc-1918-03-30-thomas-green",
+      "date": "1918-03-30",
+      "title": "Eight at Southport",
+      "detail": "Thomas Green scored three and Tom Bennett four in the 8–0 win.",
+      "personIds": [
+        "thomas-green",
+        "tom-bennett"
+      ],
+      "competitionIds": [
+        "lancashire-section-subsidiary-competition"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m93"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1917-1918 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/113",
+      "claims": "Regional programme and competition allocation",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1917/18",
+      "url": "https://www.rsssf.org/tablese/eng18.html",
+      "claims": "Both final tables, placings and group identity",
+      "confidence": "high"
+    },
+    {
+      "id": "facup",
+      "label": "England - FA Challenge Cup Finals",
+      "url": "https://www.rsssf.org/tablese/engcuphist.html",
+      "claims": "No FA Cup competition from 1916 to 1919",
+      "confidence": "high"
+    },
+    {
+      "id": "caretaker",
+      "label": "George Patterson (First Spell) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/george-patterson-first-spell",
+      "claims": "Secretary from 1915 and league resumption",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1917-1918 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/113",
+      "claims": "Tournament appearances by player",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1917-18",
+      "url": "https://www.liverweb.org.uk/season_season-191718.html",
+      "claims": "Second results list, some incomplete scoring credits",
+      "confidence": "medium"
+    },
+    {
+      "id": "secretary",
+      "label": "All LFC-secretaries – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1980/01/02/all-lfc-secretaries/",
+      "claims": "Secretary names by season",
+      "confidence": "medium"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1917-1918 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/113",
+      "claims": "Registration ledger, incomplete for wartime players",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County cup hiatus",
+      "confidence": "medium"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1917-1918 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/113",
+      "claims": "Wartime scoring split, compared with individual records",
+      "confidence": "medium"
+    },
+    {
+      "id": "war",
+      "label": "LFC during WWI - LFChistory.net",
+      "url": "https://www.lfchistory.net/articles/4681",
+      "claims": "Regional format and guest status. Check dates and tables against fixture lists.",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "October 1917",
+      "url": "https://bluecorrespondent.co.uk/October%201917.htm",
+      "claims": "Daily Post and Echo of 1 October, Goodison scoring sequence",
+      "confidence": "medium"
+    },
+    {
+      "id": "fixture",
+      "label": "Liverpool’s fixture card 1917/18 – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1917/08/16/liverpools-fixture-card-191718/",
+      "claims": "Liverpool Echo fixture card dated 16 August 1917",
+      "confidence": "medium"
+    },
+    {
+      "id": "before",
+      "label": "Liverpool’s vital game on the morrow – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1917/12/07/liverpools-vital-game-on-the-morrow/",
+      "claims": "Echo preview on 7 December, evidence of the run only",
+      "confidence": "medium"
+    },
+    {
+      "id": "roch",
+      "label": "Liverpool v Rochdale 5-1 (League match: December 8, 1917) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1917/12/08/liverpool-v-rochdale-5-1-league-match-december-8-1917/",
+      "claims": "Rochdale match and five goals, timing omitted",
+      "confidence": "medium"
+    },
+    {
+      "id": "m66",
+      "label": "Liverpool 6-0 Everton, Lancashire Section Principal Tournament, 6 October 1917 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8758",
+      "claims": "Harry Lewis scored four in the 6–0 derby win at Anfield.",
+      "confidence": "high"
+    },
+    {
+      "id": "m75",
+      "label": "Matchdetails from Liverpool - Rochdale played on Saturday 8 December 1917 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8835",
+      "claims": "Bennett scored all five against Rochdale, his fifteenth consecutive scoring game.",
+      "confidence": "high"
+    },
+    {
+      "id": "m86",
+      "label": "Liverpool 7-1 Burnley, Lancashire Section Principal Tournament, 16 February 1918 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8725",
+      "claims": "Tom Bennett scored five first-half goals against Burnley.",
+      "confidence": "high"
+    },
+    {
+      "id": "m93",
+      "label": "Southport Central 0-8 Liverpool, Lancashire Section Supplementary Competition, 30 March 1918 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8991",
+      "claims": "Thomas Green scored three and Tom Bennett four in the 8–0 win.",
+      "confidence": "high"
+    },
+    {
+      "id": "independent-91df83b23b",
+      "label": "George Patterson biography; quotes Liverpool Echo of 14 September 1918",
+      "url": "https://www.lfchistory.net/managers/26",
+      "confidence": "medium",
+      "claims": "Independent review: George Patterson biography; quotes Liverpool Echo of 14 September 1918."
+    },
+    {
+      "id": "independent-cff386096f",
+      "label": "Official list of managerial eras",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "confidence": "high",
+      "claims": "Independent review: Official list of managerial eras."
+    }
+  ],
+  "managerNote": "George Patterson took over the club’s secretarial duties following Tom Watson’s death in 1915. His formal appointment as secretary was announced on 14 September 1918. Individual wartime team selections are not attributed.",
+  "league": {
+    "competitionId": "lancashire-section-principal-tournament",
+    "position": 2,
+    "sourceIds": [
+      "rsssf",
+      "games",
+      "war"
+    ]
+  },
+  "competitions": [
+    {
+      "competitionId": "lancashire-section-subsidiary-competition",
+      "kind": "other",
+      "result": "First in Group A, ahead of Everton on goal average.",
+      "sourceIds": [
+        "rsssf",
+        "games",
+        "liverweb"
+      ]
+    }
+  ],
+  "keyPlayerIds": [
+    "tom-bennett",
+    "harry-lewis",
+    "arthur-metcalf",
+    "thomas-green",
+    "john-bamber",
+    "donald-mckinlay",
+    "george-william-schofield",
+    "robert-waine"
+  ],
+  "topScorers": [
+    {
+      "personId": "tom-bennett",
+      "goals": 48,
+      "sourceIds": [
+        "goalscorers",
+        "games"
+      ]
+    }
+  ],
+  "researchNotes": []
+}

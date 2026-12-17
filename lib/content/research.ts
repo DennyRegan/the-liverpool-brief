@@ -5,7 +5,7 @@ import {
   getLiveMatchRevisited,
   getLiveSeriesParts,
 } from "./history.ts";
-import { getSeasons, getSeasonNames } from "./seasons.ts";
+import { seasonArchive } from "./season-archive.ts";
 import { managerIds } from "./managers.ts";
 import { getLondonToday } from "./homepage.ts";
 import { fold, searchDate, datePhrases, quoted } from "../library-search.ts";
@@ -63,10 +63,10 @@ export function research(now = new Date()) {
     matchTerms: "matchTerms" in item ? item.matchTerms : "",
     lines: parser.parse(item.body).children.map(plain).filter(Boolean),
   }));
-  const names = getSeasonNames();
+  const { names, seasons } = seasonArchive();
   return [
     ...text,
-    ...getSeasons().map((s) => ({
+    ...seasons.map((s) => ({
       title: "Liverpool " + s.season.replace("-", "–"),
       kind: "Seasons",
       date: "",

@@ -1,0 +1,199 @@
+{
+  "season": "1899-00",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 10,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "tommy-robertson",
+      "goals": 10,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    },
+    {
+      "personId": "johnny-walker",
+      "goals": 10,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round · lost 2–1 to West Bromwich Albion after a replay.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "tommy-robertson",
+    "johnny-walker",
+    "sam-raybould",
+    "billy-dunlop"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "charlie-satterthwaite",
+        "club": "Moss Bay",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "sam-raybould",
+        "club": "New Brighton Tower",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "bobby-marshall",
+        "club": "Portsmouth",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "matt-mcqueen",
+        "club": "Hearts",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool had collected 43 points in finishing second to Aston Villa. Eight matches into the following season they had yet to collect one. Stoke beat them 3–2 on the opening Saturday and by the time Liverpool lost 2–1 at Bury on 14 October they had been beaten on five different grounds away from home and three times at Anfield.",
+    "Notts County were the visitors when the run ended on 21 October. Liverpool won 3–1 and went to Manchester City a week later and won again. Four successive draws followed. By Christmas they could put five past Glossop at Anfield, but a second defeat by Everton in January left them without a point from either derby.",
+    "There were two new names among the scorers in the 5–2 win over Manchester City at Anfield in March. Charlie Satterthwaite had joined in December and Sam Raybould came from New Brighton Tower in January. Billy Meredith put City ahead in the second minute. Raybould scored twice before half-time, once from the penalty spot, and Satterthwaite was among the Liverpool forwards to score after the interval.",
+    "The two newcomers contributed thirteen league goals between them. Johnny Walker led the league list with ten. Tommy Robertson’s nine and a goal in the FA Cup brought him level with Walker in all competitions. Liverpool had needed two matches to get past Stoke in the Cup and two more to go out to West Bromwich Albion. They finished the League with four successive wins, the last at Glossop. Tenth place represented quite a recovery from those eight successive defeats."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Stoke 3–2 Liverpool",
+      "date": "1899-09-02",
+      "detail": "The first of eight successive defeats. Liverpool did not take a point until 21 October.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Liverpool 5–2 Manchester City",
+      "date": "1900-03-03",
+      "detail": "Sam Raybould scored twice before half-time, once from a penalty.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Glossop 1–2 Liverpool",
+      "date": "1900-04-28",
+      "detail": "A fourth win in succession completed Liverpool’s recovery from eight opening defeats.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/103",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/103",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/103",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/103",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/103",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1899-00.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Manchester City",
+      "url": "https://www.lfchistory.net/games/4659",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

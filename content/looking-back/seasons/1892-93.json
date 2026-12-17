@@ -1,0 +1,247 @@
+{
+  "season": "1892-93",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "w-e-barclay",
+    "john-mckenna"
+  ],
+  "league": {
+    "competitionId": "lancashire-league",
+    "position": 1,
+    "sourceIds": [
+      "games",
+      "league-table"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "john-miller",
+      "goals": 25,
+      "sourceIds": [
+        "goalscorers",
+        "independent-9d48fff799",
+        "independent-46e34e62bd"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third qualifying round · lost 2–1 to Northwich Victoria.",
+      "sourceIds": [
+        "games"
+      ]
+    },
+    {
+      "competitionId": "liverpool-senior-cup",
+      "kind": "other",
+      "result": "Winners · beat Everton 1–0 at Hawthorne Road.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "lancashire-league",
+    "liverpool-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "john-miller",
+    "tom-wyllie",
+    "malcolm-mcvean",
+    "andrew-hannah",
+    "duncan-mclean"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "jock-smith",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-miller",
+        "club": "Dumbarton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers",
+          "independent-9d48fff799",
+          "independent-46e34e62bd"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "james-kelso",
+        "club": "Renton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers",
+          "independent-e0c8d616c9",
+          "independent-264f1289c9"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Blackpool beat Liverpool twice, scored seventeen more goals and lost just as seldom. They finished second. When the Lancashire League came to separate two clubs with seventeen wins, two draws and three defeats apiece, it divided the number of goals each had scored by the number conceded. Liverpool’s 66 divided by nineteen gave them a better average than Blackpool’s 83 divided by 31.",
+    "The new club had begun at Anfield on 1 September with a 7–1 win over Rotherham Town in a friendly. Two days later Higher Walton came to play the first league match. The Football Echo described a shot from Joe Pearson before Jock Smith opened the scoring after a quarter of an hour. Liverpool were five up at half-time and won 8–0. Bury, the next league visitors, were beaten 4–0.",
+    "John Miller, recruited from Dumbarton, scored 22 league goals and three in the FA Cup. Liverpool put four past Nantwich and nine past Newtown in the qualifying rounds before losing 2–1 at Northwich Victoria. By then Blackpool had beaten them 3–0 at Raikes Hall. In December Blackpool became the only visiting side to take a league point off Liverpool at Anfield. They took both.",
+    "Liverpool finished with a 1–1 draw at Southport Central on 15 April. Blackpool had a match in hand and needed only a draw against the same opposition. Southport Central beat them. On 22 April Liverpool had business of their own at Hawthorne Road, Bootle. A 1–0 win over Everton in the Liverpool Senior Cup final brought a second trophy to Anfield in the club’s first season."
+  ],
+  "events": [
+    {
+      "id": "featured-match",
+      "title": "Liverpool 8–0 Higher Walton",
+      "date": "1892-09-03",
+      "detail": "Jock Smith opened the scoring in Liverpool’s first Lancashire League match.",
+      "sourceIds": [
+        "games",
+        "match",
+        "echo"
+      ],
+      "competitionIds": [
+        "lancashire-league"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Southport Central 1–1 Liverpool",
+      "date": "1893-04-15",
+      "detail": "The draw left Liverpool level on points with Blackpool, who still had to play Southport Central.",
+      "sourceIds": [
+        "games",
+        "review"
+      ],
+      "competitionIds": [
+        "lancashire-league"
+      ]
+    },
+    {
+      "id": "senior-cup",
+      "title": "The Liverpool Senior Cup",
+      "date": "1893-04-22",
+      "detail": "Liverpool beat Everton 1–0 at Hawthorne Road in Bootle.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "liverpool-senior-cup"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/96",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/96",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/96",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/96",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/96",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/1",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Higher Walton",
+      "url": "https://www.lfchistory.net/games/4447",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    },
+    {
+      "id": "club-record",
+      "label": "Liverpool FC · Lancashire League",
+      "url": "https://www.liverpoolfc.com/info/lancashire-league",
+      "claims": "Liverpool FC · Lancashire League",
+      "confidence": "medium"
+    },
+    {
+      "id": "review",
+      "label": "Lancashire League review · 29 April 1893",
+      "url": "https://playupliverpool.com/1893/04/29/lancashire-league-review-of-the-season/",
+      "claims": "Lancashire League review · 29 April 1893",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "Football Echo · Higher Walton",
+      "url": "https://www.lfchistory.net/articles/1933",
+      "claims": "Football Echo · Higher Walton",
+      "confidence": "medium"
+    },
+    {
+      "id": "independent-9d48fff799",
+      "label": "Official profile: the John Miller of 1892–93; 25 goals in 24 first-season appearances.",
+      "url": "https://www.liverpoolfc.com/info/john-miller/",
+      "confidence": "high",
+      "claims": "Official profile: the John Miller of 1892–93; 25 goals in 24 first-season appearances."
+    },
+    {
+      "id": "independent-46e34e62bd",
+      "label": "First John Miller profile and Lancashire League / FA Cup breakdown.",
+      "url": "https://www.lfchistory.net/players/766",
+      "confidence": "high",
+      "claims": "First John Miller profile and Lancashire League / FA Cup breakdown."
+    },
+    {
+      "id": "independent-e0c8d616c9",
+      "label": "James Kelso official profile: early Liverpool spell and subsequent Renton move.",
+      "url": "https://www.liverpoolfc.com/james-kelso",
+      "confidence": "high",
+      "claims": "James Kelso official profile: early Liverpool spell and subsequent Renton move."
+    },
+    {
+      "id": "independent-264f1289c9",
+      "label": "James Kelso player profile corroborates early career chronology.",
+      "url": "https://www.lfchistory.net/players/701",
+      "confidence": "medium",
+      "claims": "James Kelso player profile corroborates early career chronology."
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "Liverpool group Barclay and McKenna together in their managerial history. McKenna succeeded Barclay as secretary in 1895."
+}

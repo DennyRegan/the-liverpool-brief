@@ -1,0 +1,306 @@
+{
+  "season": "1934-35",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 7,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "gordon-hodgson",
+      "goals": 29,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat Yeovil & Petters United 6–2 away and lost 1–0 at Blackburn Rovers.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "gordon-hodgson",
+    "vic-wright",
+    "berry-nieuwenhuys",
+    "alf-hanson",
+    "arthur-riley",
+    "jimmy-mcdougall",
+    "fred-howe",
+    "tom-cooper"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "tom-cooper",
+        "club": "Derby County",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "4 Dec 1934."
+      },
+      {
+        "personId": "bernard-ramsden",
+        "club": "Sheffield Victoria",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "Jan 1935."
+      },
+      {
+        "personId": "fred-howe",
+        "club": "Hyde United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "19 Mar 1935."
+      }
+    ],
+    "out": [
+      {
+        "personId": "gordon-gunson",
+        "club": "Swindon Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "7 Jun 1934."
+      },
+      {
+        "personId": "harold-barton",
+        "club": "Sheffield United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 Jun 1934."
+      },
+      {
+        "personId": "john-roberts",
+        "club": "Wigan Athletic",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "22 Jun 1934."
+      },
+      {
+        "personId": "elisha-scott",
+        "club": "Belfast Celtic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "25 Jun 1934."
+      },
+      {
+        "personId": "dave-wright",
+        "club": "Hull City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "25 Jul 1934."
+      },
+      {
+        "personId": "archie-mcpherson",
+        "club": "Sheffield United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "20 Dec 1934."
+      },
+      {
+        "personId": "willie-steel",
+        "club": "Birmingham",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 Mar 1935."
+      }
+    ]
+  },
+  "overview": [
+    "Four Liverpool forwards scored against Stoke City on Good Friday. The same four scored against Chelsea the following day. Between them Vic Wright, Lance Carr, Berry Nieuwenhuys and Fred Howe got eleven goals at Anfield in two afternoons. Gordon Hodgson, who would finish the season with nine more goals than any of them, had none of the eleven.",
+    "Wright scored twice in the 5–0 win over Stoke and twice more against Chelsea. His first on the Saturday came after 34 minutes and Nieuwenhuys got the second a minute later. Within nine minutes of the restart both had scored again. Howe and Carr made it six. On Easter Monday Nieuwenhuys scored for the third successive match, this time at Stoke, where Liverpool drew 1–1.",
+    "Howe had been a Liverpool player for a month. George Patterson signed him from Hyde United on 19 March. The next day Hodgson put a penalty past Everton after five minutes and scored again just before half-time to win the derby 2–1. On the Saturday he scored another penalty against Huddersfield Town. Tommy Johnson got the other two in a 3–2 win.",
+    "Liverpool and Huddersfield had taken two points apiece from their meetings. Huddersfield had scored ten goals to Liverpool’s three. When Liverpool went to Leeds Road in November they lost 8–0, the second time in little more than two months they had conceded eight away from home. At Highbury on the first Saturday in September, Alf Hanson had at least managed one in reply.",
+    "A week after the defeat at Huddersfield, Hodgson scored twice in as many minutes against Leicester City at Anfield. He completed his hat-trick after half-time and Liverpool won 5–1. They followed it with a win at Derby and another at home to Aston Villa. By Christmas they had also won at Sunderland. Tom Cooper had arrived from Derby County at the beginning of December. Later that month Archie McPherson left for Sheffield United. On 29 December Liverpool won 2–0 at Blackburn, where they were due back less than a month later in the FA Cup.",
+    "The cup took Liverpool to Somerset in January. Away to Yeovil and Petters United, Nieuwenhuys scored before half-time and Wright just after it. Hodgson and Syd Roberts scored twice each in a 6–2 win. A single goal at Ewood Park put Liverpool out in the fourth round.",
+    "Hodgson’s two goals at Birmingham in February brought his total against that club to four for the season. The first two had come in a 5–4 win at Anfield in October, when Wright and Jimmy McDougall had both scored inside eight minutes. Liverpool needed all five that afternoon.",
+    "The eleven goals over Easter were followed by just four in the last three games. Tottenham Hotspur, who finished bottom, beat Liverpool 5–1 at White Hart Lane. A 2–2 draw with Sunderland left Liverpool seventh with 45 points. They had scored 53 at Anfield and conceded 59 away. Even with Hodgson’s 27 league goals and Wright’s nineteen, Liverpool had let in three more than they scored."
+  ],
+  "events": [
+    {
+      "id": "match-1934-10-13",
+      "title": "Nine goals at Anfield",
+      "date": "1934-10-13",
+      "detail": "Gordon Hodgson scored twice against Birmingham.",
+      "personIds": [
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1934-11-17",
+      "title": "Hodgson’s reply",
+      "date": "1934-11-17",
+      "detail": "Gordon Hodgson scored three against Leicester City.",
+      "personIds": [
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1935-03-20",
+      "title": "Hodgson settles the derby",
+      "date": "1935-03-20",
+      "detail": "Both Liverpool goals came before the interval.",
+      "personIds": [
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1935-04-20",
+      "title": "Six against Chelsea",
+      "date": "1935-04-20",
+      "detail": "Vic Wright and Berry Nieuwenhuys each scored twice.",
+      "personIds": [
+        "vic-wright",
+        "berry-nieuwenhuys"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1934-35",
+      "url": "https://www.lfchistory.net/season-archive/games/65",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1934-35",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1935/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1934-35",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/65",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1934-35",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1935/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1934-35",
+      "url": "https://www.lfchistory.net/season-archive/appearances/65",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1934-35",
+      "url": "https://www.lfchistory.net/season-archive/league-table/65",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1934-35",
+      "url": "https://www.rsssf.org/engpaul/FLA/1934-35.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1934-35",
+      "url": "https://lfchistory.net/season-archive/transfers/65",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-193435.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "huish",
+      "label": "LFChistory · Yeovil",
+      "url": "https://lfchistory.net/articles/3492",
+      "confidence": "medium",
+      "claims": "Pitch and historical context."
+    }
+  ],
+  "researchNotes": []
+}

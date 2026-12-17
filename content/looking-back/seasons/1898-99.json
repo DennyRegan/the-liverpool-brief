@@ -1,0 +1,188 @@
+{
+  "season": "1898-99",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 2,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "hugh-morgan",
+      "goals": 13,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Semi-final · lost 1–0 to Sheffield United after two completed draws.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "hugh-morgan",
+    "johnny-walker",
+    "george-allan",
+    "billy-dunlop",
+    "tommy-robertson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "george-allan",
+        "club": "Celtic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "alex-raisbeck",
+        "club": "Hibernian",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "john-holmes",
+        "club": "Burton Swifts",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bobby-colvin",
+        "club": "Glossop North End",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool went to Villa Park on 29 April knowing that they needed a win to become champions. They had beaten Newcastle United, Derby County, Bury and Blackburn Rovers in successive league games and had conceded nothing in the last three of those games. Aston Villa, the only side who could take the title from them, scored five without reply.",
+    "Jack Devey got the first two. Billy Garraty, Jimmy Crabtree and Fred Wheldon got the others. It was an emphatic conclusion to a season in which the difference between the clubs had seldom looked so great. Yet Villa had won 3–0 at Anfield in October. Eight of the 33 league goals Liverpool conceded came in the two matches against the champions.",
+    "Alex Raisbeck had arrived from Hibernian and George Allan returned from Celtic. Liverpool won both league derbies, 2–1 at Goodison Park and 2–0 at Anfield. Hugh Morgan and Johnny Walker each scored ten league goals. Morgan got another three in an FA Cup run which took Liverpool to a semi-final against Sheffield United that occupied the better part of a fortnight.",
+    "They drew 2–2 in Nottingham on 18 March and 4–4 at Bolton five days later. Another attempt at Fallowfield in Manchester on 27 March was abandoned. It took a fourth meeting, at the Baseball Ground in Derby on 30 March, for Sheffield United to win 1–0. Within a month Liverpool had also lost the championship. Their 43 points left them two behind Villa and put them seven places higher than they had finished a year earlier."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Liverpool 4–0 The Wednesday",
+      "date": "1898-09-03",
+      "detail": "Liverpool scored four without reply against The Wednesday. They would finish two points short of the championship.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Aston Villa 5–0 Liverpool",
+      "date": "1899-04-29",
+      "detail": "Jack Devey struck twice as Villa won the title.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/102",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/102",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/102",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/102",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/102",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1898-99.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Aston Villa",
+      "url": "https://www.lfchistory.net/games/4619",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    },
+    {
+      "id": "abandoned",
+      "label": "LFChistory · Abandoned matches",
+      "url": "https://lfchistory.net/articles/4925/when-was-liverpool-abandoned",
+      "claims": "LFChistory · Abandoned matches",
+      "confidence": "medium"
+    }
+  ],
+  "researchNotes": []
+}

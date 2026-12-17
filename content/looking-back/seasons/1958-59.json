@@ -1,0 +1,360 @@
+{
+  "season": "1958-59",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "phil-taylor"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 4,
+    "sourceIds": [
+      "rsssf",
+      "table"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jimmy-melia",
+      "goals": 21,
+      "sourceIds": [
+        "scorers",
+        "squad"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round. Lost 2–1 away to Worcester City at St George’s Lane.",
+      "sourceIds": [
+        "worcester",
+        "fixtures"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "jimmy-melia",
+    "billy-liddell",
+    "dick-white",
+    "tommy-younger",
+    "fred-morris",
+    "louis-bimpson",
+    "ronnie-moran",
+    "alan-acourt",
+    "johnny-wheeler"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "roger-hunt",
+        "club": "Stockton Heath",
+        "deal": "free",
+        "note": "Joined on amateur forms in July 1958. His first-team debut came on 9 September 1959 against Scunthorpe United.",
+        "sourceIds": [
+          "transfers",
+          "hunt",
+          "forms",
+          "club"
+        ]
+      },
+      {
+        "personId": "desmond-palmer",
+        "club": "Swansea Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "don-campbell",
+        "club": "Crewe Alexandra",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "roy-saunders",
+        "club": "Swansea Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Jimmy Melia scored Liverpool’s first goal of the season and their last. Both games finished 3–3. At Anfield on the opening afternoon in August, Grimsby Town came from behind three times. Melia put Liverpool ahead after 19 minutes and Billy Liddell twice restored the lead, first from the penalty spot and then a minute after Grimsby’s second equaliser.",
+    "Liddell played only 19 times that season and still scored 14 goals. Melia, with 21, was the only Liverpool player to get more. Phil Taylor had also signed a young forward from Stockton Heath in July. Roger Hunt joined on amateur forms and had to wait until September 1959 for his first game in the senior side.",
+    "On successive Saturdays in October, Liverpool beat both clubs who would go up. They won 1–0 at Fulham and then beat Sheffield Wednesday 3–2 at Anfield. Yet a defeat at Ipswich in the last game of November left them sixth.",
+    "Swansea Town’s visit to Anfield on 6 December began a run of eight successive league wins. Liverpool scored four that afternoon and won away at Scunthorpe and Grimsby before playing Rotherham United twice in two days. Melia scored the only goal at Millmoor on Boxing Day. Back at Anfield the following afternoon, Louis Bimpson scored twice in a 4–0 win. When Liverpool beat Sunderland on 3 January they were in one of the two promotion places.",
+    "Nearly a month passed before they played another league game. In between came a Thursday afternoon at St George’s Lane. A frozen pitch had put back the FA Cup third-round tie against Worcester City, and on 15 January the non-League side took the lead through Tommy Skuse. Dick White, who played in all 43 competitive matches that season, put through his own goal for Worcester’s second. Geoff Twentyman pulled one back from the penalty spot. Worcester won 2–1.",
+    "At Charlton in Liverpool’s next league game, another own goal, this time by Ronnie Moran, left them 2–0 down. Twentyman missed a penalty. He made amends before half-time with Liverpool’s first goal. Fred Morris equalised on the hour and three minutes later Moran supplied the pass for Melia to score the winner. A week afterwards Liverpool beat Bristol City by the same score, 3–2, to go back into second place.",
+    "Cardiff City ended the run with a 3–0 win on 14 February. Liverpool were still third after beating Derby County at Anfield on 4 April, but in the space of seven days they lost at home to Middlesbrough, away to Bristol Rovers and at Hillsborough against Sheffield Wednesday. They scored once in those three games.",
+    "Liverpool won their last two home matches before travelling to the Vetch Field. Alan A’Court scored in the first minute, yet by half-time Swansea led 3–1. Melia scored twice in the second half to bring Liverpool level and take them to 53 points. Sheffield United finished on the same total and took third place on goal average. The gap to Fulham, who went up with champions Sheffield Wednesday, was seven points."
+  ],
+  "events": [
+    {
+      "id": "grimsby",
+      "date": "1958-08-23",
+      "title": "Three leads on the opening day",
+      "detail": "Jimmy Melia opened the scoring and Billy Liddell scored twice in a 3–3 draw with Grimsby Town at Anfield.",
+      "personIds": [
+        "jimmy-melia",
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "opening"
+      ]
+    },
+    {
+      "id": "rotherham",
+      "date": "1958-12-27",
+      "title": "Two wins over Rotherham in two days",
+      "detail": "After Jimmy Melia’s winner at Millmoor on Boxing Day, Louis Bimpson scored twice as Liverpool won the return game 4–0.",
+      "personIds": [
+        "jimmy-melia",
+        "louis-bimpson"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "millmoor",
+        "return"
+      ]
+    },
+    {
+      "id": "worcester",
+      "date": "1959-01-15",
+      "title": "Worcester City knock Liverpool out",
+      "detail": "The rearranged third-round tie at St George’s Lane ended 2–1. Geoff Twentyman scored Liverpool’s goal from the penalty spot.",
+      "personIds": [
+        "geoff-twentyman"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "worcester",
+        "frost"
+      ]
+    },
+    {
+      "id": "charlton",
+      "date": "1959-01-31",
+      "title": "Liverpool come back from two down",
+      "detail": "Geoff Twentyman, Fred Morris and Jimmy Melia scored in a 3–2 win at The Valley.",
+      "personIds": [
+        "geoff-twentyman",
+        "fred-morris",
+        "jimmy-melia"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "charlton"
+      ]
+    },
+    {
+      "id": "eight-wins",
+      "date": "1959-02-07",
+      "title": "Eight league wins in succession",
+      "detail": "A 3–2 win over Bristol City at Anfield took Liverpool back into second place.",
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "bristol",
+        "fixtures"
+      ]
+    },
+    {
+      "id": "hillsborough",
+      "date": "1959-04-14",
+      "title": "Three defeats in seven days",
+      "detail": "Sheffield Wednesday beat Liverpool 1–0 at Hillsborough after defeats by Middlesbrough and Bristol Rovers.",
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "fixtures"
+      ]
+    },
+    {
+      "id": "vetch-field",
+      "date": "1959-04-25",
+      "title": "Melia earns a point at Swansea",
+      "detail": "Liverpool trailed Swansea Town 3–1 at half-time. Two goals from Jimmy Melia brought his season’s total to 21.",
+      "personIds": [
+        "jimmy-melia"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "swansea",
+        "scorers"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League tables, 1958–59",
+      "url": "https://www.rsssf.org/engpaul/FLA/1958-59.html",
+      "confidence": "high",
+      "claims": "Final standings, home and away records and the promotion places."
+    },
+    {
+      "id": "table",
+      "label": "LFChistory · Second Division table",
+      "url": "https://www.lfchistory.net/season-archive/league-table/59",
+      "confidence": "high",
+      "claims": "Points and goal averages for Liverpool and Sheffield United."
+    },
+    {
+      "id": "games",
+      "label": "LFChistory · Liverpool fixtures, 1958–59",
+      "url": "https://www.lfchistory.net/season-archive/games/59",
+      "confidence": "high",
+      "claims": "League positions, consecutive wins, cup exit, final fixtures and competition scope."
+    },
+    {
+      "id": "fixtures",
+      "label": "11v11 · Liverpool match record, 1958–59",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1959/",
+      "confidence": "high",
+      "claims": "Independent match dates, scores and competition entries."
+    },
+    {
+      "id": "scorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/59",
+      "confidence": "high",
+      "claims": "League and FA Cup scoring totals."
+    },
+    {
+      "id": "squad",
+      "label": "11v11 · Liverpool squad, 1958–59",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1959/",
+      "confidence": "high",
+      "claims": "Competitive appearances and goals, including Melia and Liddell."
+    },
+    {
+      "id": "apps",
+      "label": "LFChistory · Appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/59",
+      "confidence": "high",
+      "claims": "White’s ever-present record and first-team appearances."
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Phil Taylor",
+      "url": "https://www.lfchistory.net/managers/8",
+      "confidence": "high",
+      "claims": "Taylor’s tenure and fourth-place finish."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfer register",
+      "url": "https://www.lfchistory.net/season-archive/transfers/59",
+      "confidence": "medium",
+      "claims": "Hunt’s arrival and free-transfer classification, Palmer’s arrival, and the departures of Campbell and Saunders. Fees excluded."
+    },
+    {
+      "id": "hunt",
+      "label": "LFChistory · Roger Hunt",
+      "url": "https://www.lfchistory.net/players/326",
+      "confidence": "high",
+      "claims": "Joining date, previous club and date of senior debut."
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Roger Hunt",
+      "url": "https://www.liverpoolfc.com/news/liverpool-fc-mourns-passing-roger-hunt",
+      "confidence": "high",
+      "claims": "July 1958 arrival from Stockton Heath and September 1959 debut."
+    },
+    {
+      "id": "forms",
+      "label": "Into Europe · Roger Hunt profile, reproduced by LFChistory",
+      "url": "https://www.lfchistory.net/articles/2913",
+      "confidence": "high",
+      "claims": "Amateur forms in 1958 and professional terms in 1959."
+    },
+    {
+      "id": "frost",
+      "label": "The Guardian · Harry Knowles recalls Worcester City’s victory",
+      "url": "https://www.theguardian.com/sport/2009/jan/17/non-leaguers-knock-out-liveropool",
+      "confidence": "medium",
+      "claims": "Worcester forward’s account of the postponement and frozen pitch."
+    },
+    {
+      "id": "opening",
+      "label": "LFChistory · Grimsby Town, 23 August 1958",
+      "url": "https://www.lfchistory.net/games/2836",
+      "confidence": "high",
+      "claims": "Melia opened the scoring and Liddell restored the lead twice."
+    },
+    {
+      "id": "millmoor",
+      "label": "LFChistory · Rotherham United, 26 December 1958",
+      "url": "https://www.lfchistory.net/games/2858",
+      "confidence": "high",
+      "claims": "Melia’s winner at Millmoor."
+    },
+    {
+      "id": "return",
+      "label": "LFChistory · Rotherham United, 27 December 1958",
+      "url": "https://www.lfchistory.net/games/2859",
+      "confidence": "high",
+      "claims": "Two goals for Bimpson at Anfield."
+    },
+    {
+      "id": "worcester",
+      "label": "LFChistory · Worcester City, 15 January 1959",
+      "url": "https://www.lfchistory.net/games/4825",
+      "confidence": "high",
+      "claims": "Venue, result, goal sequence and Twentyman’s penalty."
+    },
+    {
+      "id": "charlton",
+      "label": "LFChistory · Charlton Athletic, 31 January 1959",
+      "url": "https://www.lfchistory.net/games/2861",
+      "confidence": "high",
+      "claims": "Moran’s own goal, Twentyman’s missed penalty and goal, Morris’s equaliser and Melia’s winner."
+    },
+    {
+      "id": "bristol",
+      "label": "LFChistory · Bristol City, 7 February 1959",
+      "url": "https://www.lfchistory.net/games/2862",
+      "confidence": "high",
+      "claims": "Eighth league win and Alan Arnell’s two goals."
+    },
+    {
+      "id": "swansea",
+      "label": "LFChistory · Swansea Town, 25 April 1959",
+      "url": "https://www.lfchistory.net/games/2877",
+      "confidence": "high",
+      "claims": "A’Court’s opener, half-time score and Melia’s two goals."
+    }
+  ],
+  "researchNotes": []
+}

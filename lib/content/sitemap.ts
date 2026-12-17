@@ -11,7 +11,7 @@ import { getArticles } from "./articles.ts";
 import { getArchiveFeatures } from "./archive.ts";
 import { getNewsletterConfig } from "../newsletter-config.ts";
 import { getLiveLookingBack } from "./looking-back.ts";
-import { getSeasons } from "./seasons.ts";
+import { getSeasonRecords } from "./seasons.ts";
 import { getSeasonMapSeasons, seasonMapPath } from "./season-map.ts";
 import { getLiveBiographies, getLiveMatchRevisited, getLiveSeriesParts } from "./history.ts";
 import { getPlayerPageSlugs } from "./players.ts";
@@ -42,7 +42,7 @@ export function getPublicSitemap(root = process.cwd(), env = process.env): Metad
     // Biographies and series (Looking Back): only pieces whose Monday has arrived; a series page exists once it has a live part.
     ...getLiveBiographies(new Date(), root).map(item => `/looking-back/biographies/${item.slug}`),
     ...getLiveMatchRevisited(new Date(), root).map(item => `/looking-back/match-revisited/${item.slug}`),
-    ...getSeasons(root).map(item => `/looking-back/seasons/${item.season}`),
+    ...getSeasonRecords(root).map(item => `/looking-back/seasons/${item.season}`),
     ...getSeasonMapSeasons(root).map(seasonMapPath),
     ...getSeasonMapSeasons(root).filter(id => exhibitionEnabled(id, root)).map(id => `/looking-back/seasons/${id}/exhibition`),
     ...liveSeriesPaths(root),

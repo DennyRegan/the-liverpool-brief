@@ -1,0 +1,378 @@
+{
+  "season": "1929-30",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 12,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jimmy-smith",
+      "goals": 23,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round. Cardiff City won 2–1 at Anfield.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Manchester City won 5–4 at Anfield.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "jimmy-smith",
+    "gordon-hodgson",
+    "harry-race",
+    "archie-mcpherson",
+    "james-jackson",
+    "tom-morrison"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "charlie-thompson",
+        "club": "Wallsend",
+        "deal": "free",
+        "note": "11 May 1929",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jimmy-smith",
+        "club": "Ayr United",
+        "deal": "permanent",
+        "note": "18 Sept 1929",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "john-charlton",
+        "club": "Bradford City",
+        "deal": "permanent",
+        "note": "Oct 1929",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "archie-mcpherson",
+        "club": "Rangers",
+        "deal": "permanent",
+        "note": "18 Nov 1929",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bob-ireland",
+        "club": "Rangers",
+        "deal": "permanent",
+        "note": "21 Nov 1929",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tiny-bradshaw",
+        "club": "Bury",
+        "deal": "permanent",
+        "note": "25 Jan 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "dave-wright",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "note": "12 Mar 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "gordon-gunson",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "note": "12 Mar 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "andrew-aitken",
+        "club": "Wallsend",
+        "deal": "free",
+        "note": "15 Mar 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "billy-millar",
+        "club": "Barrow",
+        "deal": "permanent",
+        "note": "16 Jan 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jimmy-gray",
+        "club": "Exeter City",
+        "deal": "permanent",
+        "note": "16 Jan 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "david-davidson",
+        "club": "Newcastle United",
+        "deal": "permanent",
+        "note": "30 Jan 1930",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "john-lindsay",
+        "club": "Swansea City",
+        "deal": "permanent",
+        "note": "30 Jan 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bill-murray",
+        "club": "Barrow",
+        "deal": "permanent",
+        "note": "30 Jan 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Joe Spence put Manchester United ahead at Old Trafford on 21 September. Liverpool went in at half-time a goal down, still waiting for a first away goal of the season. They had lost 5–0 at Middlesbrough and 3–0 at Huddersfield Town. The centre-forward George Patterson had brought in to face United had signed from Ayr United three days earlier.",
+    "Jimmy Smith drew Liverpool level on the hour and scored the winner ten minutes later. From that afternoon until the end of the season Liverpool played 38 league and FA Cup matches. Smith was in the side for every one of them. He scored 23 goals, nine more than Gordon Hodgson, who had led the scoring the previous season.",
+    "For the crowd at Anfield the opening weeks had brought the rather odd experience of seeing Liverpool beat Huddersfield by three clear goals on a Wednesday and lose by the same score to Everton on the Saturday. Dixie Dean scored twice before the interval in the derby. Manchester City did even more damage in October, winning 6–1. Smith got Liverpool’s goal.",
+    "Smith was soon joined by two more players from Scotland. Archie McPherson and Bob Ireland came from Rangers in November. McPherson scored the only goal against Arsenal in December and another on Boxing Day when Liverpool beat Sheffield United 2–0, twenty-four hours after losing 4–0 at Bramall Lane. Two days later Smith and Fred Hopkin each scored twice as Liverpool beat Middlesbrough 5–2.",
+    "McPherson was involved again in the return derby at Goodison on 4 January. Ted Critchley had given Everton a half-time lead and Dean doubled it soon after the restart. Dick Edmed pulled one back almost immediately, only for Dean to restore the two-goal advantage. With twenty minutes left McPherson scored and within two minutes Jimmy McDougall had made it 3–3.",
+    "The following Saturday McPherson scored Liverpool’s only FA Cup goal of the season. Cardiff City won 2–1 at Anfield in the third round. Patterson made two changes to his defensive staff that month. Tiny Bradshaw arrived from Bury on the day Liverpool beat Manchester United at Anfield. David Davidson, who had played in the first 21 league games, left for Newcastle United five days later.",
+    "March brought two more forwards, Dave Wright and Gordon Gunson, both from Sunderland. Liverpool were in the middle of a run of three successive 2–0 wins. Hodgson scored both against Portsmouth, Smith both at Bolton, and Gunson and Smith shared the goals against Aston Villa. After a draw at Leeds, McPherson completed his own double against Arsenal with the winner at Highbury on 2 April.",
+    "Liverpool were fifth that evening with 40 points. Six games remained and the only point they took was from a goalless draw at home to Newcastle. Sunderland, beaten on their own ground in December, won 6–0 at Anfield over Easter. Liverpool failed to score again that season and finished twelfth. Their 63 league goals included 37 from Smith and Hodgson. At the other end they had conceded 79, fifty of them away from home."
+  ],
+  "events": [
+    {
+      "id": "lfc-1929-09-21-jimmy-smith",
+      "date": "1929-09-21",
+      "title": "Smith turns the game at Old Trafford",
+      "detail": "Jimmy Smith scored both Liverpool goals on his debut.",
+      "personIds": [
+        "jimmy-smith"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "profile"
+      ]
+    },
+    {
+      "id": "lfc-1930-01-04-archie-mcpherson",
+      "date": "1930-01-04",
+      "title": "Two in quick succession",
+      "detail": "Archie McPherson and Jimmy McDougall brought Liverpool level from 3–1 down at Goodison.",
+      "personIds": [
+        "archie-mcpherson",
+        "jimmy-mcdougall"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1930-04-02-archie-mcpherson",
+      "date": "1930-04-02",
+      "title": "Another winner against Arsenal",
+      "detail": "McPherson scored the only goal at Highbury as he had at Anfield.",
+      "personIds": [
+        "archie-mcpherson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1929-1930 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/79",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1930",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1930/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1929/30",
+      "url": "https://www.rsssf.org/engpaul/FLA/1929-30.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1929-1930 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/79",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1929-1930 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/79",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1929-1930 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/79",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1930",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1930/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1929-1930 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/79",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Jimmy Smith - 62 appearances, 38 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/849",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "David Davidson - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/595",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Manchester United 1-2 Liverpool, 1st Division, 21 September 1929 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3807",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Everton 3-3 Liverpool, 1st Division, 4 January 1930 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3825",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Second spell of George Patterson",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1929-30",
+      "url": "https://www.liverweb.org.uk/season_season-192930.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "September 1929",
+      "url": "https://bluecorrespondent.co.uk/September%201929.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    }
+  ],
+  "researchNotes": []
+}

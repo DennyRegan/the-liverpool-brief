@@ -1,0 +1,193 @@
+{
+  "season": "1896-97",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 5,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "george-allan",
+      "goals": 17,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Semi-final · lost 3–0 to Aston Villa.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "george-allan",
+    "frank-becton",
+    "malcolm-mcvean",
+    "john-mccartney"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "willie-donnelly",
+        "club": "Clyde",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "robert-neill",
+        "club": "Hibernian",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "bill-keech",
+        "club": "Barnsley",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jimmy-ross",
+        "club": "Burnley",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "The team that went to Olive Grove to play The Wednesday on 1 September had changed its manager and its colours. Tom Watson had come from Sunderland, where he had already won three championships. The Cricket and Football Field took particular notice of the red shirts and white shorts which now distinguished Liverpool from Everton. Watson’s first match ended in a 2–1 win.",
+    "Liverpool’s first experience of the First Division had lasted one season. On their return they won as many league games at Anfield alone as they had managed home and away two years earlier. Blackburn Rovers were beaten 4–0 there in October. Only twice in fifteen league matches at Anfield did the visitors take both points. Everton were among those who had to settle for one, a goalless draw in November following a 2–1 defeat for Liverpool at Goodison.",
+    "The centre-forward George Allan, who had scored 25 league goals in the Second Division, got fifteen in the First. He added another two in an FA Cup run which began with seven goals shared at Anfield against Burton Swifts. Liverpool won 4–3 and then beat West Bromwich Albion 2–1 away. Nottingham Forest held them to a draw at Anfield but lost the replay by the only goal.",
+    "Liverpool’s first FA Cup semi-final took them to Bramall Lane on 20 March. Jimmy Cowan scored twice for Aston Villa and Charlie Athersmith got the other in a 3–0 defeat. Villa also finished top of the First Division. Liverpool were fifth, three points behind the runners-up, Sheffield United."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "The Wednesday 1–2 Liverpool",
+      "date": "1896-09-01",
+      "detail": "A win at Olive Grove on Tom Watson’s first afternoon in charge.",
+      "sourceIds": [
+        "games",
+        "manager"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Liverpool 0–3 Aston Villa",
+      "date": "1897-03-20",
+      "detail": "Two goals from Jimmy Cowan helped Villa reach the FA Cup final.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Liverpool 0–0 Preston North End",
+      "date": "1897-04-10",
+      "detail": "A sixth home draw left Watson’s side on 33 points in fifth place.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/100",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/100",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/100",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/100",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/100",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1896-97.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Aston Villa",
+      "url": "https://www.lfchistory.net/games/4841",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

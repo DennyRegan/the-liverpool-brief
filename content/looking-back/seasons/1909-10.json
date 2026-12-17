@@ -1,0 +1,520 @@
+{
+  "season": "1909-10",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 2,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jack-parkinson",
+      "goals": 30,
+      "sourceIds": [
+        "goalscorers",
+        "independent-b116f66fd6",
+        "independent-fc03989c02",
+        "independent-960ea60bdb"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "First round. Lost 2–0 away to Bristol City at Ashton Gate.",
+      "sourceIds": [
+        "games",
+        "matches",
+        "independent-2f12784903"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Drew 4–4 with St Helens Recreationals and lost the replay 3–1.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "jack-parkinson",
+    "jimmy-stewart",
+    "arthur-goddard",
+    "sam-bowyer",
+    "tom-chorlton",
+    "bobby-robinson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "john-mcdonald",
+        "club": "Rangers",
+        "deal": "permanent",
+        "note": "8 May 1909",
+        "sourceIds": [
+          "transfers",
+          "tr59"
+        ]
+      },
+      {
+        "personId": "donald-mckinlay",
+        "club": "Newton Villa",
+        "deal": "permanent",
+        "note": "25 Jan 1910",
+        "sourceIds": [
+          "transfers",
+          "tr60"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "james-hughes",
+        "club": "Crystal Palace",
+        "deal": "permanent",
+        "note": "1909",
+        "sourceIds": [
+          "transfers",
+          "tr61"
+        ]
+      },
+      {
+        "personId": "michael-griffin",
+        "club": "Crystal Palace",
+        "deal": "permanent",
+        "note": "May 1909",
+        "sourceIds": [
+          "transfers",
+          "tr62"
+        ]
+      },
+      {
+        "personId": "bill-hunter",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "note": "May 1909",
+        "sourceIds": [
+          "transfers",
+          "tr63"
+        ]
+      },
+      {
+        "personId": "jack-cox",
+        "club": "Blackpool",
+        "deal": "permanent",
+        "note": "May 1909",
+        "sourceIds": [
+          "transfers",
+          "tr64"
+        ]
+      },
+      {
+        "personId": "maurice-parry",
+        "club": "Partick Thistle",
+        "deal": "permanent",
+        "note": "17 May 1909",
+        "sourceIds": [
+          "transfers",
+          "tr65"
+        ]
+      },
+      {
+        "personId": "alf-west",
+        "club": "Reading",
+        "deal": "permanent",
+        "note": "3 Jun 1909",
+        "sourceIds": [
+          "transfers",
+          "tr66"
+        ]
+      },
+      {
+        "personId": "alex-raisbeck",
+        "club": "Partick Thistle",
+        "deal": "permanent",
+        "note": "11 Jun 1909",
+        "sourceIds": [
+          "transfers",
+          "tr67"
+        ]
+      },
+      {
+        "personId": "don-sloan",
+        "club": "Distillery",
+        "deal": "permanent",
+        "note": "Jul 1909",
+        "sourceIds": [
+          "transfers",
+          "tr68"
+        ]
+      },
+      {
+        "personId": "percy-saul",
+        "club": "Coventry City",
+        "deal": "permanent",
+        "note": "10 Jul 1909",
+        "sourceIds": [
+          "transfers",
+          "tr69"
+        ]
+      },
+      {
+        "personId": "messina-allman",
+        "club": "Wrexham",
+        "deal": "permanent",
+        "note": "Sept 1909",
+        "sourceIds": [
+          "transfers",
+          "tr70"
+        ]
+      },
+      {
+        "personId": "arthur-berry",
+        "club": "Fulham",
+        "deal": "permanent",
+        "note": "Sept 1909",
+        "sourceIds": [
+          "transfers",
+          "tr71"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool were 5–2 down to Newcastle United at half-time on 4 December 1909. The champions had scored four times through Albert Shepherd and appeared to have settled the match. Liverpool replied with four goals after the interval and won 6–5. No other afternoon better represented a season in which Tom Watson’s side scored freely enough to finish second in the First Division.",
+    "The team had changed significantly during the summer. Alex Raisbeck, Liverpool’s captain and centre-half through two championship seasons, returned to Scotland with Partick Thistle. Jack Cox joined Blackpool, Maurice Parry also went to Partick and Alf West to Reading. John McDonald arrived from Rangers, and Donald McKinlay followed from Newton Villa in January. McDonald played 34 league matches. McKinlay’s only appearance that season came against Nottingham Forest on 20 April.",
+    "After losing at Chelsea on the opening Saturday, Liverpool won eight of their next nine league games. The run included a 3–2 derby victory at Goodison Park on 2 October and took them to second place, level on points with Blackburn Rovers. Form became less settled in November, then came Newcastle and the comeback. Jimmy Stewart had scored before the break. Jack Parkinson, Ronald Orr and Arthur Goddard added the goals that turned 2–5 into 6–5.",
+    "Parkinson was the season’s central figure. The club and LFChistory credit him with thirty goals, all in the league, from 32 appearances. The 11v11 seasonal table lists 29, although its profile text also gives thirty. Stewart scored eighteen and Goddard twelve. In all, Liverpool scored 78 league goals, six fewer than Aston Villa. Tom Chorlton played all 39 league and Cup games, while Stewart and Robert Robinson each missed only one.",
+    "The New Year began with consecutive 5–1 victories at Anfield against Woolwich Arsenal and Chelsea. Parkinson scored five across the two games and Stewart three. At Old Trafford on 19 February, Liverpool were two down at half-time. Goddard and Stewart scored twice each in a 4–3 win over Manchester United.",
+    "The FA Cup offered no comparable run. Bristol City won 2–0 at Ashton Gate in the first round. St Helens Recreationals had held them 4–4 in the Lancashire Senior Cup and won the replay 3–1. There was no trophy.",
+    "A sequence of two wins in seven league games from early March to 2 April left Aston Villa in control of the title race. Liverpool responded by taking nine points from the last five fixtures. Nottingham Forest were beaten 7–3 on 20 April, Parkinson scoring four, and leaders Villa lost 2–0 at Anfield on the final day to goals from Orr and Parkinson.",
+    "It was not enough. Liverpool finished five points behind Villa with 48 from 38 games. They won 21, drew six and lost eleven, scoring 78 and conceding 57. At Anfield they won thirteen of nineteen league games and scored 47 times. Away they remained effective, with eight wins and 31 goals.",
+    "Second place brought no formal honour, but the season restored Liverpool to the front of the First Division after three seasons outside the top six. The departures had removed much of the old championship side. Watson’s reshaped team answered by producing 78 league goals, an extraordinary escape against Newcastle and the club’s best league placing for four years."
+  ],
+  "events": [
+    {
+      "id": "lfc-1909-12-04-jimmy-stewart",
+      "date": "1909-12-04",
+      "title": "From 2–5 to 6–5",
+      "detail": "Liverpool scored four times after half-time to beat Newcastle United.",
+      "personIds": [
+        "jimmy-stewart",
+        "jack-parkinson",
+        "ronald-orr",
+        "arthur-goddard"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m77",
+        "paper"
+      ]
+    },
+    {
+      "id": "lfc-1910-01-01-five-against-woolwich",
+      "date": "1910-01-01",
+      "title": "Five against Woolwich",
+      "detail": "Liverpool beat Woolwich Arsenal 5–1 in the first of two successive home wins by that score.",
+      "personIds": [],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m83"
+      ]
+    },
+    {
+      "id": "lfc-1910-04-20-jack-parkinson",
+      "date": "1910-04-20",
+      "title": "Seven against Forest",
+      "detail": "Jack Parkinson scored four as Nottingham Forest were beaten 7–3.",
+      "personIds": [
+        "jack-parkinson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m99"
+      ]
+    },
+    {
+      "id": "lfc-1910-04-30-ronald-orr",
+      "date": "1910-04-30",
+      "title": "The runners-up beat the champions",
+      "detail": "Ronald Orr and Jack Parkinson scored in a 2–0 win over Aston Villa.",
+      "personIds": [
+        "ronald-orr",
+        "jack-parkinson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m101"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1909-1910 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/95",
+      "claims": "Dates, venues, league positions after games, FA Cup rounds and county fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1910",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1910/",
+      "claims": "Independent national match list and results",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1909/10",
+      "url": "https://www.rsssf.org/engpaul/FLA/1909-10.html",
+      "claims": "Final First Division table and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1909-1910 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/95",
+      "claims": "Final standings, home and away figures, points and goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1909-1910 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/95",
+      "claims": "League and FA Cup appearances by player",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1909-1910 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/95",
+      "claims": "League and FA Cup goals by player",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1910",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1910/",
+      "claims": "Independent player appearance and goal comparison",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1909-1910 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/95",
+      "claims": "Season transfer ledger, direction, named club and date",
+      "confidence": "medium"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1909-10",
+      "url": "https://www.liverweb.org.uk/season_season-190910.html",
+      "claims": "Independent fixture and scorer comparison",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "One moment, please...",
+      "url": "https://playupliverpool.com/1909/12/04/liverpool-v-newcastle-united-6-5-league-match-december-4-1909/",
+      "claims": "Contemporary newspaper transcription for a featured match",
+      "confidence": "medium"
+    },
+    {
+      "id": "manager",
+      "label": "Tom Watson - Liverpool manager 1896–1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Managerial tenure and career",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of Tom Watson’s tenure",
+      "confidence": "high"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County winners and finalists, used only as a cross-check",
+      "confidence": "medium"
+    },
+    {
+      "id": "m77",
+      "label": "Liverpool 6-5 Newcastle United, 1st Division, 4 December 1909 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4412",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "m83",
+      "label": "Liverpool 5-1 Woolwich Arsenal, 1st Division, 1 January 1910 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4418",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "m99",
+      "label": "Liverpool 7-3 Nottingham Forest, 1st Division, 20 April 1910 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4433",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "m101",
+      "label": "Liverpool 2-0 Aston Villa, 1st Division, 30 April 1910 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4435",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "tr59",
+      "label": "John McDonald - 81 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/738",
+      "claims": "Career comparison for John McDonald",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr60",
+      "label": "Donald McKinlay - 434 appearances, 34 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/899",
+      "claims": "Career comparison for Donald McKinlay",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr61",
+      "label": "James Hughes - 15 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/676",
+      "claims": "Career comparison for James Hughes",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr62",
+      "label": "Michael Griffin - 4 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/644",
+      "claims": "Career comparison for Michael Griffin",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr63",
+      "label": "Bill Hunter - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/682",
+      "claims": "Career comparison for Bill Hunter",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr64",
+      "label": "Jack Cox - 361 appearances, 80 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/586",
+      "claims": "Career comparison for Jack Cox",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr65",
+      "label": "Maurice Parry - 221 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/791",
+      "claims": "Career comparison for Maurice Parry",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr66",
+      "label": "Alf West - 141 appearances, 6 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/880",
+      "claims": "Career comparison for Alf West",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr67",
+      "label": "Alex Raisbeck - 341 appearances, 19 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/808",
+      "claims": "Career comparison for Alex Raisbeck",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr68",
+      "label": "Don Sloan - 6 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/845",
+      "claims": "Career comparison for Don Sloan",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr69",
+      "label": "Percy Saul - 83 appearances, 2 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/829",
+      "claims": "Career comparison for Percy Saul",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr70",
+      "label": "Messina Allman - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/522",
+      "claims": "Career comparison for Messina Allman",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr71",
+      "label": "Arthur Berry - 4 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/539",
+      "claims": "Career comparison for Arthur Berry",
+      "confidence": "medium"
+    },
+    {
+      "id": "independent-2f12784903",
+      "label": "FA Cup chronological results and historical round labels",
+      "url": "https://www.lfchistory.net/season-archive/list-games-by-type/2",
+      "confidence": "high",
+      "claims": "Independent review: FA Cup chronological results and historical round labels."
+    },
+    {
+      "id": "independent-b116f66fd6",
+      "label": "Official player profile supports Parkinson’s 30-goal season.",
+      "url": "https://www.liverpoolfc.com/past-players/jack-parkinson",
+      "confidence": "high",
+      "claims": "Official player profile supports Parkinson’s 30-goal season."
+    },
+    {
+      "id": "independent-fc03989c02",
+      "label": "Parkinson’s seasonal record: 30 in 1909–10.",
+      "url": "https://www.lfchistory.net/players/788",
+      "confidence": "high",
+      "claims": "Parkinson’s seasonal record: 30 in 1909–10."
+    },
+    {
+      "id": "independent-960ea60bdb",
+      "label": "Profile text and tabulated seasonal figure disagree (30 and 29).",
+      "url": "https://www.11v11.com/players/jack-parkinson-47200/",
+      "confidence": "medium",
+      "claims": "Profile text and tabulated seasonal figure disagree (30 and 29)."
+    }
+  ],
+  "researchNotes": []
+}

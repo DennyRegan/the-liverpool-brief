@@ -1,0 +1,369 @@
+{
+  "season": "1921-22",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "david-ashworth"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 1,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games",
+      "titles"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "harry-chambers",
+      "goals": 21,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round. A 5–0 replay win against Sunderland was followed by a 1–0 home defeat by West Bromwich Albion.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Lost 3–1 to Bolton Wanderers.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    },
+    {
+      "competitionId": "charity-shield",
+      "kind": "domestic",
+      "result": "Lost 1–0 to Huddersfield Town at Old Trafford.",
+      "sourceIds": [
+        "games",
+        "shield",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "first-division"
+  ],
+  "keyPlayerIds": [
+    "harry-chambers",
+    "dick-forshaw",
+    "harry-beadles",
+    "danny-shone",
+    "fred-hopkin",
+    "tom-bromilow"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "fred-hopkin",
+        "club": "Manchester United",
+        "deal": "permanent",
+        "note": "May 1921",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "harry-beadles",
+        "club": "Grayson's",
+        "deal": "permanent",
+        "note": "12 May 1921",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "cyril-gilhespy",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "note": "10 Aug 1921",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "william-jenkinson",
+        "club": "Wigan Borough",
+        "deal": "permanent",
+        "note": "Jun 1921",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-miller-1918",
+        "club": "Aberdeen",
+        "deal": "permanent",
+        "note": "8 Jun 1921",
+        "sourceIds": [
+          "transfers",
+          "exit",
+          "independent-1be00e2f29"
+        ]
+      },
+      {
+        "personId": "billy-matthews",
+        "club": "Bristol City",
+        "deal": "permanent",
+        "note": "2 Mar 1922",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "On 8 April 1922 Liverpool lost 4–0 at Oldham. Nine days later they were champions. In between they played the holders twice, came from behind to put five past Cardiff City and took five of the six points available in four days.",
+    "Burnley were the first opponents. Harry Chambers scored in a 1–1 draw at Turf Moor on Good Friday. The next afternoon at Anfield Joe Clennell put Cardiff ahead before Tom Bromilow equalised. Chambers got the first goal of the second half and two more before the end, with Jock McNab scoring the other in a 5–1 win.",
+    "That left Liverpool five points ahead of Tottenham Hotspur when Burnley came to Anfield on Easter Monday. Chambers scored for the third game running. George Richardson brought Burnley level after the interval and Dick Forshaw got the winner. Tottenham lost, leaving a gap of seven points with only six still to play for. Liverpool had won the League for the first time since 1906.",
+    "David Ashworth had finished fourth in each of his first two seasons at Anfield. In May 1921 he had brought Fred Hopkin from Manchester United. The new winger and Forshaw would play in every league match, starting with a 3–0 defeat at Sunderland in August. Liverpool beat Sunderland at home a week later and in October took three points from the two games against Tottenham. Harry Beadles scored the only goal at White Hart Lane.",
+    "Both November derbies finished 1–1. A 4–0 win over Middlesbrough put Liverpool top, but they lost the return a week later. They were back in first place after beating Manchester United on 17 December. From Christmas Eve to New Year’s Eve they played four times without conceding, drawing at Old Trafford and Bradford City either side of victories over Newcastle United and Huddersfield Town.",
+    "The FA Cup sent them back to Sunderland in January. Forshaw scored in the draw at Roker Park and he and Chambers took turns to score the first four in the replay. Walter Wadsworth added the fifth. West Bromwich Albion ended the run in the second round with the only goal at Anfield.",
+    "Liverpool’s first home league defeat came in March, when Bolton Wanderers won 2–0. The Athletic News subsequently pointed out that Tommy Lucas, Bromilow and Chambers were all away representing the Football League. Liverpool won 3–1 at Burnden Park the following Saturday.",
+    "With the title secure they lost at Cardiff and at home to Albion, then beat Albion 4–1 at The Hawthorns to finish six points clear of Tottenham. At Anfield they had won fifteen of their 21 league fixtures and conceded just fifteen goals. Away from home they had drawn nine times, won seven and lost five. Chambers had nineteen league goals and Forshaw seventeen. Their cup goals took them to 21 and twenty respectively.",
+    "On 10 May the champions went to Old Trafford to play Huddersfield for the Charity Shield. Chambers had scored all three Liverpool goals in the two league wins over Huddersfield. This time a single goal from Tommy Wilson gave the Shield to the Yorkshire side."
+  ],
+  "events": [
+    {
+      "id": "lfc-1922-01-11-dick-forshaw",
+      "date": "1922-01-11",
+      "title": "Sunderland beaten in the replay",
+      "detail": "Forshaw and Chambers scored twice apiece before Wadsworth added a fifth.",
+      "personIds": [
+        "dick-forshaw",
+        "harry-chambers",
+        "walter-wadsworth"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1922-04-15-harry-chambers",
+      "date": "1922-04-15",
+      "title": "Three after the interval",
+      "detail": "Harry Chambers scored a second-half hat-trick against Cardiff.",
+      "personIds": [
+        "harry-chambers"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "cardiff",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1922-05-10-shield",
+      "date": "1922-05-10",
+      "title": "The Shield at Old Trafford",
+      "detail": "Tommy Wilson scored the only goal for Huddersfield Town.",
+      "personIds": [],
+      "competitionIds": [
+        "charity-shield"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "shield"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1921-1922 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/71",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1922",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1922/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1921/22",
+      "url": "https://www.rsssf.org/engpaul/FLA/1921-22.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1921-1922 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/71",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1921-1922 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/71",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1921-1922 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/71",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1922",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1922/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1921-1922 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/71",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Fred Hopkin - 360 appearances, 12 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/673",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "John Miller - 8 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/767",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 2-1 Burnley, 1st Division, 17 April 1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3504",
+      "claims": "Match sequence and scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 5-0 Sunderland, FA Cup 1st round replay, 11 January 1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4730",
+      "claims": "Match details and goals",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Manager sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of tenures",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1921-22",
+      "url": "https://www.liverweb.org.uk/season_season-192122.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "November 1921",
+      "url": "https://bluecorrespondent.co.uk/November%201921.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "ash",
+      "label": "David Ashworth - Liverpool manager 1919–1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/3",
+      "claims": "Managerial handovers and match dates",
+      "confidence": "high"
+    },
+    {
+      "id": "clubash",
+      "label": "David Ashworth (1919-1922) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/david-ashworth-1919-1922",
+      "claims": "League return, Stockport appointment and titles",
+      "confidence": "high"
+    },
+    {
+      "id": "shield",
+      "label": "Liverpool 0-1 Huddersfield Town, Charity Shield, 10 May 1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4854",
+      "claims": "Charity Shield participation and result",
+      "confidence": "medium"
+    },
+    {
+      "id": "report",
+      "label": "Hail the 1922 Champions - LFChistory.net",
+      "url": "https://www.lfchistory.net/articles/3874",
+      "claims": "Athletic News, 24 April 1922, contemporary title account",
+      "confidence": "medium"
+    },
+    {
+      "id": "cardiff",
+      "label": "Liverpool 5-1 Cardiff City, 1st Division, 15 April 1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3503",
+      "claims": "Cardiff scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "titles",
+      "label": "In photos: Liverpool's record-equalling 20 league titles - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/photos-liverpools-record-equalling-20-league-titles?amp=1",
+      "claims": "Club record of consecutive titles",
+      "confidence": "high"
+    },
+    {
+      "id": "independent-1be00e2f29",
+      "label": "Official profile of later John Miller, born 1897; distinct from 1892 player.",
+      "url": "https://www.liverpoolfc.com/john-miller-0",
+      "confidence": "high",
+      "claims": "Official profile of later John Miller, born 1897; distinct from 1892 player."
+    }
+  ],
+  "researchNotes": []
+}

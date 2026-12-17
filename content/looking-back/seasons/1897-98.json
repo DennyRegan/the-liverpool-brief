@@ -1,0 +1,193 @@
+{
+  "season": "1897-98",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 9,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "frank-becton",
+      "goals": 13,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round · lost 5–1 to Derby County after a replay.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "frank-becton",
+    "daniel-cunliffe",
+    "andrew-mccowie",
+    "tom-cleghorn",
+    "harry-storer"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "daniel-cunliffe",
+        "club": "Oldham County",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "william-walker",
+        "club": "Leith Athletic",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "willie-michael",
+        "club": "Hearts",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "george-allan",
+        "club": "Celtic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "When Derby County came to Anfield in October, Liverpool beat them 4–2. When they came back in March, Derby scored five and put Liverpool out of the FA Cup. The difference between those two afternoons went some way towards explaining how a side capable of beating Aston Villa 4–0 could finish in the lower half of a sixteen-club First Division.",
+    "Tom Watson had brought Daniel Cunliffe from Oldham County and William Walker from Leith Athletic. Walker got Liverpool’s equaliser after Jack Taylor gave Everton the lead at Anfield on 25 September. Joe McQue and Frank Becton scored the other two in a 3–1 win. Within three weeks Everton had beaten Liverpool 3–0 at Goodison. Becton finished with eleven league goals, the only Liverpool player to reach double figures.",
+    "Hucknall St Johns were beaten 2–0 in the first round of the FA Cup. Liverpool then went to Bank Street, drew 0–0 with Newton Heath and won the replay 2–1 at Anfield. Another away draw, 1–1 at Derby on 26 February, brought the third round back to Liverpool four days later. This time the visitors won 5–1.",
+    "In April Liverpool had to go back to Derby. They lost 3–1 on the Tuesday and put four past Villa on the Saturday. That left them with 48 goals for and 45 against. With only four wins away from home and thirteen defeats altogether they finished ninth, four places lower than in Watson’s first season."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Stoke 2–2 Liverpool",
+      "date": "1897-09-04",
+      "detail": "The first of two draws before Liverpool’s first win in their fourth league match.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Liverpool 3–1 Everton",
+      "date": "1897-09-25",
+      "detail": "Joe McQue and Frank Becton scored after William Walker had brought Liverpool level.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Liverpool 4–0 Aston Villa",
+      "date": "1898-04-16",
+      "detail": "Four days after losing at Derby, Liverpool finished the season with four goals at Anfield.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/101",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/101",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/101",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/101",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/101",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1897-98.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Everton",
+      "url": "https://www.lfchistory.net/games/4600",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

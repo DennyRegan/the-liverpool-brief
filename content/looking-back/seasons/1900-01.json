@@ -1,0 +1,183 @@
+{
+  "season": "1900-01",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 1,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "sam-raybould",
+      "goals": 18,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "First round · lost 2–0 to Notts County.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "first-division"
+  ],
+  "keyPlayerIds": [
+    "sam-raybould",
+    "jack-cox",
+    "tommy-robertson",
+    "bill-goldie",
+    "bill-perkins"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "andy-mcguigan",
+        "club": "Hibernian",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-glover",
+        "club": "Blackburn Rovers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "john-parkinson",
+        "club": "Blackpool",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "archie-goldie",
+        "club": "New Brighton Tower",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Johnny Walker scored the goal that made Liverpool champions of England for the first time. On Monday 29 April 1901, at The Hawthorns, one goal against West Bromwich Albion was enough to take Tom Watson’s side two points clear of Sunderland. Liverpool had played their last four matches in ten days without conceding once.",
+    "Albion had been at Anfield in September, when Liverpool beat them 5–0 to make it three wins out of three. There had been an equally striking win over Aston Villa, 5–1 in November. But Sunderland took both points at Anfield and Everton did the same in January. On 9 February Notts County, who had already beaten Liverpool 3–0 at Trent Bridge in the League, put them out of the FA Cup there as well.",
+    "The return league match at Sunderland on 23 February began the run which settled the championship. Liverpool won 1–0. In the twelve games from that afternoon to the finish they won nine and drew three. In their last six matches Liverpool conceded once, to Manchester City in a 3–1 win on 13 April.",
+    "A goalless draw with Bury on 20 April was followed by a 2–0 win away to Sheffield United on the Monday. Nottingham Forest came to Anfield on Saturday and lost by the same score. That left the visit to West Bromwich. Sam Raybould had scored seventeen of Liverpool’s league goals and Jack Cox ten. It fell to Walker to get the last of the 59."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Liverpool 3–0 Blackburn Rovers",
+      "date": "1900-09-01",
+      "detail": "Three against Blackburn began a run of three victories to start the championship season.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "West Bromwich Albion 0–1 Liverpool",
+      "date": "1901-04-29",
+      "detail": "Johnny Walker scored the only goal as Liverpool secured their first Football League championship.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/86",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/86",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/86",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/86",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/86",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1900-01.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · West Bromwich Albion",
+      "url": "https://www.lfchistory.net/games/4109",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

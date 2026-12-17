@@ -1,0 +1,266 @@
+{
+  "season": "1946-47",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 1,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jack-balmer",
+      "goals": 28,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    },
+    {
+      "personId": "albert-stubbins",
+      "goals": 28,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup semi-final. Liverpool beat Walsall, Grimsby Town, Derby County and Birmingham City before drawing 0–0 with Burnley at Ewood Park. Burnley won the replay 1–0 at Maine Road.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "first-division"
+  ],
+  "keyPlayerIds": [
+    "jack-balmer",
+    "albert-stubbins",
+    "billy-liddell",
+    "cyril-sidlow",
+    "ray-lambert",
+    "phil-taylor",
+    "bob-paisley",
+    "cyril-done"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "albert-stubbins",
+        "club": "Newcastle United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "12 Sept 1946."
+      }
+    ],
+    "out": [
+      {
+        "personId": "george-paterson",
+        "club": "Swindon Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "19 Oct 1946."
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool’s last league engagement was at Molineux on 31 May. They became champions at Anfield on 14 June while playing Everton in the Liverpool Senior Cup. The result that settled the championship came from Bramall Lane, the ground where Liverpool had begun the season with a 1–0 win over Sheffield United nine and a half months earlier.",
+    "The first full Football League programme since the war had run into June after a winter of postponements. Liverpool had won 25 of their 42 games and scored 84 goals, 42 at Anfield and 42 away. Stoke City still had a match to play when Liverpool finished theirs. A win at Sheffield United would put Stoke level on points with Liverpool and give them the title on goal average.",
+    "At Molineux the two men who had done most of Liverpool’s scoring all season had got a goal apiece. Jack Balmer put Liverpool ahead after 21 minutes and Albert Stubbins added the second before half-time. Jimmy Dunn pulled one back for Wolves, who had beaten Liverpool 5–1 at Anfield in December. This time the two Liverpool goals were enough.",
+    "Balmer and Stubbins finished level on 24 league goals each. They had scored four apiece in the FA Cup as well. Their first goals together in the same game came at Bolton on 14 September, two days after Stubbins signed from Newcastle United. With the score 1–1 and eight minutes left, Stubbins scored on his debut. Balmer got the third in the last minute.",
+    "For three successive Saturdays in November, Balmer did almost all the scoring himself. He got all three against Portsmouth at Anfield and all four at Derby County, where his first came two minutes before half-time and his fourth on the hour. Against Arsenal he opened the scoring with a penalty and then had to do it all over again after Reg Lewis and Jimmy Logie put Arsenal ahead. Balmer equalised, completed his third hat-trick in three games and supplied the pass for Stubbins to make it 4–2.",
+    "In the FA Cup quarter-final against Birmingham City it was Stubbins who scored three and Balmer who got the other. Burnley kept them both out in a goalless semi-final at Ewood Park and again in the replay at Maine Road, where a single goal took Burnley to Wembley.",
+    "Liverpool were fifth after beating Sunderland a week later. They won at Aston Villa and beat Manchester United at Anfield, a result that would matter particularly when the final table was drawn up. Further victories at Charlton and Arsenal, either side of a draw at Brentford, took them to Molineux with the chance of finishing ahead of Wolves.",
+    "A fortnight after that win, Stoke kicked off at Sheffield United fifteen minutes before Liverpool and Everton began at Anfield. There were ten minutes left in the derby when news came through that Stoke had lost. Liverpool beat Everton 2–1 and finished the league season with 57 points, one clear of Manchester United and Wolves. George Kay’s side had brought the championship back to Anfield for the first time since 1923."
+  ],
+  "events": [
+    {
+      "id": "match-1946-09-14",
+      "title": "Stubbins scores on debut",
+      "date": "1946-09-14",
+      "detail": "Albert Stubbins and Jack Balmer scored late at Bolton.",
+      "personIds": [
+        "albert-stubbins",
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-5"
+      ]
+    },
+    {
+      "id": "match-1947-03-01",
+      "title": "Stubbins scores three in the quarter-final",
+      "date": "1947-03-01",
+      "detail": "Liverpool won 4–1 against Birmingham City.",
+      "personIds": [
+        "albert-stubbins"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-33"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1946-47",
+      "url": "https://www.lfchistory.net/season-archive/games/47",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1946-47",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1947/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1946-47",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/47",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1946-47",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1947/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1946-47",
+      "url": "https://www.lfchistory.net/season-archive/appearances/47",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1946-47",
+      "url": "https://www.lfchistory.net/season-archive/league-table/47",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1946-47",
+      "url": "https://www.rsssf.org/engpaul/FLA/1946-47.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1946-47",
+      "url": "https://www.lfchistory.net/season-archive/transfers/47",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "wolves",
+      "label": "Liverpool FC · Wolves, 31 May 1947",
+      "url": "https://www.liverpoolfc.com/news/first-team/301339-2-wolves-1-2-liverpool-may-31-1947",
+      "confidence": "high",
+      "claims": "Title arithmetic, winter delays and Stoke result."
+    },
+    {
+      "id": "june",
+      "label": "Liverpool FC · Double delight",
+      "url": "https://www.liverpoolfc.com/news/first-team/265024-70-years-ago-today-double-delight-for-liddell-and-co",
+      "confidence": "high",
+      "claims": "Liverpool Senior Cup and league confirmation on 14 June."
+    },
+    {
+      "id": "balmer",
+      "label": "Liverpool FC · Jack Balmer",
+      "url": "https://www.liverpoolfc.com/jack-balmer",
+      "confidence": "high",
+      "claims": "Shared scoring lead and championship."
+    },
+    {
+      "id": "kay",
+      "label": "Liverpool FC · George Kay",
+      "url": "https://www.liverpoolfc.com/info/george-kay/",
+      "confidence": "high",
+      "claims": "Manager, title and local honours."
+    },
+    {
+      "id": "game-5",
+      "label": "LFChistory · Bolton Wanderers · 1946-09-14",
+      "url": "https://www.lfchistory.net/games/2882",
+      "confidence": "high",
+      "claims": "Albert Stubbins and Jack Balmer scored late at Bolton."
+    },
+    {
+      "id": "game-14",
+      "label": "LFChistory · Portsmouth · 1946-11-09",
+      "url": "https://www.lfchistory.net/games/2891",
+      "confidence": "high",
+      "claims": "Jack Balmer scored all three Liverpool goals."
+    },
+    {
+      "id": "game-15",
+      "label": "LFChistory · Derby County · 1946-11-16",
+      "url": "https://www.lfchistory.net/games/2892",
+      "confidence": "high",
+      "claims": "Jack Balmer scored four times between the 43rd and 60th minutes."
+    },
+    {
+      "id": "game-16",
+      "label": "LFChistory · Arsenal · 1946-11-23",
+      "url": "https://www.lfchistory.net/games/2893",
+      "confidence": "high",
+      "claims": "A third successive hat-trick for Jack Balmer helped beat Arsenal 4–2."
+    },
+    {
+      "id": "game-33",
+      "label": "LFChistory · Birmingham City · 1947-03-01",
+      "url": "https://www.lfchistory.net/games/4788",
+      "confidence": "high",
+      "claims": "Liverpool won 4–1 against Birmingham City."
+    },
+    {
+      "id": "game-48",
+      "label": "LFChistory · Wolverhampton · 1947-05-31",
+      "url": "https://www.lfchistory.net/games/2919",
+      "confidence": "high",
+      "claims": "First-half goals from Jack Balmer and Albert Stubbins gave Liverpool a 2–1 victory."
+    }
+  ],
+  "researchNotes": []
+}

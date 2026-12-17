@@ -1,0 +1,335 @@
+{
+  "season": "1937-38",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 11,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "alf-hanson",
+      "goals": 15,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fifth round. Replays against Crystal Palace and Sheffield United before a 1–0 home defeat by Huddersfield Town.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "alf-hanson",
+    "jack-balmer",
+    "berry-nieuwenhuys",
+    "willie-fagan",
+    "john-shafto",
+    "jim-harley",
+    "jimmy-mcinnes"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "george-paterson",
+        "club": "Hall Russell's",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "20 May 1937."
+      },
+      {
+        "personId": "ted-harston",
+        "club": "Mansfield Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "18 Jun 1937."
+      },
+      {
+        "personId": "harman-van-den-berg",
+        "club": "Peninsular",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "18 Oct 1937."
+      },
+      {
+        "personId": "willie-fagan",
+        "club": "Preston North End",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "22 Oct 1937."
+      },
+      {
+        "personId": "cyril-done",
+        "club": "Bootle Grammar School Old Boys",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "10 Jan 1938."
+      },
+      {
+        "personId": "ron-jones",
+        "club": "Wrexham",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "10 Mar 1938."
+      },
+      {
+        "personId": "jimmy-mcinnes",
+        "club": "Third Lanark",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 Mar 1938."
+      },
+      {
+        "personId": "bill-kinghorn",
+        "club": "Queen's Park",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "30 Apr 1938."
+      }
+    ],
+    "out": [
+      {
+        "personId": "jimmy-collins",
+        "club": "Cardiff City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "12 May 1937."
+      },
+      {
+        "personId": "vic-wright",
+        "club": "Plymouth Argyle",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "11 Jun 1937."
+      },
+      {
+        "personId": "bob-glassey",
+        "club": "Horden Colliery Welfare",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "Aug 1937."
+      },
+      {
+        "personId": "syd-roberts",
+        "club": "Shrewsbury Town",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "Aug 1937."
+      },
+      {
+        "personId": "ernie-blenkinsop",
+        "club": "Cardiff City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "26 Nov 1937."
+      },
+      {
+        "personId": "ted-savage",
+        "club": "Manchester United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "30 Dec 1937."
+      }
+    ]
+  },
+  "overview": [
+    "Jack Balmer scored in the first minute at Goodison Park. John Shafto scored in the 81st and the 87th. Between them they gave Liverpool a 3–1 win over Everton on a Wednesday afternoon in February, four days after Huddersfield Town had put them out of the FA Cup at Anfield.",
+    "It was Liverpool’s first league win since they beat Arsenal a week before Christmas. Shafto had scored that afternoon too, before Berry Nieuwenhuys added a second just before half-time. In the six league games at Anfield before Arsenal’s visit, George Kay’s side had taken one point. They had scored three times against both Brentford and Derby County and lost both games.",
+    "Liverpool had begun with a 6–1 defeat at Chelsea and by the middle of October had lost four games in succession against Leeds, Everton, West Bromwich Albion and Wolves, scoring only once. Kay bought Willie Fagan from Preston North End on 22 October. Fagan scored at Sunderland on 30 October and against Brentford on 6 November. A week later at Maine Road, Phil Taylor put Liverpool ahead and Shafto and Fagan scored a minute apart just before the interval. Liverpool beat Manchester City 3–1.",
+    "The three away wins at Sunderland, City and Blackpool came on alternate Saturdays. On the Saturdays in between, Liverpool lost to Brentford and Huddersfield at Anfield. The next visitors, Derby County, won 4–3, the same score by which Brentford had beaten them a month earlier. Alf Hanson had scored in the opening three minutes of both matches.",
+    "Liverpool played five games in three rounds of the FA Cup. They drew at Crystal Palace and at Sheffield United and won both replays at Anfield. Fagan scored a penalty in extra time against Palace. An own goal settled the replay with Sheffield United. Huddersfield then repeated their November win at Anfield, again by the only goal.",
+    "Even the win at Goodison was followed by a 5–1 defeat at West Bromwich Albion and another home defeat, this time by Wolves. It took two goals from Hanson to earn a point at Leicester on 5 March.",
+    "A week later Balmer scored twice in a 4–0 win over Sunderland. He scored at Brentford, against Manchester City and at Huddersfield, where Fagan and Balmer had both scored inside 25 minutes against the side who had twice kept Liverpool out at Anfield. Two more home wins followed in four days. Fagan scored against Birmingham and got the last of four against Blackpool from the penalty spot.",
+    "Those six wins accounted for twelve of Liverpool’s 41 points. Hanson scored in the last two of them, equalised a minute from time at Middlesbrough on Good Friday and scored in the third minute at Derby the next afternoon. His fourteen league goals and one at Bramall Lane in the cup made him Liverpool’s leading scorer. The last two journeys of the season, to Arsenal and Stoke, brought no goals at all. Liverpool finished eleventh."
+  ],
+  "events": [
+    {
+      "id": "match-1937-11-13",
+      "title": "Three at Maine Road",
+      "date": "1937-11-13",
+      "detail": "Willie Fagan scored for the third successive match.",
+      "personIds": [
+        "willie-fagan"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1938-02-16",
+      "title": "Two late goals at Goodison",
+      "date": "1938-02-16",
+      "detail": "John Shafto scored twice after Jack Balmer’s first-minute goal.",
+      "personIds": [
+        "john-shafto",
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1938-04-02",
+      "title": "Victory at Leeds Road",
+      "date": "1938-04-02",
+      "detail": "Willie Fagan and Jack Balmer scored in the first 25 minutes.",
+      "personIds": [
+        "willie-fagan",
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1938-04-09",
+      "title": "Six in succession",
+      "date": "1938-04-09",
+      "detail": "A 4–2 victory against Blackpool completed a run of six wins.",
+      "personIds": [
+        "willie-fagan"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1937-38",
+      "url": "https://www.lfchistory.net/season-archive/games/68",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1937-38",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1938/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1937-38",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/68",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1937-38",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1938/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1937-38",
+      "url": "https://www.lfchistory.net/season-archive/appearances/68",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1937-38",
+      "url": "https://www.lfchistory.net/season-archive/league-table/68",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1937-38",
+      "url": "https://www.rsssf.org/engpaul/FLA/1937-38.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1937-38",
+      "url": "https://www.lfchistory.net/season-archive/transfers/68",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-193738.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    }
+  ],
+  "researchNotes": []
+}

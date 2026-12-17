@@ -4,7 +4,7 @@ import {
   connection,
   seasonOf,
 } from "../lib/content/related.ts";
-import { getSeasons } from "../lib/content/seasons.ts";
+import { getSeasonRecords } from "../lib/content/seasons.ts";
 import { getPublicSitemap } from "../lib/content/sitemap.ts";
 import {
   getLiveMatchRevisited,
@@ -28,7 +28,7 @@ import ties from "../lib/content/europe-ties.json" with { type: "json" };
 import early from "../content/timeline/early-league.json" with { type: "json" };
 
 const pieces = getConnectedPieces(),
-  seasons = getSeasons(),
+  seasons = getSeasonRecords(),
   matches = getLiveMatchRevisited();
 const paths = new Set(getPublicSitemap().map((x) => new URL(x.url).pathname));
 const errors = [],

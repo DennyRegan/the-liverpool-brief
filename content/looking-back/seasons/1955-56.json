@@ -1,0 +1,355 @@
+{
+  "season": "1955-56",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "don-welsh"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 3,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "billy-liddell",
+      "goals": 32,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup fifth round. Liverpool beat Accrington Stanley and needed extra time in a replay against Scunthorpe. Manchester City won 2–1 at Anfield after a goalless draw at Maine Road.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "billy-liddell",
+    "geoff-twentyman",
+    "alan-arnell",
+    "john-evans",
+    "alan-acourt",
+    "ronnie-moran",
+    "laurie-hughes",
+    "dave-underwood"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "john-molyneux",
+        "club": "Chester",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "23 June 1955."
+      },
+      {
+        "personId": "dick-white",
+        "club": "Scunthorpe United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "10 November 1955."
+      }
+    ],
+    "out": [
+      {
+        "personId": "jimmy-payne",
+        "club": "Everton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "18 April 1956."
+      },
+      {
+        "personId": "charlie-ashcroft",
+        "club": "Ipswich Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "ashcroft"
+        ],
+        "note": "6 June 1955."
+      }
+    ]
+  },
+  "overview": [
+    "Billy Liddell put the ball in the Manchester City net on 22 February 1956. The difficulty for Liverpool was that by the time it got there the match was over. The referee had blown for time and City, who had gone 2–1 ahead in the closing minutes of an FA Cup fifth-round replay, were through.",
+    "Liverpool had begun their run with a 2–0 win over Accrington Stanley at Anfield in the third round. In the fourth round Liverpool had cut it almost as fine. Scunthorpe came to Anfield on 28 January and led through Jack Gregory. Liddell equalised and Jimmy Payne put Liverpool in front before John Davies scored twice in as many minutes. It took a second goal from Liddell in the last minute to earn a replay.",
+    "Nine days later at the Old Show Ground, Liddell scored again. Dave Underwood saved a penalty from Jack Brownsword but Davies drew Scunthorpe level early in the second half. The tie had been going for more than three hours across the two games when Liddell supplied the pass for Alan Arnell to settle it in the 109th minute of the replay.",
+    "Arnell was the man who put Liverpool ahead against Manchester City, too. After a goalless Saturday at Maine Road, the two sides went another 45 minutes without a goal at Anfield on the Wednesday. Arnell scored seven minutes after the interval, Jack Dyson equalised and City got their second in the 89th minute. Liddell’s last shot left his tally for the competition at five goals in five games.",
+    "In the Second Division there had been afternoons when practically everyone in the forward line scored. Fulham conceded seven at Anfield in November. John Evans got the first in the opening minute and Alan A’Court had a hand in each of the first three before scoring the sixth himself. Liddell was the only player to score twice.",
+    "A win at Hull on Christmas Eve took Liverpool into second place. By New Year’s Eve they were eighth, having taken one point from two games with Stoke City and lost at home to Blackburn Rovers. They were eighth again when Leeds United came to Anfield on 29 February. Evans scored with ten minutes left and Liverpool followed that win by putting four past Bury, five past Barnsley at Oakwell and four past Swansea Town.",
+    "On the Saturday between two Easter defeats by Doncaster Rovers, Liverpool beat Bristol City at Anfield to go second again. A week later they were back in eighth. Three successive wins then took them up to third before a 2–0 defeat at Lincoln City on 2 May brought the season to a close.",
+    "Geoff Twentyman had played in all 47 league and cup games. Liddell had scored 32 goals, with Arnell and Evans contributing another 28 between them. Liverpool finished four points behind Leeds, who went up with Sheffield Wednesday. Two days after the game at Sincil Bank the club dismissed Don Welsh. Phil Taylor took over on 14 May."
+  ],
+  "events": [
+    {
+      "id": "match-1955-11-26",
+      "title": "Seven against Fulham",
+      "date": "1955-11-26",
+      "detail": "John Evans opened the scoring in the first minute. Six Liverpool players scored.",
+      "personIds": [
+        "john-evans"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-18"
+      ]
+    },
+    {
+      "id": "match-1956-01-28",
+      "title": "Liddell forces a replay",
+      "date": "1956-01-28",
+      "detail": "Billy Liddell’s second goal rescued a 3–3 draw.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-28"
+      ]
+    },
+    {
+      "id": "match-1956-02-06",
+      "title": "Extra time at Scunthorpe",
+      "date": "1956-02-06",
+      "detail": "Dave Underwood saved a penalty and Alan Arnell scored in extra time.",
+      "personIds": [
+        "dave-underwood",
+        "alan-arnell"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-30"
+      ]
+    },
+    {
+      "id": "match-1956-02-22",
+      "title": "Manchester City win the replay",
+      "date": "1956-02-22",
+      "detail": "Liverpool led through Alan Arnell but lost 2–1 at Anfield.",
+      "personIds": [
+        "alan-arnell"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-33"
+      ]
+    },
+    {
+      "id": "match-1956-02-29",
+      "title": "Evans beats Leeds",
+      "date": "1956-02-29",
+      "detail": "John Evans scored the only goal at Anfield against Leeds United.",
+      "personIds": [
+        "john-evans"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-35"
+      ]
+    },
+    {
+      "id": "match-1956-05-02",
+      "title": "Welsh’s last match",
+      "date": "1956-05-02",
+      "detail": "Lincoln City scored twice before half-time at Sincil Bank.",
+      "personIds": [],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-47"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1955-56",
+      "url": "https://www.lfchistory.net/season-archive/games/56",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1955-56",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1956/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1955-56",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/56",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1955-56",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1956/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1955-56",
+      "url": "https://www.lfchistory.net/season-archive/appearances/56",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1955-56",
+      "url": "https://www.lfchistory.net/season-archive/league-table/56",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1955-56",
+      "url": "https://www.rsssf.org/engpaul/FLA/1955-56.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1955-56",
+      "url": "https://www.lfchistory.net/season-archive/transfers/56",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "welsh",
+      "label": "LFChistory · Don Welsh",
+      "url": "https://www.lfchistory.net/managers/7",
+      "confidence": "high",
+      "claims": "Last match, departure date and dismissal."
+    },
+    {
+      "id": "taylor",
+      "label": "LFChistory · Phil Taylor",
+      "url": "https://www.lfchistory.net/managers/8",
+      "confidence": "high",
+      "claims": "May succession."
+    },
+    {
+      "id": "kop",
+      "label": "Liverpool FC · 10 moments that shook the Kop",
+      "url": "https://www.liverpoolfc.com/news/first-team/129297-moments-that-shook-the-kop",
+      "confidence": "medium",
+      "claims": "Last shot in the replay and the whistle."
+    },
+    {
+      "id": "city",
+      "label": "Manchester City · FA Cup glory 1956",
+      "url": "https://www.mancity.com/news/first-team/first-team-news/2013/may/fa-cup-glory-1956",
+      "confidence": "medium",
+      "claims": "Independent account of the finish."
+    },
+    {
+      "id": "ashcroft",
+      "label": "LFChistory · Charlie Ashcroft",
+      "url": "https://www.lfchistory.net/players/525",
+      "confidence": "high",
+      "claims": "Departure and next club."
+    },
+    {
+      "id": "club-total",
+      "label": "Liverpool FC · Liddell in the 30-goal club",
+      "url": "https://www.liverpoolfc.com/news/announcements/290695-lfc-s-30-goal-club-billy-liddell",
+      "confidence": "high",
+      "claims": "The club lists 31 for 1954–55 and 32 for 1955–56."
+    },
+    {
+      "id": "game-18",
+      "label": "LFChistory · Fulham · 1955-11-26",
+      "url": "https://www.lfchistory.net/games/2727",
+      "confidence": "high",
+      "claims": "John Evans opened the scoring in the first minute. Six Liverpool players scored."
+    },
+    {
+      "id": "game-28",
+      "label": "LFChistory · Scunthorpe United · 1956-01-28",
+      "url": "https://www.lfchistory.net/games/4815",
+      "confidence": "high",
+      "claims": "Billy Liddell’s second goal rescued a 3–3 draw."
+    },
+    {
+      "id": "game-30",
+      "label": "LFChistory · Scunthorpe United · 1956-02-06",
+      "url": "https://www.lfchistory.net/games/4816",
+      "confidence": "high",
+      "claims": "Dave Underwood saved a penalty and Alan Arnell scored in extra time."
+    },
+    {
+      "id": "game-33",
+      "label": "LFChistory · Manchester City · 1956-02-22",
+      "url": "https://www.lfchistory.net/games/4818",
+      "confidence": "high",
+      "claims": "Liverpool led through Alan Arnell but lost 2–1 at Anfield."
+    },
+    {
+      "id": "game-35",
+      "label": "LFChistory · Leeds United · 1956-02-29",
+      "url": "https://www.lfchistory.net/games/2739",
+      "confidence": "high",
+      "claims": "John Evans scored the only goal at Anfield against Leeds United."
+    },
+    {
+      "id": "game-47",
+      "label": "LFChistory · Lincoln City · 1956-05-02",
+      "url": "https://www.lfchistory.net/games/2751",
+      "confidence": "high",
+      "claims": "Lincoln City scored twice before half-time at Sincil Bank."
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "Don Welsh’s final match was at Lincoln on 2 May 1956. He left on 4 May and Phil Taylor took over on 14 May."
+}

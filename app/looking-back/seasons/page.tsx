@@ -1,11 +1,13 @@
+import { seasonArchive } from "@/lib/content/season-archive";
+import { campaignScope, managementDetail } from "@/lib/season-display";
 import { featuredMuseum } from "@/lib/exhibition/published";
 import { MuseumEntrance } from "@/app/components/MuseumInvitation";
-import { Index } from "./Index";
+import { Index, SeasonJump } from "./Index";
 import { getLiveBiographies } from "@/lib/content/history";
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { HistoryHeader, plural } from "@/app/components/HistoryHeader";
-import { getSeasonNames, getSeasons, leagueFinish, SEASONS_PATH } from "@/lib/content/seasons";
+import { leagueFinish, SEASONS_PATH } from "@/lib/content/seasons";
 import { socialMetadata } from "@/lib/social-metadata";
 import "../history.css";
 
@@ -19,8 +21,7 @@ export const metadata = socialMetadata(
 
 export default function SeasonsPage() {
   const museum = featuredMuseum();
-  const seasons = getSeasons();
-  const names = getSeasonNames();
+  const { seasons, names, additional, conflicts } = seasonArchive();
   const profiles = new Set(getLiveBiographies().map((b) => b.slug));
   const person = (slug: string) => ({ slug, name: names[slug], profile: profiles.has(slug) });
   return (
@@ -33,6 +34,8 @@ export default function SeasonsPage() {
           standfirst="Liverpool season by season."
           count={plural(seasons.length, "season")}
         />
+        <SeasonJump ids={seasons.map(s => s.season)} />
+        {additional.length > 0 && <p className="roles-note">Season histories include regional football. League results cover conventional league campaigns. Personal and managerial records begin in 1959–60.</p>}
         {museum && <MuseumEntrance museum={museum} />}
         <Link className="first-memory" href="/looking-back/your-years">
           <span>Your Liverpool years</span>
@@ -45,13 +48,14 @@ export default function SeasonsPage() {
         <Index
           rows={seasons.map((s) => ({
             id: s.season,
+            ...campaignScope(s.season, s.league.competitionId),
             museum: museum?.id === s.season ? museum.href : undefined,
             managers: s.managerIds.map(person),
-            note: s.managerNote,
-            division: names[s.league.competitionId],
+            note: campaignScope(s.season, s.league.competitionId).secretary ? undefined : managementDetail(s.managerNote, s.managerIds.map(id => names[id])),
+            division: conflicts.has(s.season) ? "Under review" : names[s.league.competitionId],
             position: s.league.position,
-            finish: leagueFinish(s.league.position),
-            honours: s.trophyIds.map((id) => names[id]),
+            finish: conflicts.has(s.season) ? "Division and honours" : leagueFinish(s.league.position),
+            honours: conflicts.has(s.season) ? [] : s.trophyIds.map((id) => names[id]),
             scorers: s.topScorers.map((p) => ({ ...person(p.personId), goals: p.goals })),
           }))}
         />

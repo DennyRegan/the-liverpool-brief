@@ -1,0 +1,350 @@
+{
+  "season": "1931-32",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 10,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "gordon-hodgson",
+      "goals": 27,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Quarter-final. Beat Everton, Chesterfield and Grimsby Town before losing 2–0 at home to Chelsea.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Lost the replay 8–1 at Bolton Wanderers.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "gordon-hodgson",
+    "gordon-gunson",
+    "dave-wright",
+    "harold-barton",
+    "tiny-bradshaw"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "ted-savage",
+        "club": "Lincoln City",
+        "deal": "permanent",
+        "note": "5 May 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "alastair-henderson",
+        "club": "Yoker Athletic",
+        "deal": "permanent",
+        "note": "6 Jul 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "willie-steel",
+        "club": "St. Johnstone",
+        "deal": "permanent",
+        "note": "23 Sept 1931",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "alf-hanson",
+        "club": "Bedford",
+        "deal": "free",
+        "note": "17 Nov 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "les-bruton",
+        "club": "Blackburn Rovers",
+        "deal": "permanent",
+        "note": "11 Feb 1932",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "tommy-gardner",
+        "club": "Grimsby Town",
+        "deal": "permanent",
+        "note": "4 May 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bob-clark",
+        "club": "Nottingham Forest",
+        "deal": "permanent",
+        "note": "3 Jul 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bob-ireland",
+        "club": "St. Johnstone",
+        "deal": "permanent",
+        "note": "27 Jul 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "fred-hopkin",
+        "club": "Darlington",
+        "deal": "permanent",
+        "note": "22 Aug 1931",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "harry-barkas",
+        "club": "Southport",
+        "deal": "permanent",
+        "note": "6 Jan 1932",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "dick-edmed",
+        "club": "Bolton Wanderers",
+        "deal": "permanent",
+        "note": "5 May 1932",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool went to Goodison Park twice in three weeks in January 1932. On 9 January they came away with a place in the fourth round of the FA Cup. On the second visit Everton took both league points. The scores were 2–1 and 1–2, and the man who decided the cup tie scored only once in the competition all season.",
+    "Dixie Dean had given Everton the lead in the opening minute of the first match. Gordon Gunson brought Liverpool level before half-time and Gordon Hodgson got the winner in the second half. Years afterwards Ted Sagar, the Everton goalkeeper, remembered coming out for a centre and finding Hodgson just ahead of him. It was the only time Liverpool beat Everton in three league and FA Cup meetings that season.",
+    "Everton had already won 3–1 at Anfield in September, three days after Liverpool had scored seven there against Middlesbrough. The return in January completed the double for the eventual champions. Dave Wright scored Liverpool’s goal at Goodison in the league. He would finish with thirteen, all in that competition.",
+    "Between the two derbies Liverpool lost 6–1 at Aston Villa and travelled to Chesterfield for the next round of the cup. Harold Barton had scored the solitary goal at Villa Park. At Chesterfield he scored the lot. Liverpool led by three at half-time and, after the home side pulled one back, Barton made it four. Chesterfield scored again but Liverpool were through, with their first home tie of the competition to come.",
+    "The draw gave them an unusually quick opportunity to put a bad result behind them. Grimsby Town beat Liverpool 5–1 at Blundell Park on 6 February and came to Anfield a week later. Gunson scored the only goal of the fifth round tie. Chelsea followed on 27 February and won 2–0 in the quarter-final. In four rounds George Patterson’s side had used just three goalscorers, Barton with four, Gunson with two and Hodgson with one.",
+    "The cup run had occupied almost two months in which Liverpool failed to win a league game. They had beaten Newcastle United on 2 January. Their next league win came on 2 March, when Hodgson scored three and Gunson the other in a 4–1 defeat of West Bromwich Albion. The same pair supplied all three goals in a win at Blackburn later that month.",
+    "Hodgson scored 26 more in the league to lead the club with 27 goals overall. Gunson finished with nineteen. He played in every league and cup match, as did the centre-half and captain at Goodison in the cup, Tiny Bradshaw. At the start of April Gunson’s goal won the game at Manchester City. Liverpool then beat Chelsea and Arsenal at Anfield in the space of four days. Ted Hancock scored against both London clubs, getting the winner against the side who had put Liverpool out of the cup.",
+    "A week before the season ended Liverpool were eighth. An 8–1 defeat at Bolton Wanderers dropped them to tenth, with 44 points and 93 goals against. It was the second time in six months a Liverpool team had lost by that score at Burnden Park. The first, in November, had been a Lancashire Senior Cup replay. Only the May defeat counted towards that extraordinary total in the First Division."
+  ],
+  "events": [
+    {
+      "id": "lfc-1932-01-09-gordon-gunson",
+      "date": "1932-01-09",
+      "title": "The cup tie at Goodison",
+      "detail": "Gordon Gunson equalised and Gordon Hodgson completed a 2–1 comeback.",
+      "personIds": [
+        "gordon-gunson",
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1932-01-23-harold-barton",
+      "date": "1932-01-23",
+      "title": "Four for Barton",
+      "detail": "Harold Barton scored all four in the 4–2 win at Chesterfield.",
+      "personIds": [
+        "harold-barton"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1932-02-13-gordon-gunson",
+      "date": "1932-02-13",
+      "title": "Grimsby beaten in the fifth round",
+      "detail": "Gordon Gunson settled the tie a week after the league defeat at Grimsby.",
+      "personIds": [
+        "gordon-gunson"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1931-1932 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/62",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1932",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1932/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1931/32",
+      "url": "https://www.rsssf.org/engpaul/FLA/1931-32.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1931-1932 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/62",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1931-1932 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/62",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1931-1932 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/62",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1932",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1932/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1931-1932 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/62",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Willie Steel - 128 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/857",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Fred Hopkin - 360 appearances, 12 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/673",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Chesterfield 2-4 Liverpool, FA Cup 4th round, 23 January 1932 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4760",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Everton 1-2 Liverpool, FA Cup 3rd round, 9 January 1932 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4759",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Second spell of George Patterson",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1931-32",
+      "url": "https://www.liverweb.org.uk/season_season-193132.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "January 1932",
+      "url": "https://bluecorrespondent.co.uk/January%201932.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    }
+  ],
+  "researchNotes": []
+}

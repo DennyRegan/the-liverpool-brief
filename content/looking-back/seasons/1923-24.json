@@ -1,0 +1,361 @@
+{
+  "season": "1923-24",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "matt-mcqueen"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 12,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jimmy-walsh",
+      "goals": 19,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat Bradford City, Bolton Wanderers and Southampton after a replay before losing 1–0 at Newcastle United.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Winners. Beat Manchester City 2–0 in the replay after a 1–1 draw.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "lancashire-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "jimmy-walsh",
+    "harry-chambers",
+    "dick-forshaw",
+    "donald-mckinlay",
+    "elisha-scott"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "billy-mcdevitt",
+        "club": "Swansea City",
+        "deal": "permanent",
+        "note": "2 Jun 1923",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "joe-keetley",
+        "club": "Accrington Stanley",
+        "deal": "permanent",
+        "note": "7 Nov 1923",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "hector-lawson",
+        "club": "Rangers",
+        "deal": "permanent",
+        "note": "3 Jan 1924",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "archie-rawlings",
+        "club": "Preston North End",
+        "deal": "permanent",
+        "note": "14 Mar 1924",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "jack-sambrook",
+        "club": "Stockport County",
+        "deal": "permanent",
+        "note": "15 May 1923",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "frank-mitchell",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "note": "Jun 1923",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bill-cunningham",
+        "club": "Barrow",
+        "deal": "permanent",
+        "note": "Aug 1923",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "francis-checkland",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "note": "Oct 1923",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harry-lewis",
+        "club": "Hull City",
+        "deal": "permanent",
+        "note": "17 Oct 1923",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-bamber",
+        "club": "Leicester City",
+        "deal": "permanent",
+        "note": "8 Feb 1924",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "It took Liverpool nearly five months to settle a cup final with Manchester City. The clubs drew 1–1 in Manchester on 12 December, Jimmy Walsh scoring for Liverpool. They played one another twice in the league in January, then finished the entire league programme before meeting again at Anfield on 10 May. Danny Shone scored both goals in the replay and Liverpool took the Lancashire Senior Cup.",
+    "The long interval between those two games was unusual in a season when Liverpool could often expect to see the same opponents again within a week. In September they went to Preston and won with a goal from Walsh. Seven days later he scored twice in a 3–1 win over Preston at Anfield. Two days after that Preston were back at Anfield in the county cup. This time they conceded seven.",
+    "Liverpool had won the League championship in both 1922 and 1923. Matt McQueen, who had taken over from David Ashworth during the second of them, saw his side beaten at West Bromwich Albion on the opening day. The first home game brought six goals against Birmingham, three from Harry Chambers, two from Walsh and one from Dick Forshaw.",
+    "In October Everton won both derbies in eight days. Wilf Chadwick scored the only goal at Goodison Park and Walsh’s goal at Anfield the following Saturday came in a 2–1 defeat. Liverpool then took all four points from Nottingham Forest. Walsh scored twice at home and got the winner away. It was 27 October and Liverpool would have to wait until after Christmas to win another league match.",
+    "The champions took a point off Huddersfield Town at Anfield and lost the return. They drew at Aston Villa and Sheffield United but lost to both at home. Cardiff City beat them 2–0 twice. Newcastle United won at Anfield on Christmas Day and at St James’ Park on Boxing Day, leaving Liverpool eighteenth. Walsh ended the run with both goals against West Ham United on 29 December.",
+    "Chambers scored twice to beat Bradford City in the first round of the FA Cup. At Bolton in the second round Liverpool were behind almost from the start and level again within a minute. Walsh got the equaliser and Chambers put Liverpool in front after half-time. With the match drawing to a close it was still 2–1. Walsh scored twice more to complete his hat-trick.",
+    "Southampton took Liverpool to a replay before Chambers and Forshaw settled the tie at Anfield. Newcastle ended the run in the fourth round, winning 1–0 at St James’ Park. Four days later Liverpool returned to Burnden Park in the league. The score was again 4–1, this time to Bolton.",
+    "Liverpool lost only once in their last eleven league games and finished twelfth with 41 points. Forshaw scored the winner against Notts County at Anfield and Shone scored in the return at Meadow Lane a week before the county final replay. Walsh finished with nineteen league and FA Cup goals and Chambers seventeen. In the league alone the pair had scored 29 of Liverpool’s 49."
+  ],
+  "events": [
+    {
+      "id": "lfc-1923-09-08-jimmy-walsh",
+      "date": "1923-09-08",
+      "title": "Walsh at Deepdale",
+      "detail": "Jimmy Walsh scored the only goal against Preston.",
+      "personIds": [
+        "jimmy-walsh"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1923-10-06-goodison",
+      "date": "1923-10-06",
+      "title": "Chadwick settles the derby",
+      "detail": "Everton won 1–0 at Goodison Park.",
+      "personIds": [],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1924-02-02-jimmy-walsh",
+      "date": "1924-02-02",
+      "title": "Walsh’s cup hat-trick",
+      "detail": "Two late goals completed a hat-trick for Jimmy Walsh at Bolton.",
+      "personIds": [
+        "jimmy-walsh"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1923-1924 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/73",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1924",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1924/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1923/24",
+      "url": "https://www.rsssf.org/engpaul/FLA/1923-24.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1923-1924 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/73",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1923-1924 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/73",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1923-1924 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/73",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1924",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1924/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1923-1924 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/73",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Archie Rawlings - 67 appearances, 10 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/810",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "John Bamber - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/527",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Bolton Wanderers 1-4 Liverpool, FA Cup 2nd round, 2 February 1924 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4737",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Everton 1-0 Liverpool, 1st Division, 6 October 1923 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3558",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Managerial sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1923-24",
+      "url": "https://www.liverweb.org.uk/season_season-192324.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "October 1923",
+      "url": "https://bluecorrespondent.co.uk/October%201923.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "mcqueen",
+      "label": "Matt McQueen - Liverpool manager 1923–1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/4",
+      "claims": "McQueen’s tenure, previous championships and season finishes",
+      "confidence": "high"
+    },
+    {
+      "id": "final",
+      "label": "Liverpool 2-0 Manchester City, Lancashire Senior Cup, 10 May 1924 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/9253",
+      "claims": "County final replay and both goals",
+      "confidence": "high"
+    },
+    {
+      "id": "first",
+      "label": "Manchester City 1-1 Liverpool, Lancashire Senior Cup, 12 December 1923 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/9252",
+      "claims": "Original county final and scorer",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

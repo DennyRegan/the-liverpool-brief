@@ -1,0 +1,354 @@
+{
+  "season": "1926-27",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "matt-mcqueen"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 9,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "harry-chambers",
+      "goals": 21,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fifth round. Beat Bournemouth and Boscombe Athletic after a replay and Southport before a 2–0 defeat at Arsenal.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Barrow before a 5–4 defeat at Bury.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "harry-chambers",
+    "gordon-hodgson",
+    "dick-forshaw",
+    "tom-reid",
+    "tom-bromilow",
+    "tommy-lucas"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "george-pither",
+        "club": "Merthyr Town",
+        "deal": "permanent",
+        "note": "24 Nov 1926",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "willie-devlin",
+        "club": "Huddersfield Town",
+        "deal": "permanent",
+        "note": "6 May 1927",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "walter-wadsworth",
+        "club": "Bristol City",
+        "deal": "permanent",
+        "note": "14 May 1926",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "james-garner",
+        "club": "Southport",
+        "deal": "permanent",
+        "note": "4 Jun 1926",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "archie-rawlings",
+        "club": "Walsall",
+        "deal": "free",
+        "note": "22 Jun 1926",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "ted-parry",
+        "club": "Walsall",
+        "deal": "permanent",
+        "note": "25 Jun 1926",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "dick-forshaw",
+        "club": "Everton",
+        "deal": "permanent",
+        "note": "2 Mar 1927",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "fred-baron",
+        "club": "Southend",
+        "deal": "permanent",
+        "note": "9 Mar 1927",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Dick Forshaw scored four goals in Liverpool’s two league games against Manchester United. Three came at Anfield on the opening afternoon in August. The fourth, at Old Trafford on 15 January, was enough to win the return. It was also the last goal he scored for Liverpool.",
+    "Forshaw played his final game for the club in a goalless draw at Leeds on 23 February. A week later he joined Everton. Both league derbies had already been played, the second of them decided by a man who had spent much of the season scoring alongside him.",
+    "Harry Chambers played in all 46 league and FA Cup matches for Matt McQueen. His 21 goals were spread rather unevenly between the two competitions. Seventeen came in 42 league games and four in as many cup ties. Three of those four came on a Wednesday afternoon at Anfield in January, when Liverpool had to play Bournemouth and Boscombe Athletic for a second time.",
+    "Gordon Hodgson had scored in the 1–1 draw at Dean Court. Fred Hopkin opened the scoring in the replay and Chambers took Liverpool through with the next three. The winners had another home tie, against Southport, and Hodgson, Chambers and Dick Edmed scored in a 3–1 win. For the first time in that cup run Liverpool would have to face a First Division side.",
+    "There was a chance to see the fifth round opponents at Anfield a fortnight before the tie. Arsenal came on 5 February and Liverpool beat them 3–0. Chambers scored that day, again in a 4–1 win at Bramall Lane on the Monday and then straight after half-time against Everton on the Saturday. The visitors had won 1–0 at Goodison Park in September. Chambers’ goal gave Liverpool the return by the same score. A second effort was ruled out for a foul by Tom Reid on the goalkeeper.",
+    "Those three games completed a run of five successive league victories which had started with Forshaw’s winner at Old Trafford. In the second of them Hodgson scored all three against Derby County. Liverpool had climbed to sixth by the time they went to Highbury for the cup tie. Arsenal won 2–0 and the run in the league ended at Elland Road four days later.",
+    "Hodgson had first scored three in a game for Liverpool in September. Sheffield United were the opposition at Anfield and Forshaw, with one from open play and another from the penalty spot, supplied the rest in a 5–1 win. The two games against Sheffield United brought Liverpool nine goals and all four points.",
+    "In April Cardiff City conceded five at Anfield on Good Friday, then beat Liverpool 2–0 at Ninian Park on Easter Monday. Liverpool finished ninth with 43 points, thirty of them won at home. They had scored 47 league goals at Anfield and only 22 away.",
+    "The last of those away games introduced another centre-forward. Willie Devlin joined from Huddersfield Town on 6 May and scored at West Ham United the following day. Hodgson scored twice in the 3–3 draw to finish with eighteen in league and cup. Apart from Chambers, nobody had scored more for Liverpool that season."
+  ],
+  "events": [
+    {
+      "id": "lfc-1926-09-11-gordon-hodgson",
+      "date": "1926-09-11",
+      "title": "Hodgson’s first treble",
+      "detail": "Hodgson hit three and Forshaw two against Sheffield United.",
+      "personIds": [
+        "gordon-hodgson",
+        "dick-forshaw"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "treble",
+        "gordon"
+      ]
+    },
+    {
+      "id": "lfc-1927-01-12-harry-chambers",
+      "date": "1927-01-12",
+      "title": "A replay hat-trick",
+      "detail": "Harry Chambers scored three against Bournemouth and Boscombe Athletic.",
+      "personIds": [
+        "harry-chambers"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1927-02-12-harry-chambers",
+      "date": "1927-02-12",
+      "title": "Chambers wins the derby",
+      "detail": "The only goal came just after the break at Anfield.",
+      "personIds": [
+        "harry-chambers"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "echo",
+        "derby"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1926-1927 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/76",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1927",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1927/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1926/27",
+      "url": "https://www.rsssf.org/engpaul/FLA/1926-27.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1926-1927 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/76",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1926-1927 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/76",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1926-1927 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/76",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1927",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1927/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1926-1927 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/76",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Willie Devlin - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/598",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Dick Forshaw - 288 appearances, 124 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/622",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 4-1 Bournemouth & Boscombe Athletic, FA Cup 3rd round replay, 12 January 1927 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4749",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 1-0 Everton, 1st Division, 12 February 1927 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3703",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Managerial sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1926-27",
+      "url": "https://www.liverweb.org.uk/season_season-192627.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "February 1927",
+      "url": "https://bluecorrespondent.co.uk/February%201927.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "mcqueen",
+      "label": "Matt McQueen - Liverpool manager 1923–1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/4",
+      "claims": "McQueen’s tenure, previous championships and season finishes",
+      "confidence": "high"
+    },
+    {
+      "id": "gordon",
+      "label": "Gordon Hodgson - 377 appearances, 241 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/669",
+      "claims": "Hodgson’s debut and early scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "united",
+      "label": "Sheffield United 1-4 Liverpool, 1st Division, 7 February 1927 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3702",
+      "claims": "Scoring sequence at Bramall Lane",
+      "confidence": "high"
+    },
+    {
+      "id": "treble",
+      "label": "Liverpool 5-1 Sheffield United, 1st Division, 11 September 1926 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3680",
+      "claims": "Hodgson and Forshaw against Sheffield United",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

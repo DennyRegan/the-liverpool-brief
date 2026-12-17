@@ -1,0 +1,349 @@
+{
+  "season": "1948-49",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "george-kay"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 12,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jack-balmer",
+      "goals": 16,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup fifth round. Liverpool beat Nottingham Forest in a replay and Notts County at Anfield before losing 3–1 at Wolverhampton Wanderers.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "jack-balmer",
+    "cyril-done",
+    "billy-liddell",
+    "cyril-sidlow",
+    "ray-lambert",
+    "bill-shepherd",
+    "bill-jones",
+    "bob-paisley",
+    "jimmy-payne"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "roy-saunders",
+        "club": "Hull City",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "24 May 1948."
+      },
+      {
+        "personId": "joe-cadden",
+        "club": "Brooklyn Wanderers",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "12 Jun 1948."
+      },
+      {
+        "personId": "john-heydon",
+        "club": "Everton",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "1 Jan 1949."
+      },
+      {
+        "personId": "frank-christie",
+        "club": "Forfar Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "25 Mar 1949."
+      }
+    ],
+    "out": [
+      {
+        "personId": "harry-eastham",
+        "club": "Tranmere Rovers",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "14 May 1948."
+      },
+      {
+        "personId": "stan-palk",
+        "club": "Port Vale",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "2 Jul 1948."
+      },
+      {
+        "personId": "bob-priday",
+        "club": "Blackburn Rovers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "16 Mar 1949."
+      }
+    ]
+  },
+  "overview": [
+    "On the five Saturdays in January 1949, Liverpool played both Nottingham clubs, went to Roker Park and Burnden Park and scored twelve goals. The only two they conceded came in the first half of their FA Cup tie at the City Ground. With twelve minutes left that afternoon, those two goals looked like being enough to put them out.",
+    "Bill Jones had put through his own goal and Freddie Scott scored Nottingham Forest’s second before half-time. Willie Fagan got Liverpool back into the tie after 78 minutes and Bob Paisley equalised in the last minute. Extra time produced no further goals. A week later Forest came to Anfield and found Jimmy Payne on the scoresheet before the half-hour.",
+    "There was still only one goal in it midway through the second half. Jack Balmer and Albert Stubbins then scored eight minutes apart, Cyril Sidlow saved a penalty from George Wilkins and Balmer added a fourth just before the end. Notts County followed Forest to Anfield in the next round. This time one goal was enough, Billy Liddell scoring from a pass by Cyril Done.",
+    "Liverpool had begun the month by winning 2–0 at Sunderland and fitted in a 3–0 victory at Bolton between the two home cup ties. By the time Everton came to Anfield on 5 February, George Kay’s side had kept three successive clean sheets. They made it four in the derby without managing a goal themselves.",
+    "The run ended at Molineux in the fifth round. Jimmy Dunn scored just before half-time and Done equalised after the interval. For eleven minutes Liverpool were level. Sammy Smyth put Wolves back in front and Jimmy Mullen made it 3–1 six minutes later.",
+    "Done had scored twice on one of Liverpool’s best afternoons of the autumn. Against Manchester City at Maine Road in November, Payne opened the scoring after ten minutes and Done had added another two by the twentieth. Phil Taylor got the fourth on the half-hour and Liverpool won 4–2. On Christmas Day they went back to the same ground to play Manchester United and drew 0–0.",
+    "Anfield accounted for only five of Liverpool’s thirteen league wins. One came against the eventual champions Portsmouth and three were by four goals to nil, against Sunderland, Middlesbrough and Stoke City. The other was a 1–0 win over Birmingham City in March, a repeat of the October score at St Andrew’s. The contrast between home and away was particularly sharp at Easter. Huddersfield Town won at Anfield on Good Friday. On Saturday Liverpool won by a single goal at Middlesbrough and on Monday they went to Huddersfield and scored four.",
+    "Balmer got two of them, with Kevin Baron and Liddell scoring in between. He played in every one of Liverpool’s 42 league games and all four cup ties, finishing with 16 goals, four more than Done. Liverpool ended the season twelfth with 40 points. They had scored more goals, conceded more and collected three more victories away from Anfield than they had managed at home."
+  ],
+  "events": [
+    {
+      "id": "match-1948-11-13",
+      "title": "Four in half an hour",
+      "date": "1948-11-13",
+      "detail": "Cyril Done scored twice as Liverpool won at Manchester City.",
+      "personIds": [
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-17"
+      ]
+    },
+    {
+      "id": "match-1949-01-08",
+      "title": "Paisley rescues the tie",
+      "date": "1949-01-08",
+      "detail": "Bob Paisley equalised against Nottingham Forest.",
+      "personIds": [
+        "bob-paisley"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-26"
+      ]
+    },
+    {
+      "id": "match-1949-01-15",
+      "title": "A penalty save and four goals",
+      "date": "1949-01-15",
+      "detail": "Cyril Sidlow saved a penalty and Jack Balmer scored twice.",
+      "personIds": [
+        "cyril-sidlow",
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-27"
+      ]
+    },
+    {
+      "id": "match-1949-01-29",
+      "title": "Notts County at Anfield",
+      "date": "1949-01-29",
+      "detail": "Billy Liddell scored the only goal.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-29"
+      ]
+    },
+    {
+      "id": "match-1949-02-12",
+      "title": "Defeat at Molineux",
+      "date": "1949-02-12",
+      "detail": "Cyril Done equalised before Wolves scored twice more.",
+      "personIds": [
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-31"
+      ]
+    },
+    {
+      "id": "match-1949-04-18",
+      "title": "Four at Leeds Road",
+      "date": "1949-04-18",
+      "detail": "Jack Balmer scored the first and last goals in a 4–0 win.",
+      "personIds": [
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-42"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1948-49",
+      "url": "https://www.lfchistory.net/season-archive/games/49",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1948-49",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1949/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1948-49",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/49",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1948-49",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1949/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1948-49",
+      "url": "https://www.lfchistory.net/season-archive/appearances/49",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1948-49",
+      "url": "https://www.lfchistory.net/season-archive/league-table/49",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1948-49",
+      "url": "https://www.rsssf.org/engpaul/FLA/1948-49.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1948-49",
+      "url": "https://www.lfchistory.net/season-archive/transfers/49",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "shields",
+      "label": "LFChistory · Sam Shields",
+      "url": "https://www.lfchistory.net/players/842",
+      "confidence": "high",
+      "claims": "Signing and debut dates."
+    },
+    {
+      "id": "game-17",
+      "label": "LFChistory · Manchester City · 1948-11-13",
+      "url": "https://www.lfchistory.net/games/2978",
+      "confidence": "high",
+      "claims": "Cyril Done scored twice as Liverpool won at Manchester City."
+    },
+    {
+      "id": "game-26",
+      "label": "LFChistory · Nottingham Forest · 1949-01-08",
+      "url": "https://www.lfchistory.net/games/4793",
+      "confidence": "high",
+      "claims": "Bob Paisley equalised against Nottingham Forest."
+    },
+    {
+      "id": "game-27",
+      "label": "LFChistory · Nottingham Forest · 1949-01-15",
+      "url": "https://www.lfchistory.net/games/4794",
+      "confidence": "high",
+      "claims": "Cyril Sidlow saved a penalty and Jack Balmer scored twice."
+    },
+    {
+      "id": "game-29",
+      "label": "LFChistory · Notts County · 1949-01-29",
+      "url": "https://www.lfchistory.net/games/4795",
+      "confidence": "high",
+      "claims": "Billy Liddell scored the only goal."
+    },
+    {
+      "id": "game-31",
+      "label": "LFChistory · Wolverhampton · 1949-02-12",
+      "url": "https://www.lfchistory.net/games/4796",
+      "confidence": "high",
+      "claims": "Cyril Done equalised before Wolves scored twice more."
+    },
+    {
+      "id": "game-42",
+      "label": "LFChistory · Huddersfield Town · 1949-04-18",
+      "url": "https://www.lfchistory.net/games/2999",
+      "confidence": "high",
+      "claims": "Jack Balmer scored the first and last goals in a 4–0 win."
+    }
+  ],
+  "researchNotes": []
+}

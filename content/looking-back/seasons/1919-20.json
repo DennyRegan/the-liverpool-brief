@@ -1,0 +1,362 @@
+{
+  "season": "1919-20",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson",
+    "david-ashworth"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 4,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "harry-chambers",
+      "goals": 15,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat South Shields in a replay, Luton Town and Birmingham before losing 2–1 at Huddersfield.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Shared with Manchester United after a 1–1 draw following extra time at Anfield.",
+      "sourceIds": [
+        "games",
+        "county",
+        "final"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "lancashire-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "harry-chambers",
+    "tom-miller",
+    "harry-lewis",
+    "dick-forshaw",
+    "donald-mckinlay",
+    "jackie-sheldon",
+    "albert-pearson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "harold-wadsworth",
+        "club": "Tranmere Rovers",
+        "deal": "free",
+        "note": "13 May 1919",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "jock-mcnab",
+        "club": "Bellshill Athletic",
+        "deal": "permanent",
+        "note": "Nov 1919",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "peter-mckinney",
+        "club": "Consett Celtic",
+        "deal": "permanent",
+        "note": "27 Apr 1920",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "fred-pagnam",
+        "club": "Arsenal",
+        "deal": "permanent",
+        "note": "17 Oct 1919",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "harry-lowe",
+        "club": "Nottingham Forest",
+        "deal": "permanent",
+        "note": "8 Mar 1920",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "ken-campbell",
+        "club": "Partick Thistle",
+        "deal": "permanent",
+        "note": "8 Apr 1920",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Two home wins, nine Saturdays apart, give some idea of how quickly Liverpool’s season changed in the winter of 1919. On 13 December Liverpool beat Middlesbrough 1–0 at Anfield and finished the afternoon eighteenth. Two months and a day later they beat Blackburn Rovers 3–0 on the same ground and were fourth.",
+    "Between those matches Patterson had returned to his duties as secretary and Ashworth had come from Stockport County to take charge of the team. His first assignment was a derby at Goodison Park. The game finished goalless. A week later Harry Lewis and Tom Miller had Liverpool two up by half-time against Everton at Anfield. Miller scored his second before Bobby Parker pulled one back.",
+    "It was Liverpool’s third game in three days. On Christmas Day Miller had scored the winner against Sunderland in a 3–2 victory. On Boxing Day Liverpool drew 0–0 at Manchester United. When United came to Anfield on New Year’s Day the clubs played out another goalless draw.",
+    "The first national league season since the war had begun well enough under Patterson. Harry Lewis, Harry Chambers and Albert Pearson scored in the 3–1 win at Bradford City on 30 August. Liverpool beat Bradford again at Anfield and took all four points from Aston Villa. They were sixth by the end of that second game against Villa. Their only defeats in the first six games came against Arsenal, who then signed Liverpool forward Fred Pagnam in October.",
+    "By the time Pagnam left, the goals had begun to dry up. Liverpool failed to score at Newcastle or in either meeting with Chelsea. Chambers scored both goals in a win at Burnley but the return at Anfield went to Burnley by a single goal.",
+    "The change in the new year was most apparent in the number of matches Liverpool could win without conceding. South Shields took them to a replay in the first round of the FA Cup. Liverpool won it 2–0 on 14 January. In the next seven matches, five in the league and two more in the cup, they scored sixteen goals and conceded none.",
+    "Luton Town and Birmingham were the cup opponents in that sequence. At Leeds Road in March Tom Miller gave Liverpool the lead against Huddersfield Town, but Jack Swann equalised and Sam Taylor put Liverpool out in the fourth round.",
+    "Dick Forshaw scored all three against Derby County at Anfield over Easter. Liverpool were third after a draw with Oldham Athletic two days later but took only two points from the next three games. Chambers settled the last match at Sunderland and Liverpool finished fourth with 48 points. He had scored fifteen times, all in the league, two more than Miller managed in league and FA Cup together.",
+    "Miller still had a goal to come. Liverpool won at Blackpool in the Lancashire Senior Cup and met Manchester United at Anfield in the final on 15 May. This time both sides scored, Miller for Liverpool. They were still level at 1–1 after extra time and shared the cup."
+  ],
+  "events": [
+    {
+      "id": "lfc-1919-12-27-harry-lewis",
+      "date": "1919-12-27",
+      "title": "Miller settles the derby",
+      "detail": "Harry Lewis scored once and Tom Miller twice at Anfield.",
+      "personIds": [
+        "harry-lewis",
+        "tom-miller"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1920-03-06-tom-miller",
+      "date": "1920-03-06",
+      "title": "Huddersfield turn the tie",
+      "detail": "Liverpool led through Miller but went out at Leeds Road.",
+      "personIds": [
+        "tom-miller"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby"
+      ]
+    },
+    {
+      "id": "lfc-1920-04-03-dick-forshaw",
+      "date": "1920-04-03",
+      "title": "Forshaw beats Derby",
+      "detail": "Dick Forshaw scored all three goals at Anfield.",
+      "personIds": [
+        "dick-forshaw"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "easter",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1919-1920 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/85",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1920",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1920/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1919/20",
+      "url": "https://www.rsssf.org/engpaul/FLA/1919-20.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1919-1920 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/85",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1919-1920 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/85",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1919-1920 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/85",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1920",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1920/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1919-1920 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/85",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Jock McNab - 222 appearances, 6 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/751",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Fred Pagnam - 39 appearances, 30 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/784",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 3-1 Everton, 1st Division, 27 December 1919 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4055",
+      "claims": "Match sequence and scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Huddersfield Town 2-1 Liverpool, FA Cup 4th round, 6 March 1920 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4725",
+      "claims": "Match details and goals",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Manager sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of tenures",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1919-20",
+      "url": "https://www.liverweb.org.uk/season_season-191920.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "December 1919",
+      "url": "https://bluecorrespondent.co.uk/December%201919.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "ash",
+      "label": "David Ashworth - Liverpool manager 1919–1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/3",
+      "claims": "Managerial handovers and match dates",
+      "confidence": "high"
+    },
+    {
+      "id": "clubash",
+      "label": "David Ashworth (1919-1922) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/david-ashworth-1919-1922",
+      "claims": "League return, Stockport appointment and titles",
+      "confidence": "high"
+    },
+    {
+      "id": "caretaker",
+      "label": "George Patterson (First Spell) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/george-patterson-first-spell",
+      "claims": "Patterson’s role and December handover",
+      "confidence": "high"
+    },
+    {
+      "id": "final",
+      "label": "Liverpool 1-1 Manchester United, Lancashire Senior Cup, 15 May 1920 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/9245",
+      "claims": "Lancashire Senior Cup final",
+      "confidence": "high"
+    },
+    {
+      "id": "paper",
+      "label": "Lancashire Cup – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/category/lancashire-cup/",
+      "claims": "Contemporary match listing and county final",
+      "confidence": "medium"
+    },
+    {
+      "id": "easter",
+      "label": "Liverpool 3-0 Derby County, 1st Division, 3 April 1920 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4070",
+      "claims": "Forshaw’s three against Derby",
+      "confidence": "high"
+    },
+    {
+      "id": "opening",
+      "label": "Bradford City 1-3 Liverpool, 1st Division, 30 August 1919 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4034",
+      "claims": "Opening day national debuts",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "David Ashworth succeeded George Patterson in December 1919."
+}

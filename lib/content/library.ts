@@ -1,3 +1,4 @@
+import { additionalRows } from "./season-archive.ts";
 import { featuredMuseum } from "../exhibition/published.ts";
 import { opponentIndex } from "./league.ts";
 import { dateName, gamePath, rivalPath, seasonName } from "../league.ts";
@@ -139,5 +140,5 @@ export function getLibrary(now = new Date()) {
       detail: r.division,
       keywords: "fixtures scores",
     });
-  return rows.concat(museumRows());
+  return rows.concat(additionalRows(), museumRows());
 }

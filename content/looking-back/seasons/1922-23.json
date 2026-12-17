@@ -1,0 +1,357 @@
+{
+  "season": "1922-23",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "david-ashworth",
+    "matt-mcqueen"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 1,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games",
+      "titles"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "harry-chambers",
+      "goals": 25,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round. Beat Arsenal after a replay and Wolverhampton Wanderers before losing 2–1 to Sheffield United.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Runners-up. Manchester City won the final 1–0 at Burnden Park.",
+      "sourceIds": [
+        "games",
+        "county",
+        "final"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "first-division"
+  ],
+  "keyPlayerIds": [
+    "harry-chambers",
+    "dick-forshaw",
+    "dick-johnson",
+    "donald-mckinlay",
+    "elisha-scott"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "jimmy-walsh",
+        "club": "Stockport County",
+        "deal": "free",
+        "note": "20 May 1922",
+        "sourceIds": [
+          "transfers",
+          "profile",
+          "preview"
+        ]
+      },
+      {
+        "personId": "jack-sambrook",
+        "club": "Wolves",
+        "deal": "permanent",
+        "note": "Aug 1922",
+        "sourceIds": [
+          "transfers",
+          "preview"
+        ]
+      },
+      {
+        "personId": "david-pratt",
+        "club": "Bradford City",
+        "deal": "permanent",
+        "note": "31 Jan 1923",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      }
+    ],
+    "out": []
+  },
+  "overview": [
+    "On Christmas Day 1922 Liverpool went to Boundary Park and beat Oldham Athletic 2–0. On Boxing Day the same clubs met at Anfield and Liverpool won 2–1. Donald McKinlay scored in both games. By the end of the week David Ashworth had given up the management of the League champions to return to Oldham.",
+    "The two clubs would finish at opposite ends of the First Division. Oldham went down and Liverpool retained the championship for the first time. Much of the work had been done by the time Ashworth left. His side had won five successive league games in December, beginning with a 1–0 win at Newcastle, before travelling to Chelsea on the last Saturday of the year.",
+    "In August the Athletic News had drawn attention to how little had changed at Anfield over the summer. Dick Johnson was fit again and the champions could field almost the same side. Jimmy Walsh had come from Stockport County and Jack Sambrook from Wolverhampton Wanderers, but it was Johnson who scored three against Arsenal on the opening afternoon.",
+    "Liverpool scored five in each of their first three home games, against Arsenal, Sunderland and Preston North End. When Everton came in October it took them until after the interval to get started. Everton went in a goal up. Harry Chambers equalised, Jock McNab put Liverpool ahead and Chambers completed his hat-trick before Tom Bromilow made it 5–1. Johnson’s goal at Goodison a week later completed the double.",
+    "There was a good deal of football to fit in between Ashworth’s departure and Matt McQueen’s first match in charge on 17 February. In the league Liverpool played Chelsea, Middlesbrough and West Bromwich Albion twice each without conceding a goal. They also took two attempts to put Arsenal out of the FA Cup, winning 4–1 at Highbury after a goalless draw at Anfield, and won 2–0 at Molineux.",
+    "Dick Forshaw scored all three against Blackburn Rovers in McQueen’s first game. The following Saturday Sheffield United won the third round tie at Anfield. They were back on Good Friday, this time losing 2–1, and beat Liverpool 4–1 in the return at Bramall Lane on Easter Monday.",
+    "Five consecutive draws followed. The first two, against Birmingham and Huddersfield Town, brought no goals. Liverpool drew 1–1 at Bolton on the Wednesday and Huddersfield came to Anfield three days later. George Brown put the visitors ahead in the second half and Chambers equalised. Sunderland lost that afternoon. With two games left and a five-point lead, Liverpool were champions.",
+    "Both remaining fixtures were against Stoke. A goalless draw away and a 1–0 win at home took Liverpool to sixty points, six ahead of Sunderland. They had conceded just thirteen goals at Anfield and eighteen away. Elisha Scott, McKinlay and Forshaw played in all 42 league games and the four FA Cup ties.",
+    "Chambers finished with 25 goals in those competitions, Forshaw twenty and Johnson sixteen. The last chance of a second trophy went at Burnden Park a week after the league programme ended. Manchester City beat Liverpool 1–0 in the Lancashire Senior Cup final."
+  ],
+  "events": [
+    {
+      "id": "lfc-1922-10-07-harry-chambers",
+      "date": "1922-10-07",
+      "title": "Five after half-time",
+      "detail": "Chambers scored three in the second half against Everton.",
+      "personIds": [
+        "harry-chambers"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1922-12-26-donald-mckinlay",
+      "date": "1922-12-26",
+      "title": "A second win over Oldham",
+      "detail": "McKinlay scored in both Christmas fixtures against Oldham Athletic.",
+      "personIds": [
+        "donald-mckinlay"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "oldham",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1923-02-17-dick-forshaw",
+      "date": "1923-02-17",
+      "title": "Forshaw’s treble",
+      "detail": "Dick Forshaw scored all three against Blackburn in McQueen’s first game.",
+      "personIds": [
+        "dick-forshaw",
+        "matt-mcqueen"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "blackburn",
+        "mcqueen"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1922-1923 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/72",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1923",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1923/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1922/23",
+      "url": "https://www.rsssf.org/engpaul/FLA/1922-23.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1922-1923 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/72",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1922-1923 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/72",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1922-1923 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/72",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1923",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1923/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1922-1923 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/72",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Jimmy Walsh - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/877",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "David Pratt - 84 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/803",
+      "claims": "David Pratt’s arrival and debut",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 1-1 Huddersfield Town, 1st Division, 21 April 1923 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3547",
+      "claims": "Match sequence and scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 5-1 Everton, 1st Division, 7 October 1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3516",
+      "claims": "Match details and goals",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Manager sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of tenures",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1922-23",
+      "url": "https://www.liverweb.org.uk/season_season-192223.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "October 1922",
+      "url": "https://bluecorrespondent.co.uk/October%201922.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "ash",
+      "label": "David Ashworth - Liverpool manager 1919–1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/3",
+      "claims": "Managerial handovers and match dates",
+      "confidence": "high"
+    },
+    {
+      "id": "clubash",
+      "label": "David Ashworth (1919-1922) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/david-ashworth-1919-1922",
+      "claims": "League return, Stockport appointment and titles",
+      "confidence": "high"
+    },
+    {
+      "id": "mcqueen",
+      "label": "Matt McQueen - Liverpool manager 1923–1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/4",
+      "claims": "Timing of McQueen’s first game",
+      "confidence": "high"
+    },
+    {
+      "id": "final",
+      "label": "Manchester City 1-0 Liverpool, Lancashire Senior Cup, 12 May 1923 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/9247",
+      "claims": "Lancashire Senior Cup final",
+      "confidence": "high"
+    },
+    {
+      "id": "shield",
+      "label": "1923 FA Charity Shield - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1923_FA_Charity_Shield",
+      "claims": "Representative Shield format in 1923",
+      "confidence": "medium"
+    },
+    {
+      "id": "preview",
+      "label": "Season preview 1922-23: Liverpool F.C. (Athletic News) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1922/08/21/season-preview-192223-liverpoolfc-the-athletic-news/",
+      "claims": "Athletic News, 21 August 1922, retained list and new forwards",
+      "confidence": "medium"
+    },
+    {
+      "id": "blackburn",
+      "label": "Liverpool 3-0 Blackburn Rovers, 1st Division, 17 February 1923 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3536",
+      "claims": "First game under McQueen",
+      "confidence": "high"
+    },
+    {
+      "id": "oldham",
+      "label": "Liverpool 2-1 Oldham Athletic, 1st Division, 26 December 1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3529",
+      "claims": "Boxing Day score and scorers",
+      "confidence": "high"
+    },
+    {
+      "id": "titles",
+      "label": "In photos: Liverpool's record-equalling 20 league titles - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/photos-liverpools-record-equalling-20-league-titles?amp=1",
+      "claims": "Club record of consecutive titles",
+      "confidence": "high"
+    },
+    {
+      "id": "sheldon",
+      "label": "LFChistory · Jackie Sheldon",
+      "url": "https://lfchistory.net/players/839",
+      "confidence": "medium",
+      "claims": "Last match and playing career ending in 1921."
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "David Ashworth left in December 1922. Matt McQueen took charge in February 1923."
+}

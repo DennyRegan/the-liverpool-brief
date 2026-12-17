@@ -1,12 +1,36 @@
 "use client";
+import { SeasonNight } from "./SeasonNight";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { seasonName } from "@/lib/league";
+import { campaignTitle as seasonName } from "@/lib/season-display";
+
+export function SeasonJump({ ids }: { ids: string[] }) {
+  const router = useRouter();
+  const [id, setId] = useState(ids[0]);
+  return (
+    <form className="season-jump" aria-label="Find a season" onSubmit={event => {
+      event.preventDefault();
+      router.push("/looking-back/seasons/" + id);
+    }}>
+      <label htmlFor="campaign">Find a season</label>
+      <select id="campaign" value={id} onChange={e => setId(e.target.value)}>
+        {ids.map(year => <option key={year} value={year}>{seasonName(year)}</option>)}
+      </select>
+      <button type="submit">Open season →</button>
+      <a href="#season-tools">Browse by decade or filter ↓</a>
+      <SeasonNight />
+    </form>
+  );
+}
 
 type Person = { name: string; slug: string; profile: boolean };
 export type IndexRow = {
   id: string;
   museum?: string;
+  secretary: boolean;
+  conventional: boolean;
+  scoring: string;
   managers: Person[];
   note?: string;
   division: string;
@@ -23,20 +47,37 @@ export function Index({ rows }: { rows: IndexRow[] }) {
     [scorer, setScorer] = useState(""),
     [honour, setHonour] = useState("");
   const [sort, setSort] = useState("Newest");
-  const managers = people(rows.flatMap((r) => r.managers)),
+  const managers = people(rows.filter(r => !r.secretary).flatMap((r) => r.managers)),
     scorers = people(rows.flatMap((r) => r.scorers));
   const honours = [...new Set(rows.flatMap((r) => r.honours))].sort();
   useEffect(() => {
+    let pending = 0;
     function restore() {
       const q = new URLSearchParams(location.search);
       setManager(q.get("manager") ?? "");
       setScorer(q.get("scorer") ?? "");
       setHonour(q.get("honour") ?? "");
       setSort(q.get("sort") ?? "Newest");
+      // Browser history can restore the scroll before filtered rows are laid out.
+      const id = location.hash.slice(1);
+      cancelAnimationFrame(pending);
+      if (/^\d{4}-\d{2}$/.test(id)) {
+        pending = requestAnimationFrame(() => {
+          pending = requestAnimationFrame(() => {
+            const row = document.getElementById(id);
+            if (!row) return;
+            const box = row.getBoundingClientRect();
+            if (box.top < 0 || box.bottom > innerHeight) row.scrollIntoView({ block: "center" });
+          });
+        });
+      }
     }
     restore();
     window.addEventListener("popstate", restore);
-    return () => window.removeEventListener("popstate", restore);
+    return () => {
+      cancelAnimationFrame(pending);
+      window.removeEventListener("popstate", restore);
+    };
   }, []);
   function update(filters: Record<string, string>) {
     const url = new URL(location.href);
@@ -48,14 +89,16 @@ export function Index({ rows }: { rows: IndexRow[] }) {
   }
   const matches = rows.filter(
     (y) =>
-      (!manager || y.managers.some((p) => p.slug === manager)) &&
+      (!manager || (!y.secretary && y.managers.some((p) => p.slug === manager))) &&
       (!scorer || y.scorers.some((p) => p.slug === scorer)) &&
       (!honour || y.honours.includes(honour)),
   );
   const active = !!(manager || scorer || honour);
   const ids = new Set(matches.map((m) => m.id));
   if (sort === "Oldest") matches.reverse();
-  if (sort === "Most goals") matches.sort((a, b) => b.scorers[0].goals - a.scorers[0].goals);
+  if (sort === "Most goals") matches.sort((a, b) =>
+    a.conventional && b.conventional ? b.scorers[0].goals - a.scorers[0].goals
+      : Number(b.conventional) - Number(a.conventional));
   function reset() {
     update({ manager: "", scorer: "", honour: "", sort: "" });
     setManager("");
@@ -69,7 +112,7 @@ export function Index({ rows }: { rows: IndexRow[] }) {
   ]).filter((p) => p.profile);
   return (
     <>
-      <div className="season-filters">
+      <div className="season-filters" id="season-tools" tabIndex={-1}>
         <label>
           Manager
           <select
@@ -106,6 +149,8 @@ export function Index({ rows }: { rows: IndexRow[] }) {
         </label>
         <label>
           Honour
+          <span className="honour-choice">
+          <span aria-hidden="true">{honour || "All campaigns"}</span>
           <select
             value={honour}
             onChange={(e) => {
@@ -118,6 +163,7 @@ export function Index({ rows }: { rows: IndexRow[] }) {
               <option key={h}>{h}</option>
             ))}
           </select>
+          </span>
         </label>
         <label>
           Sort seasons
@@ -139,6 +185,7 @@ export function Index({ rows }: { rows: IndexRow[] }) {
       <div className="season-filter-meta">
         <strong role="status">
           {matches.length} of {rows.length} seasons
+          {[managers.find(p => p.slug === manager)?.name, scorers.find(p => p.slug === scorer)?.name, honour, sort !== "Newest" && sort].filter(Boolean).map((label,i) => <span key={i}> · {label}</span>)}
         </strong>
         {profiles.map((p) => (
           <Link key={p.slug} href={"/looking-back/biographies/" + p.slug}>
@@ -159,6 +206,9 @@ export function Index({ rows }: { rows: IndexRow[] }) {
             <span>{seasonName(rows[0].id)}</span>
           </div>
         </>
+      )}
+      {sort === "Most goals" && matches.some(m => !m.conventional) && (
+        <p className="roles-note">Regional seasons follow in date order. Their scoring totals cover different competitions.</p>
       )}
       {manager && (
         <p className="roles-note">
@@ -183,18 +233,19 @@ export function Index({ rows }: { rows: IndexRow[] }) {
           <ol className="campaigns">
             {matches.map((row) => (
               <li key={row.id} id={row.id}>
-                <Link href={"/looking-back/seasons/" + row.id}>
+                <Link href={"/looking-back/seasons/" + row.id} prefetch={false}
+                  onNavigate={() => history.replaceState(history.state, "", location.pathname + location.search + "#" + row.id)}>
                   <h2>{seasonName(row.id)}</h2>
                   <span>
                     <small>{row.division}</small>
                     {row.finish}
                   </span>
                   <span>
-                    <small>Manager</small>
+                    <small>{row.secretary ? "Club official / secretary" : "Manager"}</small>
                     {row.managers.map((p) => p.name).join(" / ")}
                   </span>
                   <span>
-                    <small>{row.scorers.length > 1 ? "Top scorers" : "Top scorer"}</small>
+                    <small>{row.scorers.length > 1 ? "Top scorers" : "Top scorer"}{row.scoring && " · " + row.scoring}</small>
                     {row.scorers.map((p) => p.name + " · " + p.goals).join(" / ")}
                   </span>
                   <span aria-hidden="true">→</span>

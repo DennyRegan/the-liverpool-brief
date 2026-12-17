@@ -1,0 +1,244 @@
+{
+  "season": "1943-44",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "managerNote": "George Kay managed Liverpool. Third in both northern championships. Goals cover the wartime programme including the Lancashire Senior Cup.",
+  "league": {
+    "competitionId": "north-first-championship",
+    "position": 3,
+    "sourceIds": [
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "cyril-done",
+      "goals": 45,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "north-second-championship",
+      "kind": "other",
+      "result": "Third, 30 points from 21 games.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "league-war-cup",
+      "kind": "other",
+      "result": "Eleventh in northern qualifying. Beat Oldham Athletic 8–2 on aggregate and lost 4–3 to Manchester City.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Bolton Wanderers 6–3 over two legs in the final.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "lancashire-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "cyril-done",
+    "don-welsh",
+    "jack-balmer",
+    "robert-beattie",
+    "alf-hobson",
+    "jack-pilling",
+    "laurie-hughes"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "bryan-williams",
+        "club": "South Liverpool",
+        "deal": "free",
+        "note": "March 1944, initially amateur.",
+        "sourceIds": [
+          "bryan",
+          "ledger",
+          "club"
+        ]
+      }
+    ],
+    "out": []
+  },
+  "overview": [
+    "On the first Saturday in November Liverpool lost 3–1 at Chester. On the second they beat Chester 9–0 at Anfield. Southport came to Anfield on the third Saturday and lost by exactly the same score.",
+    "Cyril Done got seven of the first nine. Stan Palk and Robert Beattie scored the other two. A week later Done had to make do with one, Beattie and Don Welsh each scoring a hat-trick. Jackie Campbell and Berry Nieuwenhuys completed the nine. Welsh and Done were on the scoresheet again at Haig Avenue, where Jack Balmer added a third three minutes from time.",
+    "There had already been an afternoon at Goodison Park when Everton scored four and still finished two goals behind. Done had two in the first eight minutes and a third before half-time. He got his fourth in the second half and Welsh scored a minute later. Liverpool won the return 5–2, their sixth successive victory in the first of the winter’s two northern championships.",
+    "Manchester United took all four points off Liverpool in the following fortnight. A 4–3 defeat at Anfield was followed by a single-goal defeat in Manchester and then came the trip to Chester. Three Saturdays without a point cost Liverpool dear. They went unbeaten from the day Done scored his seven until the championship closed on Christmas Day.",
+    "In the last week of it Liverpool scored eleven against Tranmere Rovers. Beattie and Done each got three in a 9–2 win at Prenton Park. At Anfield on Christmas Day it took both Done’s goals to beat the same side 2–1. Liverpool finished third with 27 points from 18 games. Blackpool and Manchester United had 28 apiece.",
+    "Two days later Wrexham came to Anfield for the start of the League War Cup qualifying games. Liverpool won seven of the ten, enough to go through despite losing the last of them 6–0 at Chester. Jack Balmer had four by half-time against Oldham Athletic in the first knockout match. Liverpool took an 8–1 lead to Boundary Park and could afford to lose there. Against Manchester City they had only a 1–1 draw to bring back from Maine Road. City won 3–2 at Anfield.",
+    "It took three attempts in April to separate Liverpool and Everton in the Lancashire Senior Cup. Everton won 3–0 at Goodison on Easter Monday. Five days later Done scored once and Michael Hulligan twice to bring Liverpool level over the two games. Back at Anfield the following Saturday, Done scored three in a 4–2 win.",
+    "Liverpool beat Blackburn Rovers and took a 3–1 lead over Bolton Wanderers in the first leg of the final. The second northern championship had finished that day, with Liverpool third again. There was still a cup to collect at Burnden Park a week later. Welsh scored twice and Done once in a 3–2 win that gave Liverpool the Lancashire Senior Cup 6–3 on aggregate. Done had scored ten in the competition and 45 in his 36 wartime appearances."
+  ],
+  "events": [
+    {
+      "id": "match-1943-11-13",
+      "title": "Seven for Done",
+      "date": "1943-11-13",
+      "detail": "Cyril Done scored seven against Chester at Anfield.",
+      "personIds": [
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "north-first-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "game-12",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1943-11-20",
+      "title": "A second 9–0",
+      "date": "1943-11-20",
+      "detail": "Robert Beattie and Don Welsh each scored three against Southport.",
+      "personIds": [
+        "robert-beattie",
+        "don-welsh"
+      ],
+      "competitionIds": [
+        "north-first-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "game-13",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1944-05-13",
+      "title": "The cup at Burnden Park",
+      "date": "1944-05-13",
+      "detail": "Don Welsh scored twice and Cyril Done once as Liverpool beat Bolton 3–2.",
+      "personIds": [
+        "don-welsh",
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "lancashire-senior-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "game-40",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Games 1943-44",
+      "url": "https://www.lfchistory.net/season-archive/games/110",
+      "confidence": "high",
+      "claims": "Dates, venues, results and competition labels."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goalscorers 1943-44",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/110",
+      "confidence": "medium",
+      "claims": "Scoring within the published categories."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1943-44",
+      "url": "https://www.lfchistory.net/season-archive/appearances/110",
+      "confidence": "medium",
+      "claims": "Participation and guest player context."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1943-44",
+      "url": "https://www.lfchistory.net/season-archive/transfers/110",
+      "confidence": "medium",
+      "claims": "Recorded moves. Guest matches do not establish transfers."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · England 1943-44",
+      "url": "https://www.rsssf.org/tablese/eng44.html",
+      "confidence": "high",
+      "claims": "The separate standings and their scoring conventions."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Years of formal managerial appointments only."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-194344.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "bryan",
+      "label": "LFChistory · Bryan Williams",
+      "url": "https://www.lfchistory.net/players/886",
+      "confidence": "high",
+      "claims": "Arrival month, previous club and later professional status."
+    },
+    {
+      "id": "ledger",
+      "label": "LFChistory · Following ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/111",
+      "confidence": "medium",
+      "claims": "Free move, March 1944."
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Bryan Williams",
+      "url": "https://www.liverpoolfc.com/bryan-williams",
+      "confidence": "high",
+      "claims": "Former club and later professional status."
+    },
+    {
+      "id": "game-12",
+      "label": "LFChistory · Chester · 1943-11-13",
+      "url": "https://www.lfchistory.net/friendly-games/8747",
+      "confidence": "medium",
+      "claims": "Cyril Done scored seven against Chester at Anfield."
+    },
+    {
+      "id": "game-13",
+      "label": "LFChistory · Southport · 1943-11-20",
+      "url": "https://www.lfchistory.net/friendly-games/8847",
+      "confidence": "medium",
+      "claims": "Robert Beattie and Don Welsh each scored three against Southport."
+    },
+    {
+      "id": "game-40",
+      "label": "LFChistory · Bolton Wanderers · 1944-05-13",
+      "url": "https://www.lfchistory.net/friendly-games/8915",
+      "confidence": "medium",
+      "claims": "Don Welsh scored twice and Cyril Done once as Liverpool beat Bolton 3–2."
+    }
+  ],
+  "researchNotes": []
+}

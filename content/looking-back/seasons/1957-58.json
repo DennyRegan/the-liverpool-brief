@@ -1,0 +1,317 @@
+{
+  "season": "1957-58",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "phil-taylor"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 4,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "billy-liddell",
+      "goals": 23,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup quarter-final. Blackburn Rovers won 2–1 at Ewood Park after Liverpool had beaten Southend United in a replay, Northampton Town and Scunthorpe.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "billy-liddell",
+    "tony-rowley",
+    "jimmy-melia",
+    "dick-white",
+    "ronnie-moran",
+    "john-molyneux",
+    "alan-acourt",
+    "tommy-younger",
+    "johnny-wheeler",
+    "bobby-murdoch"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "tony-mcnamara",
+        "club": "Everton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "13 December 1957."
+      },
+      {
+        "personId": "jimmy-harrower",
+        "club": "Hibernian",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "3 January 1958."
+      }
+    ],
+    "out": [
+      {
+        "personId": "eric-anderson",
+        "club": "Barnsley",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "3 July 1957."
+      },
+      {
+        "personId": "john-evans",
+        "club": "Colchester United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "21 November 1957."
+      },
+      {
+        "personId": "keith-burkinshaw",
+        "club": "Workington",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "20 December 1957."
+      },
+      {
+        "personId": "tony-rowley",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "13 March 1958."
+      }
+    ]
+  },
+  "overview": [
+    "For two Saturdays running Liverpool went to Ewood Park. On the first, Billy Liddell scored a hat-trick and Liverpool came away with a point. On the second, with twelve minutes left, they were a goal up and on their way to an FA Cup semi-final. By the time they left Blackburn that afternoon they were out of the Cup.",
+    "The league game on 22 February had been goalless at half-time. Liddell put Liverpool in front in the first minute of the second half, Bryan Douglas and Royston Stephenson scored for Blackburn and Liddell equalised. Only five minutes of the half had gone. Peter Dobing put Rovers ahead again before Liddell got his third. A week later Bobby Murdoch gave Liverpool a lead they held until the 78th minute. Ron Clayton drew Blackburn level and three minutes later Ally MacLeod scored the winner.",
+    "It was Blackburn who would take the second promotion place, too. When the sides met at Anfield in November, Phil Taylor’s team had gone top of the Second Division by beating them 2–0. Liverpool were still there on Boxing Day, having beaten Grimsby Town 3–2 a day after losing to them 3–1. Two days later they went to Cardiff and lost 6–1.",
+    "Their first engagement of the new year was with Southend United, who had knocked Liverpool out of the FA Cup at Roots Hall the previous January. A 1–1 draw at Anfield meant going back there for a replay. John Molyneux scored in the first minute and put through his own goal just before half-time. Sammy McCrory then gave Southend the lead. Liverpool were still behind with eleven minutes left when Dick White equalised. Tony Rowley scored the winner two minutes later.",
+    "Liverpool beat Northampton Town 3–1 at Anfield in the fourth round and won by the only goal at Scunthorpe in the fifth, a week before Liddell’s hat-trick at Ewood Park. Rowley, who had scored 16 league goals as well as the winner at Southend, left for Tranmere Rovers in March. Only Liddell, with 23 in all competitions, scored more for Liverpool that season.",
+    "A 3–1 defeat at Bristol Rovers on 8 March left Liverpool third. Over the next six matches they dropped neither a point nor a place. They beat Lincoln City, Notts County, Ipswich Town, Swansea Town, Stoke City and Sheffield United, conceding just once. At the end of it all they were still third, with two games to play.",
+    "At Upton Park, Liddell gave Liverpool the lead against West Ham United. John Bond equalised in the second half. The following Saturday Jimmy Harrower put Liverpool ahead against Barnsley at Anfield and Johnny McCann replied a minute later. Both games finished 1–1.",
+    "Liverpool had lost only once in 21 league games at Anfield and won just five away. Four clubs finished within three points of one another. West Ham went up as champions with 57, Blackburn had 56 and Charlton Athletic 55. Six wins and two draws in the last eight games had left Liverpool fourth on 54."
+  ],
+  "events": [
+    {
+      "id": "match-1958-01-08",
+      "title": "A replay at Roots Hall",
+      "date": "1958-01-08",
+      "detail": "Dick White and Tony Rowley scored late in a 3–2 win over Southend United.",
+      "personIds": [
+        "dick-white",
+        "tony-rowley"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-28"
+      ]
+    },
+    {
+      "id": "match-1958-02-22",
+      "title": "Liddell’s three at Ewood Park",
+      "date": "1958-02-22",
+      "detail": "Billy Liddell scored all three Liverpool goals in a 3–3 draw.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-36"
+      ]
+    },
+    {
+      "id": "match-1958-03-01",
+      "title": "Blackburn win the return visit",
+      "date": "1958-03-01",
+      "detail": "Bobby Murdoch scored before Blackburn struck twice in the closing stages of the quarter-final.",
+      "personIds": [
+        "bobby-murdoch"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-37"
+      ]
+    },
+    {
+      "id": "match-1958-04-19",
+      "title": "A point at Upton Park",
+      "date": "1958-04-19",
+      "detail": "John Bond cancelled out Billy Liddell’s first-half goal.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-46"
+      ]
+    },
+    {
+      "id": "match-1958-04-26",
+      "title": "Barnsley draw at Anfield",
+      "date": "1958-04-26",
+      "detail": "Jimmy Harrower’s lead lasted a minute in the final league game.",
+      "personIds": [
+        "jimmy-harrower"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-47"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1957-58",
+      "url": "https://www.lfchistory.net/season-archive/games/58",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1957-58",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1958/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1957-58",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/58",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1957-58",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1958/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1957-58",
+      "url": "https://www.lfchistory.net/season-archive/appearances/58",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1957-58",
+      "url": "https://www.lfchistory.net/season-archive/league-table/58",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1957-58",
+      "url": "https://www.rsssf.org/engpaul/FLA/1957-58.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1957-58",
+      "url": "https://www.lfchistory.net/season-archive/transfers/58",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "previous-cup",
+      "label": "LFChistory · Southend United, January 1957",
+      "url": "https://www.lfchistory.net/games/4819",
+      "confidence": "high",
+      "claims": "Previous third-round defeat at Roots Hall."
+    },
+    {
+      "id": "game-28",
+      "label": "LFChistory · Southend United · 1958-01-08",
+      "url": "https://www.lfchistory.net/games/4821",
+      "confidence": "high",
+      "claims": "Dick White and Tony Rowley scored late in a 3–2 win over Southend United."
+    },
+    {
+      "id": "game-36",
+      "label": "LFChistory · Blackburn Rovers · 1958-02-22",
+      "url": "https://www.lfchistory.net/games/2825",
+      "confidence": "high",
+      "claims": "Billy Liddell scored all three Liverpool goals in a 3–3 draw."
+    },
+    {
+      "id": "game-37",
+      "label": "LFChistory · Blackburn Rovers · 1958-03-01",
+      "url": "https://www.lfchistory.net/games/4824",
+      "confidence": "high",
+      "claims": "Bobby Murdoch scored before Blackburn struck twice in the closing stages of the quarter-final."
+    },
+    {
+      "id": "game-46",
+      "label": "LFChistory · West Ham United · 1958-04-19",
+      "url": "https://www.lfchistory.net/games/2834",
+      "confidence": "high",
+      "claims": "John Bond cancelled out Billy Liddell’s first-half goal."
+    },
+    {
+      "id": "game-47",
+      "label": "LFChistory · Barnsley · 1958-04-26",
+      "url": "https://www.lfchistory.net/games/2835",
+      "confidence": "high",
+      "claims": "Jimmy Harrower’s lead lasted a minute in the final league game."
+    }
+  ],
+  "researchNotes": []
+}

@@ -1,0 +1,334 @@
+{
+  "season": "1952-53",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "don-welsh"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 17,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "billy-liddell",
+      "goals": 13,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup third round. Gateshead won 1–0 at Redheugh Park.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "billy-liddell",
+    "sammy-smyth",
+    "louis-bimpson",
+    "kevin-baron",
+    "jimmy-payne",
+    "phil-taylor",
+    "ray-lambert",
+    "alan-acourt",
+    "jack-smith"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "alan-acourt",
+        "club": "Prescot Celtic",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "24 Sept 1952."
+      },
+      {
+        "personId": "sammy-smyth",
+        "club": "Stoke City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "31 Dec 1952."
+      },
+      {
+        "personId": "louis-bimpson",
+        "club": "Burscough",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "28 Jan 1953."
+      }
+    ],
+    "out": [
+      {
+        "personId": "willie-fagan",
+        "club": "Weymouth",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "16 Jul 1952."
+      },
+      {
+        "personId": "jack-haigh",
+        "club": "Scunthorpe United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "1 Aug 1952."
+      },
+      {
+        "personId": "ken-brierley",
+        "club": "Oldham Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "2 Mar 1953."
+      },
+      {
+        "personId": "cyril-done",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 May 1952."
+      },
+      {
+        "personId": "joe-cadden",
+        "club": "Grimsby Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "30 Jun 1952."
+      }
+    ]
+  },
+  "overview": [
+    "For three months of the season Liverpool went without a league win. For much of September they had been top of the First Division. The distance between those two versions of Don Welsh’s side can be measured in the six weeks it took them to go from beating Newcastle United 5–3 at Anfield to losing there 5–1 to Arsenal.",
+    "Against Newcastle on 4 October, George Robledo scored in the eighth minute and Billy Liddell equalised in the ninth. Jack Smith got two, Kevin Baron and Bob Paisley one apiece. By the time Robledo scored again from the penalty spot in the last minute Liverpool had put five past Newcastle and were back at the head of the table.",
+    "They had already beaten Sheffield Wednesday home and away and won 2–0 at Manchester City. Those two away wins in the first week of September accounted for half the victories Liverpool would manage away from Anfield all season. Their next came at Middlesbrough on 7 February.",
+    "By then Welsh had made changes up front. Sammy Smyth arrived from Stoke City on the last day of December and Louis Bimpson joined from Burscough towards the end of January. Alan A’Court, signed from Prescot Celtic in September, also figured in the side that season. Between them the three newcomers scored twelve league goals over the course of the campaign.",
+    "Liverpool’s last win before Middlesbrough had been at home to Wolves on 1 November. Eleven league games followed without a victory and there was no second chance in the FA Cup. At Redheugh Park, Gateshead and Liverpool were still level with five minutes left when Ian Winters scored the only goal of the third-round tie.",
+    "At Ayresome Park it was Phil Taylor who made the difference. He supplied the passes for Liddell and Smyth to put Liverpool two up in the space of two minutes and, after Middlesbrough had pulled one back, scored the third himself. Liverpool won 3–2, beat West Bromwich Albion 3–0 at Anfield the following Saturday and completed the double over Newcastle with a 2–1 win at St James’ Park.",
+    "Easter brought three games in four days. Liverpool beat Cardiff City 2–1 at Anfield on Good Friday and were four down at Highbury the next afternoon before Bimpson and A’Court scored in quick succession. Arsenal won 5–3. On Easter Monday Cardiff put another four past Liverpool at Ninian Park without reply.",
+    "A draw against Derby County and defeats at Blackpool and Manchester United left Liverpool eighteenth with Chelsea to come to Anfield. Bill Jones put them ahead in the first half. Eight minutes from time Liddell set up Bimpson for the second, his third goal in eight games for the club.",
+    "That afternoon’s two points took Liverpool to 36. They finished seventeenth, two points above relegated Stoke City. Chelsea, beaten at Anfield, finished one point behind Liverpool. At the other end of the table Arsenal took the title on goal average from Preston North End. Liverpool had lost twice to Arsenal and drawn both games with Preston."
+  ],
+  "events": [
+    {
+      "id": "match-1952-10-04",
+      "title": "Five against Newcastle",
+      "date": "1952-10-04",
+      "detail": "Jack Smith scored twice in a 5–3 win at Anfield.",
+      "personIds": [
+        "jack-smith"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-11"
+      ]
+    },
+    {
+      "id": "match-1953-01-10",
+      "title": "A late goal at Gateshead",
+      "date": "1953-01-10",
+      "detail": "Ian Winters settled the tie with five minutes left.",
+      "personIds": [],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-25"
+      ]
+    },
+    {
+      "id": "match-1953-02-07",
+      "title": "A first win since November",
+      "date": "1953-02-07",
+      "detail": "Phil Taylor scored the third in a 3–2 win at Middlesbrough.",
+      "personIds": [
+        "phil-taylor"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-28"
+      ]
+    },
+    {
+      "id": "match-1953-04-04",
+      "title": "Eight goals at Highbury",
+      "date": "1953-04-04",
+      "detail": "Louis Bimpson and Alan A’Court scored two minutes apart as Arsenal won 5–3.",
+      "personIds": [
+        "louis-bimpson",
+        "alan-acourt"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-38"
+      ]
+    },
+    {
+      "id": "match-1953-04-25",
+      "title": "Chelsea at Anfield",
+      "date": "1953-04-25",
+      "detail": "Bill Jones and Louis Bimpson scored in a 2–0 win.",
+      "personIds": [
+        "bill-jones",
+        "louis-bimpson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-43"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1952-53",
+      "url": "https://www.lfchistory.net/season-archive/games/53",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1952-53",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1953/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1952-53",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/53",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1952-53",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1953/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1952-53",
+      "url": "https://www.lfchistory.net/season-archive/appearances/53",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1952-53",
+      "url": "https://www.lfchistory.net/season-archive/league-table/53",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1952-53",
+      "url": "https://www.rsssf.org/engpaul/FLA/1952-53.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1952-53",
+      "url": "https://www.lfchistory.net/season-archive/transfers/53",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "prior",
+      "label": "LFChistory · Previous transfer ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/52",
+      "confidence": "medium",
+      "claims": "Preparatory summer moves after the preceding campaign."
+    },
+    {
+      "id": "game-11",
+      "label": "LFChistory · Newcastle United · 1952-10-04",
+      "url": "https://www.lfchistory.net/games/2594",
+      "confidence": "high",
+      "claims": "Jack Smith scored twice in a 5–3 win at Anfield."
+    },
+    {
+      "id": "game-25",
+      "label": "LFChistory · Gateshead · 1953-01-10",
+      "url": "https://www.lfchistory.net/games/4808",
+      "confidence": "high",
+      "claims": "Ian Winters settled the tie with five minutes left."
+    },
+    {
+      "id": "game-28",
+      "label": "LFChistory · Middlesbrough · 1953-02-07",
+      "url": "https://www.lfchistory.net/games/2610",
+      "confidence": "high",
+      "claims": "Phil Taylor scored the third in a 3–2 win at Middlesbrough."
+    },
+    {
+      "id": "game-38",
+      "label": "LFChistory · Arsenal · 1953-04-04",
+      "url": "https://www.lfchistory.net/games/2620",
+      "confidence": "high",
+      "claims": "Louis Bimpson and Alan A’Court scored two minutes apart as Arsenal won 5–3."
+    },
+    {
+      "id": "game-43",
+      "label": "LFChistory · Chelsea · 1953-04-25",
+      "url": "https://www.lfchistory.net/games/2625",
+      "confidence": "high",
+      "claims": "Bill Jones and Louis Bimpson scored in a 2–0 win."
+    }
+  ],
+  "researchNotes": []
+}

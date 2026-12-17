@@ -1,0 +1,474 @@
+{
+  "season": "1912-13",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 12,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "arthur-metcalf",
+      "goals": 18,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round. Beat Bristol City and Woolwich Arsenal, drew with Newcastle United and lost the replay 1–0.",
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb",
+        "independent-4db62c87f0",
+        "independent-2f12784903"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Drew 0–0 with Preston North End and lost the replay 5–1.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "arthur-metcalf",
+    "jack-parkinson",
+    "tom-miller",
+    "arthur-goddard",
+    "bob-ferguson",
+    "ken-campbell",
+    "ephraim-longworth"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "bob-ferguson",
+        "club": "Third Lanark",
+        "deal": "permanent",
+        "note": "13 May 1912",
+        "sourceIds": [
+          "transfers",
+          "tr59"
+        ]
+      },
+      {
+        "personId": "arthur-metcalf",
+        "club": "Newcastle United",
+        "deal": "permanent",
+        "note": "24 May 1912",
+        "sourceIds": [
+          "transfers",
+          "tr60"
+        ]
+      },
+      {
+        "personId": "john-tosswill",
+        "club": "QPR",
+        "deal": "permanent",
+        "note": "Jun 1912",
+        "sourceIds": [
+          "transfers",
+          "tr61"
+        ]
+      },
+      {
+        "personId": "frank-grayer",
+        "club": "Southampton",
+        "deal": "permanent",
+        "note": "16 Jul 1912",
+        "sourceIds": [
+          "transfers",
+          "tr63"
+        ]
+      },
+      {
+        "personId": "sam-speakman",
+        "club": "Colne",
+        "deal": "permanent",
+        "note": "4 Sept 1912",
+        "sourceIds": [
+          "transfers",
+          "tr65"
+        ]
+      },
+      {
+        "personId": "jimmy-dawson",
+        "club": "Leith Athletic",
+        "deal": "permanent",
+        "note": "17 Dec 1912",
+        "sourceIds": [
+          "transfers",
+          "tr66"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "john-mcdonald",
+        "club": "Newcastle United",
+        "deal": "permanent",
+        "note": "11 May 1912",
+        "sourceIds": [
+          "transfers",
+          "tr67"
+        ]
+      },
+      {
+        "personId": "john-mcconnell",
+        "club": "Aberdeen",
+        "deal": "permanent",
+        "note": "28 May 1912",
+        "sourceIds": [
+          "transfers",
+          "tr68"
+        ]
+      },
+      {
+        "personId": "jimmy-harrop",
+        "club": "Aston Villa",
+        "deal": "permanent",
+        "note": "12 Jun 1912",
+        "sourceIds": [
+          "transfers",
+          "tr69"
+        ]
+      },
+      {
+        "personId": "sam-hardy",
+        "club": "Aston Villa",
+        "deal": "permanent",
+        "note": "13 Jun 1912",
+        "sourceIds": [
+          "transfers",
+          "tr70"
+        ]
+      },
+      {
+        "personId": "tom-chorlton",
+        "club": "Manchester United",
+        "deal": "permanent",
+        "note": "31 Aug 1912",
+        "sourceIds": [
+          "transfers",
+          "tr71"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool began 1912–13 by winning their first three league games. They lost the next six, conceding fourteen goals. The run ended with a 4–1 win over Blackburn Rovers at Anfield on 19 October. That reversal set the shape of Tom Watson’s season.",
+    "The manager had changed important parts of his team. Goalkeeper Sam Hardy left for Aston Villa in June, as did centre-half Jimmy Harrop, while Bob Ferguson came from Third Lanark and Arthur Metcalf from Newcastle United. Ken Campbell, who had displaced Hardy late in the previous campaign, played 37 of the 38 league matches. Ferguson appeared in all 42 league and FA Cup fixtures.",
+    "Liverpool beat Blackburn Rovers 4–1 at Anfield, lost at Derby, then beat Tottenham Hotspur 4–1 at home and won 4–3 at Middlesbrough. There was no lasting climb, though. Sunderland won 7–0 at Roker Park on 7 December, Charlie Buchan scoring five, and Liverpool reached Christmas in the bottom half.",
+    "Metcalf provided the most reliable return. He scored eighteen times in 32 league and Cup appearances, three more than anybody else in Liverpool’s league total and six ahead of Parkinson across the two national competitions. Tom Miller and Arthur Goddard each supplied eight. In the First Division Liverpool finished twelfth with 37 points from 38 games, winning sixteen, drawing five and losing seventeen. They scored 61 and conceded 71. Twelve of the wins came at Anfield; away from home they lost twelve and conceded 47.",
+    "The FA Cup offered a sharper run. Bristol City were beaten 3–0 at Anfield in the first round. At Woolwich Arsenal on 1 February, Metcalf scored three and Bill Lacey the other in a 4–1 win. Liverpool then drew 1–1 with Newcastle United at Anfield, Bill Lacey opening the scoring, but lost the replay 1–0 at St James’ Park. There was no national honour.",
+    "The season’s league extremes remained close together. Liverpool lost 1–0 at Tottenham on 8 March and 5–1 at Blackburn two days later, before beating Middlesbrough 4–2 at Anfield on 15 March. They lost 3–0 at Notts County the following Saturday. Those swings help explain why a side capable of sixteen wins remained in mid-table.",
+    "The brighter passage came earlier in the new year. Liverpool won five of seven league games between 4 January and 1 March. Parkinson scored twice in a 2–0 victory at Goodison Park on 8 February. The finish was less secure, with six defeats in the last nine games, but Bolton Wanderers were beaten 5–0 at Anfield on the final day. Metcalf opened the scoring, Parkinson completed a hat-trick and Goddard added the other. It was Liverpool’s largest win of the league season and took Parkinson to twelve goals in all competitions.",
+    "The Lancashire Senior Cup brought no consolation. Liverpool drew 0–0 with Preston North End before losing the replay 5–1. Watson therefore ended the campaign without a trophy, but with Ferguson established in defence, Campbell in goal and Metcalf immediately productive. The league position was ordinary. The Cup win at Woolwich, the derby win at Goodison and the five-goal win on the final day showed why the season was more uneven than simply poor, with its strongest afternoons separated by damaging collapses."
+  ],
+  "events": [
+    {
+      "id": "lfc-1912-09-04-john-tosswill",
+      "date": "1912-09-04",
+      "title": "The opening home win",
+      "detail": "John Tosswill and Tom Miller scored as Oldham Athletic were beaten 2–0.",
+      "personIds": [
+        "john-tosswill",
+        "tom-miller"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "paper"
+      ]
+    },
+    {
+      "id": "lfc-1912-12-07-seven-at-roker-park",
+      "date": "1912-12-07",
+      "title": "Seven at Roker Park",
+      "detail": "Sunderland won 7–0, with Charlie Buchan scoring five.",
+      "personIds": [],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m79"
+      ]
+    },
+    {
+      "id": "lfc-1913-02-01-arthur-metcalf",
+      "date": "1913-02-01",
+      "title": "Metcalf at Woolwich",
+      "detail": "Arthur Metcalf scored three in a 4–1 FA Cup win at Woolwich Arsenal.",
+      "personIds": [
+        "arthur-metcalf"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m89"
+      ]
+    },
+    {
+      "id": "lfc-1913-04-19-jack-parkinson",
+      "date": "1913-04-19",
+      "title": "Five against Bolton",
+      "detail": "Jack Parkinson scored three in Liverpool’s 5–0 closing win.",
+      "personIds": [
+        "jack-parkinson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m104"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1912-1913 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/82",
+      "claims": "Dates, venues, league positions after games, FA Cup rounds and county fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1913",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1913/",
+      "claims": "Independent national match list and results",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1912/13",
+      "url": "https://www.rsssf.org/engpaul/FLA/1912-13.html",
+      "claims": "Final First Division table and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1912-1913 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/82",
+      "claims": "Final standings, home and away figures, points and goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1912-1913 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/82",
+      "claims": "League and FA Cup appearances by player",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1912-1913 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/82",
+      "claims": "League and FA Cup goals by player",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1913",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1913/",
+      "claims": "Independent player appearance and goal comparison",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1912-1913 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/82",
+      "claims": "Season transfer ledger, direction, named club and date",
+      "confidence": "medium"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1912-13",
+      "url": "https://www.liverweb.org.uk/season_season-191213.html",
+      "claims": "Independent fixture and scorer comparison",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "Liverpool v Oldham Athletic 2-0 (League match: September 4, 1912) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1912/09/04/liverpool-v-oldham-athletic-2-0-league-match-september-4-1912/",
+      "claims": "Contemporary newspaper transcription for a featured match",
+      "confidence": "medium"
+    },
+    {
+      "id": "manager",
+      "label": "Tom Watson - Liverpool manager 1896–1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Managerial tenure and career",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of Tom Watson’s tenure",
+      "confidence": "high"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County winners and finalists, used only as a cross-check",
+      "confidence": "medium"
+    },
+    {
+      "id": "m79",
+      "label": "Sunderland 7-0 Liverpool, 1st Division, 7 December 1912 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3936",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "m89",
+      "label": "Woolwich Arsenal 1-4 Liverpool, FA Cup 2nd round, 1 February 1913 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4708",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "m104",
+      "label": "Liverpool 5-0 Bolton Wanderers, 1st Division, 19 April 1913 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3957",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "tr59",
+      "label": "Bob Ferguson - 103 appearances, 2 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/616",
+      "claims": "Career comparison for Bob Ferguson",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr60",
+      "label": "Arthur Metcalf - 63 appearances, 28 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/763",
+      "claims": "Career comparison for Arthur Metcalf",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr61",
+      "label": "John Tosswill - 11 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/869",
+      "claims": "Career comparison for John Tosswill",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr62",
+      "label": "Arthur Berry - 4 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/539",
+      "claims": "Career comparison for Arthur Berry",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr63",
+      "label": "Frank Grayer - 1 appearance for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/642",
+      "claims": "Career comparison for Frank Grayer",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr64",
+      "label": "Elisha Scott - 468 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/833",
+      "claims": "Career comparison for Elisha Scott",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr65",
+      "label": "Sam Speakman - 26 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/854",
+      "claims": "Career comparison for Sam Speakman",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr66",
+      "label": "Jimmy Dawson - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/597",
+      "claims": "Career comparison for Jimmy Dawson",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr67",
+      "label": "John McDonald - 81 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/738",
+      "claims": "Career comparison for John McDonald",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr68",
+      "label": "John McConnell - 53 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/735",
+      "claims": "Career comparison for John McConnell",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr69",
+      "label": "Jimmy Harrop - 139 appearances, 4 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/655",
+      "claims": "Career comparison for Jimmy Harrop",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr70",
+      "label": "Sam Hardy - 240 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/652",
+      "claims": "Career comparison for Sam Hardy",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr71",
+      "label": "Tom Chorlton - 121 appearances, 8 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/576",
+      "claims": "Career comparison for Tom Chorlton",
+      "confidence": "medium"
+    },
+    {
+      "id": "independent-4db62c87f0",
+      "label": "FA Cup third round at Anfield on 22 February 1913; Lacey scored first",
+      "url": "https://www.lfchistory.net/games/4709",
+      "confidence": "high",
+      "claims": "Independent review: FA Cup third round at Anfield on 22 February 1913; Lacey scored first."
+    },
+    {
+      "id": "independent-2f12784903",
+      "label": "FA Cup chronological results and historical round labels",
+      "url": "https://www.lfchistory.net/season-archive/list-games-by-type/2",
+      "confidence": "high",
+      "claims": "Independent review: FA Cup chronological results and historical round labels."
+    }
+  ],
+  "researchNotes": []
+}

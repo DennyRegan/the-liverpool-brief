@@ -1,0 +1,293 @@
+{
+  "season": "1944-45",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "managerNote": "George Kay’s Liverpool played two regional championships. The main placing is for the first only. Scoring totals cover the wartime match list, including guest players.",
+  "league": {
+    "competitionId": "north-first-championship",
+    "position": 16,
+    "sourceIds": [
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "don-welsh",
+      "goals": 26,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "north-second-championship",
+      "kind": "other",
+      "result": "Third with 35 points from 24 games.",
+      "sourceIds": [
+        "games",
+        "rsssf"
+      ]
+    },
+    {
+      "competitionId": "league-war-cup",
+      "kind": "other",
+      "result": "Eighth in the northern qualifying table. Beat Everton and Manchester City before losing 1–0 on aggregate to Chesterfield.",
+      "sourceIds": [
+        "games",
+        "rsssf"
+      ]
+    },
+    {
+      "competitionId": "liverpool-senior-cup",
+      "kind": "other",
+      "result": "Semi-final. Drew 2–2 at Goodison Park on 26 December and lost 3–1 at Anfield on 2 April (3–5 on aggregate, calculated from the two results).",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "independent-198102f1a6",
+        "independent-77f6b22dc0",
+        "independent-1cf3052ef1",
+        "independent-f071f3225f",
+        "independent-0dc2a98e13"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Southport 5–0 on 3 March in a fixture that also counted in the Northern Section. The match archive records that Liverpool subsequently withdrew.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "independent-198102f1a6",
+        "independent-0695cfbff8"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "don-welsh",
+    "phil-taylor",
+    "billy-liddell",
+    "laurie-hughes",
+    "joffre-gulliver",
+    "jack-pilling",
+    "alf-hobson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "alf-hobson",
+        "club": "Chester",
+        "deal": "free",
+        "note": "The register lists 1 January 1945. Earlier wartime appearances are separate.",
+        "sourceIds": [
+          "next"
+        ]
+      }
+    ],
+    "out": []
+  },
+  "overview": [
+    "Don Welsh was a guest in George Kay’s side when Southport came to Anfield on the last Saturday of 1944. By the time he got his first goal, eighteen minutes into the game, Liverpool had already scored three. Jackie Campbell had started it off and Billy Liddell had scored twice. The four goals had come in four successive minutes.",
+    "Welsh got another two before half-time and three more after it. Campbell scored again and Michael Hulligan got the other two in a 12–1 win. Five days earlier Liverpool had been to Haig Avenue and beaten Southport 4–1. In between they had fitted in a Boxing Day derby at Goodison Park, where the sides drew 2–2.",
+    "The second northern championship began on Christmas Day; the Boxing Day derby also counted as the first leg of the Liverpool Senior Cup semi-final. Liverpool had finished their first northern championship programme on 23 December with a 3–0 home win over Tranmere Rovers. They had won nine of their eighteen games and finished sixteenth on 21 points. Now there was a new table, a second set of fixtures and, running alongside them, qualification for the League War Cup.",
+    "Stockport County had been Liverpool’s first opponents back in August. Liverpool won 3–2 at Edgeley Park and 2–0 at Anfield. When the sides met again in January, Liverpool won by the same score at Stockport and this time scored four in the return. From 3 February to 2 April Liverpool played Everton five times in just over eight weeks, in three different competitions.",
+    "Everton won 4–1 at Goodison on 3 February and Liverpool won 3–1 at Anfield the following Saturday. Both sides made it through the qualifying table for the cup, Everton fourth and Liverpool eighth. On 24 March Liddell scored after eight minutes at Anfield in the first leg of their knockout tie. There was no further scoring that afternoon and Liverpool won by the same margin at Goodison a week later. Two days after that they met again at Anfield in the second leg of the Liverpool Senior Cup semi-final. Everton won 3–1, eliminating Liverpool 5–3 on aggregate after the Boxing Day draw.",
+    "Manchester City conceded three in each leg of the next War Cup tie. Against Chesterfield, Liverpool went through both games without scoring. The first finished goalless at Anfield and the only goal of the second went to Chesterfield.",
+    "Welsh finished with 26 goals in twenty appearances across the wartime programme. Phil Taylor scored seventeen and Liddell thirteen. They were part of a side that still had five fixtures to play in May. Liverpool beat Oldham Athletic twice, scoring seven at Boundary Park, put five past Preston North End and beat Blackpool 2–0.",
+    "The last trip was to Derby County, who won 1–0. Derby headed the second championship table on 41 points from 26 games. Everton had 37 from 27 and Liverpool finished third with 35 from 24. The same two clubs who had put one another out of cup competitions that spring finished two points apart, having played different numbers of matches."
+  ],
+  "events": [
+    {
+      "id": "match-1944-12-30",
+      "title": "Six for Welsh",
+      "date": "1944-12-30",
+      "detail": "Don Welsh scored six in a 12–1 win against Southport.",
+      "personIds": [
+        "don-welsh"
+      ],
+      "competitionIds": [
+        "north-second-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "game-21"
+      ]
+    },
+    {
+      "id": "match-1945-03-24",
+      "title": "Derby decided in eight minutes",
+      "date": "1945-03-24",
+      "detail": "Billy Liddell scored the only goal at Anfield.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "league-war-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "game-31"
+      ]
+    },
+    {
+      "id": "match-1945-04-07",
+      "title": "First leg against City",
+      "date": "1945-04-07",
+      "detail": "Liverpool won 3–0 at Anfield.",
+      "personIds": [],
+      "competitionIds": [
+        "league-war-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "game-34"
+      ]
+    },
+    {
+      "id": "match-1945-04-28",
+      "title": "Chesterfield progress",
+      "date": "1945-04-28",
+      "detail": "Liverpool lost 1–0 after a goalless first match.",
+      "personIds": [],
+      "competitionIds": [
+        "league-war-cup"
+      ],
+      "sourceIds": [
+        "games"
+      ]
+    },
+    {
+      "id": "match-1945-05-21",
+      "title": "The final fixture",
+      "date": "1945-05-21",
+      "detail": "Derby County beat Liverpool 1–0 at the Baseball Ground.",
+      "personIds": [],
+      "competitionIds": [
+        "north-second-championship"
+      ],
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Games 1944-45",
+      "url": "https://www.lfchistory.net/season-archive/games/111",
+      "confidence": "high",
+      "claims": "Dates, venues, results and competition labels."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goalscorers 1944-45",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/111",
+      "confidence": "medium",
+      "claims": "Scoring within the published categories."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1944-45",
+      "url": "https://www.lfchistory.net/season-archive/appearances/111",
+      "confidence": "medium",
+      "claims": "Participation and guest player context."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1944-45",
+      "url": "https://www.lfchistory.net/season-archive/transfers/111",
+      "confidence": "medium",
+      "claims": "Recorded moves. Guest matches do not establish transfers."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · England 1944-45",
+      "url": "https://www.rsssf.org/tablese/eng45.html",
+      "confidence": "high",
+      "claims": "The separate standings and their scoring conventions."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Years of formal managerial appointments only."
+    },
+    {
+      "id": "next",
+      "label": "LFChistory · 1945–46 ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/60",
+      "confidence": "medium",
+      "claims": "Earlier Hobson date."
+    },
+    {
+      "id": "game-21",
+      "label": "LFChistory · Southport · 1944-12-30",
+      "url": "https://www.lfchistory.net/friendly-games/8849",
+      "confidence": "medium",
+      "claims": "Don Welsh scored six in a 12–1 win against Southport."
+    },
+    {
+      "id": "game-31",
+      "label": "LFChistory · Everton · 1945-03-24",
+      "url": "https://www.lfchistory.net/friendly-games/8782",
+      "confidence": "medium",
+      "claims": "Billy Liddell scored the only goal at Anfield."
+    },
+    {
+      "id": "game-34",
+      "label": "LFChistory · Manchester City · 1945-04-07",
+      "url": "https://www.lfchistory.net/friendly-games/8798",
+      "confidence": "medium",
+      "claims": "Liverpool won 3–0 at Anfield."
+    },
+    {
+      "id": "independent-198102f1a6",
+      "label": "Wartime league and cup summary: several cup entries conflict with more detailed records",
+      "url": "https://www.lfchistory.net/articles/4487/page/2",
+      "confidence": "medium",
+      "claims": "Independent review: Wartime league and cup summary: several cup entries conflict with more detailed records."
+    },
+    {
+      "id": "independent-77f6b22dc0",
+      "label": "Contemporary December 1944 reporting: Boxing Day Goodison 2–2 in first leg of Senior Cup semi-final.",
+      "url": "https://www.bluecorrespondent.co.uk/December%201944.htm",
+      "confidence": "medium",
+      "claims": "Contemporary December 1944 reporting: Boxing Day Goodison 2–2 in first leg of Senior Cup semi-final."
+    },
+    {
+      "id": "independent-1cf3052ef1",
+      "label": "April 1945 contemporary report identifies second leg as semi-final, Everton 3–1 and final against Tranmere. Printed aggregate differs from component scores.",
+      "url": "https://www.bluecorrespondent.co.uk/April%201945.htm",
+      "confidence": "medium",
+      "claims": "April 1945 contemporary report identifies second leg as semi-final, Everton 3–1 and final against Tranmere. Printed aggregate differs from component scores."
+    },
+    {
+      "id": "independent-f071f3225f",
+      "label": "Detailed reserve / local cup match list corroborates the two semi-final legs.",
+      "url": "https://www.liverweb.org.uk/reserve_season_season-194445.html",
+      "confidence": "medium",
+      "claims": "Detailed reserve / local cup match list corroborates the two semi-final legs."
+    },
+    {
+      "id": "independent-0dc2a98e13",
+      "label": "Specialist match record gives 3–1 result, but misleadingly labels the fixture as final.",
+      "url": "https://lfchistory.net/friendly-games/8616",
+      "confidence": "medium",
+      "claims": "Specialist match record gives 3–1 result, but misleadingly labels the fixture as final."
+    },
+    {
+      "id": "independent-0695cfbff8",
+      "label": "3 March 1945 Southport 0–5 Liverpool, counted as league and Lancashire Senior Cup; match archive records subsequent Liverpool withdrawal.",
+      "url": "https://lfchistory.net/friendly-games/8999",
+      "confidence": "medium",
+      "claims": "3 March 1945 Southport 0–5 Liverpool, counted as league and Lancashire Senior Cup; match archive records subsequent Liverpool withdrawal."
+    }
+  ],
+  "researchNotes": []
+}

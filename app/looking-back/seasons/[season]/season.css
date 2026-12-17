@@ -39,3 +39,15 @@
   vertical-align: .15em;
 }
 .season-list li:target { border-inline-start: 3px solid var(--accent-dark); padding-left: .75rem; scroll-margin-top: 5rem; }
+
+.season-page .archive-cover { display:block; overflow-wrap:anywhere }
+.archive-cover header { max-width:65ch }
+.archive-cover .season-note { margin-bottom:14px }
+.season-page .season-nav { flex-wrap:wrap }
+@media(max-width:36rem) {
+  .season-page .season-nav a { letter-spacing:.025em }
+}
+
+.season-page .form-strip { min-width:0 }
+.season-page .form-strip p { flex-wrap:wrap; overflow-wrap:anywhere }
+.season-page .form-strip > div { position:relative; overflow-x:auto; padding-top:24px; margin-top:0 }

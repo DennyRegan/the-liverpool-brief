@@ -1,0 +1,327 @@
+{
+  "season": "1930-31",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 9,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "gordon-hodgson",
+      "goals": 36,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round. Birmingham won 2–0 at Anfield.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Winners. Beat Manchester United 4–0 at Anfield.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "lancashire-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "gordon-hodgson",
+    "jimmy-smith",
+    "archie-mcpherson",
+    "dave-wright",
+    "tommy-lucas"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "danny-mcrorie",
+        "club": "Morton",
+        "deal": "permanent",
+        "note": "22 Nov 1930",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "harry-barkas",
+        "club": "Gateshead",
+        "deal": "permanent",
+        "note": "30 Dec 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "ted-hancock",
+        "club": "Gainsborough Trinity",
+        "deal": "free",
+        "note": "3 Jan 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "albert-shears",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "note": "16 May 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "john-mcfarlane",
+        "club": "Halifax Town",
+        "deal": "permanent",
+        "note": "Jul 1930",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harry-race",
+        "club": "Manchester City",
+        "deal": "permanent",
+        "note": "1 Aug 1930",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "charlie-thompson",
+        "club": "Blackpool",
+        "deal": "permanent",
+        "note": "1 May 1931",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool suffered their heaviest league defeat of the season in the second game, losing 7–0 at West Ham United on the first Monday in September. They had to wait until the last Saturday of the campaign to get West Ham back to Anfield. This time Gordon Hodgson scored in the eleventh minute and again ten minutes from the end. The match doubled as a benefit for Hodgson, James Jackson and the goalkeeper Arthur Riley.",
+    "Those two goals took Hodgson to 36 in the First Division. Liverpool had scored 86, conceded 85 and won as many games as they lost. For a side capable of producing such extremes the final reckoning was remarkably even. George Patterson’s men finished ninth with 42 points from 42 matches.",
+    "It took them nine days to score seven themselves after the defeat in London. Bolton Wanderers came to Anfield on 10 September and lost 7–2. Archie McPherson, Dick Edmed and Hodgson got two apiece and Jimmy Smith the other. Huddersfield Town visited three days later and won 4–1.",
+    "Smith had begun with both goals against Blackburn Rovers on the opening afternoon. In October he got two more in a 4–0 win at Newcastle and all three at Blackpool. He ended the season with fourteen goals from 21 league appearances. McPherson, who played in every league game and the one FA Cup tie, reached double figures too.",
+    "There were afternoons when even five goals would bring nothing home. Liverpool went to Roker Park in December a week after beating Sheffield United 6–1. Fred Hopkin, Hodgson and Danny McRorie scored against Sunderland, and Smith added two more at the end. Sunderland had six. McRorie, signed from Morton in November, was playing his first few matches in a Liverpool shirt.",
+    "The next three matches away from Anfield produced just three goals for Liverpool, all of them at Blackburn on 27 December. That draw was their third in three days, following a goalless Christmas Day at Grimsby and a 1–1 draw with the same opponents at Anfield. Birmingham won 2–0 at Anfield in the third round of the FA Cup in January.",
+    "February belonged to two forwards. Dave Wright scored three against Newcastle and opened the scoring at Hillsborough the following Saturday. Jack Ball twice brought Sheffield Wednesday level, first at 1–1 and then at 2–2. Hodgson scored Liverpool’s last four, one from the penalty spot. Even at 4–2 Wednesday got back within a goal before Hodgson settled it.",
+    "At Leeds a week later Wright and Hodgson scored in a 2–1 win. McPherson got two against Blackpool and Hodgson another three. In four February Saturdays Liverpool had taken all eight points available and scored sixteen goals. Wright and Hodgson had supplied thirteen of them.",
+    "There was no league derby that season. Everton were winning the Second Division, although the clubs did meet at Anfield in October in the Lancashire Senior Cup. Liverpool beat them 5–0 and went on to beat Burnley and Preston North End. A week before the benefit match, Manchester United came to Anfield for the county final. Liverpool won 4–0, their first victory in any of the three meetings with United that April."
+  ],
+  "events": [
+    {
+      "id": "lfc-1930-09-10-archie-mcpherson",
+      "date": "1930-09-10",
+      "title": "Seven against Bolton",
+      "detail": "McPherson, Edmed and Hodgson each scored twice in a 7–2 win.",
+      "personIds": [
+        "archie-mcpherson",
+        "dick-edmed",
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1931-02-14-dave-wright",
+      "date": "1931-02-14",
+      "title": "Four at Hillsborough",
+      "detail": "Dave Wright opened the scoring and Gordon Hodgson added four against Sheffield Wednesday.",
+      "personIds": [
+        "dave-wright",
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "valentine"
+      ]
+    },
+    {
+      "id": "lfc-1931-05-02-gordon-hodgson",
+      "date": "1931-05-02",
+      "title": "The benefit match",
+      "detail": "West Ham were beaten 2–0 in a benefit for Jackson, Hodgson and Riley.",
+      "personIds": [
+        "gordon-hodgson",
+        "james-jackson",
+        "arthur-riley"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1930-1931 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/61",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1931",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1931/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1930/31",
+      "url": "https://www.rsssf.org/engpaul/FLA/1930-31.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1930-1931 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/61",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1930-1931 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/61",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1930-1931 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/61",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1931",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1931/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1930-1931 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/61",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Danny McRorie - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/761",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Harry Race - 43 appearances, 18 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/807",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Liverpool 2-0 West Ham United, 1st Division, 2 May 1931 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3087",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Sheffield Wednesday 3-5 Liverpool, 1st Division, 14 February 1931 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3074",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Second spell of George Patterson",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1930-31",
+      "url": "https://www.liverweb.org.uk/season_season-193031.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "hodgson",
+      "label": "LFC's 30-goal club: Gordon Hodgson - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/announcements/290694-lfc-s-30-goal-club-gordon-hodgson",
+      "claims": "Club retrospective on the two scoring totals",
+      "confidence": "high"
+    },
+    {
+      "id": "valentine",
+      "label": "Kop 10: Liverpool's Valentine's Day victories - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/news/kop-10-liverpools-valentines-day-victories-0",
+      "claims": "Club account of the Hillsborough win",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

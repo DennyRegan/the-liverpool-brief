@@ -87,7 +87,7 @@ export function getSeasonNames(root = process.cwd()): Record<string, string> {
 }
 
 /** Every season, newest first. A bad file, an unnamed ID or a missing related season fails the build. */
-export function getSeasons(root = process.cwd()): LookingBackSeason[] {
+export function getSeasonRecords(root = process.cwd()): LookingBackSeason[] {
   const directory = path.join(root, "content/looking-back/seasons");
   if (!fs.existsSync(directory)) return [];
   const seasons = fs.readdirSync(directory).filter(file => file.endsWith(".json")).map(file => {
@@ -114,8 +114,13 @@ export function getSeasons(root = process.cwd()): LookingBackSeason[] {
   return seasons;
 }
 
+/** The continuous series used by the record book, personal years and manager statistics. */
+export function getSeasons(root = process.cwd()) {
+  return getSeasonRecords(root).filter(s => s.season >= "1959-60");
+}
+
 export function getSeason(season: string, root = process.cwd()) {
-  return getSeasons(root).find(item => item.season === season);
+  return getSeasonRecords(root).find(item => item.season === season);
 }
 
 export function seasonLabel(season: string) { return season.replace("-", "–"); }
@@ -133,14 +138,14 @@ export function leagueSpan(oldest: string, newest: string) { return `${seasonLab
 
 /** The hub line: "67 seasons · 1959–60 to 2025–26" (empty when there are none). */
 export function getSeasonsSummary(root = process.cwd()) {
-  const seasons = getSeasons(root);
+  const seasons = getSeasonRecords(root);
   if (!seasons.length) return undefined;
   return { count: seasons.length, newest: seasons[0].season, oldest: seasons[seasons.length - 1].season };
 }
 
 /** Public links must wait for an actual season page, even when the year is known. */
 export function seasonLinks(id?: string) {
-  return id && getSeasons().some(s => s.season === id)
+  return id && getSeasonRecords().some(s => s.season === id)
     ? [{ href: SEASONS_PATH + "/" + id, label: seasonLabel(id) + " season" }]
     : [];
 }

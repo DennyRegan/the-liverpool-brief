@@ -1,0 +1,305 @@
+{
+  "season": "1951-52",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "don-welsh"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 11,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "billy-liddell",
+      "goals": 19,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup fifth round. Home wins over Workington and Wolverhampton Wanderers preceded a 2–0 defeat at Burnley.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "billy-liddell",
+    "kevin-baron",
+    "bob-paisley",
+    "bill-jones",
+    "jimmy-payne",
+    "ray-lambert",
+    "charlie-ashcroft",
+    "cyril-done"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "brian-jackson",
+        "club": "Leyton Orient",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "5 Nov 1951."
+      },
+      {
+        "personId": "mervyn-jones",
+        "club": "Bangor City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "30 Nov 1951."
+      }
+    ],
+    "out": [
+      {
+        "personId": "sam-shields",
+        "club": "Airdrieonians",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "27 Jul 1951."
+      },
+      {
+        "personId": "don-woan",
+        "club": "Leyton Orient",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "5 Nov 1951."
+      },
+      {
+        "personId": "tommy-mcleod",
+        "club": "Chesterfield",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "28 Jun 1951."
+      }
+    ]
+  },
+  "overview": [
+    "Between the second Saturday in February and the second Saturday in March, Liverpool played four league matches. They drew 1–1 at Derby, 1–1 at home to Charlton Athletic, 1–1 at Fulham and 1–1 at home to Middlesbrough. When they went to The Hawthorns the following week, Liverpool scored three. So did West Bromwich Albion.",
+    "By the end of Don Welsh’s first full season in charge Liverpool had drawn 19 of their 42 league games. At Anfield, where they won six and lost four, more than half the fixtures ended with the points shared. Arsenal had taken a point away in September, Manchester United in November and Chelsea and Blackpool within four days of one another at Christmas.",
+    "The two games with Arsenal were played a week apart and neither produced a goal. Against Tottenham Hotspur at White Hart Lane on 1 December, Billy Liddell scored twice in the first seventeen minutes. Bob Paisley supplied the pass for his second. Spurs were level by the hour through Les Bennett and Sonny Walters, leaving Liddell to settle the game from the penalty spot with his third.",
+    "It was one of six away wins for Liverpool, as many as they managed at home. They had already won at Chelsea and Stoke City and before the year was out they would win at Portsmouth and Huddersfield Town. Their only league victory away from Anfield in the second half of the season came on Good Friday.",
+    "Only two players reached double figures in all competitions. Payne scored ten, nine of them in the league. Liddell finished with 19 goals, all of them in the league. In the FA Cup he helped make the first two Liverpool scored. Workington held out at Anfield until the 76th minute of the third-round tie, when Jimmy Payne scored from Liddell’s pass. Against Wolves in the next round it took just five minutes for Liddell to find Paisley for the opening goal. Cyril Done added a second four minutes later and Jimmy Mullen’s reply came too late to save Wolves.",
+    "At Turf Moor in the fifth round it was Liverpool who fell behind almost immediately. Billy Morris scored in the second minute and Les Shannon added another just before half-time. Burnley won 2–0, the only game Liverpool lost in February.",
+    "The sequence of league draws finally ended when Newcastle United came to Anfield on 22 March and lost 3–0. A point at Bolton and a home win over Stoke followed. Then at Maine Road on Good Friday, Kevin Baron and Payne scored two minutes apart to put Liverpool fifth with four matches left.",
+    "The next afternoon they crossed Manchester to play United at Old Trafford and lost 4–0. City won the return game at Anfield on Easter Monday and Tottenham took a point there five days later. Liverpool finished at Deepdale with another 4–0 defeat. In a fortnight they had slipped from fifth to eleventh, having added just one point to the 42 they had taken by the time they left Maine Road."
+  ],
+  "events": [
+    {
+      "id": "match-1951-12-01",
+      "title": "Three for Liddell at White Hart Lane",
+      "date": "1951-12-01",
+      "detail": "Billy Liddell completed his hat-trick from the penalty spot.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-20"
+      ]
+    },
+    {
+      "id": "match-1952-01-12",
+      "title": "Workington at Anfield",
+      "date": "1952-01-12",
+      "detail": "Jimmy Payne scored the only goal of the third-round tie.",
+      "personIds": [
+        "jimmy-payne"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-28"
+      ]
+    },
+    {
+      "id": "match-1952-02-02",
+      "title": "Two inside nine minutes",
+      "date": "1952-02-02",
+      "detail": "Bob Paisley and Cyril Done scored early against Wolves.",
+      "personIds": [
+        "bob-paisley",
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-31"
+      ]
+    },
+    {
+      "id": "match-1952-02-23",
+      "title": "Burnley end the cup run",
+      "date": "1952-02-23",
+      "detail": "Billy Morris and Les Shannon scored in the first half.",
+      "personIds": [],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-34"
+      ]
+    },
+    {
+      "id": "match-1952-04-11",
+      "title": "Two minutes at Maine Road",
+      "date": "1952-04-11",
+      "detail": "Kevin Baron and Jimmy Payne scored in quick succession against Manchester City.",
+      "personIds": [
+        "kevin-baron",
+        "jimmy-payne"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-41"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1951-52",
+      "url": "https://www.lfchistory.net/season-archive/games/52",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1951-52",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1952/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1951-52",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/52",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1951-52",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1952/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1951-52",
+      "url": "https://www.lfchistory.net/season-archive/appearances/52",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1951-52",
+      "url": "https://www.lfchistory.net/season-archive/league-table/52",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1951-52",
+      "url": "https://www.rsssf.org/engpaul/FLA/1951-52.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1951-52",
+      "url": "https://www.lfchistory.net/season-archive/transfers/52",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "prior",
+      "label": "LFChistory · Previous transfer ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/51",
+      "confidence": "medium",
+      "claims": "Preparatory summer moves after the preceding campaign."
+    },
+    {
+      "id": "game-20",
+      "label": "LFChistory · Tottenham Hotspur · 1951-12-01",
+      "url": "https://www.lfchistory.net/games/2561",
+      "confidence": "high",
+      "claims": "Billy Liddell completed his hat-trick from the penalty spot."
+    },
+    {
+      "id": "game-28",
+      "label": "LFChistory · Workington · 1952-01-12",
+      "url": "https://www.lfchistory.net/games/4805",
+      "confidence": "high",
+      "claims": "Jimmy Payne scored the only goal of the third-round tie."
+    },
+    {
+      "id": "game-31",
+      "label": "LFChistory · Wolverhampton · 1952-02-02",
+      "url": "https://www.lfchistory.net/games/4806",
+      "confidence": "high",
+      "claims": "Bob Paisley and Cyril Done scored early against Wolves."
+    },
+    {
+      "id": "game-34",
+      "label": "LFChistory · Burnley · 1952-02-23",
+      "url": "https://www.lfchistory.net/games/4807",
+      "confidence": "high",
+      "claims": "Billy Morris and Les Shannon scored in the first half."
+    },
+    {
+      "id": "game-41",
+      "label": "LFChistory · Manchester City · 1952-04-11",
+      "url": "https://www.lfchistory.net/games/2579",
+      "confidence": "high",
+      "claims": "Kevin Baron and Jimmy Payne scored in quick succession against Manchester City."
+    }
+  ],
+  "researchNotes": []
+}

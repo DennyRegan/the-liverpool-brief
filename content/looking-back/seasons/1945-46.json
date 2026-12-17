@@ -1,0 +1,310 @@
+{
+  "season": "1945-46",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "managerNote": "George Kay managed Liverpool. The league placing is regional. Only the FA Cup counted towards the official senior scoring record. Willie Fagan led that competition with three.",
+  "league": {
+    "competitionId": "football-league-north",
+    "position": 11,
+    "sourceIds": [
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "willie-fagan",
+      "goals": 3,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Beat Chester 4–1 on aggregate and lost 5–2 to Bolton Wanderers in round four. Both rounds were played over two legs.",
+      "sourceIds": [
+        "games",
+        "rsssf"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Everton and Bolton Wanderers before losing 3–2 at Burnley.",
+      "sourceIds": [
+        "games",
+        "rsssf"
+      ]
+    },
+    {
+      "competitionId": "liverpool-senior-cup",
+      "kind": "other",
+      "result": "Beat Southport 2–0 and Everton 3–1 at Goodison Park in the final.",
+      "sourceIds": [
+        "games",
+        "rsssf"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "liverpool-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "willie-fagan",
+    "billy-liddell",
+    "bob-paisley",
+    "jack-balmer",
+    "berry-nieuwenhuys",
+    "bob-priday",
+    "phil-taylor",
+    "laurie-hughes"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "frank-christie",
+        "club": "St Johnstone Young Men's Club",
+        "deal": "free",
+        "note": "July 1945.",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "bob-priday",
+        "club": "Cape Town City",
+        "deal": "permanent",
+        "note": "Signed from Cape Town City on 28 November 1945; fee not established.",
+        "sourceIds": [
+          "transfers",
+          "independent-fa87484314"
+        ]
+      },
+      {
+        "personId": "bill-shepherd",
+        "club": "Elm Park",
+        "deal": "free",
+        "note": "December 1945.",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "billy-watkinson",
+        "club": "Prescot Cables",
+        "deal": "free",
+        "note": "February 1946.",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "cyril-sidlow",
+        "club": "Wolverhampton Wanderers",
+        "deal": "permanent",
+        "note": "21 February 1946.",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "frank-christie",
+        "club": "Forfar Athletic",
+        "deal": "free",
+        "note": "22 May 1946, after the last match.",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "alf-hobson",
+        "club": "South Liverpool",
+        "deal": "permanent",
+        "note": "30 May 1946, after the last match.",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Billy Liddell had already scored against Everton by the time he made his official Liverpool debut. In the wartime game at Anfield on 24 March 1945 he had scored the only goal after eight minutes. It was another nine months before a goal of his could go into the record alongside those of Liverpool’s pre-war forwards.",
+    "The FA Cup returned before the First Division. On 5 January 1946 George Kay took Liverpool to Sealand Road to play Chester in the third round. Liddell and Bob Paisley both made their official debuts that afternoon. Half an hour into the game Bob Priday supplied the ball for Liddell to open the scoring. Four minutes from the end Liddell made the second for Willie Fagan.",
+    "Winning at Chester meant coming back to Anfield to play them again on the Wednesday. The early rounds of the competition were being decided over two legs and Fagan had added another goal to Liverpool’s lead within three minutes of the start. He got his second before half-time and Chester’s late reply left Liverpool through by four goals to one.",
+    "The consequences of that arrangement were rather different in the fourth round. At Burnden Park two goals from Nat Lofthouse and one from Ray Westwood put Bolton Wanderers three up by half-time. Westwood completed his hat-trick within a quarter of an hour of the restart. When Jack Balmer scored five minutes into the second leg at Anfield, Liverpool still needed another four just to draw level. Berry Nieuwenhuys got one of them and Liverpool went out despite winning three of their four FA Cup games.",
+    "Those four games account for the whole of Liverpool’s official first-team programme that season. Paisley played in all four, Liddell in two. Fagan’s three goals against Chester made him Liverpool’s leading scorer in the competition. Alongside them ran a regional league programme of 42 matches, beginning with a 3–1 win at Burnley in August and ending with another trip to Bolton in April.",
+    "Liverpool took nine goals off Blackburn Rovers without reply on successive Saturdays in September. In October they lost twice to Manchester City, the second time 5–0 at Anfield. Manchester United won by the same score there in February. The two men who scored at Chester, Fagan and Liddell, finished level on seventeen goals apiece in League North. Liverpool came eleventh with 43 points, twelve behind second-placed Everton.",
+    "There were two more competitions in which the neighbours met. In the Lancashire Senior Cup they drew 3–3 at Goodison Park in September and 1–1 at Anfield a week later. It was February before Liverpool beat Everton 4–0. They went on to beat Bolton before losing at Burnley.",
+    "On 1 May the sides met again at Goodison in the final of the Liverpool Senior Cup. Liverpool had beaten Southport in April and had finished their regional league fixtures just two days earlier. They won 3–1, ending a season that had begun in August with a trophy at the ground of the team who had finished nine places above them."
+  ],
+  "events": [
+    {
+      "id": "match-1946-01-09",
+      "title": "Fagan scores twice",
+      "date": "1946-01-09",
+      "detail": "Two first-half goals gave Willie Fagan three across the tie.",
+      "personIds": [
+        "willie-fagan"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "game-102"
+      ]
+    },
+    {
+      "id": "match-1946-01-26",
+      "title": "Five at Burnden Park",
+      "date": "1946-01-26",
+      "detail": "Nat Lofthouse scored twice and Ray Westwood three times.",
+      "personIds": [],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "game-103"
+      ]
+    },
+    {
+      "id": "match-1946-01-30",
+      "title": "A win and an exit",
+      "date": "1946-01-30",
+      "detail": "Liverpool won 2–0 but lost 5–2 on aggregate.",
+      "personIds": [
+        "jack-balmer",
+        "berry-nieuwenhuys"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "game-104"
+      ]
+    },
+    {
+      "id": "match-1946-05-01",
+      "title": "The Liverpool Senior Cup",
+      "date": "1946-05-01",
+      "detail": "Liverpool won the final 3–1 at Goodison Park.",
+      "personIds": [],
+      "competitionIds": [
+        "liverpool-senior-cup"
+      ],
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Games 1945-46",
+      "url": "https://www.lfchistory.net/season-archive/games/60",
+      "confidence": "high",
+      "claims": "Dates, venues, results and competition labels."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goalscorers 1945-46",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/60",
+      "confidence": "medium",
+      "claims": "Scoring within the published categories."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1945-46",
+      "url": "https://www.lfchistory.net/season-archive/appearances/60",
+      "confidence": "medium",
+      "claims": "Participation and guest player context."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1945-46",
+      "url": "https://www.lfchistory.net/season-archive/transfers/60",
+      "confidence": "medium",
+      "claims": "Recorded moves. Guest matches do not establish transfers."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · England 1945-46",
+      "url": "https://www.rsssf.org/tablese/eng46.html",
+      "confidence": "high",
+      "claims": "The separate standings and their scoring conventions."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Years of formal managerial appointments only."
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Billy Liddell",
+      "url": "https://www.liverpoolfc.com/news/first-team/286764-1-billy-liddell",
+      "confidence": "high",
+      "claims": "Official debuts at Chester."
+    },
+    {
+      "id": "echo",
+      "label": "Liverpool Echo · 2 May 1946, reproduced by Play Up, Liverpool",
+      "url": "https://playupliverpool.com/1946/05/01/everton-v-liverpool-1-3-liverpool-cup-final-may-1-1946/",
+      "confidence": "medium",
+      "claims": "Goodison final and presentation."
+    },
+    {
+      "id": "derby",
+      "label": "LFChistory · 24 March 1945",
+      "url": "https://www.lfchistory.net/friendly-games/8782",
+      "confidence": "high",
+      "claims": "Earlier wartime derby goal."
+    },
+    {
+      "id": "game-101",
+      "label": "LFChistory · Chester · 1946-01-05",
+      "url": "https://www.lfchistory.net/games/4781",
+      "confidence": "medium",
+      "claims": "Billy Liddell scored in a 2–0 win alongside fellow debutant Bob Paisley."
+    },
+    {
+      "id": "game-102",
+      "label": "LFChistory · Chester · 1946-01-09",
+      "url": "https://www.lfchistory.net/games/4782",
+      "confidence": "medium",
+      "claims": "Two first-half goals gave Willie Fagan three across the tie."
+    },
+    {
+      "id": "game-103",
+      "label": "LFChistory · Bolton Wanderers · 1946-01-26",
+      "url": "https://www.lfchistory.net/games/4783",
+      "confidence": "medium",
+      "claims": "Nat Lofthouse scored twice and Ray Westwood three times."
+    },
+    {
+      "id": "game-104",
+      "label": "LFChistory · Bolton Wanderers · 1946-01-30",
+      "url": "https://www.lfchistory.net/games/4784",
+      "confidence": "medium",
+      "claims": "Liverpool won 2–0 but lost 5–2 on aggregate."
+    },
+    {
+      "id": "independent-fa87484314",
+      "label": "Bob Priday player profile gives signing 28 November 1945 from Cape Town City.",
+      "url": "https://www.lfchistory.net/players/805",
+      "confidence": "medium",
+      "claims": "Bob Priday player profile gives signing 28 November 1945 from Cape Town City."
+    }
+  ],
+  "researchNotes": []
+}

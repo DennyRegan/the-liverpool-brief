@@ -1,0 +1,334 @@
+{
+  "season": "1956-57",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "phil-taylor"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 3,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "billy-liddell",
+      "goals": 21,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup third round. Southend United won 2–1 at Roots Hall.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "ronnie-moran",
+    "billy-liddell",
+    "laurie-hughes",
+    "tommy-younger",
+    "john-molyneux",
+    "alan-acourt",
+    "johnny-wheeler",
+    "alan-arnell"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "tommy-younger",
+        "club": "Hibernian",
+        "deal": "permanent",
+        "sourceIds": [
+          "younger",
+          "taylor"
+        ],
+        "note": "Joined on 7 June and made his debut on 18 August 1956."
+      },
+      {
+        "personId": "johnny-wheeler",
+        "club": "Bolton Wanderers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers",
+          "taylor"
+        ],
+        "note": "7 September 1956."
+      }
+    ],
+    "out": [
+      {
+        "personId": "dave-underwood",
+        "club": "Watford",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "19 July 1956."
+      },
+      {
+        "personId": "alex-south",
+        "club": "Halifax Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers",
+          "south"
+        ],
+        "note": "11 October 1956."
+      },
+      {
+        "personId": "fred-perry",
+        "club": "Sittingbourne",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "January 1957."
+      },
+      {
+        "personId": "john-price",
+        "club": "Aston Villa",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "March 1957."
+      }
+    ]
+  },
+  "overview": [
+    "On Good Friday Liverpool put four past Bristol Rovers at Anfield. The next afternoon they had Nottingham Forest there, with the chance to take two points off the side who would eventually go up at their expense. Forest scored first. Four minutes before half-time Ronnie Moran supplied the ball for Billy Liddell to equalise and a minute later Liddell set up Alan A’Court. Tony Rowley made it 3–1 early in the second half.",
+    "By Easter Monday Liverpool were down in Bristol for the return game with Rovers. This time neither side scored. It was the tenth draw away from home for Phil Taylor’s side, and by the end of the season the difference between Forest in second place and Liverpool in third would be a single point.",
+    "Taylor had taken over from Don Welsh in May. One of his first signings was Tommy Younger, the Scotland goalkeeper from Hibernian. Younger made his debut at Anfield on 18 August against Huddersfield Town. His opposite number had to pick the ball out of the net twice, both times after goals from Liddell, but Huddersfield had already scored three by the time Liddell got his second from the penalty spot.",
+    "In September Taylor went to Bolton Wanderers for Johnny Wheeler. Against Lincoln City in November, Wheeler and Alan Arnell scored twice each in a 4–0 win. Both men finished with ten league goals, as did A’Court. Liddell scored 21 in 41 league appearances. Moran was the only ever-present, playing in all 42 league games as well as the solitary FA Cup tie.",
+    "At the end of October Liverpool had been fourteenth, beaten 4–1 at Barnsley. They were still ninth after losing at Forest on 8 December. In the fortnight that followed they won 3–0 at Huddersfield and beat Bury 2–0 at Anfield. Then came two games against Leyton Orient in as many days, a single goal separating the sides at Anfield on Christmas Day before Liverpool scored four without reply in London on Boxing Day. A goalless draw at Grimsby left them third going into the new year.",
+    "Liverpool had gone five successive matches without conceding a goal. In their first game of 1957, at Roots Hall, that run lasted just four minutes. Jim Duthie gave Southend United the lead in the third round of the FA Cup. Wheeler equalised shortly after half-time but Jimmy Thomson scored with eight minutes left. By early February, following successive league defeats by Stoke City, Middlesbrough and Leicester City, Liverpool were back in ninth.",
+    "Four wins in March helped put them within reach of Forest again. After the three Easter fixtures there were two more games at Anfield. Liverpool beat West Ham United 1–0 and on 1 May Rowley and Liddell scored in a 2–1 win over Bristol City. Liverpool had taken nine points from the last ten available. Leicester won the Second Division with 61 points, Forest had 54 and Liverpool 53. Of the eleven draws on Liverpool’s record, only the 3–3 against Notts County in August had come at Anfield."
+  ],
+  "events": [
+    {
+      "id": "match-1956-08-18",
+      "title": "Taylor’s first league match",
+      "date": "1956-08-18",
+      "detail": "Huddersfield Town won 3–2 despite two goals from Billy Liddell.",
+      "personIds": [
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-1"
+      ]
+    },
+    {
+      "id": "match-1956-11-17",
+      "title": "Two goals each",
+      "date": "1956-11-17",
+      "detail": "Alan Arnell and Johnny Wheeler shared the goals against Lincoln City.",
+      "personIds": [
+        "alan-arnell",
+        "johnny-wheeler"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-17"
+      ]
+    },
+    {
+      "id": "match-1957-01-05",
+      "title": "Southend win at Roots Hall",
+      "date": "1957-01-05",
+      "detail": "Johnny Wheeler equalised before Jimmy Thomson scored the winner for Southend.",
+      "personIds": [
+        "johnny-wheeler"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-26"
+      ]
+    },
+    {
+      "id": "match-1957-04-20",
+      "title": "Two goals in two minutes",
+      "date": "1957-04-20",
+      "detail": "Billy Liddell and Alan A’Court turned the game against Nottingham Forest before half-time.",
+      "personIds": [
+        "billy-liddell",
+        "alan-acourt"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-40"
+      ]
+    },
+    {
+      "id": "match-1957-05-01",
+      "title": "Third place",
+      "date": "1957-05-01",
+      "detail": "Tony Rowley and Billy Liddell scored in the last game against Bristol City.",
+      "personIds": [
+        "tony-rowley",
+        "billy-liddell"
+      ],
+      "competitionIds": [
+        "second-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-43"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1956-57",
+      "url": "https://www.lfchistory.net/season-archive/games/57",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1956-57",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1957/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1956-57",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/57",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1956-57",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1957/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1956-57",
+      "url": "https://www.lfchistory.net/season-archive/appearances/57",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1956-57",
+      "url": "https://www.lfchistory.net/season-archive/league-table/57",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1956-57",
+      "url": "https://www.rsssf.org/engpaul/FLA/1956-57.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1956-57",
+      "url": "https://www.lfchistory.net/season-archive/transfers/57",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "younger",
+      "label": "LFChistory · Tommy Younger",
+      "url": "https://lfchistory.net/players/894",
+      "confidence": "high",
+      "claims": "Arrival on 7 June and debut on 18 August 1956."
+    },
+    {
+      "id": "taylor",
+      "label": "LFChistory · Phil Taylor",
+      "url": "https://www.lfchistory.net/managers/8",
+      "confidence": "high",
+      "claims": "Start date, first match, Younger and Wheeler."
+    },
+    {
+      "id": "south",
+      "label": "LFChistory · Alex South",
+      "url": "https://www.lfchistory.net/players/852",
+      "confidence": "high",
+      "claims": "Halifax move in October 1956."
+    },
+    {
+      "id": "game-1",
+      "label": "LFChistory · Huddersfield Town · 1956-08-18",
+      "url": "https://www.lfchistory.net/games/2752",
+      "confidence": "high",
+      "claims": "Huddersfield Town won 3–2 despite two goals from Billy Liddell."
+    },
+    {
+      "id": "game-17",
+      "label": "LFChistory · Lincoln City · 1956-11-17",
+      "url": "https://www.lfchistory.net/games/2768",
+      "confidence": "high",
+      "claims": "Alan Arnell and Johnny Wheeler shared the goals against Lincoln City."
+    },
+    {
+      "id": "game-26",
+      "label": "LFChistory · Southend United · 1957-01-05",
+      "url": "https://www.lfchistory.net/games/4819",
+      "confidence": "high",
+      "claims": "Johnny Wheeler equalised before Jimmy Thomson scored the winner for Southend."
+    },
+    {
+      "id": "game-40",
+      "label": "LFChistory · Nottingham Forest · 1957-04-20",
+      "url": "https://www.lfchistory.net/games/2790",
+      "confidence": "high",
+      "claims": "Billy Liddell and Alan A’Court turned the game against Nottingham Forest before half-time."
+    },
+    {
+      "id": "game-43",
+      "label": "LFChistory · Bristol City · 1957-05-01",
+      "url": "https://www.lfchistory.net/games/2793",
+      "confidence": "high",
+      "claims": "Tony Rowley and Billy Liddell scored in the last game against Bristol City."
+    }
+  ],
+  "researchNotes": [],
+  "managerNote": "Phil Taylor took charge in May 1956 and managed his first league match on 18 August."
+}

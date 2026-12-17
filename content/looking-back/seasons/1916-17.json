@@ -1,0 +1,259 @@
+{
+  "season": "1916-17",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "trophyIds": [
+    "lancashire-section-principal-tournament"
+  ],
+  "transfers": {
+    "in": [],
+    "out": []
+  },
+  "overview": [
+    "When Harry Lewis scored at Blackpool on 14 October, Liverpool had gone two whole matches without a goal. They had managed just three in the five games before their visit to the seaside. Yet the single goal Lewis got after a succession of corners was enough to carry them through to the middle of October unbeaten.",
+    "The Liverpool Echo’s report picked out the three men at the other end of the pitch. Ted Taylor was in goal, with Ephraim Longworth and Tommy Lucas in front of him. Between them they had just seen off the Blackpool forwards. The last time anybody had scored against Liverpool in the Lancashire Section was on 2 September, when Bolton Wanderers got one at Anfield on the opening day.",
+    "It was the second season of regional football during the war. Blackburn Rovers and Port Vale had joined the principal tournament, bringing the programme up to thirty matches. Liverpool had already been to Vale and come away with a point. They drew a blank against Burnley and Manchester United too. In between, Fred Pagnam supplied both goals against Oldham Athletic and the winner at Preston.",
+    "Once Stockport County broke the run of six clean sheets, Liverpool had to find other ways of winning. They beat Stockport 3–1 at Anfield and needed four goals to take both points at Bury the following Saturday. Pagnam got two of the four. Arthur Metcalf scored twice at Southport, twice more when Blackburn came to Anfield and once at Manchester City. On 2 December he and Tom Bennett gave Liverpool the goals that beat Everton 2–1.",
+    "It took until the fifteenth game for a side to beat them. Bennett scored twice at Rochdale but Liverpool went down 3–2. In the next match, two days before Christmas, he had a hat-trick by the half-hour against Port Vale. He added a fourth after the interval and Donald McKinlay got the other in a 5–1 win.",
+    "Three Liverpool fixtures in Christmas week belonged to three different programmes. The match at Goodison Park on Christmas Day was a friendly. The home defeat by Southport Central on Boxing Day counted towards the subsidiary competition. On 30 December it was back to the principal tournament and a goal from Bennett won the game at Oldham.",
+    "Only Stoke and Bolton beat Liverpool in the second half of the principal competition. Stockport, their nearest challengers, took a point off them in February but finished three behind. Liverpool won the Lancashire Section with 46 points, having taken 19 wins and eight draws from their thirty games. Bennett’s seventeen goals made him their leading scorer in the competition.",
+    "There was little in the subsidiary table to suggest how emphatically Liverpool could win a game. They finished third in a group of four and failed to score in four of their six matches. All thirteen of their goals came in the space of six days in April. On Easter Monday Pagnam and McKinlay each scored three in a 7–0 win at Southport. On Saturday Lewis and Bennett got two apiece as Stockport went down 6–0 at Anfield. The following Saturday, on the same ground, Everton beat Liverpool by five goals to nil."
+  ],
+  "events": [
+    {
+      "id": "lfc-1916-10-14-harry-lewis",
+      "date": "1916-10-14",
+      "title": "Six clean sheets",
+      "detail": "Harry Lewis scored the only goal at Blackpool as Liverpool kept a sixth successive clean sheet.",
+      "personIds": [
+        "harry-lewis"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m67",
+        "paper"
+      ]
+    },
+    {
+      "id": "lfc-1916-12-23-tom-bennett",
+      "date": "1916-12-23",
+      "title": "Port Vale at Anfield",
+      "detail": "Tom Bennett scored four of Liverpool’s five against Port Vale.",
+      "personIds": [
+        "tom-bennett"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m76"
+      ]
+    },
+    {
+      "id": "lfc-1917-04-09-fred-pagnam",
+      "date": "1917-04-09",
+      "title": "Two hat-tricks at Southport",
+      "detail": "Fred Pagnam and Donald McKinlay scored three apiece.",
+      "personIds": [
+        "fred-pagnam",
+        "donald-mckinlay"
+      ],
+      "competitionIds": [
+        "lancashire-section-subsidiary-competition"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m93"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1916-1917 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/106",
+      "claims": "Regional programme and competition allocation",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1916/17",
+      "url": "https://www.rsssf.org/tablese/eng17.html",
+      "claims": "Both final tables, placings and group identity",
+      "confidence": "high"
+    },
+    {
+      "id": "facup",
+      "label": "England - FA Challenge Cup Finals",
+      "url": "https://www.rsssf.org/tablese/engcuphist.html",
+      "claims": "No FA Cup competition from 1916 to 1919",
+      "confidence": "high"
+    },
+    {
+      "id": "caretaker",
+      "label": "George Patterson (First Spell) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/george-patterson-first-spell",
+      "claims": "Secretary from 1915 and league resumption",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1916-1917 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/106",
+      "claims": "Tournament appearances by player",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1916-17",
+      "url": "https://www.liverweb.org.uk/season_season-191617.html",
+      "claims": "Second results list, some incomplete scoring credits",
+      "confidence": "medium"
+    },
+    {
+      "id": "secretary",
+      "label": "All LFC-secretaries – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1980/01/02/all-lfc-secretaries/",
+      "claims": "Secretary names by season",
+      "confidence": "medium"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1916-1917 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/106",
+      "claims": "Registration ledger, incomplete for wartime players",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County cup hiatus",
+      "confidence": "medium"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1916-1917 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/106",
+      "claims": "Wartime scoring split, compared with individual records",
+      "confidence": "medium"
+    },
+    {
+      "id": "war",
+      "label": "LFC during WWI - LFChistory.net",
+      "url": "https://www.lfchistory.net/articles/4681",
+      "claims": "Regional format and guest status. Check dates and tables against fixture lists.",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "Blackpool v Liverpool 0-1 (War time, League match) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1916/10/14/blackpool-v-liverpool-0-1-war-time-league-match/",
+      "claims": "Liverpool Echo of 16 October, defence and winning goal",
+      "confidence": "medium"
+    },
+    {
+      "id": "lucas",
+      "label": "Tommy Lucas - 366 appearances, 3 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/722",
+      "claims": "Wartime signing year, earlier clubs and appearances",
+      "confidence": "medium"
+    },
+    {
+      "id": "lfc",
+      "label": "Tommy Lucas - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/tommy-lucas",
+      "claims": "National league career from 1919, distinct from wartime service",
+      "confidence": "high"
+    },
+    {
+      "id": "m67",
+      "label": "Matchdetails from Blackpool - Liverpool played on Saturday 14 October 1916 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8893",
+      "claims": "Harry Lewis scored the only goal at Blackpool as Liverpool kept a sixth successive clean sheet.",
+      "confidence": "high"
+    },
+    {
+      "id": "m76",
+      "label": "Liverpool 5-1 Port Vale, Lancashire Section Principal Tournament, 23 December 1916 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8822",
+      "claims": "Tom Bennett scored four of Liverpool’s five against Port Vale.",
+      "confidence": "high"
+    },
+    {
+      "id": "m93",
+      "label": "Southport Central 0-7 Liverpool, Lancashire Section Subsidiary Competition, 9 April 1917 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8989",
+      "claims": "Fred Pagnam and Donald McKinlay scored three apiece.",
+      "confidence": "high"
+    },
+    {
+      "id": "independent-91df83b23b",
+      "label": "George Patterson biography; quotes Liverpool Echo of 14 September 1918",
+      "url": "https://www.lfchistory.net/managers/26",
+      "confidence": "medium",
+      "claims": "Independent review: George Patterson biography; quotes Liverpool Echo of 14 September 1918."
+    },
+    {
+      "id": "independent-cff386096f",
+      "label": "Official list of managerial eras",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "confidence": "high",
+      "claims": "Independent review: Official list of managerial eras."
+    }
+  ],
+  "managerNote": "George Patterson took over the club’s secretarial duties following Tom Watson’s death in 1915. His formal appointment as secretary was announced on 14 September 1918. Individual wartime team selections are not attributed.",
+  "league": {
+    "competitionId": "lancashire-section-principal-tournament",
+    "position": 1,
+    "sourceIds": [
+      "rsssf",
+      "games",
+      "war"
+    ]
+  },
+  "competitions": [
+    {
+      "competitionId": "lancashire-section-subsidiary-competition",
+      "kind": "other",
+      "result": "Third in Group B behind Everton and Stockport County.",
+      "sourceIds": [
+        "rsssf",
+        "games",
+        "liverweb"
+      ]
+    }
+  ],
+  "keyPlayerIds": [
+    "tom-bennett",
+    "fred-pagnam",
+    "harry-lewis",
+    "arthur-metcalf",
+    "donald-mckinlay",
+    "tommy-cunliffe",
+    "tommy-lucas",
+    "ephraim-longworth",
+    "ted-taylor"
+  ],
+  "topScorers": [
+    {
+      "personId": "tom-bennett",
+      "goals": 19,
+      "sourceIds": [
+        "goalscorers",
+        "games"
+      ]
+    }
+  ],
+  "researchNotes": []
+}

@@ -1,0 +1,388 @@
+{
+  "season": "1925-26",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "matt-mcqueen"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 7,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "dick-forshaw",
+      "goals": 29,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat Southampton in a replay before losing 3–1 to Fulham.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Lost 5–0 at Manchester City.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "dick-forshaw",
+    "harry-chambers",
+    "cyril-oxley",
+    "gordon-hodgson",
+    "donald-mckinlay",
+    "elisha-scott"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "james-jackson",
+        "club": "Aberdeen",
+        "deal": "permanent",
+        "note": "20 May 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "arthur-riley",
+        "club": "Boksburg",
+        "deal": "free",
+        "note": "18 Aug 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "david-mcmullan",
+        "club": "Distillery",
+        "deal": "permanent",
+        "note": "16 Oct 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "cyril-oxley",
+        "club": "Chesterfield",
+        "deal": "permanent",
+        "note": "27 Oct 1925",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "dick-edmed",
+        "club": "Gillingham",
+        "deal": "permanent",
+        "note": "20 Jan 1926",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-reid",
+        "club": "Clydebank",
+        "deal": "permanent",
+        "note": "12 Apr 1926",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "cyril-gilhespy",
+        "club": "Bristol City",
+        "deal": "permanent",
+        "note": "May 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "billy-mcdevitt",
+        "club": "Exeter City",
+        "deal": "permanent",
+        "note": "22 May 1925",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "joe-keetley",
+        "club": "Wolves",
+        "deal": "free",
+        "note": "26 May 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "william-chalmers",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "note": "11 Jun 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "hector-lawson",
+        "club": "Airdrieonians",
+        "deal": "permanent",
+        "note": "25 Aug 1925",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "On successive Saturdays in September Dick Forshaw scored six times at Anfield. Manchester United came first and lost 5–0. Everton followed a week later and managed a goal of their own, but Forshaw had already completed his second hat-trick in eight days and put Liverpool five up before Fred Kennedy scored.",
+    "Harry Chambers had scored in both games too. Jimmy Walsh was the other Liverpool scorer in the derby, in which Matt McQueen’s side led 3–0 at half-time. Between them Forshaw and Chambers would account for 44 of Liverpool’s 70 league goals. The distribution of the rest changed considerably over the course of the season.",
+    "Cyril Oxley came from Chesterfield in October. On Christmas Day he was among the scorers against Newcastle United at Anfield, where Chambers got three in a 6–3 win. The same teams played at St James’ Park on Boxing Day. Newcastle scored three again and this time Liverpool failed to score at all.",
+    "The FA Cup took Liverpool to Southampton in January for the third successive season. They had drawn at The Dell in 1924 and won the replay, then lost there in 1925. This time they held Southampton to another goalless draw and Forshaw scored the only goal of the replay at Anfield. He got Liverpool’s goal at Craven Cottage in the fourth round as well, but Fulham scored three.",
+    "A week later at Goodison Park the lead changed hands twice. Bobby Irvine put Everton ahead before Oxley and Forshaw scored in quick succession. Sam Chedgzoy made it 2–2 by half-time and Dixie Dean gave Everton the lead again. Forshaw’s equaliser took his total against Everton to five in the two derbies. Liverpool would have to settle for a point in the return against Manchester United too.",
+    "By then Gordon Hodgson, signed in December, had made his first appearance. He came into the side for the draw at Manchester City on 27 February and went back to Manchester eleven days later to score his first two goals for Liverpool. Forshaw got the other in a 3–3 draw at Old Trafford. Later in March Hodgson and Forshaw shared the goals again in a 3–0 win at West Bromwich Albion.",
+    "Five of Liverpool’s last eight league games ended 2–2, including two in the space of three days. Birmingham and Bolton Wanderers both left Anfield with that result over Easter. Chambers scored the winner at Bury on 10 April and Liverpool then drew each of their last three games 2–2. Chambers and Forshaw got one each against Blackburn Rovers and Chambers scored both at Cardiff.",
+    "For the last match against Sheffield United, McQueen brought in Tom Reid, signed from Clydebank in April. He scored twice on his debut. Liverpool finished seventh with 44 points and sixteen draws, more games shared than won. Chambers had played all 45 league and FA Cup matches and scored seventeen times. Forshaw finished with 29 in 35 appearances. The new forwards had made their mark in rather less time. Oxley scored six, Hodgson four and Reid his two in a single afternoon."
+  ],
+  "events": [
+    {
+      "id": "lfc-1925-09-26-dick-forshaw",
+      "date": "1925-09-26",
+      "title": "Another treble for Forshaw",
+      "detail": "Forshaw followed three against Manchester United with three against Everton.",
+      "personIds": [
+        "dick-forshaw"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1926-02-06-cyril-oxley",
+      "date": "1926-02-06",
+      "title": "Six goals at Goodison",
+      "detail": "Cyril Oxley scored once and Dick Forshaw twice in a draw.",
+      "personIds": [
+        "cyril-oxley",
+        "dick-forshaw"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1926-05-01-tom-reid",
+      "date": "1926-05-01",
+      "title": "Reid starts with two",
+      "detail": "Tom Reid scored twice on debut against Sheffield United.",
+      "personIds": [
+        "tom-reid"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "reid",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1925-1926 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/75",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1926",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1926/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1925/26",
+      "url": "https://www.rsssf.org/engpaul/FLA/1925-26.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1925-1926 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/75",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1925-1926 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/75",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1925-1926 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/75",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1926",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1926/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1925-1926 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/75",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Cyril Oxley - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/783",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Billy McDevitt - 4 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/737",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Everton 3-3 Liverpool, 1st Division, 6 February 1926 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3659",
+      "claims": "Featured match, scorers and match notes",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Liverpool 5-1 Everton, 1st Division, 26 September 1925 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3639",
+      "claims": "Line-ups and order of scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Managerial sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club confirmation of managerial years",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1925-26",
+      "url": "https://www.liverweb.org.uk/season_season-192526.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "September 1925",
+      "url": "https://bluecorrespondent.co.uk/September%201925.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "mcqueen",
+      "label": "Matt McQueen - Liverpool manager 1923–1928 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/4",
+      "claims": "McQueen’s tenure, previous championships and season finishes",
+      "confidence": "high"
+    },
+    {
+      "id": "gordon",
+      "label": "Gordon Hodgson - 377 appearances, 241 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/669",
+      "claims": "Hodgson’s debut and early scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "reid",
+      "label": "Liverpool 2-2 Sheffield United, 1st Division, 1 May 1926 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3675",
+      "claims": "Reid’s two goals on debut",
+      "confidence": "high"
+    },
+    {
+      "id": "prior",
+      "label": "Games for the 1924-1925 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/74",
+      "claims": "Previous FA Cup visit to Southampton",
+      "confidence": "high"
+    },
+    {
+      "id": "earlier",
+      "label": "Games for the 1923-1924 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/73",
+      "claims": "Earlier FA Cup replay against Southampton",
+      "confidence": "high"
+    }
+  ],
+  "researchNotes": []
+}

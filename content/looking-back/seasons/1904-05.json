@@ -1,0 +1,217 @@
+{
+  "season": "1904-05",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "second-division",
+    "position": 1,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf",
+      "independent-32a108f730",
+      "independent-537c4b67d6"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "bobby-robinson",
+      "goals": 24,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "First round · lost 2–1 to Everton after a replay.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "second-division"
+  ],
+  "keyPlayerIds": [
+    "bobby-robinson",
+    "jack-parkinson",
+    "sam-raybould",
+    "ned-doig",
+    "alex-raisbeck"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "ned-doig",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-chorlton",
+        "club": "Accrington Stanley",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "charles-cotton",
+        "club": "West Ham United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "peter-platt",
+        "club": "Luton Town",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Bolton Wanderers took three points out of four from Liverpool and lost the Second Division championship to them by two. At Anfield they went through seventeen league matches without defeat. Away from home they won thirteen, eleven more than they had managed in the First Division the season before.",
+    "Ned Doig came from Sunderland and played in all 34 league matches. Liverpool began by beating Burton United 2–0, drew with Glossop and Chesterfield Town and then won ten league games running. The sequence ended at Bolton on 3 December. The return at Anfield on 1 April finished 1–1. Liverpool won all five of their remaining matches.",
+    "Burslem Port Vale had the misfortune to be first in the queue. Bobby Robinson scored three, Jack Parkinson and Jack Cox two each and Sam Raybould the other in an 8–1 win. Robinson had come from Sunderland in the relegation campaign. He now scored 24 league goals. Parkinson got twenty and Raybould nineteen. Between them the three accounted for 63 of Liverpool’s 93.",
+    "One opportunity to measure the distance between the divisions came in February. Everton, still in the First Division, drew 1–1 at Anfield in the first round of the FA Cup and won the replay 2–1 at Goodison Park four days later. With promotion secured, Liverpool could look forward to two more meetings with Everton in the League. They had been away for one season."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Liverpool 2–0 Burton United",
+      "date": "1904-09-01",
+      "detail": "The first of fourteen home wins. Liverpool drew the other three matches at Anfield.",
+      "sourceIds": [
+        "games",
+        "independent-32a108f730",
+        "independent-537c4b67d6"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Liverpool 8–1 Burslem Port Vale",
+      "date": "1905-04-08",
+      "detail": "Bobby Robinson scored three of Liverpool’s eight goals.",
+      "sourceIds": [
+        "games",
+        "match",
+        "independent-32a108f730",
+        "independent-537c4b67d6"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Liverpool 3–0 Burnley",
+      "date": "1905-04-29",
+      "detail": "Liverpool finished with five wins on the run and a two-point lead over Bolton.",
+      "sourceIds": [
+        "games",
+        "independent-32a108f730",
+        "independent-537c4b67d6"
+      ],
+      "competitionIds": [
+        "second-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/90",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/90",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/90",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/90",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/90",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1904-05.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Burslem Port Vale",
+      "url": "https://www.lfchistory.net/games/4241",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    },
+    {
+      "id": "independent-32a108f730",
+      "label": "Liverpool league chronology and aggregate tables, 1892–1959",
+      "url": "https://fchd.info/LIVERPOO.HTM",
+      "confidence": "high",
+      "claims": "Independent review: Liverpool league chronology and aggregate tables, 1892–1959."
+    },
+    {
+      "id": "independent-537c4b67d6",
+      "label": "Official honours: Lancashire League, Second Division, First Division, Sheriff of London Charity Shield, FA Cup",
+      "url": "https://www.liverpoolfc.com/history/honours",
+      "confidence": "high",
+      "claims": "Independent review: Official honours: Lancashire League, Second Division, First Division, Sheriff of London Charity Shield, FA Cup."
+    }
+  ],
+  "researchNotes": []
+}

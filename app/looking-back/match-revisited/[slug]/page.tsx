@@ -1,7 +1,7 @@
 import { getTimeline } from "@/lib/content/timeline";
 import { matchReferences } from "@/lib/content/references";
 import {Fixture} from "@/app/components/Records";
-import { getSeasons, seasonLabel, SEASONS_PATH } from "@/lib/content/seasons";
+import { getSeasonRecords, seasonLabel, SEASONS_PATH } from "@/lib/content/seasons";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -38,7 +38,7 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
   const moments = slug === "what-stubbins-asked-of-priday"
     ? getTimeline().moments.filter(m => m.id === "wolves" || m.id === "stoke")
     : [];
-  const season = getSeasons().find(s => s.season === seasonOf(piece.eventDate));
+  const season = getSeasonRecords().find(s => s.season === seasonOf(piece.eventDate));
   // The list is newest first, so the next index is the previous (older) piece.
   const older = pieces[index + 1], newer = pieces[index - 1];
   const step = (item: typeof piece | undefined, label: string) => item ? { href: `${MATCH_REVISITED_PATH}/${item.slug}`, label, detail: item.title } : undefined;
