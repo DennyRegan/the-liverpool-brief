@@ -90,10 +90,6 @@ export function findRows(
     if (request && row.matchCompetition) {
       const competition = fold(row.matchCompetition.split(",")[0]);
       if (competition !== request.label) return 0;
-      if (!exact && request.remaining.every((word) => all.includes(word))) {
-        return detail.includes(phrase) ? 3 : 1;
-      }
-      if (!exact) return 0;
     }
     if (day) {
       if (row.group === "Matches" && row.keywords.includes(day)) return 10;
@@ -106,6 +102,9 @@ export function findRows(
     if (title.includes(phrase)) return 4;
     if (detail.includes(phrase)) return 3;
     if (exact) return body.includes(phrase) ? 1 : 0;
+    if (request && row.matchCompetition) {
+      return request.remaining.every((word) => all.includes(word)) ? 1 : 0;
+    }
     if (words.every((w) => heading.includes(w))) return 2;
     return words.every((w) => all.includes(w)) ? 1 : 0;
   }
