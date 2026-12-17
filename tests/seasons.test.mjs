@@ -19,7 +19,7 @@ test('hub summary, labels and finishes read as written', () => {
   assert.deepEqual({ count: modern.length, newest: modern[0].season, oldest: modern.at(-1).season }, { count: 67, newest: '2025-26', oldest: '1959-60' });
   assert.equal(seasons.leagueSpan(modern.at(-1).season, modern[0].season), '1959–60 to 2025–26');
   assert.deepEqual(summary, { count: 120, newest: '2025-26', oldest: '1892-93' });
-  assert.equal(seasons.leagueSpan(summary.oldest, summary.newest), '1892–60 to 2025–26');
+  assert.equal(seasons.leagueSpan(summary.oldest, summary.newest), '1892–93 to 2025–26');
   assert.deepEqual([1, 2, 3, 11, 12, 22].map(seasons.leagueFinish), ['Champions', '2nd', '3rd', '11th', '12th', '22nd']);
 });
 

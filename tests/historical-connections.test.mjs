@@ -12,7 +12,7 @@ import { trails } from "../lib/content/trails.ts";
 
 const asOf = new Date("2026-12-13T12:00Z");
 
-test("The 1947 report, biography and sourced timeline share a subject without inventing a season page", () => {
+test("The 1947 report, biography and sourced timeline share a subject with the published season page", () => {
   const report = "/looking-back/match-revisited/what-stubbins-asked-of-priday";
   const biography = "/looking-back/biographies/albert-stubbins";
   for (const [from, to] of [[report, biography], [biography, report]]) {
@@ -21,7 +21,8 @@ test("The 1947 report, biography and sourced timeline share a subject without in
   const player = directory().find(p => p.id === "albert-stubbins");
   assert.equal(player.name, "Albert Stubbins");
   assert.ok(player.bio && player.writing.some(w => w.href === report));
-  assert.deepEqual(seasonLinks("1946-47"), []);
+  assert.deepEqual(seasonLinks("1946-47"), [{href: "/looking-back/seasons/1946-47", label: "1946–47 season"}]);
+  assert.deepEqual(seasonLinks("1891-92"), []);
   const moments = getTimeline(asOf).moments.filter(m => ["wolves", "stoke"].includes(m.id));
   assert.deepEqual(moments.map(m => m.date), ["31 May 1947", "14 June 1947"]);
   assert.ok(moments.every(m => m.sources.length && m.reading.some(r => r.href === biography)));

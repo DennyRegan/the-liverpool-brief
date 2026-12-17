@@ -10,7 +10,7 @@ const { getArticles } = await import('../lib/content/articles.ts');
 const { getArchiveFeatures } = await import('../lib/content/archive.ts');
 const { getNewsletterConfig } = await import('../lib/newsletter-config.ts');
 const { getLiveLookingBack } = await import('../lib/content/looking-back.ts');
-const { getSeasons } = await import('../lib/content/seasons.ts');
+const { getSeasons, getSeasonRecords } = await import('../lib/content/seasons.ts');
 const { getLiveBiographies, getLiveMatchRevisited, getLiveSeriesParts } = await import('../lib/content/history.ts');
 const { getPlayerPageSlugs } = await import('../lib/content/players.ts');
 const { socialMetadata } = await import('../lib/social-metadata.ts');
@@ -35,7 +35,7 @@ test('sitemap lists only the public pages and retained articles', () => {
     ...getLiveLookingBack().map(p => `/looking-back/${p.slug}`),
     ...getLiveBiographies().map(b => `/looking-back/biographies/${b.slug}`),
     ...getLiveMatchRevisited().map(m => `/looking-back/match-revisited/${m.slug}`),
-    ...getSeasons().map(s => `/looking-back/seasons/${s.season}`),
+    ...getSeasonRecords().map(s => `/looking-back/seasons/${s.season}`),
     '/looking-back/seasons/1976-77/map',
     '/looking-back/seasons/1976-77/exhibition',
     ...[...new Set(getLiveSeriesParts().map(p => p.seriesSlug))].map(slug => `/looking-back/series/${slug}`),
