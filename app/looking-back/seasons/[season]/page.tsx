@@ -164,7 +164,7 @@ export default async function SeasonPage({ params }: Params) {
       {reading.length > 0 && <section aria-labelledby="reading">
         <h2 id="reading" className="season-heading">Further reading</h2>
         <ul className="season-list">{reading.map(item => <li key={item.href}>
-          <small>{item.kind} · </small><Link href={item.href}>{item.title} →</Link>
+          <small className="reading-kind">{item.kind}</small><Link href={item.href}>{item.title} →</Link>
         </li>)}</ul>
       </section>}
       <nav className="season-nav" aria-label="Other seasons">
