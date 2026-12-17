@@ -86,7 +86,9 @@ body .lb-fonts {--lb-body:var(--book);--lb-head:var(--book)}
 .lbh .lbh-entry-arrow {color:var(--accent);font-size:26px}
 .history-index .history-standfirst {font-size:21px}
 .era-links {display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:14px}
-.era-links a {color:var(--accent);padding-block:10px;font-size:15px;font-weight:550}
+.collection-search {display:inline-block;margin-top:12px;text-decoration:underline;text-underline-offset:4px}
+.collection-search + .era-links {padding-top:0}
+.collection-search, .era-links a {color:var(--accent);padding-block:10px;font-size:15px;font-weight:550}
 .season-index li {scroll-margin-top:24px}
 @media(min-width:800px){
  .lbh {display:grid;grid-template-columns:32% 1fr;column-gap:8%}

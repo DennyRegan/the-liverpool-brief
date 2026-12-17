@@ -27,8 +27,8 @@ export default function Home() {
   const count = getLiveMatchRevisited().length;
   const lines = [
     "From the founding of the club in 1892 to the story of each season.",
-    count + " matches revisited, from Molineux to Wembley.",
-    "The lives of the players and managers who shaped Liverpool.",
+    "Match Revisited · " + count + " games, from Molineux to Wembley.",
+    "Biographies of the players and managers who shaped Liverpool.",
     "Your first season, favourite players and unfinished stories.",
   ];
   return (

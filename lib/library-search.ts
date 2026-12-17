@@ -58,6 +58,18 @@ export function isDestinationAlias(row: LibraryRow, phrase: string) {
   return row.destinationAliases?.some((alias) => fold(alias) === phrase);
 }
 
+// Competition labels include the round and sometimes a leg. Keep "fa"
+// distinct from "uefa" and "final" distinct from the earlier rounds.
+function fixtureRequest(phrase: string) {
+  const match = /\b(fa cup|uefa cup|european cup|champions league|league cup|europa league) ((?:semi|quarter) ?)?finals?\b/.exec(phrase);
+  if (!match) return;
+  const stage = match[2] ? match[2].trim() + " final" : "final";
+  return {
+    label: match[1] + " " + stage,
+    remaining: phrase.replace(match[0], "").split(" ").filter(Boolean),
+  };
+}
+
 export function findRows(
   rows: LibraryRow[],
   query: string,
@@ -67,6 +79,7 @@ export function findRows(
   const phrase = fold(day || query);
   if (!phrase) return rows;
   const words = phrase.split(" ");
+  const request = fixtureRequest(phrase);
   const variants = day ? datePhrases(day) : [];
   function rank(row: LibraryRow) {
     const title = fold(row.title);
@@ -74,6 +87,14 @@ export function findRows(
     const body = fold(row.keywords);
     const heading = title + " " + detail;
     const all = heading + " " + body;
+    if (request && row.matchCompetition) {
+      const competition = fold(row.matchCompetition.split(",")[0]);
+      if (competition !== request.label) return 0;
+      if (!exact && request.remaining.every((word) => all.includes(word))) {
+        return detail.includes(phrase) ? 3 : 1;
+      }
+      if (!exact) return 0;
+    }
     if (day) {
       if (row.group === "Matches" && row.keywords.includes(day)) return 10;
       return variants.some((d) => (" " + all + " ").includes(" " + d + " "))

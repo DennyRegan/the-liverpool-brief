@@ -18,6 +18,7 @@ export default function MatchRevisitedPage() {
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
       <HistoryHeader plate="striker" title="Match Revisited" standfirst="Classic Liverpool matches, from the first whistle to the last." count={plural(pieces.filter(p => !p.scheduled).length, "match", "matches")} />
+      <Link className="collection-search" href="/library?section=Matches">Search Match Revisited →</Link>
       <nav className="era-links" aria-label="Jump to decade">
         {Array.from(new Set(pieces.map(p => p.decade))).map(decade =>
           <a key={decade} href={"#games-" + decade}>{decade}</a>)}

@@ -193,6 +193,9 @@ body main:has(.type-size[aria-pressed="true"]) :is(.ha-body, .article-body, .art
   aspect-ratio: 1.85;
   margin-bottom: 10px;
 }
+.shelf-topics button, .empty-shelf {
+  overflow-wrap: anywhere;
+}
 .empty-shelf {
   margin-top: 28px;
 }

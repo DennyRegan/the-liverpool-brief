@@ -72,6 +72,7 @@ export function Catalogue({
         )
         .slice(0, 5)
     : [];
+  const collection = group === "Matches" || group === "People";
   const entries = findRows(rows, query);
   const results =
     group === "Saved"
@@ -85,7 +86,15 @@ export function Catalogue({
         <div>
           <p className="rubric">The Liverpool Brief · Catalogue</p>
           <h1>The Library</h1>
-          <form className="book-search" action="/library/research">
+          <form
+            className="book-search"
+            action="/library/research"
+            onSubmit={(event) => {
+              if (!collection) return;
+              event.preventDefault();
+              document.getElementById("catalogue-count")?.focus();
+            }}
+          >
             <svg
               width="22"
               height="22"
@@ -133,6 +142,9 @@ export function Catalogue({
         <Print plate="annuals" />
       </div>
       <div className="shelf-topics">
+        {term && (
+          <button onClick={() => change("", group)}>Clear search</button>
+        )}
         {term && (
           <button
             aria-pressed={following}
@@ -193,7 +205,7 @@ export function Catalogue({
       </nav>
       <div className="shelf-body">
         <div>
-          <p className="rubric" role="status">
+          <p className="rubric" id="catalogue-count" tabIndex={-1} role="status">
             {results.length} {results.length === 1 ? "entry" : "entries"} ·{" "}
             {group === "Saved" ? "Saved on this browser" : group}
           </p>
@@ -201,7 +213,9 @@ export function Catalogue({
             <p className="empty-shelf">
               {group === "Saved" && !saved.length
                 ? "Use the bookmark beside a piece to keep it here. Your list stays in this browser."
-                : "No catalogue entries here."}{" "}
+                : collection && term
+                  ? "No results in " + group + ". Try another name or year."
+                  : "No catalogue entries here."}{" "}
               {term ? (
                 <a
                   className="tool-link"

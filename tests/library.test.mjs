@@ -57,3 +57,39 @@ test("First-season selection includes the chosen campaign through the last compl
     getSeasons().flatMap((s) => s.trophyIds).length,
   );
 });
+
+test("Match Revisited distinguishes the competition and round before ranking", () => {
+  const matches = rows.filter((row) => row.group === "Matches");
+  for (const [query, count] of Object.entries({
+    "FA Cup final": 6,
+    "FA Cup semi-final": 1,
+    "FA Cup quarter-final": 1,
+    "UEFA Cup final": 1,
+    "European Cup final": 4,
+    "Champions League final": 1,
+    "League Cup final": 1,
+  })) {
+    const hits = findRows(matches, query);
+    assert.equal(hits.length, count, query);
+    assert.ok(hits.every((r) => r.matchCompetition === query));
+  }
+  assert.deepEqual(findRows(matches, '"FA Cup final"'), findRows(matches, "FA Cup final"));
+  assert.deepEqual(findRows(matches, "FA Cup semifinal"), findRows(matches, "FA Cup semi-final"));
+  assert.equal(findRows(matches, "European Cup semi-finals").length, 2);
+  assert.equal(findRows(matches, "FA Cup final Everton 1950").length, 0);
+});
+
+test("Opponent, year, accents and biography searches still work", () => {
+  const matches = rows.filter((row) => row.group === "Matches");
+  const derby = findRows(matches, "Everton 1986");
+  assert.equal(derby.length, 1);
+  assert.ok(derby[0].href.endsWith("/the-first-all-merseyside-fa-cup-final"));
+  assert.deepEqual(findRows(matches, "Everton FA Cup final 1986"), derby);
+  assert.ok(findRows(matches, "1986").includes(derby[0]));
+  const german = findRows(matches, "Monchengladbach");
+  assert.equal(german.length, 2);
+  assert.deepEqual(german, findRows(matches, "Mönchengladbach"));
+  const people = findRows(rows.filter((r) => r.group === "People"), "Dalglish");
+  assert.equal(people.length, 1);
+  assert.ok(people[0].href.endsWith("/kenny-dalglish"));
+});

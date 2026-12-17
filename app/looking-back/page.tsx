@@ -6,6 +6,7 @@ import { SiteHeader } from "@/app/components/SiteHeader";
 import { BookLink } from "@/app/components/SeriesReader";
 import { LeagueCredit } from "@/app/components/LeagueCredit";
 import {
+  BIOGRAPHIES_PATH,
   getLiveBiographies,
   getLiveMatchRevisited,
   MATCH_REVISITED_PATH,
@@ -78,12 +79,13 @@ export default function LookingBackHub() {
           <Plate name="kop" />
         </header>
         <nav className="subline" aria-label="History sections">
-          <span>On this page</span>
+          <span>Explore History</span>
           <a href="#books">Series</a>
           <a href="#decades">By decade</a>
           <a href="#records">Club records</a>
           <a href="#matches">Match Revisited</a>
           <a href="#today">On This Day</a>
+          <Link href={BIOGRAPHIES_PATH}>Biographies →</Link>
         </nav>
         <MuseumInvitation museum={museum} />
         <section id="books">
@@ -136,7 +138,7 @@ export default function LookingBackHub() {
           <section id="matches">
             <div className="hub-head">
               <h2>Match Revisited</h2>
-              <a href={MATCH_REVISITED_PATH}>All {matchRevisited.length} →</a>
+              <a href={MATCH_REVISITED_PATH}>All {matchRevisited.length} matches →</a>
             </div>
             {matches.map((m) => (
               <a
@@ -198,7 +200,7 @@ export default function LookingBackHub() {
         </div>
         <div className="history-crossing" id="people">
           <Link href="/people">The People →</Link>
-          <Link href="/looking-back/biographies">
+          <Link href={BIOGRAPHIES_PATH}>
             {people.length} biographies →
           </Link>
           <Link href="/matches">The Matches · Results &amp; Europe →</Link>

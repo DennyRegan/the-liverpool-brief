@@ -18,6 +18,7 @@ export default function BiographiesPage() {
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
       <HistoryHeader plate="shirts" title="Biographies" standfirst="The people who made Liverpool, by decade." count={plural(people.filter(p => !p.scheduled).length, "biography", "biographies")} />
+      <Link className="collection-search" href="/library?section=People">Search biographies →</Link>
       <nav className="era-links" aria-label="Jump to decade">
         {decades.map(({ decade }) => <a key={decade} href={`#decade-${decade}`}>{decade}</a>)}
       </nav>
