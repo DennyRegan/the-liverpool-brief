@@ -34,6 +34,7 @@ export type Match = {
   venue: string;
   score: string;
   competition: string;
+  reportCompetition?: string;
   href: string;
 };
 export function fixtures(seasons: SeasonGames[]): Match[] {

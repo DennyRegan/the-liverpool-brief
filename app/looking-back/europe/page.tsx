@@ -1,5 +1,5 @@
 import { CollectionPage } from "../CollectionPage";
-import { europe } from "@/lib/content/europe";
+import { campaignAnchor, europe } from "@/lib/content/europe";
 import { dateName, seasonName } from "@/lib/league";
 import { Atlas } from "../explore/Collection";
 import { SeasonMapBase } from "@/app/components/SeasonMapBase";
@@ -66,7 +66,7 @@ export default async function Europe({
       </form>
       <p>{list.length} competition records</p>
       {list.map((c) => (
-        <section key={c.season + c.id} className="reg-season">
+        <section id={campaignAnchor(c.season, c.id)} key={c.season + c.id} className="reg-season">
           <div>
             <small>{c.title}</small>
             <a href={"/looking-back/seasons/" + c.season + "#competitions"}>
@@ -108,9 +108,10 @@ export default async function Europe({
               </details>
             )}
             {c.reports.map((r) => (
-              <a href={r.href} key={r.href}>
-                {r.title} →
-              </a>
+              <p key={r.href}>
+                <small>Match Revisited · {r.detail}</small>
+                <a href={r.href}>{r.title} →</a>
+              </p>
             ))}
           </div>
         </section>

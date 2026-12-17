@@ -4,11 +4,18 @@ import { getTimeline } from "./timeline.ts";
 import { SeasonIdSchema } from "./seasons.ts";
 import { getLiveMatchRevisited, MATCH_REVISITED_PATH } from "./history.ts";
 import { getLiveLookingBack, LOOKING_BACK_PATH } from "./looking-back.ts";
-import type { SeasonGames } from "../league.ts";
+import type { Game, SeasonGames } from "../league.ts";
 
 const goals = z.number().int().nonnegative();
 const row = z.tuple([z.iso.date(), z.string().min(1), z.enum(["H", "A"]), goals, goals, z.string()]);
 const games = z.record(SeasonIdSchema, z.array(row).min(1)).parse(data);
+type Report = ReturnType<typeof getLiveMatchRevisited>[number];
+
+export function matchesLeagueGame(game: Game, division: string, report: Report) {
+  return game[0] === report.eventDate && game[1] === report.opponent &&
+    division === report.competition && game[3] + "–" + game[4] === report.scoreline;
+}
+
 export function getResultArchive(now = new Date()) {
   const { league } = getTimeline(now);
   const seasons: SeasonGames[] = league
@@ -20,21 +27,26 @@ export function getResultArchive(now = new Date()) {
       href: s.href,
       games: games[s.season],
     }));
-  const dates = new Set(seasons.flatMap((s) => s.games.map((g) => g[0])));
-  const reports: Record<string, { title: string; href: string }> = {};
-  for (const r of getLiveMatchRevisited(now)) {
-    if (dates.has(r.eventDate) && /Division|Premier League/.test(r.competition))
-      reports[r.eventDate] = { title: r.title, href: MATCH_REVISITED_PATH + "/" + r.slug };
+  const dates = new Map(seasons.flatMap(s => s.games.map(game => [game[0], { game, division: s.division }] as const)));
+  const reports: Record<string, { title: string; href: string; kind: "Match Revisited" | "On This Day" }> = {};
+  const cupReading: Record<string, { title: string; href: string }> = {};
+  const byDate = Map.groupBy(getLiveMatchRevisited(now), r => r.eventDate);
+  for (const candidates of byDate.values()) {
+    if (candidates.length !== 1) continue;
+    const [r] = candidates;
+    const row = dates.get(r.eventDate);
+    const href = MATCH_REVISITED_PATH + "/" + r.slug;
+    if (row && matchesLeagueGame(row.game, row.division, r))
+      reports[r.eventDate] = { title: r.headline ?? r.title, href, kind: "Match Revisited" };
+    else if (!row && /Cup|Champions League|Europa League/.test(r.competition))
+      cupReading[r.eventDate] = { title: r.competition + " · " + r.opponent, href };
   }
   for (const r of getLiveLookingBack(now)) {
-    if (
-      dates.has(r.eventDate) &&
-      r.scoreline &&
-      seasons.some((s) => s.games.some((g) => g[0] === r.eventDate && r.scoreline?.includes(g[1])))
-    )
-      reports[r.eventDate] = { title: r.title, href: LOOKING_BACK_PATH + "/" + r.slug };
+    const row = dates.get(r.eventDate);
+    if (!reports[r.eventDate] && row && r.scoreline?.includes(row.game[1]))
+      reports[r.eventDate] = { title: r.title, kind: "On This Day", href: LOOKING_BACK_PATH + "/" + r.slug };
   }
-  return { seasons, reports };
+  return { seasons, reports, cupReading };
 }
 export function leagueGames(id: string) {
   return games[id] ?? [];

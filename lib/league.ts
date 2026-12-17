@@ -62,12 +62,13 @@ export function nearestGame(fixtures: Fixture[], day: string) {
 export function seasonName(s: string) {
   return s.replace("-", "–");
 }
+// Keep the server and WebKit in agreement on the UK abbreviation for September.
 export const dateName = (date: string) =>
   new Date(date + "T12:00Z").toLocaleDateString("en-GB", {
     year: "numeric",
     month: "short",
     day: "numeric",
     timeZone: "UTC",
-  });
+  }).replace(" Sep ", " Sept ");
 export const rivalPath = (name: string) => resultsPath + "#club/" + encodeURIComponent(name);
 export const gamePath = (id: string, day?: string) => resultsPath + "#season/" + id + (day ? "/" + day : "");

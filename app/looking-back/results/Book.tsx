@@ -23,7 +23,7 @@ const modes = {
   day: "Find a date",
 };
 type Mode = keyof typeof modes;
-type Data = { seasons: SeasonGames[]; reports: Record<string, { title: string; href: string }> };
+type Data = ReturnType<typeof import("@/lib/content/league").getResultArchive>;
 const full = (s: SeasonGames) => s.games.map((game) => ({ season: s.id, game }));
 const score = (g: Game) => (g[2] === "H" ? g[3] + "–" + g[4] : g[4] + "–" + g[3]);
 const opponent = (g: Game) => g[5] || g[1];
@@ -157,7 +157,7 @@ function Games({
   return (
     <>
       <div className="form-heading">
-        <h3>{club ? "Meetings, latest first" : "The campaign"}</h3>
+        <h2>{club ? "Meetings, latest first" : "The campaign"}</h2>
         {filter}
       </div>
       <Totals games={rows.map((x) => x.game)} />
@@ -223,13 +223,17 @@ function Games({
                 <span className={"book-result mark-" + outcome(g)}>{outcome(g)}</span>
                 <span aria-hidden="true">{expanded ? "−" : "+"}</span>
               </button>
+              {report && (
+                <div className="game-notes">
+                  <Link href={report.href}>{report.kind} · {report.title} →</Link>
+                </div>
+              )}
               {expanded && (
                 <div className="game-notes">
                   <span>
                     {g[2] === "H" ? "Home" : "Away"} · {result[outcome(g)]}{" "}
                     {g[5] && " · Listed under " + g[1]}
                   </span>
-                  {report && <Link href={report.href}>{report.title} →</Link>}
                   {club ? (
                     <a href={gamePath(season, g[0])}>See {seasonName(season)} →</a>
                   ) : (
@@ -260,7 +264,7 @@ function Compare({ a, b }: { a: SeasonGames; b: SeasonGames }) {
   return (
     <div className="compare-book">
       <div className="form-heading">
-        <h3>Points after each game</h3>
+        <h2>Points after each game</h2>
         <label>
           <input type="checkbox" checked={modern} onChange={(e) => setModern(e.target.checked)} /> Three
           points for every win
@@ -370,7 +374,7 @@ function Compare({ a, b }: { a: SeasonGames; b: SeasonGames }) {
     </div>
   );
 }
-function DayFinder({ fixtures, reports }: { fixtures: Fixture[]; reports: Data["reports"] }) {
+function DayFinder({ fixtures, reports, cupReading }: Pick<Data, "reports" | "cupReading"> & { fixtures: Fixture[] }) {
   const [day, setDay] = useState("");
   const first = fixtures[0].game[0],
     last = fixtures.at(-1)!.game[0];
@@ -392,7 +396,7 @@ function DayFinder({ fixtures, reports }: { fixtures: Fixture[]; reports: Data["
       </div>
       {!day ? (
         <div className="sample-dates">
-          <h3>Try a date</h3>
+          <h2>Try a date</h2>
           {["1893-09-02", "1988-04-13", "2019-11-10"].map((d) => (
             <button key={d} onClick={() => setDay(d)}>
               {dateName(d)} →
@@ -403,10 +407,15 @@ function DayFinder({ fixtures, reports }: { fixtures: Fixture[]; reports: Data["
         <p role="alert">Choose a date within the archive.</p>
       ) : (
         <>
+          {cupReading[day] && (
+            <p className="game-notes">
+              <Link href={cupReading[day].href}>Match Revisited · {dateName(day)} · {cupReading[day].title} →</Link>
+            </p>
+          )}
           <div className="day-ticket" aria-live="polite">
             <div>
               <small>{day === nearest.game[0] ? "On your date" : "Closest league game"}</small>
-              <h3>{dateName(nearest.game[0])}</h3>
+              <h2>{dateName(nearest.game[0])}</h2>
               {day !== nearest.game[0] && (
                 <p>
                   {Math.abs(Date.parse(day) - Date.parse(nearest.game[0])) / 86400000}{" "}
@@ -454,7 +463,7 @@ function subscribe(listener: () => void) {
   window.addEventListener("hashchange", listener);
   return () => window.removeEventListener("hashchange", listener);
 }
-export function Book({ seasons, reports }: Data) {
+export function Book({ seasons, reports, cupReading }: Data) {
   const hash = useSyncExternalStore(
     subscribe,
     () => location.hash.slice(1),
@@ -581,7 +590,7 @@ export function Book({ seasons, reports }: Data) {
           <Compare key={a.id + b.id} a={a} b={b} />
         </>
       )}
-      {mode === "day" && <DayFinder fixtures={all} reports={reports} />}
+      {mode === "day" && <DayFinder cupReading={cupReading} fixtures={all} reports={reports} />}
     </>
   );
 }

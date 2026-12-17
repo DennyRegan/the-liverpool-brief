@@ -1,0 +1,77 @@
+import { dateName } from "../lib/league.ts";
+import test from "node:test";
+import assert from "node:assert/strict";
+import { getLiveMatchRevisited } from "../lib/content/history.ts";
+import { getResultArchive, matchesLeagueGame } from "../lib/content/league.ts";
+import { cupMeetings, cupReport, rivals, rivalry } from "../lib/content/rivals.ts";
+import { europe, campaignAnchor, europeanCompetition } from "../lib/content/europe.ts";
+import { matches } from "../lib/content/explore.ts";
+import { seasonOf } from "../lib/content/related.ts";
+
+const live = getLiveMatchRevisited();
+const { reports, cupReading, seasons } = getResultArchive();
+
+test("League links require the correct division, opponent, date and Liverpool-first score", () => {
+  const piece = live.find(m => m.eventDate === "1947-05-31");
+  const season = seasons.find(s => s.id === "1946-47");
+  const g = season.games.find(g => g[0] === piece.eventDate);
+  assert.equal(g[2], "A");
+  assert.ok(matchesLeagueGame(g, season.division, piece));
+  for (const change of [{ opponent: "" }, { eventDate: "" }, { competition: "FA Cup" }, { scoreline: "1–2" }])
+    assert.equal(matchesLeagueGame(g, season.division, { ...piece, ...change }), false);
+  assert.equal(reports["1982-11-06"]?.kind, "On This Day");
+});
+
+test("Date reading and finder agree with live reports without treating cups as league games", () => {
+  const { rows } = matches();
+  for (const p of live) {
+    const day = p.eventDate;
+    const row = rows.find(m => m.date === day);
+    const link = reports[day] ?? cupReading[day];
+    assert.ok(link.href.endsWith("/" + p.slug));
+    assert.equal(row.score, p.scoreline);
+    if (reports[day]) {
+      assert.equal(reports[day].kind, "Match Revisited");
+      assert.equal(cupReading[day], undefined);
+      assert.equal(row.reportCompetition, undefined);
+    } else {
+      assert.equal(row.reportCompetition, p.competition);
+      assert.ok(!seasons.some(s => s.games.some(g => g[0] === day)));
+    }
+  }
+  const early = getResultArchive(new Date("2020-01-01T12:00:00Z"));
+  assert.deepEqual(early.cupReading, {});
+  assert.ok(!Object.values(early.reports).some(r => r.kind === "Match Revisited"));
+});
+
+test("Cup source order, penalty totals and ambiguous dates cannot create false links", () => {
+  const final = cupMeetings("ac-milan").fixtures.find(r => r.date === "2005-05-25");
+  const p = cupReport(final, live);
+  assert.equal(p.opponent, "AC Milan");
+  assert.equal(cupReport(final, [p, p]), undefined);
+  for (const patch of [{ shootoutLiverpoolFirst: "2-3" }, { competition: "FA Cup" }, { first: "Other" }, { score: "1-0" }])
+    assert.equal(cupReport({ ...final, ...patch }, live), undefined);
+  for (const id of rivals.keys()) {
+    const { matches } = rivalry(id);
+    for (const row of cupMeetings(id).fixtures) {
+      const report = cupReport(row, matches);
+      if (cupReading[row.date]) assert.ok(report && cupReading[row.date].href.endsWith("/" + report.slug));
+      else assert.equal(report, undefined);
+    }
+  }
+});
+
+test("European campaign anchors distinguish competitions even in the same season", () => {
+  const { campaigns } = europe();
+  assert.equal(new Set(campaigns.map(c => campaignAnchor(c.season, c.id))).size, campaigns.length);
+  for (const p of live) {
+    const id = europeanCompetition(p.competition);
+    if (!id) continue;
+    const c = campaigns.find(c => c.id === id && c.season === seasonOf(p.eventDate));
+    assert.ok(c.reports.some(r => r.href.endsWith("/" + p.slug)));
+  }
+});
+
+test("The September date printed on the server is stable across browsers", () => {
+  assert.equal(dateName("1987-09-05"), "5 Sept 1987");
+});

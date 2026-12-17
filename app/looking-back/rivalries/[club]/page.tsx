@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { cupMeetings, rivalry, rivals } from "@/lib/content/rivals";
+import { cupReport, cupMeetings, rivalry, rivals } from "@/lib/content/rivals";
 import { CollectionPage, Figures } from "../../CollectionPage";
 import { dateName, gamePath, rivalPath, type Fixture } from "@/lib/league";
 import { socialMetadata } from "@/lib/social-metadata";
@@ -42,6 +42,8 @@ export default async function Rival({ params, searchParams }: Props) {
     matches,
   } = rivalry(club, venue) ?? notFound();
   const { choices, competition, fixtures } = cupMeetings(club, cup);
+  const meetings = fixtures.map(row => ({ row, report: cupReport(row, matches) }));
+  const otherMatches = matches.filter(m => !meetings.some(item => item.report === m));
   return (
     <CollectionPage
       title={"Liverpool v " + name}
@@ -52,7 +54,7 @@ export default async function Rival({ params, searchParams }: Props) {
           : "Selected cup meetings and match reports."
       }
     >
-      <nav>
+      <nav aria-label="Opponent and venue">
         <Link href="/looking-back/rivalries">All opponents →</Link>
         <a href="#cups">Cup meetings ↓</a>
         {all.length > 0 &&
@@ -88,15 +90,15 @@ export default async function Rival({ params, searchParams }: Props) {
           />
           <div className="reg-grid">
             <article>
-              <h3>Biggest wins</h3>
-              <nav>
+              <h2>Biggest wins</h2>
+              <nav aria-label="Biggest wins">
                 {record.wins.map((f) => (
                   <Game key={f.game[0]} f={f} />
                 ))}
               </nav>
             </article>
             <article>
-              <h3>Longest unbeaten run</h3>
+              <h2>Longest unbeaten run</h2>
               {record.streaks[0].spans.map((span) => (
                 <p key={span[0].game[0]}>
                   {span.length} games · {dateName(span[0].game[0])} to{" "}
@@ -106,7 +108,7 @@ export default async function Rival({ params, searchParams }: Props) {
             </article>
           </div>
           <h2>Last ten in the league</h2>
-          <nav>
+          <nav aria-label="Last ten in the league">
             {games
               .slice(-10)
               .reverse()
@@ -138,7 +140,7 @@ export default async function Rival({ params, searchParams }: Props) {
       <p>
         {fixtures.length} {fixtures.length === 1 ? "meeting" : "meetings"}
       </p>
-      {fixtures.map((f) => (
+      {meetings.map(({ row: f, report }) => (
         <section className="reg-season" key={f.date}>
           <div>
             <small>{f.competition}</small>
@@ -155,14 +157,19 @@ export default async function Rival({ params, searchParams }: Props) {
                 ? " · Penalties " + f.shootoutLiverpoolFirst.replace("-", "–")
                 : ""}
             </p>
+            {report && (
+              <p><Link href={"/looking-back/match-revisited/" + report.slug}>
+                Match Revisited · {report.headline ?? report.title} →
+              </Link></p>
+            )}
             <a href={f.source}>Match source ↗</a>
           </div>
         </section>
       ))}
-      {matches.length > 0 && (
+      {otherMatches.length > 0 && (
         <>
           <h2>Match Revisited</h2>
-          {matches.map((m) => (
+          {otherMatches.map((m) => (
             <div className="reg-season" key={m.slug}>
               <small>
                 {dateName(m.eventDate)} · {m.competition}
@@ -174,7 +181,7 @@ export default async function Rival({ params, searchParams }: Props) {
           ))}
         </>
       )}
-      <nav>
+      <nav aria-label="Related reading">
         {reading.map((w) => (
           <a href={w.href} key={w.href}>
             {w.title} →
