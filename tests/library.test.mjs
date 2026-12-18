@@ -138,3 +138,14 @@ test("Opponent, year, accents and biography searches still work", () => {
   assert.equal(people.length, 1);
   assert.ok(people[0].href.endsWith("/kenny-dalglish"));
 });
+
+test("The Leicester replay is a semi-final, never an FA Cup final", () => {
+  const published = getLibrary(new Date("2026-12-18T12:00:00Z")).filter(r => r.group === "Matches");
+  const replay = "/looking-back/match-revisited/the-touch-peter-shilton-was-waiting-for";
+  assert.deepEqual(findRows(published, "FA Cup semi-final replay").map(r => r.href), [replay]);
+  assert.ok(findRows(published, "FA Cup semi-final").some(r => r.href === replay));
+  const finals = findRows(published, "FA Cup final");
+  assert.equal(finals.length, 6);
+  assert.ok(finals.every(r => r.matchCompetition === "FA Cup final"));
+  assert.equal(findRows(published, "Champions League final").length, 2);
+});

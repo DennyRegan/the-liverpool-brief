@@ -89,7 +89,9 @@ export function findRows(
     const all = heading + " " + body;
     if (request && row.matchCompetition) {
       const competition = fold(row.matchCompetition.split(",")[0]);
-      if (competition !== request.label) return 0;
+      // A replay belongs to its original round. Keep “replay” searchable in the full label.
+      if (competition.replace(/ replay$/, "") !== request.label) return 0;
+      if (request.remaining.includes("replay") && !competition.endsWith(" replay")) return 0;
     }
     if (day) {
       if (row.group === "Matches" && row.keywords.includes(day)) return 10;
