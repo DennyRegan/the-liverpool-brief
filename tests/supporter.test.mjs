@@ -22,7 +22,13 @@ test("Full text preserves publication boundaries, word order and accents", () =>
 import { ground } from "../lib/content/ground.ts";
 import { timeMachineIndex } from "../lib/content/time-machine.ts";
 test("Anfield chapters lead to a recorded year and distinct reports", () => {
-  const { events, games: allGames } = ground();
+  const { events, games: current } = ground();
+  const home = ["1992-09-16", "1995-01-18", "1996-12-17", "1983-01-03", "1973-04-10", "1973-09-22", "1976-03-27", "1978-04-08", "1979-02-03", "1985-11-26", "1986-11-26"];
+  assert.equal(current.length, 61);
+  assert.equal(new Set(current.map(g => g.href)).size, 61);
+  for (const date of home) assert.equal(current.filter(g => g.date === date).length, 1, date);
+  assert.ok(!current.some(g => g.date === "1980-10-18"), "Goodison Park is not Anfield");
+  const allGames = current.filter(g => !home.includes(g.date));
   const trial = ["2018-01-14", "2018-12-02", "1964-02-29", "1976-04-28", "1981-01-31", "1988-04-04", "2016-05-05", "1979-05-08", "1987-10-17", "2018-12-11", "1974-01-05", "2023-12-03", "1962-01-13", "1982-05-15", "2008-04-08", "2009-04-21"];
   const additional = ["2019-10-30", "1960-04-16", "1967-11-07", "1975-09-30", "1963-09-28"];
   for (const date of additional) assert.equal(allGames.filter(g => g.date === date).length, 1);

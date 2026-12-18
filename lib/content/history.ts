@@ -55,7 +55,19 @@ export function getLiveBiographies(now = new Date(), root = process.cwd()) {
 /** Narrative headlines keep their full title. Use only an exact registry match for labels. */
 export function biographyLabel(b: { slug: string; title: string }, names: Record<string, string>) {
   const name = names[b.slug];
-  if (!b.title.includes(":") && name && (b.title.startsWith(name + " ") || b.title.endsWith(" " + name) || b.title.endsWith(" " + name + "?"))) return name;
+  // A portrait can precede a season entry. Keep the exact printed name only
+  // when its possessive prefix matches the supplied biography slug.
+  const possessive = b.title.match(/^([^:]+)’s /)?.[1];
+  if (possessive && (name ? possessive === name : possessive.toLowerCase().replaceAll(" ", "-") === b.slug)) {
+    return possessive;
+  }
+  if (!b.title.includes(":") && name && (
+    b.title.startsWith(name + " ") ||
+    b.title.endsWith(" " + name) ||
+    b.title.endsWith(" " + name + "?") ||
+    // This headline also names Fowler. Use the verified subject of the portrait.
+    (b.slug === "stan-collymore" && b.title.includes(" " + name + " "))
+  )) return name;
   return b.title.split(":")[0];
 }
 

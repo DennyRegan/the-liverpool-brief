@@ -67,9 +67,37 @@ test("Library entries are unique, eligible destinations", (t) => {
     "/looking-back/match-revisited/all-john-toshack-had-to-do-was-stand-there",
     "/looking-back/match-revisited/the-goals-ian-callaghan-saved-for-everton",
   ]);
-  assert.equal(allPaths().length, 110);
-  assert.deepEqual(new Set(allPaths().filter(p => additional.has(p))), additional);
-  const paths = () => allPaths().filter(p => !additional.has(p));
+  const reports = new Set([
+    "/looking-back/match-revisited/phil-charnock-follows-ian-rush-into-the-record-book",
+    "/looking-back/match-revisited/the-two-shots-jamie-redknapp-got-past-ian-bennett",
+    "/looking-back/match-revisited/how-wide-did-khapov-have-to-take-mcmanaman",
+    "/looking-back/match-revisited/collymore-fowler-and-a-forest-defender",
+    "/looking-back/match-revisited/the-afternoon-liverpool-needed-four-full-backs",
+    "/looking-back/match-revisited/the-run-terry-mcdermott-made-before-everton-could-settle",
+    "/looking-back/match-revisited/the-no-5-shirt-crosses-the-trent",
+    "/looking-back/match-revisited/david-hodgson-goes-round-pat-jennings",
+    "/looking-back/match-revisited/six-minutes-in-the-company-of-john-wark",
+
+    "/looking-back/match-revisited/the-penalty-kevin-keegan-scored-against-ray-clemence",
+    "/looking-back/match-revisited/the-free-kick-mcdermott-never-touched",
+    "/looking-back/match-revisited/a-lap-of-honour-without-the-cup",
+    "/looking-back/match-revisited/the-goal-ron-atkinson-had-on-film",
+    "/looking-back/match-revisited/the-penalty-george-curtis-minded-most",
+    "/looking-back/match-revisited/the-first-minute-belonged-to-alan-kennedy",
+    "/looking-back/match-revisited/the-two-halves-of-molineux",
+    "/looking-back/match-revisited/the-centre-half-at-the-far-post",
+    "/looking-back/match-revisited/the-word-from-white-hart-lane",
+    "/looking-back/match-revisited/the-goal-chris-cattlin-thought-hed-scored",
+    "/looking-back/match-revisited/the-fourth-man-to-take-on-pat-jennings",
+    "/looking-back/match-revisited/two-goals-for-david-fairclough-and-down-another-place",
+    "/looking-back/match-revisited/sammy-lee-gets-in-between-tommy-smiths-last-two",
+  ]);
+  assert.equal(allPaths().length, 132);
+  assert.deepEqual(new Set(allPaths().filter(p => reports.has(p))), reports);
+  const prior = allPaths().filter(p => !reports.has(p));
+  assert.equal(prior.length, 110);
+  assert.deepEqual(new Set(prior.filter(p => additional.has(p))), additional);
+  const paths = () => prior.filter(p => !additional.has(p));
   const following = new Set([
   "/looking-back/match-revisited/the-news-from-wolverhampton",
   "/looking-back/match-revisited/seven-clean-sheets-and-86-minutes",

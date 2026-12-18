@@ -32,7 +32,12 @@ import { trophies } from "../lib/content/explore.ts";
 test("Honours link only to the final for that trophy and season", () => {
   const cups = trophies();
   assert.equal(new Set(cups.map((c) => c.key)).size, cups.length);
-  const allFinals = cups.flatMap((c) => c.wins.filter((w) => w.final));
+  const linked = cups.flatMap((c) => c.wins.filter((w) => w.final));
+  const derby = cups.find(c => c.label === "League Cup").wins.find(w => w.id === "1983-84");
+  assert.equal(derby.final.href, "/looking-back/match-revisited/a-lap-of-honour-without-the-cup");
+  assert.equal(linked.length, 16);
+  assert.equal(new Set(linked.map(w => w.final.href)).size, 16);
+  const allFinals = linked.filter(w => w !== derby);
   const wembley = cups.find(c => c.label === "League Cup").wins.find(w=>w.id==="1981-82");
   assert.equal(wembley.final.href,"/looking-back/match-revisited/seven-clean-sheets-and-86-minutes");
   assert.equal(allFinals.length, 15);

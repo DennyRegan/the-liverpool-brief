@@ -27,3 +27,20 @@ test("A full registered name at the end of a headline also labels the biography"
   }
   assert.equal(biographyLabel({slug:"a", title:"About Joanne"}, {a:"Anne"}), "About Joanne");
 });
+
+test("The registered subject labels a possessive headline and a two-player portrait", () => {
+  const labels = biographyNames(new Date("2026-12-18T12:00:00Z"));
+  assert.equal(labels.get("larry-lloyd"), "Larry Lloyd");
+  assert.equal(labels.get("stan-collymore"), "Stan Collymore");
+  assert.equal(labels.get("patrik-berger"), "How much room did Patrik Berger need?");
+  assert.equal(biographyLabel({slug:"stan-collymore", title:"The passes Robbie Fowler made"}, {"stan-collymore":"Stan Collymore"}), "The passes Robbie Fowler made");
+});
+
+test("A possessive portrait without a season entry needs an exact subject match", () => {
+  const title = "Kevin Kewley’s two summers in Dallas";
+  const entry = { slug: "kevin-kewley", title };
+  assert.equal(biographyLabel(entry, {}), "Kevin Kewley");
+  assert.equal(biographyLabel({ ...entry, slug: "other" }, {}), title);
+  assert.equal(biographyLabel(entry, { "kevin-kewley": "Other" }), title);
+  assert.equal(directoryNames().names.get(entry.slug), "Kevin Kewley");
+});

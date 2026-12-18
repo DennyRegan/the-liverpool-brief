@@ -59,3 +59,54 @@ test("Neutral replays and finals map to their host city exactly once", () => {
     assert.deepEqual(places().filter(p => p.games.some(g => g.date === date)).map(p => p.name), [city]);
   }
 });
+
+test("Cup reports retain their host, competition and replay distinction", () => {
+  const { rows } = matches();
+  for (const [date, venue, city, competition] of [
+    ["1973-04-10", "H", "Liverpool", "UEFA Cup"],
+    ["1977-04-06", "A", "Zürich", "European Cup"],
+    ["1984-03-25", "N", "London", "League Cup"],
+    ["1985-11-26", "H", "Liverpool", "League Cup"],
+    ["1986-11-26", "H", "Liverpool", "League Cup"],
+  ]) {
+    const match = rows.find(r => r.date === date);
+    assert.equal(match.venue, venue, date);
+    assert.equal(match.competition, competition, date);
+    assert.deepEqual(places().filter(p => p.games.some(g => g.date === date)).map(p => p.name), [city]);
+  }
+  assert.match(rows.find(r => r.date === "1986-11-26").reportCompetition, /replay/);
+});
+
+test("The five nineties reports have single destinations, host cities and correct venues", () => {
+  const { rows, reports } = matches();
+  const mapped = places();
+  for (const [date, city, venue] of [
+    ["1992-09-16", "Liverpool", "H"],
+    ["1995-01-18", "Liverpool", "H"],
+    ["1995-09-12", "Vladikavkaz", "A"],
+    ["1996-12-17", "Liverpool", "H"],
+    ["1999-12-12", "Huddersfield", "A"],
+  ]) {
+    const row = rows.find(r => r.date === date);
+    assert.equal(row.venue, venue, date);
+    const hosts = mapped.filter(p => p.games.some(g => g.date === date));
+    assert.deepEqual(hosts.map(p => p.name), [city]);
+    assert.equal(hosts[0].games.find(g => g.date === date).href, reports[date]?.href ?? row.href);
+  }
+});
+
+test("The four First Division reports lead to the right league fixture and host city", () => {
+  const { rows, reports } = matches();
+  const mapped = places();
+  for (const [date, city, venue] of [
+    ["1980-10-18", "Liverpool", "A"],
+    ["1982-01-26", "Nottingham", "A"],
+    ["1983-01-03", "Liverpool", "H"],
+    ["1986-03-15", "Southampton", "A"],
+  ]) {
+    assert.equal(rows.find(r => r.date === date).venue, venue, date);
+    const hosts = mapped.filter(p => p.games.some(g => g.date === date));
+    assert.deepEqual(hosts.map(p => p.name), [city]);
+    assert.equal(hosts[0].games.find(g => g.date === date).href, reports[date].href);
+  }
+});

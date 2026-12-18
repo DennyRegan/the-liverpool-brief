@@ -3,6 +3,7 @@
 export const managerSeries: Readonly<Record<string, string>> = {
   "bill-shankly": "the-shankly-revolution",
   "bob-paisley": "the-paisley-era",
+  "rafael-benitez": "benitezs-first-season-the-road-to-istanbul",
   "jurgen-klopp": "klopps-liverpool",
 };
 
