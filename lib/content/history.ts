@@ -55,7 +55,7 @@ export function getLiveBiographies(now = new Date(), root = process.cwd()) {
 /** Narrative headlines keep their full title. Use only an exact registry match for labels. */
 export function biographyLabel(b: { slug: string; title: string }, names: Record<string, string>) {
   const name = names[b.slug];
-  if (!b.title.includes(":") && name && b.title.startsWith(name + " ")) return name;
+  if (!b.title.includes(":") && name && (b.title.startsWith(name + " ") || b.title.endsWith(" " + name) || b.title.endsWith(" " + name + "?"))) return name;
   return b.title.split(":")[0];
 }
 

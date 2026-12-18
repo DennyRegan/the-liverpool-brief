@@ -15,3 +15,15 @@ test("Narrative biography headlines keep the registered player name in history a
   assert.equal(labels.get("george-kay"), "George Kay");
   assert.equal(biographyLabel({slug:"a", title:"Another name"}, {a:"Ann"}), "Another name");
 });
+
+test("A full registered name at the end of a headline also labels the biography", () => {
+  const now = new Date("2026-12-18T12:00:00Z");
+  const labels = biographyNames(now);
+  const directory = directoryNames().names;
+  for (const [slug, name] of [["steven-gerrard", "Steven Gerrard"], ["vladimir-smicer", "Vladimír Šmicer"]]) {
+    assert.equal(labels.get(slug), name);
+    assert.equal(directory.get(slug), name);
+    assert.notEqual(getLiveBiographies(now).find(b => b.slug === slug).title, name);
+  }
+  assert.equal(biographyLabel({slug:"a", title:"About Joanne"}, {a:"Anne"}), "About Joanne");
+});
