@@ -56,9 +56,20 @@ test("Library entries are unique, eligible destinations", (t) => {
     "/looking-back/match-revisited/five-more-minutes-at-carrow-road",
     "/looking-back/match-revisited/the-last-draw-liverpool-could-afford"
 ]);
-  assert.equal(paths().filter(p => !added.has(p)).length, 50);
+  const following = new Set([
+  "/looking-back/match-revisited/the-news-from-wolverhampton",
+  "/looking-back/match-revisited/seven-clean-sheets-and-86-minutes",
+  "/looking-back/match-revisited/a-yellow-blur-at-vicarage-road",
+  "/looking-back/match-revisited/the-last-man-off-in-tbilisi"
+]);
+  const trial = new Set(["/looking-back/match-revisited/city-at-anfield-january-2018", "/looking-back/match-revisited/barcelona-march-1976", "/looking-back/match-revisited/wembley-may-1977", "/looking-back/match-revisited/nicol-at-newcastle", "/looking-back/match-revisited/origi-derby-december-2018", "/looking-back/match-revisited/within-earshot-of-goodison", "/looking-back/match-revisited/noel-dwyer-at-the-kop-end", "/looking-back/match-revisited/the-little-jump-jimmy-case-had-to-make", "/looking-back/match-revisited/a-goal-apiece-for-the-leicester-forwards", "/looking-back/match-revisited/eleven-minutes-with-ten-men", "/looking-back/match-revisited/eight-shots-towards-the-kop", "/looking-back/match-revisited/the-kennedy-who-got-there-in-47-seconds", "/looking-back/match-revisited/the-other-run-in-john-barness-goal", "/looking-back/match-revisited/alissons-other-two-saves-from-milik", "/looking-back/match-revisited/the-pass-wimbledon-wanted-liverpool-to-make", "/looking-back/match-revisited/the-part-of-emre-cans-goal-they-practised", "/looking-back/match-revisited/a-third-for-ron-yeats-at-old-trafford", "/looking-back/match-revisited/the-forwards-in-geoff-twentymans-book", "/looking-back/match-revisited/luis-diaz-does-the-heading-himself", "/looking-back/match-revisited/wataru-endos-extra-five-metres", "/looking-back/match-revisited/the-back-pass-at-villa-park", "/looking-back/match-revisited/the-three-missing-at-highbury", "/looking-back/match-revisited/the-third-time-jimmy-melia-sent-alan-acourt-away", "/looking-back/match-revisited/clemence-at-the-kop-end", "/looking-back/match-revisited/twelve-minutes-for-ryan-babel", "/looking-back/match-revisited/where-dirk-kuyt-waited", "/looking-back/match-revisited/the-other-change-at-st-james-park"]);
+  for (const href of following) { assert.ok(!trial.has(href)); trial.add(href); }
+  assert.equal(paths().filter(p => !added.has(p) && !trial.has(p)).length, 50);
+  assert.deepEqual(new Set(paths().filter(p => trial.has(p))), trial);
   assert.deepEqual(new Set(paths().filter(p => added.has(p))), added);
-  assert.equal(paths().length, 70);
+  assert.equal(paths().filter(p => !trial.has(p)).length, 70);
+  assert.equal(paths().filter(p => !following.has(p)).length, 97);
+  assert.equal(paths().length, 101);
 });
 
 test("The current Library and production sitemap agree in both directions", () => {
@@ -145,7 +156,10 @@ test("The Leicester replay is a semi-final, never an FA Cup final", () => {
   assert.deepEqual(findRows(published, "FA Cup semi-final replay").map(r => r.href), [replay]);
   assert.ok(findRows(published, "FA Cup semi-final").some(r => r.href === replay));
   const finals = findRows(published, "FA Cup final");
-  assert.equal(finals.length, 6);
+  const trialFinals = ["/looking-back/match-revisited/wembley-may-1977", "/looking-back/match-revisited/the-pass-wimbledon-wanted-liverpool-to-make"];
+  for (const href of trialFinals) assert.ok(finals.some(f => f.href === href));
+  assert.equal(finals.filter(f => !trialFinals.includes(f.href)).length, 6);
+  assert.equal(finals.length, 8);
   assert.ok(finals.every(r => r.matchCompetition === "FA Cup final"));
   assert.equal(findRows(published, "Champions League final").length, 2);
 });
