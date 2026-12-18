@@ -4,6 +4,8 @@ import { places } from "./explore.ts";
 import { getLiveMatchRevisited } from "./history.ts";
 import { seasonOf } from "./related.ts";
 export function europeanCompetition(competition: string) {
+  if (/^(?:UEFA )?(?:European )?Cup Winners[’']? Cup(?: |$)/.test(competition)) return "european-cup-winners-cup";
+  if (competition.startsWith("Inter-Cities Fairs Cup ")) return "inter-cities-fairs-cup";
   if (/^(European Cup|Champions League) /.test(competition)) return "european-cup";
   if (/^(Europa League|UEFA Cup) /.test(competition)) return "uefa-cup";
 }

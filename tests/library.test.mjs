@@ -25,9 +25,9 @@ test("Library entries are unique, eligible destinations", (t) => {
   // The sitemap reads the system clock. Freeze it at the original Library snapshot.
   t.mock.timers.enable({ apis: ["Date"], now: now.getTime() });
   verifyInventory(rows);
-  const paths = () => getPublicSitemap().map(p => new URL(p.url).pathname)
+  const allPaths = () => getPublicSitemap().map(p => new URL(p.url).pathname)
     .filter(p => p.startsWith("/looking-back/match-revisited/"));
-  assert.equal(paths().length, 39);
+  assert.equal(allPaths().length, 39);
   t.mock.timers.setTime(Date.parse("2026-12-17T12:00:00Z"));
   verifyInventory(getLibrary(new Date("2026-12-17T12:00:00Z")));
   // Both batches share a Monday visibility boundary. Keep their inventories distinct.
@@ -56,6 +56,20 @@ test("Library entries are unique, eligible destinations", (t) => {
     "/looking-back/match-revisited/five-more-minutes-at-carrow-road",
     "/looking-back/match-revisited/the-last-draw-liverpool-could-afford"
 ]);
+  const additional = new Set([
+    "/looking-back/match-revisited/hansen-to-rush-twice",
+    "/looking-back/match-revisited/getting-schumacher-out-of-the-way",
+    "/looking-back/match-revisited/ten-out-of-ten-for-james-milner",
+    "/looking-back/match-revisited/neco-williams-and-his-two-captains",
+    "/looking-back/match-revisited/the-winger-roger-hunt-hardly-knew",
+    "/looking-back/match-revisited/when-to-hit-it-at-hampden",
+    "/looking-back/match-revisited/roger-hunt-counts-again",
+    "/looking-back/match-revisited/all-john-toshack-had-to-do-was-stand-there",
+    "/looking-back/match-revisited/the-goals-ian-callaghan-saved-for-everton",
+  ]);
+  assert.equal(allPaths().length, 110);
+  assert.deepEqual(new Set(allPaths().filter(p => additional.has(p))), additional);
+  const paths = () => allPaths().filter(p => !additional.has(p));
   const following = new Set([
   "/looking-back/match-revisited/the-news-from-wolverhampton",
   "/looking-back/match-revisited/seven-clean-sheets-and-86-minutes",

@@ -6,6 +6,7 @@ import { getResultArchive, matchesLeagueGame } from "../lib/content/league.ts";
 import { cupMeetings, cupReport, rivals, rivalry } from "../lib/content/rivals.ts";
 import { europe, campaignAnchor, europeanCompetition } from "../lib/content/europe.ts";
 import { matches } from "../lib/content/explore.ts";
+import { getLiveLookingBack } from "../lib/content/looking-back.ts";
 import { seasonOf } from "../lib/content/related.ts";
 
 const live = getLiveMatchRevisited();
@@ -19,7 +20,12 @@ test("League links require the correct division, opponent, date and Liverpool-fi
   assert.ok(matchesLeagueGame(g, season.division, piece));
   for (const change of [{ opponent: "" }, { eventDate: "" }, { competition: "FA Cup" }, { scoreline: "1–2" }])
     assert.equal(matchesLeagueGame(g, season.division, { ...piece, ...change }), false);
-  assert.equal(reports["1982-11-06"]?.kind, "On This Day");
+  const before = getResultArchive(new Date("2026-12-13T12:00:00Z"));
+  assert.equal(before.reports["1982-11-06"]?.kind, "On This Day");
+  assert.equal(before.reports["1982-11-06"].href, "/looking-back/rush-scores-four-everton-1982");
+  assert.equal(reports["1982-11-06"].kind, "Match Revisited");
+  assert.equal(reports["1982-11-06"].href, "/looking-back/match-revisited/hansen-to-rush-twice");
+  assert.ok(getLiveLookingBack().some(m => m.slug === "rush-scores-four-everton-1982"));
 });
 
 test("Date reading and finder agree with live reports without treating cups as league games", () => {
@@ -79,6 +85,9 @@ test("The September date printed on the server is stable across browsers", () =>
 test("The new cup reports preserve the host, neutral venue and competition", () => {
   const { rows } = matches();
   for (const [day, venue, cup] of [
+    ["1965-03-24", "N", "European Cup"],
+    ["1966-05-05", "N", "Cup Winners’ Cup"],
+    ["1967-11-07", "H", "Inter-Cities Fairs Cup"],
     ["1964-11-25", "H", "European Cup"],
     ["1966-12-07", "A", "European Cup"],
     ["1970-02-21", "A", "FA Cup"],
@@ -89,4 +98,16 @@ test("The new cup reports preserve the host, neutral venue and competition", () 
     assert.equal(match.venue, venue, day);
     assert.equal(match.competition, cup, day);
   }
+});
+
+test("Historic cups keep distinct European campaigns and exact fixture matches", () => {
+  assert.equal(europeanCompetition("European Cup final"), "european-cup");
+  assert.equal(europeanCompetition("European Cup Winners’ Cup final"), "european-cup-winners-cup");
+  assert.equal(europeanCompetition("Cup Winners’ Cup final"), "european-cup-winners-cup");
+  assert.equal(europeanCompetition("Inter-Cities Fairs Cup second round, first leg"), "inter-cities-fairs-cup");
+  assert.equal(europeanCompetition("UEFA Cup final"), "uefa-cup");
+  const row = cupMeetings("borussia-dortmund").fixtures.find(g => g.date === "1966-05-05");
+  assert.equal(cupReport(row, live).slug, "when-to-hit-it-at-hampden");
+  for (const competition of ["European Cup", "UEFA Cup", "Inter-Cities Fairs Cup"])
+    assert.equal(cupReport({ ...row, competition }, live), undefined);
 });

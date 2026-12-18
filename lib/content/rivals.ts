@@ -47,7 +47,9 @@ export function cupReport(row: (typeof cups)[number], matches: ReturnType<typeof
   const opponent = home ? row.second : row.first;
   const goals = row.score.split("-");
   const score = (home ? goals : goals.reverse()).join("–");
-  const competition = row.competition.replace(/^UEFA (Champions League|Europa League)$/, "$1");
+  const competition = row.competition === "UEFA European Cup Winners Cup"
+    ? "Cup Winners’ Cup"
+    : row.competition.replace(/^UEFA (Champions League|Europa League)$/, "$1");
   const candidates = matches.filter(m => m.eventDate === row.date);
   if (candidates.length !== 1) return;
   const [m] = candidates;

@@ -53,3 +53,9 @@ test("New reports keep cup venues, shoot-outs and league reports distinct", () =
     assert.ok((reports[row.date]?.href ?? row.href).endsWith("/"+piece.slug), piece.title);
   }
 });
+
+test("Neutral replays and finals map to their host city exactly once", () => {
+  for (const [date, city] of [["1965-03-24", "Rotterdam"], ["1966-05-05", "Glasgow"]]) {
+    assert.deepEqual(places().filter(p => p.games.some(g => g.date === date)).map(p => p.name), [city]);
+  }
+});

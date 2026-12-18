@@ -24,8 +24,13 @@ import { timeMachineIndex } from "../lib/content/time-machine.ts";
 test("Anfield chapters lead to a recorded year and distinct reports", () => {
   const { events, games: allGames } = ground();
   const trial = ["2018-01-14", "2018-12-02", "1964-02-29", "1976-04-28", "1981-01-31", "1988-04-04", "2016-05-05", "1979-05-08", "1987-10-17", "2018-12-11", "1974-01-05", "2023-12-03", "1962-01-13", "1982-05-15", "2008-04-08", "2009-04-21"];
-  const games = allGames.filter(g => !trial.includes(g.date));
-  assert.equal(allGames.length, 45);
+  const additional = ["2019-10-30", "1960-04-16", "1967-11-07", "1975-09-30", "1963-09-28"];
+  for (const date of additional) assert.equal(allGames.filter(g => g.date === date).length, 1);
+  const previous = allGames.filter(g => !additional.includes(g.date));
+  const games = previous.filter(g => !trial.includes(g.date));
+  assert.equal(previous.length, 45);
+  assert.equal(new Set(allGames.map(g => g.href)).size, 50);
+  assert.equal(allGames.length, 50);
   for (const day of trial) assert.equal(allGames.filter(g => g.date === day).length, 1);
   assert.ok(!allGames.some(g => g.date === "1962-09-22"));
   const { years } = timeMachineIndex();
