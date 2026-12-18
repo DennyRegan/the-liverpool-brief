@@ -33,8 +33,12 @@ test("Honours link only to the final for that trophy and season", () => {
   const cups = trophies();
   assert.equal(new Set(cups.map((c) => c.key)).size, cups.length);
   const finals = cups.flatMap((c) => c.wins.filter((w) => w.final));
-  assert.equal(finals.length, 13);
-  assert.equal(new Set(finals.map((w) => w.final.href)).size, 13);
+  const madrid = cups.find(c => c.label === "European Cup / Champions League")
+    .wins.find(w => w.id === "2018-19");
+  assert.equal(madrid.final.href, "/looking-back/match-revisited/madrid-june-2019");
+  assert.equal(finals.filter(w => w !== madrid).length, 13);
+  assert.equal(finals.length, 14);
+  assert.equal(new Set(finals.map(w => w.final.href)).size, 14);
   assert.equal(
     cups.find((c) => c.label === "FA Cup").wins.find((w) => w.id === "2000-01")
       .final.title,

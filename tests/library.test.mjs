@@ -30,7 +30,35 @@ test("Library entries are unique, eligible destinations", (t) => {
   assert.equal(paths().length, 39);
   t.mock.timers.setTime(Date.parse("2026-12-17T12:00:00Z"));
   verifyInventory(getLibrary(new Date("2026-12-17T12:00:00Z")));
-  assert.equal(paths().length, 50);
+  // Both batches share a Monday visibility boundary. Keep their inventories distinct.
+  const friday = getLibrary(new Date("2026-12-18T12:00:00Z"));
+  t.mock.timers.setTime(Date.parse("2026-12-18T12:00:00Z"));
+  verifyInventory(friday);
+  const added = new Set([
+    "/looking-back/match-revisited/the-man-marking-tommy-smith",
+    "/looking-back/match-revisited/when-steve-heighway-kept-the-ball",
+    "/looking-back/match-revisited/evertons-throw-in-faircloughs-derby",
+    "/looking-back/match-revisited/seven-against-spurs-seen-from-the-kop",
+    "/looking-back/match-revisited/madrid-june-2019",
+    "/looking-back/match-revisited/the-hawthorns-may-2021",
+    "/looking-back/match-revisited/furnell-arsenal-1964",
+    "/looking-back/match-revisited/swart-amsterdam-1966",
+    "/looking-back/match-revisited/leicester-boxing-day-2019",
+    "/looking-back/match-revisited/the-opening-on-the-watford-right",
+    "/looking-back/match-revisited/one-more-than-everton",
+    "/looking-back/match-revisited/the-man-behind-ray-clemence",
+    "/looking-back/match-revisited/kevin-lewis-keeps-his-august-appointment",
+    "/looking-back/match-revisited/a-left-winger-for-the-derby",
+    "/looking-back/match-revisited/the-touch-peter-shilton-was-waiting-for",
+    "/looking-back/match-revisited/a-chance-apiece-from-terry-mcdermott",
+    "/looking-back/match-revisited/two-clearances-at-anfield",
+    "/looking-back/match-revisited/goodison-the-long-way-round",
+    "/looking-back/match-revisited/five-more-minutes-at-carrow-road",
+    "/looking-back/match-revisited/the-last-draw-liverpool-could-afford"
+]);
+  assert.equal(paths().filter(p => !added.has(p)).length, 50);
+  assert.deepEqual(new Set(paths().filter(p => added.has(p))), added);
+  assert.equal(paths().length, 70);
 });
 
 test("The current Library and production sitemap agree in both directions", () => {

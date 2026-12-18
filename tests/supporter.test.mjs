@@ -26,7 +26,11 @@ test("Anfield chapters lead to a recorded year and distinct reports", () => {
   const { years } = timeMachineIndex();
   assert(events.every((e) => years.includes(e.year)));
   assert.equal(events.length, 7);
-  assert.equal(new Set(games.map((g) => g.href)).size, 20);
+  const added = ["1962-08-18", "1964-04-18", "1964-09-19", "1964-11-25", "1965-09-25", "1970-11-21", "1976-04-03", "1978-09-02", "1995-05-14"];
+  assert.equal(new Set(games.filter(g => !added.includes(g.date)).map(g => g.href)).size, 20);
+  assert.equal(new Set(games.map(g => g.href)).size, 29);
+  for (const day of added) assert.ok(games.some(g => g.date === day), day);
+  assert.ok(!games.some(g => g.date === "2001-04-16"), "Goodison Park is not Anfield");
   for (const date of ["1962-01-06", "1962-04-21", "1969-04-28", "1997-03-10", "2002-03-19", "2015-12-13"])
     assert.ok(games.some(g => g.date === date), date);
 });

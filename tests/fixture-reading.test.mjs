@@ -75,3 +75,18 @@ test("European campaign anchors distinguish competitions even in the same season
 test("The September date printed on the server is stable across browsers", () => {
   assert.equal(dateName("1987-09-05"), "5 Sept 1987");
 });
+
+test("The new cup reports preserve the host, neutral venue and competition", () => {
+  const { rows } = matches();
+  for (const [day, venue, cup] of [
+    ["1964-11-25", "H", "European Cup"],
+    ["1966-12-07", "A", "European Cup"],
+    ["1970-02-21", "A", "FA Cup"],
+    ["1974-04-03", "N", "FA Cup"],
+    ["2019-06-01", "N", "Champions League"],
+  ]) {
+    const match = rows.find(r => r.date === day);
+    assert.equal(match.venue, venue, day);
+    assert.equal(match.competition, cup, day);
+  }
+});
