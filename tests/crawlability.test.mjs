@@ -19,6 +19,23 @@ const origin = 'https://theliverpoolbrief.com';
 const urls = entries => entries.map(entry => entry.url);
 const newsletter = { SENDER_PUBLIC_ACCOUNT_ID: 'abc123', SENDER_NEWSLETTER_FORM_ID: 'form1', SENDER_NEWSLETTER_FORM_URL: 'https://stats.sender.net/forms/form1/view' };
 
+test('wartime anniversary years enter the sitemap with their publication week', t => {
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2026-12-20T23:59:59Z') });
+  for (const [monday, year, slug] of [
+    ['2026-12-21', 1916, '1916-12-23-port-vale'],
+    ['2026-12-28', 1944, '1944-12-30-southport'],
+  ]) {
+    const midnight = Date.parse(monday + 'T00:00:00Z');
+    for (const offset of [-1, 0]) {
+      t.mock.timers.setTime(midnight + offset);
+      const listed = new Set(urls(sitemap()));
+      for (const path of [slug, 'time-machine/' + year]) {
+        assert.equal(listed.has(origin + '/looking-back/' + path), offset === 0, path);
+      }
+    }
+  }
+});
+
 test('sitemap lists only the public pages and retained articles', () => {
   const entries = sitemap();
   const expected = [
@@ -27,8 +44,8 @@ test('sitemap lists only the public pages and retained articles', () => {
     ...["everton","arsenal","chelsea","manchester-united","manchester-city","real-madrid","ac-milan","barcelona","borussia-dortmund"].map(slug=>"/looking-back/rivalries/"+slug),
     "/looking-back/managers",...getSeasons().flatMap(s=>s.managerIds.map(id=>"/looking-back/managers/"+id)),
     ...Array.from({length:135},(_,i)=>1892+i).filter(y=>!(y>1915&&y<1919||y>1939&&y<1946)).map(y=>"/looking-back/time-machine/"+y),
-    // The Dorsett anniversary supplies a 1942 moment even without a league campaign.
-    "/looking-back/time-machine/1942",
+    // A live anniversary also supplies its event year during a league hiatus.
+    ...getLiveLookingBack().map(piece => "/looking-back/time-machine/" + piece.eventDate.slice(0, 4)),
     ...['finder','trophies','quiz','lifetime','atlas','connections','xi'].map(k=>'/looking-back/explore/'+k),
     '/', '/about', '/articles', '/regan-on-football', '/matchday', '/looking-back', '/looking-back/results', '/library', '/looking-back/your-years', '/looking-back/timeline', '/looking-back/on-this-day', '/looking-back/on-this-day/previous', '/looking-back/biographies', '/looking-back/series', '/looking-back/match-revisited', '/looking-back/features', '/looking-back/seasons', '/calls',
     ...(getNewsletterConfig() ? ['/newsletter', '/newsletter/privacy'] : []),

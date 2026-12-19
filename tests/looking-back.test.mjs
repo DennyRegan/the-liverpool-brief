@@ -154,12 +154,14 @@ test('Munich (7 November) is live with Rush from the Monday of its week, and the
 });
 
 test('future-dated pages and images can appear later without a rebuild', () => {
-  for (const file of ['app/looking-back/[slug]/page.tsx', 'app/looking-back/[slug]/opengraph-image.tsx']) {
-    const source = fs.readFileSync(file, 'utf8');
-    assert.match(source, /export const dynamicParams = true/, file);
-    assert.match(source, /export const revalidate = 3600/, file);
-    assert.match(source, /getVisibleLookingBack/, file);
-  }
+  const page = fs.readFileSync('app/looking-back/[slug]/page.tsx', 'utf8');
+  assert.match(page, /export const dynamic = "force-dynamic"/);
+  assert.doesNotMatch(page, /generateStaticParams/);
+  assert.match(page, /getVisibleLookingBack/);
+  const image = fs.readFileSync('app/looking-back/[slug]/opengraph-image.tsx', 'utf8');
+  assert.match(image, /export const dynamicParams = true/);
+  assert.match(image, /export const revalidate = 3600/);
+  assert.match(image, /getVisibleLookingBack/);
   assert.match(fs.readFileSync('app/looking-back/page.tsx', 'utf8'), /export const revalidate = 3600/);
   assert.match(fs.readFileSync('app/sitemap.ts', 'utf8'), /export const revalidate = 3600/);
 });

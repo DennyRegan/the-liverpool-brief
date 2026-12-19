@@ -1,36 +1,34 @@
+import { cache } from "react";
 import { seasonLinks } from "@/lib/content/seasons";
 import { anniversaryReferences } from "@/lib/content/references";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { HistoryArticle } from "@/app/components/HistoryArticle";
-import { formatDayDate, getVisibleLookingBack, getVisibleLookingBackPiece, LOOKING_BACK_BYLINE, LOOKING_BACK_PATH, ON_THIS_DAY_PATH, ON_THIS_DAY_PREVIOUS_PATH } from "@/lib/content/looking-back";
+import { formatDayDate, getVisibleLookingBack, LOOKING_BACK_BYLINE, LOOKING_BACK_PATH, ON_THIS_DAY_PATH, ON_THIS_DAY_PREVIOUS_PATH } from "@/lib/content/looking-back";
 import { formatDayMonthYear, onThisDayKicker, readTime } from "@/lib/content/history-article";
 import { getRelatedPieces, seasonOf } from "@/lib/content/related";
 import { socialMetadata } from "@/lib/social-metadata";
 
-// Pages built at deploy time cover the pieces visible then. dynamicParams lets
-// a piece whose date arrives later render on request instead of staying a 404
-// until the next deploy; revalidate re-checks each page at most hourly.
-export const dynamicParams = true;
-export const revalidate = 3600;
-
-export function generateStaticParams() {
-  return getVisibleLookingBack().map(piece => ({ slug: piece.slug }));
-}
+// A cached pre-publication 404 can leave noindex on the first regenerated
+// article. Resolve visibility once per request for metadata, body and navigation.
+export const dynamic = "force-dynamic";
+const visibleStories = cache(() => getVisibleLookingBack());
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const piece = getVisibleLookingBackPiece((await params).slug);
+  const { slug } = await params;
+  const piece = visibleStories().find(item => item.slug === slug);
   if (!piece) return {};
   const metadata = socialMetadata(piece.title, piece.excerpt, `${LOOKING_BACK_PATH}/${piece.slug}`);
   return { ...metadata, authors: [{ name: LOOKING_BACK_BYLINE }], openGraph: { ...metadata.openGraph, type: "article", publishedTime: piece.date, authors: [LOOKING_BACK_BYLINE] } };
 }
 
 export default async function LookingBackPiecePage({ params }: { params: Promise<{ slug: string }> }) {
-  const piece = getVisibleLookingBackPiece((await params).slug);
+  const { slug } = await params;
+  const piece = visibleStories().find(item => item.slug === slug);
   if (!piece) notFound();
   // Previous and next by anniversary date, among the pieces this deployment may show.
-  const ordered = [...getVisibleLookingBack()].sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug));
+  const ordered = [...visibleStories()].sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug));
   const index = ordered.findIndex(item => item.slug === piece.slug);
   const step = (item: typeof piece | undefined, label: string) =>
     item && { href: `${LOOKING_BACK_PATH}/${item.slug}`, label, detail: item.title };
