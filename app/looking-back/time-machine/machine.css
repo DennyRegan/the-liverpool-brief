@@ -107,7 +107,7 @@
   position: relative;
 }
 .tm-years span {
-  opacity: 0.45;
+  color: var(--muted);
 }
 .tm-years [aria-current] {
   color: white;
