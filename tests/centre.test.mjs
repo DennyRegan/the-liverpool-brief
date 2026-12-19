@@ -10,6 +10,7 @@ import {
   pairing,
   parseFixtures,
   visibleWriting,
+  previewExclusions,
 } from "../lib/content/fixtures.ts";
 import { centreHistory, leagueRecord } from "../lib/content/centre-history.ts";
 import { getArticles } from "../lib/content/articles.ts";
@@ -80,6 +81,8 @@ test("no crossovers or report leaks, held and future articles hidden, preview re
     preview,
   ]);
   assert.deepEqual(centreWriting(spurs, []), []);
+  assert.deepEqual([...previewExclusions(preview, [report, preview, cup])], ["/articles/r"]);
+  assert.equal(previewExclusions(report, [preview]).size, 0);
   assert.equal(
     articleMetadata(preview, "").authors[0].name,
     "The Liverpool Brief",

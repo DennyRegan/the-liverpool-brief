@@ -116,3 +116,13 @@ export function centreWriting(f: Centre, articles: Article[]) {
     .filter((a) => centreFor(a)?.id === f.id)
     .sort((a, b) => rank(a) - rank(b) || b.date.localeCompare(a.date));
 }
+
+// A later account can reveal the outcome in its headline. Keep the preview
+// self-contained while retaining the link to the permanent fixture page.
+export function previewExclusions(article: Article, articles: Article[]) {
+  const f = centreFor(article);
+  if (!f || article.matchType !== "Preview") return new Set<string>();
+  return new Set(centreWriting(f, articles)
+    .filter(a => a.slug !== article.slug && a.matchType !== "Preview")
+    .map(a => "/articles/" + a.slug));
+}

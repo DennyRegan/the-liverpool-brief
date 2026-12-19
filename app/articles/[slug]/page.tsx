@@ -1,4 +1,4 @@
-import { centreFor, centrePath, pairing } from "@/lib/content/fixtures";
+import { centreFor, centrePath, pairing, previewExclusions } from "@/lib/content/fixtures";
 import {TypeSize} from "@/app/components/TypeSize";
 import { Save } from "@/app/components/Save";
 import { articleMetadata } from '@/lib/social-metadata';
@@ -60,7 +60,11 @@ export default async function ArticlePage({
   }
   const fixture = centreFor(article);
   const column = isReganOnFootball(article);
-  const { neighbours, suggestions } = articleReadingLinks(getArticles(), article.slug);
+  const articles = getArticles();
+  const excluded = previewExclusions(article, articles);
+  const { neighbours, suggestions } = articleReadingLinks(
+    articles.filter(a => !excluded.has("/articles/" + a.slug)), article.slug,
+  );
   return (
     <div className="min-h-screen">
       <SiteHeader active={column ? "football-observed" : "articles"} />
@@ -126,7 +130,7 @@ export default async function ArticlePage({
           </div>
         )}
         <PlayerTags players={article.players} />
-        {!column && <ContinueReading items={getRelatedPieces(`/articles/${article.slug}`)} />}
+        {!column && <ContinueReading items={getRelatedPieces(`/articles/${article.slug}`).filter(item => !excluded.has(item.href))} />}
         {column && <EditionNavigation {...neighbours} />}
         {suggestions.length > 0 && (
           <aside className="read-next">

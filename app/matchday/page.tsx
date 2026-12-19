@@ -10,6 +10,8 @@ import { centres, centreFor, centrePath, centreWriting, details, pairing } from 
 import { groupByFixture, MATCHDAY_PATH } from "@/lib/content/matchday";
 import { socialMetadata } from "@/lib/social-metadata";
 
+export const revalidate = 3600;
+
 export const metadata = socialMetadata(
   "Matchday | The Liverpool Brief",
   "Previews, reports and opinion on Liverpool's matches, grouped by fixture.",
