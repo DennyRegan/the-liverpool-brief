@@ -27,6 +27,8 @@ test('sitemap lists only the public pages and retained articles', () => {
     ...["everton","arsenal","chelsea","manchester-united","manchester-city","real-madrid","ac-milan","barcelona","borussia-dortmund"].map(slug=>"/looking-back/rivalries/"+slug),
     "/looking-back/managers",...getSeasons().flatMap(s=>s.managerIds.map(id=>"/looking-back/managers/"+id)),
     ...Array.from({length:135},(_,i)=>1892+i).filter(y=>!(y>1915&&y<1919||y>1939&&y<1946)).map(y=>"/looking-back/time-machine/"+y),
+    // The Dorsett anniversary supplies a 1942 moment even without a league campaign.
+    "/looking-back/time-machine/1942",
     ...['finder','trophies','quiz','lifetime','atlas','connections','xi'].map(k=>'/looking-back/explore/'+k),
     '/', '/about', '/articles', '/regan-on-football', '/matchday', '/looking-back', '/looking-back/results', '/library', '/looking-back/your-years', '/looking-back/timeline', '/looking-back/on-this-day', '/looking-back/on-this-day/previous', '/looking-back/biographies', '/looking-back/series', '/looking-back/match-revisited', '/looking-back/features', '/looking-back/seasons', '/calls',
     ...(getNewsletterConfig() ? ['/newsletter', '/newsletter/privacy'] : []),
