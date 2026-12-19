@@ -58,6 +58,11 @@ export function selectAnniversary(today: string, candidates: Reading[]) {
 
 export function dailyReading(now = new Date()) {
   const today = getLondonToday(now);
+  const reports = getLiveMatchRevisited(now);
+  // Keep the two approved March 10 readings in order before the Bayern addition.
+  if (today.endsWith("-03-10")) {
+    reports.sort((a, b) => Number(a.eventDate === "1971-03-10") - Number(b.eventDate === "1971-03-10"));
+  }
   const articles = selectAnniversary(today, [
     ...editorialChoice(today, now),
     ...getArchiveFeatures().flatMap(p => p.historicalEventDate && p.date <= today ? [{
@@ -68,7 +73,7 @@ export function dailyReading(now = new Date()) {
       event: p.eventDate, title: p.title, excerpt: p.excerpt,
       href: LOOKING_BACK_PATH + "/" + p.slug, label: "Anniversary story",
     })),
-    ...getLiveMatchRevisited(now).map(p => ({
+    ...reports.map(p => ({
       event: p.eventDate, title: p.headline ?? p.title, excerpt: p.excerpt,
       href: MATCH_REVISITED_PATH + "/" + p.slug, label: "Match Revisited",
     })),

@@ -50,3 +50,9 @@ test("June selections reuse the founding milestone and the published championshi
   assert.match(chapter.excerpt, /Molineux/);
   assert.ok(day("2026-06-14").every(x => x.href !== chapter.href));
 });
+
+test("New European reports retain existing anniversary leads and return once", () => {
+  assert.deepEqual(day("2027-03-10").map(r => r.event), ["1997-03-10", "2009-03-10", "1971-03-10"]);
+  assert.deepEqual(day("2027-11-06").map(r => r.event), ["2007-11-06", "1982-11-06", "1973-11-06"]);
+  assert.equal(day("2027-04-19").filter(r => r.href.endsWith("/geoff-strongs-six-words")).length, 1);
+});
