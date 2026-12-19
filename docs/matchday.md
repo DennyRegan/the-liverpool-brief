@@ -2,6 +2,12 @@
 
 Matchday is an article category for pieces tied to a single fixture. Opinion is unchanged and stays for pieces not tied to one game. Matchday pieces are ordinary files in `content/articles/liverpool/` at `/articles/[slug]`, and they also appear in Articles > All. The Matchday page (`/matchday`, in the Articles category row next to Opinion) groups them by fixture, newest fixture first.
 
+## Matchday editorial rule
+
+Before matchday, collect verified facts only. Do not write a preview, even as an unpublished draft. Write and publish a preview only on the fixture’s own calendar day in Europe/London, before verified kick-off. Recheck the fixture and the latest press conferences first. Use verified remarks from either manager where useful. Never backfill a preview. Never write or publish a report until full time is confirmed. Preserve Denny’s own writing and byline.
+
+For a confirmed cup week without a fixed date, use `weekCommencing` (Monday) and `round`. Leave `date` and `kickoff` absent until confirmed, then remove the week and retain the same ID. Mark provisional league slots with `provisional` until confirmed. Recheck all changes against the club and competition. The homepage retains the fixture throughout its London matchday and links separately to the latest published report when it covers another game.
+
 ## Adding a piece
 
 Use one entry in `content/fixtures.json` for each verified competitive first-team game. Keep its ID and `/matches/[id]` URL even when a game moves. Use the exact league opponent name where available. Omit unknown dates, grounds or times. Kick-off requires an ISO timestamp with offset matching the London date. Neutral is a distinct venue. When postponed, remove the kick-off and mark `postponed` until rescheduled.

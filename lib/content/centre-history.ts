@@ -13,9 +13,10 @@ const essays = new Set([
 ]);
 type Reading = { label: string; title: string; href: string };
 export function leagueRecord(f: Centre, games: Game[], today: string) {
-  if (!f.date || f.postponed) return;
+  const cutoff = f.date ?? f.weekCommencing;
+  if (!cutoff || f.postponed) return;
   const before = games
-    .filter((g) => g[0] < f.date! && g[0] < today && g[1] === f.opponent)
+    .filter((g) => g[0] < cutoff && g[0] < today && g[1] === f.opponent)
     .sort((a, b) => a[0].localeCompare(b[0]));
   if (!before.length) return;
   const venue = before.filter(
@@ -30,10 +31,11 @@ export function leagueRecord(f: Centre, games: Game[], today: string) {
 }
 export function centreHistory(f: Centre, now = new Date()) {
   const today = getLondonToday(now);
+  const cutoff = f.date ?? f.weekCommencing;
   const games = getResultArchive(now).seasons.flatMap((s) => s.games);
   const groups = new Map<string, Reading[]>();
   function add(day: string, item: Reading) {
-    if (day >= today || (f.date && day >= f.date)) return;
+    if (day >= today || (cutoff && day >= cutoff)) return;
     groups.set(day, [...(groups.get(day) ?? []), item]);
   }
   for (const a of getArchiveFeatures()) {

@@ -7,6 +7,7 @@ import {
   centreWriting,
   currentCentre,
   details,
+  latestReport,
   pairing,
   parseFixtures,
   visibleWriting,
@@ -124,4 +125,50 @@ test("1978 paired once and every published Spurs retrospective included", () => 
     (m) => m.opponent === spurs.opponent,
   ))
     assert.ok(urls.some((url) => url.endsWith("/" + m.slug)));
+});
+
+test("same-day reports resolve by fixture and today lasts until London midnight", () => {
+  const published = getArticles(process.cwd(), now);
+  assert.equal(latestReport(published).slug, "2026-12-16-afc-bournemouth-report");
+  assert.equal(latestReport([]), undefined);
+  assert.equal(currentCentre(centres, new Date("2026-12-19T23:59:59Z")), spurs);
+  const hull = currentCentre(centres, new Date("2026-12-20T00:00Z"));
+  assert.equal(hull.id, "2026-27-hull-city-away-premier-league");
+  assert.match(details(hull), /MKM Stadium · 26 December 2026 · 17:30 GMT/);
+  assert.deepEqual(centreWriting(hull, published), []);
+  assert.equal(currentCentre(centres, new Date("2027-04-10T22:59Z")).opponent, "Newcastle United");
+  assert.equal(currentCentre(centres, new Date("2027-04-10T23:00Z")).opponent, "Nottingham Forest");
+});
+
+test("cup windows stay separate from the league game and never imply a kick-off", () => {
+  const at = iso => currentCentre(centres, new Date(iso));
+  const first = at("2027-01-10"), second = at("2027-01-31");
+  assert.equal(first.opponent, "Crystal Palace");
+  assert.equal(second.opponent, first.opponent);
+  assert.notEqual(first.id, second.id);
+  assert.equal(first.date, undefined);
+  assert.equal(second.kickoff, undefined);
+  assert.match(details(first), /first leg.*Week commencing 11 January 2027.*TBC/);
+  assert.match(details(second), /second leg.*Week commencing 1 February 2027.*TBC/);
+  assert.equal(at("2027-01-16").competition, "Premier League");
+  assert.equal(at("2027-01-17").opponent, "Inter Milan");
+  assert.equal(at("2027-02-06").opponent, "Arsenal");
+  assert.throws(() => parseFixtures([{ ...first, date: "2027-01-12" }]));
+  assert.throws(() => parseFixtures([{ ...first, weekCommencing: "2027-01-12" }]));
+  const [fixed] = parseFixtures([{ ...first, weekCommencing: undefined, date: "2027-01-12" }]);
+  assert.equal(centrePath(fixed), centrePath(first));
+  assert.match(details(fixed), /Kick-off TBC/);
+});
+
+test("both Hull fixtures show the 1999 cup account outside the 16 league meetings", () => {
+  const hull = centres.filter(f => f.opponent === "Hull City");
+  assert.equal(hull.length, 2);
+  for (const f of hull) {
+    const {record, reading} = centreHistory(f, now);
+    assert.equal(record.all.played, 16);
+    assert.equal(record.venue.played, 8);
+    assert.equal(record.last, "2017-02-04");
+    const [,items] = reading.find(([day]) => day === "1999-09-14");
+    assert.deepEqual(items.map(a => a.href), ["/looking-back/match-revisited/erik-meijer-danny-murphy-hull-1999"]);
+  }
 });

@@ -199,5 +199,264 @@
     "competition": "Premier League",
     "ground": "Anfield",
     "kickoff": "2026-12-19T17:30:00Z"
+  },
+  {
+    "id": "2026-27-hull-city-away-premier-league",
+    "opponent": "Hull City",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "MKM Stadium",
+    "date": "2026-12-26",
+    "kickoff": "2026-12-26T17:30:00Z"
+  },
+  {
+    "id": "2026-27-aston-villa-away-premier-league",
+    "opponent": "Aston Villa",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Villa Park",
+    "date": "2026-12-30",
+    "kickoff": "2026-12-30T20:15:00Z"
+  },
+  {
+    "id": "2026-27-coventry-city-home-premier-league",
+    "opponent": "Coventry City",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
+    "id": "2026-27-sunderland-away-premier-league",
+    "opponent": "Sunderland",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Stadium of Light",
+    "date": "2027-01-05",
+    "kickoff": "2027-01-05T20:15:00Z"
+  },
+  {
+    "id": "2026-27-nottingham-forest-away-fa-cup",
+    "opponent": "Nottingham Forest",
+    "venue": "Away",
+    "competition": "FA Cup",
+    "ground": "City Ground",
+    "round": "Third round",
+    "date": "2027-01-09",
+    "kickoff": "2027-01-09T17:15:00Z"
+  },
+  {
+    "id": "2026-27-crystal-palace-home-league-cup",
+    "opponent": "Crystal Palace",
+    "venue": "Home",
+    "competition": "League Cup",
+    "ground": "Anfield",
+    "round": "Semi-final, first leg",
+    "weekCommencing": "2027-01-11"
+  },
+  {
+    "id": "2026-27-crystal-palace-home-premier-league",
+    "opponent": "Crystal Palace",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-01-16",
+    "kickoff": "2027-01-16T15:00:00Z"
+  },
+  {
+    "id": "2026-27-inter-milan-away-uefa-champions-league",
+    "opponent": "Inter Milan",
+    "venue": "Away",
+    "competition": "UEFA Champions League",
+    "ground": "San Siro",
+    "date": "2027-01-19",
+    "kickoff": "2027-01-19T20:00:00Z"
+  },
+  {
+    "id": "2026-27-manchester-united-away-premier-league",
+    "opponent": "Manchester United",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Old Trafford",
+    "date": "2027-01-24",
+    "kickoff": "2027-01-24T16:30:00Z"
+  },
+  {
+    "id": "2026-27-rc-lens-home-uefa-champions-league",
+    "opponent": "RC Lens",
+    "venue": "Home",
+    "competition": "UEFA Champions League",
+    "ground": "Anfield",
+    "date": "2027-01-27",
+    "kickoff": "2027-01-27T20:00:00Z"
+  },
+  {
+    "id": "2026-27-everton-home-premier-league",
+    "opponent": "Everton",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-01-30",
+    "kickoff": "2027-01-30T12:30:00Z"
+  },
+  {
+    "id": "2026-27-crystal-palace-away-league-cup",
+    "opponent": "Crystal Palace",
+    "venue": "Away",
+    "competition": "League Cup",
+    "ground": "Selhurst Park",
+    "round": "Semi-final, second leg",
+    "weekCommencing": "2027-02-01"
+  },
+  {
+    "id": "2026-27-arsenal-away-premier-league",
+    "opponent": "Arsenal",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Emirates Stadium",
+    "date": "2027-02-06",
+    "kickoff": "2027-02-06T15:00:00Z",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-coventry-city-away-premier-league",
+    "opponent": "Coventry City",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Coventry Building Society Arena",
+    "date": "2027-02-10",
+    "kickoff": "2027-02-10T20:00:00Z",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-hull-city-home-premier-league",
+    "opponent": "Hull City",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-02-20",
+    "kickoff": "2027-02-20T15:00:00Z",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-tottenham-hotspur-away-premier-league",
+    "opponent": "Tottenham Hotspur",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Tottenham Hotspur Stadium",
+    "date": "2027-02-27",
+    "kickoff": "2027-02-27T15:00:00Z",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-aston-villa-home-premier-league",
+    "opponent": "Aston Villa",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-03-03",
+    "kickoff": "2027-03-03T20:00:00Z",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-ipswich-town-home-premier-league",
+    "opponent": "Ipswich Town",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-03-13",
+    "kickoff": "2027-03-13T15:00:00Z",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-fulham-away-premier-league",
+    "opponent": "Fulham",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Craven Cottage",
+    "date": "2027-03-20",
+    "kickoff": "2027-03-20T15:00:00Z",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-newcastle-united-home-premier-league",
+    "opponent": "Newcastle United",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-04-10",
+    "kickoff": "2027-04-10T15:00:00+01:00",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-nottingham-forest-away-premier-league",
+    "opponent": "Nottingham Forest",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "City Ground",
+    "date": "2027-04-17",
+    "kickoff": "2027-04-17T15:00:00+01:00",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-leeds-united-away-premier-league",
+    "opponent": "Leeds United",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Elland Road",
+    "date": "2027-04-24",
+    "kickoff": "2027-04-24T15:00:00+01:00",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-chelsea-home-premier-league",
+    "opponent": "Chelsea",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-05-01",
+    "kickoff": "2027-05-01T15:00:00+01:00",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-manchester-city-away-premier-league",
+    "opponent": "Manchester City",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "Etihad Stadium",
+    "date": "2027-05-08",
+    "kickoff": "2027-05-08T15:00:00+01:00",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-brentford-home-premier-league",
+    "opponent": "Brentford",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-05-15",
+    "kickoff": "2027-05-15T15:00:00+01:00",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-brighton-hove-albion-away-premier-league",
+    "opponent": "Brighton & Hove Albion",
+    "venue": "Away",
+    "competition": "Premier League",
+    "ground": "American Express Stadium",
+    "date": "2027-05-23",
+    "kickoff": "2027-05-23T15:00:00+01:00",
+    "provisional": true
+  },
+  {
+    "id": "2026-27-afc-bournemouth-home-premier-league",
+    "opponent": "AFC Bournemouth",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "date": "2027-05-30",
+    "kickoff": "2027-05-30T16:00:00+01:00",
+    "provisional": true
   }
 ]

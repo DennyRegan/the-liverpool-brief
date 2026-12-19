@@ -7,6 +7,7 @@ import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { NewsletterInvitation } from "@/app/components/NewsletterInvitation";
 import { getLondonToday } from "@/lib/content/homepage";
+import { latestReport } from "@/lib/content/fixtures";
 import { getWriting } from "@/lib/content/writing";
 import { getLiveMatchRevisited } from "@/lib/content/history";
 import { getNewsletterConfig } from "@/lib/newsletter-config";
@@ -18,10 +19,12 @@ export const metadata = {
     "Independent Liverpool FC writing by Denny Regan, classic matches and season records.",
   alternates: { canonical: "/" },
 };
-export const revalidate = 3600;
+// The first visit after London midnight must select the new match and anniversary.
+export const dynamic = "force-dynamic";
 export default function Home() {
   const today = getLondonToday(),
     writing = getWriting().filter((a) => a.date <= today);
+  const report = latestReport(writing.flatMap(a => "matchType" in a ? [a] : []));
   const essay =
     writing.find(
       (article) => article.slug === "liverpool-sold-their-best-player",
@@ -63,7 +66,7 @@ export default function Home() {
             alt="An illustrated view of supporters walking between terraced houses towards Anfield"
           />
         </section>
-        <MatchCentreInvitation />
+        <MatchCentreInvitation report={report} />
         <OnThisDayFeature />
         <MuseumInvitation museum={featuredMuseum()} illustrated />
         <nav className="home-fold" aria-label="Explore the club">
