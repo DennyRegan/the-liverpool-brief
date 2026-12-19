@@ -1,0 +1,357 @@
+{
+  "season": "1935-36",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 19,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "fred-howe",
+      "goals": 17,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fourth round. Beat Swansea Town 1–0 before losing 2–0 to Arsenal, both at Anfield.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "fred-howe",
+    "gordon-hodgson",
+    "berry-nieuwenhuys",
+    "vic-wright",
+    "tiny-bradshaw",
+    "arthur-riley",
+    "matt-busby",
+    "phil-taylor"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "billy-hartill",
+        "club": "Everton",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "9 Jan 1936."
+      },
+      {
+        "personId": "jimmy-collins",
+        "club": "Walsall",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "17 Jan 1936."
+      },
+      {
+        "personId": "harry-eastham",
+        "club": "Blackpool",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "27 Feb 1936."
+      },
+      {
+        "personId": "matt-busby",
+        "club": "Manchester City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "11 Mar 1936."
+      },
+      {
+        "personId": "phil-taylor",
+        "club": "Bristol Rovers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "14 Mar 1936."
+      },
+      {
+        "personId": "alf-hobson",
+        "club": "Shildon Colliery",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "9 Apr 1936."
+      },
+      {
+        "personId": "john-shield",
+        "club": "Bishop Auckland",
+        "deal": "free",
+        "sourceIds": [
+          "independent-e66dcb1b13",
+          "independent-cebe554f33"
+        ],
+        "note": "Registered on amateur terms in December 1935; the player profile gives 12 December. His sole first-team appearance came on 11 April 1936."
+      }
+    ],
+    "out": [
+      {
+        "personId": "bob-done",
+        "club": "Reading",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 May 1935."
+      },
+      {
+        "personId": "sam-english",
+        "club": "Queen of the South",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "30 Jul 1935."
+      },
+      {
+        "personId": "tom-morrison",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "6 Nov 1935."
+      },
+      {
+        "personId": "jack-tennant",
+        "club": "Bolton Wanderers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "2 Jan 1936."
+      },
+      {
+        "personId": "gordon-hodgson",
+        "club": "Aston Villa",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "8 Jan 1936."
+      },
+      {
+        "personId": "billy-hartill",
+        "club": "Bristol Rovers",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "14 Mar 1936."
+      },
+      {
+        "personId": "stanley-kane",
+        "club": "Southend",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "27 Apr 1936."
+      }
+    ]
+  },
+  "overview": [
+    "On 7 September Fred Howe scored four against Everton. On 11 September Liverpool went to Maine Road and lost by the same margin. On 14 September Howe scored three against Grimsby Town. In eight days Liverpool had won 6–0, lost 6–0 and won 7–2.",
+    "Gordon Hodgson scored twice in each of the home games. Against Everton he got both his goals between Howe’s first and second, leaving Liverpool four up at half-time. Howe added the last two in the closing four minutes. Against Grimsby, Howe and Hodgson had a goal each by the fourth minute. Stoke City came to Anfield four days later and Hodgson scored both goals in a 2–0 win.",
+    "By the end of September Liverpool had put another five past West Bromwich Albion at Anfield. Away from home the first win was still some way off. It came at Brentford on 14 December, when Bob Glassey scored early on and Vic Wright got the second just after the hour. Glassey had scored after five minutes against Preston the previous Saturday, a match settled by Jack Balmer’s first goal for Liverpool.",
+    "Wright beat Sheffield Wednesday with the only goal five days before Liverpool went to Highbury. Arsenal won 1–0 at Anfield on Christmas Day. At Highbury on Boxing Day Howe scored after fifteen minutes and again ten minutes from time. Liverpool were sixth that evening. They would go the rest of the season without winning away again.",
+    "The return derby at Goodison on 4 January finished goalless. Four days later Hodgson left for Aston Villa. He had scored against Villa at Anfield in November, the last of his nine league goals that season. Liverpool signed Billy Hartill from Everton the day after Hodgson went. By the middle of March Hartill himself had moved on to Bristol Rovers.",
+    "Wright’s goal after seventeen minutes against Swansea Town had taken Liverpool through the third round of the FA Cup. Arsenal came back to Anfield in the fourth round and won 2–0. Liverpool lost at West Bromwich Albion, at home to Sunderland and away to Birmingham, conceding eleven goals in three games. When they went to Villa Park in February they lost 3–0.",
+    "At Anfield on 18 March Wright scored twice to beat Leeds United, once in each half. Two of George Patterson’s new signings scored in a run of three successive 2–2 draws. Phil Taylor, signed from Bristol Rovers, scored a minute from time at Derby. Bob Glassey got both against Middlesbrough. On Good Friday it was Matt Busby, who had joined from Manchester City, and Howe who scored at Blackburn.",
+    "Liverpool beat Blackburn 4–1 at Anfield on Easter Monday. Taylor scored again and Berry Nieuwenhuys got two, with Wright also on the scoresheet. It was their last win. Goalless draws against Brentford and Sheffield Wednesday took them to 38 points, three more than Hodgson’s new club. Liverpool finished nineteenth. Aston Villa and Blackburn Rovers went down."
+  ],
+  "events": [
+    {
+      "id": "match-1935-09-07",
+      "title": "Six in the derby",
+      "date": "1935-09-07",
+      "detail": "Fred Howe scored four and Gordon Hodgson two against Everton.",
+      "personIds": [
+        "fred-howe",
+        "gordon-hodgson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1935-12-26",
+      "title": "Boxing Day at Highbury",
+      "date": "1935-12-26",
+      "detail": "Fred Howe scored both goals in a 2–1 win.",
+      "personIds": [
+        "fred-howe"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1936-03-18",
+      "title": "Wright against Leeds",
+      "date": "1936-03-18",
+      "detail": "Vic Wright scored in each half to beat Leeds.",
+      "personIds": [
+        "vic-wright"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1936-04-10",
+      "title": "Busby at Blackburn",
+      "date": "1936-04-10",
+      "detail": "Matt Busby and Fred Howe scored in a 2–2 draw.",
+      "personIds": [
+        "matt-busby",
+        "fred-howe"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1935-36",
+      "url": "https://www.lfchistory.net/season-archive/games/66",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1935-36",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1936/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1935-36",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/66",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1935-36",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1936/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1935-36",
+      "url": "https://www.lfchistory.net/season-archive/appearances/66",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1935-36",
+      "url": "https://www.lfchistory.net/season-archive/league-table/66",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1935-36",
+      "url": "https://www.rsssf.org/engpaul/FLA/1935-36.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1935-36",
+      "url": "https://www.lfchistory.net/season-archive/transfers/66",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-193536.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "balmer",
+      "label": "LFChistory · Jack Balmer",
+      "url": "https://lfchistory.net/players/526",
+      "confidence": "high",
+      "claims": "Unattached status, joining date and first goal."
+    },
+    {
+      "id": "independent-e66dcb1b13",
+      "label": "John Shield player profile records Dec 1935 registration, Apr 1936 debut and Oct 1936 departure; reproduced contemporary account describes amateur status.",
+      "url": "https://www.lfchistory.net/players/841",
+      "confidence": "medium",
+      "claims": "John Shield player profile records Dec 1935 registration, Apr 1936 debut and Oct 1936 departure; reproduced contemporary account describes amateur status."
+    },
+    {
+      "id": "independent-cebe554f33",
+      "label": "Transfer register gives an anomalous arrival after debut and departure.",
+      "url": "https://www.lfchistory.net/season-archive/transfers/67",
+      "confidence": "medium",
+      "claims": "Transfer register gives an anomalous arrival after debut and departure."
+    }
+  ]
+}

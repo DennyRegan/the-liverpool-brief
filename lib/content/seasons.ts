@@ -51,7 +51,7 @@ export const SeasonSchema = z.object({
     id: Id, label: Text, url: z.url().refine(url => url.startsWith("https://"), "Use an HTTPS source URL"),
     confidence: z.enum(["high", "medium", "low"]), claims: Text,
   }).strict()).min(1),
-  researchNotes: z.array(Text),
+  researchNotes: z.array(Text).default([]),
 }).strict().superRefine((season, ctx) => {
   const unique = (values: string[], field: string) => {
     if (new Set(values).size !== values.length) ctx.addIssue({ code: "custom", path: [field], message: `Remove duplicate ${field} entries` });

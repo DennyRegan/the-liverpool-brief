@@ -1,0 +1,297 @@
+{
+  "season": "1938-39",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 11,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "berry-nieuwenhuys",
+      "goals": 16,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Fifth round. Beat Luton Town 3–0 and Stockport County 5–1 at Anfield before losing 4–1 at Wolves.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "matt-busby",
+    "jack-balmer",
+    "phil-taylor",
+    "willie-fagan",
+    "berry-nieuwenhuys",
+    "arthur-riley",
+    "tom-cooper",
+    "jimmy-mcinnes"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "billy-liddell",
+        "club": "Lochgelly Violet",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers",
+          "billy"
+        ],
+        "note": "27 Jul 1938."
+      },
+      {
+        "personId": "bill-jones",
+        "club": "Hayfield St Matthews",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "24 Sept 1938."
+      }
+    ],
+    "out": [
+      {
+        "personId": "ben-dabbs",
+        "club": "Watford",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "13 Jun 1938."
+      },
+      {
+        "personId": "fred-howe",
+        "club": "Manchester City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "17 Jun 1938."
+      },
+      {
+        "personId": "alf-hanson",
+        "club": "Chelsea",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "6 Jul 1938."
+      },
+      {
+        "personId": "william-hood",
+        "club": "Derry City",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "15 Aug 1938."
+      },
+      {
+        "personId": "tiny-bradshaw",
+        "club": "Third Lanark",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "5 Sept 1938."
+      },
+      {
+        "personId": "alf-hobson",
+        "club": "Chester",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "24 Oct 1938."
+      }
+    ]
+  },
+  "overview": [
+    "Matt Busby scored once in 45 games for Liverpool in 1938–39. His goal beat Charlton Athletic at Anfield in September. Three days earlier Berry Nieuwenhuys had scored the only goal against Manchester United on the same ground. Liverpool would take as many points from those two games at Anfield as they did from all their away victories put together.",
+    "Liverpool won their first six home games. The first visitors to take a point were Huddersfield Town on 29 October, when Balmer scored five minutes from time in a 3–3 draw. Phil Taylor scored both goals against Chelsea on the opening day and Willie Fagan got two against Middlesbrough. Leeds United held out until half-time before Fagan, Jack Balmer and Taylor scored three between them. Against Aston Villa in October, Liverpool had all three before the interval.",
+    "In between those last two wins came the short journey to Goodison Park. Fagan scored from the penalty spot just before half-time but Everton won 2–1. Liverpool had lost all three away games. They began to pick up points on their travels at Leicester, where Harman van den Berg scored late on, and at Wolves, where Taylor and Nieuwenhuys scored within two minutes of each other. Both games finished 2–2.",
+    "It was the Saturday before Christmas Eve when Liverpool finally won away. Bill Kinghorn and Tom Bush were among the scorers at Sunderland and Taylor got Liverpool’s third twelve minutes from time. Within nine days they had lost 4–1 at Chelsea and 3–1 at Stoke. Fagan scored late on at the Victoria Ground and got the only goal when Stoke came to Anfield the following day.",
+    "For three Saturdays in January almost everything Liverpool did in front of goal involved Balmer. He scored twice in the second half against Luton Town in the third round of the FA Cup. At Charlton a week later he scored the second and third in a 3–1 win. Back at Anfield against Stockport County in the fourth round he got another two, one either side of half-time. Nieuwenhuys also scored twice and Harry Eastham once.",
+    "Bolton Wanderers became the first visiting side to win at Anfield in the league four days later. Balmer’s late goal at Leeds salvaged a point but Liverpool went through February without one. Everton won 3–0 at Anfield. Wolves put Liverpool out of the cup at Molineux and beat them again at Anfield a fortnight later. In between, Liverpool lost 2–0 at Villa Park.",
+    "Fagan’s penalty against Brentford on 25 March gave George Kay’s side their first league win since the trip to Charlton. Over Easter, Balmer and Nieuwenhuys shared four goals against Birmingham on Good Friday and Taylor scored both against Derby County the following afternoon.",
+    "Taylor, Fagan and Nieuwenhuys finished level on fourteen league goals apiece. The two against Stockport gave Nieuwenhuys sixteen in all, one more than Fagan. Busby and Balmer played in every match. Liverpool finished eleventh with fourteen wins, fourteen draws and fourteen defeats. Between the win at Charlton in January and the defeat at Manchester United on the last day Liverpool went eight league games away from Anfield without winning again."
+  ],
+  "events": [
+    {
+      "id": "match-1938-09-10",
+      "title": "Busby beats Charlton",
+      "date": "1938-09-10",
+      "detail": "Matt Busby scored the only goal at Anfield.",
+      "personIds": [
+        "matt-busby"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1938-12-17",
+      "title": "A first away win",
+      "date": "1938-12-17",
+      "detail": "Phil Taylor scored Liverpool’s third at Sunderland.",
+      "personIds": [
+        "phil-taylor"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1939-01-21",
+      "title": "Balmer scores twice again",
+      "date": "1939-01-21",
+      "detail": "Jack Balmer scored twice for the third successive Saturday.",
+      "personIds": [
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1939-02-11",
+      "title": "Out at Molineux",
+      "date": "1939-02-11",
+      "detail": "Wolves beat Liverpool 4–1 in the fifth round.",
+      "personIds": [
+        "willie-fagan"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1939-04-08",
+      "title": "Two for Taylor",
+      "date": "1939-04-08",
+      "detail": "Phil Taylor scored both against Derby County.",
+      "personIds": [
+        "phil-taylor"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1938-39",
+      "url": "https://www.lfchistory.net/season-archive/games/69",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1938-39",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1939/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1938-39",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/69",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1938-39",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1939/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1938-39",
+      "url": "https://www.lfchistory.net/season-archive/league-table/69",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1938-39",
+      "url": "https://www.rsssf.org/engpaul/FLA/1938-39.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1938-39",
+      "url": "https://www.lfchistory.net/season-archive/transfers/69",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-193839.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "billy",
+      "label": "LFChistory · Billy Liddell",
+      "url": "https://lfchistory.net/players/359",
+      "confidence": "high",
+      "claims": "Former club and date."
+    }
+  ]
+}

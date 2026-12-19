@@ -9,7 +9,7 @@ scoreline: "3–3 (3–2 pens)"
 competition: "Champions League final"
 decade: "2000s"
 excerpt: "Liverpool finished fifth in the league and reached the Champions League final as outsiders. At half-time in Istanbul they were 3–0 down to AC Milan. Within 15 minutes of the restart it was 3–3."
-players: ["steven-gerrard","jerzy-dudek","dietmar-hamann","jamie-carragher", "xabi-alonso"]
+players: ["steven-gerrard","jerzy-dudek","dietmar-hamann","jamie-carragher", "xabi-alonso", "vladimir-smicer"]
 opponents: ["ac-milan"]
 ---
 Liverpool's first season under Rafael Benítez was uneven. They finished fifth in the Premier League. In Europe they needed a late Steven Gerrard goal to beat Olympiacos and get out of their group, then knocked out Bayer Leverkusen, Juventus and Chelsea to reach the Champions League final in Istanbul on 25 May 2005.

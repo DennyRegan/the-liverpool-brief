@@ -6,7 +6,7 @@ slug: "the-last-kick"
 date: "2026-12-18"
 excerpt: "Benítez used all three substitutes in Istanbul. Each of them had another job to do after extra time."
 season: "2004-05"
-players: ["steven-gerrard", "jerzy-dudek"]
+players: ["steven-gerrard", "jerzy-dudek", "vladimir-smicer"]
 opponents: ["ac-milan"]
 ---
 

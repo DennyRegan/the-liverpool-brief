@@ -9,6 +9,7 @@ scoreline: "2–0"
 competition: "Champions League second group stage"
 decade: "2000s"
 excerpt: "Gérard Houllier was back beside Phil Thompson. Out on the right wing Emile Heskey was busy trying to get on the end of his own crosses."
+players: ["emile-heskey", "jari-litmanen", "danny-murphy"]
 opponents: ["roma"]
 ---
 There were six minutes of the first half left when Emile Heskey sent a ball into the six-yard box that might have been put there expressly for Emile Heskey. Aldair cleared it. By the time Jamie Carragher got the ball back into the middle the centre-forward had arrived. He headed just over.

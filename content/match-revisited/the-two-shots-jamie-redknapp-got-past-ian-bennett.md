@@ -10,6 +10,7 @@ decade: "1990s"
 excerpt: "Barry Fry brought his Second Division leaders to Anfield with a place in the fourth round at stake. For the third January running, Liverpool had managed to make home advantage in the FA Cup look a decidedly mixed blessing."
 opponents: ["birmingham-city"]
 date: "2026-12-18"
+players: ["jamie-redknapp"]
 ---
 
 The first time Jamie Redknapp beat Ian Bennett there was some doubt as to which of them ought to be credited with the goal. The second time Redknapp took the precaution of putting the ball straight under the bar.

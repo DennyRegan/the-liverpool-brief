@@ -80,6 +80,7 @@ export function getLibrary(now = new Date()) {
       href: p.href,
       detail,
       keywords: [
+        ...(bio && people[id] && !p.title.includes(people[id]) ? [people[id]] : []),
         ...p.players.map(playerName),
         ...p.opponents.map(opponentName),
         match?.headline,

@@ -1,11 +1,13 @@
 import { getLiveMatchRevisited, MATCH_REVISITED_PATH } from "./history.ts";
+import { leagueGames, matchesLeagueGame } from "./league.ts";
 import { fixtureRecord } from "./references.ts";
 import { seasonOf } from "./related.ts";
 import type { LookingBackSeason } from "./seasons.ts";
 
 // Moments have no opponent field. Only these reviewed season/event pairs
 // identify a fixture. Never infer a match from a date or prose alone.
-const fixtures = new Map<string, [date: string, opponent: string]>([
+const fixtures = new Map<string, [date: string, opponent: string | { leagueClub: string }]>([
+  ["1905-06/featured-match", ["1906-04-21", { leagueClub: "Sheffield United" }]],
   ["1964-65/first-fa-cup", ["1965-05-01", "leeds-united"]],
   ["1964-65/inter-anfield", ["1965-05-04", "inter-milan"]],
   ["1972-73/title-clinched-1973", ["1973-04-28", "leicester-city"]],
@@ -30,12 +32,21 @@ export function momentReports(
     const matches = reports.filter((report) => report.eventDate === event.date);
     if (matches.length !== 1) continue;
     const [report] = matches;
-    if (
-      seasonOf(report.eventDate) !== season.season ||
-      report.opponents?.length !== 1 ||
-      report.opponents[0] !== fixture[1]
-    )
-      continue;
+    if (seasonOf(report.eventDate) !== season.season) continue;
+    const opponent = fixture[1];
+    if (typeof opponent === "string") {
+      if (report.opponents?.length !== 1 || report.opponents[0] !== opponent) continue;
+    } else {
+      // Sheffield United has no opponent tag. Require the same match sheet
+      // in the Moment and the report, plus the recorded league fixture.
+      const source = fixtureRecord(event.date);
+      const game = leagueGames(season.season).find(g => g[0] === event.date);
+      if (
+        !season.sources.some(s => event.sourceIds.includes(s.id) && s.url === source) ||
+        !game || game[1] !== opponent.leagueClub ||
+        !matchesLeagueGame(game, names[season.league.competitionId], report)
+      ) continue;
+    }
     if (
       !event.competitionIds?.some(
         (id) =>

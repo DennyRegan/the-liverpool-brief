@@ -1,0 +1,369 @@
+{
+  "season": "1920-21",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "david-ashworth"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 4,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "harry-chambers",
+      "goals": 24,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round. Beat Manchester United in a replay and lost 1–0 at Newcastle United.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "harry-chambers",
+    "dick-johnson",
+    "dick-forshaw",
+    "walter-wadsworth",
+    "tom-bromilow"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "bill-cunningham",
+        "club": "Blyth Spartans",
+        "deal": "permanent",
+        "note": "May 1920",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "harry-mcnaughton",
+        "club": "St Bernard's",
+        "deal": "permanent",
+        "note": "3 Jul 1920",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "ted-parry",
+        "club": "Colwyn Bay United",
+        "deal": "permanent",
+        "note": "Feb 1921",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "frank-mitchell",
+        "club": "Everton",
+        "deal": "permanent",
+        "note": "4 Feb 1921",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "bob-pursell",
+        "club": "Port Vale",
+        "deal": "permanent",
+        "note": "May 1920",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-armstrong",
+        "club": "Preston North End",
+        "deal": "permanent",
+        "note": "Jun 1920",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "tom-miller",
+        "club": "Manchester United",
+        "deal": "permanent",
+        "note": "23 Sept 1920",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Liverpool played Manchester United four times in 33 days at the start of 1921. A draw at Anfield meant an FA Cup replay at Old Trafford. Just over three weeks later the clubs drew at Old Trafford in the league and met again at Anfield four days after that. Harry Chambers scored in all four games.",
+    "There was a familiar figure on United’s books. Tom Miller, whose two goals had helped Liverpool beat Everton the previous Christmas, had moved to Manchester in September. David Ashworth was in his first full season in charge at Anfield and already had another centre-forward making a considerable impression.",
+    "Two days after Miller’s transfer Dick Johnson scored three against Preston North End. Harry Chambers and Harold Wadsworth had Liverpool two up before Johnson got his first. Dick Forshaw made it four and Johnson finished off a 6–0 win with two more. Oldham Athletic had conceded five at Anfield a fortnight earlier, two of them to Johnson.",
+    "October brought a league double over Everton. Forshaw decided the first match at Anfield and Johnson scored the first goal at Goodison Park a week later. Chambers got the other two, one either side of half-time. Liverpool were second that evening. By the middle of December they had slipped to eighth after a goalless draw at home to Burnley and a 1–0 defeat at Turf Moor.",
+    "Aston Villa provided four points over the Christmas period. Liverpool won 4–1 at Anfield on 18 December and 2–0 at Villa Park on New Year’s Day. In between they drew at Chelsea on Christmas Day and beat them 2–1 at Anfield on 27 December. The following Saturday Chambers scored in the 1–1 draw that opened the series of games against United.",
+    "Ted Partridge put United in front in the replay. Bill Lacey equalised and Chambers scored the winner. The reward was a trip to St James’ Park, where Newcastle United put Liverpool out in the second round. Liverpool had played Sunderland twice in the league between the two cup ties and taken a single point.",
+    "Back at Old Trafford on 5 February, Chambers scored in another 1–1 draw. Harry Lewis and Chambers settled the return inside the opening 32 minutes. Liverpool then took three points from Bradford City and four from Huddersfield Town. Chambers scored twice against Huddersfield at Anfield and shared the goals with Johnson in the 2–1 win at Leeds Road.",
+    "There were still six games left when Liverpool beat Blackburn Rovers at Anfield on 2 April to go second. The next five produced just three points. Derby County held them to two draws and Bolton Wanderers beat them twice. Liverpool drew at Arsenal on the Monday of the last week and entertained them on the Saturday.",
+    "Chambers scored after seven minutes, Forshaw after ten and Walter Wadsworth after twelve. That was the end of the scoring. Liverpool finished fourth for the second year running, this time with 51 points, eight behind Burnley. They had conceded only 35 goals, split almost evenly between home and away. Chambers finished with 22 in the league and two in the FA Cup. Johnson scored thirteen in 27 appearances."
+  ],
+  "events": [
+    {
+      "id": "lfc-1920-09-25-dick-johnson",
+      "date": "1920-09-25",
+      "title": "Six against Preston",
+      "detail": "Dick Johnson hit three in the 6–0 win.",
+      "personIds": [
+        "dick-johnson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "preston",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1920-10-30-dick-johnson",
+      "date": "1920-10-30",
+      "title": "Two for Chambers at Goodison",
+      "detail": "Johnson opened the scoring and Chambers got the other two goals.",
+      "personIds": [
+        "dick-johnson",
+        "harry-chambers"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby",
+        "echo"
+      ]
+    },
+    {
+      "id": "lfc-1921-01-12-bill-lacey",
+      "date": "1921-01-12",
+      "title": "United beaten in the replay",
+      "detail": "Bill Lacey equalised and Harry Chambers scored the winner at Old Trafford.",
+      "personIds": [
+        "bill-lacey",
+        "harry-chambers"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "feature",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "lfc-1921-05-07-harry-chambers",
+      "date": "1921-05-07",
+      "title": "Three inside twelve minutes",
+      "detail": "Liverpool scored all three goals against Arsenal in the opening twelve minutes.",
+      "personIds": [
+        "harry-chambers",
+        "dick-forshaw",
+        "walter-wadsworth"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "closing",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1920-1921 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/70",
+      "claims": "League dates and positions after play, FA Cup rounds and separate local fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1921",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1921/",
+      "claims": "Independent national match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1920/21",
+      "url": "https://www.rsssf.org/engpaul/FLA/1920-21.html",
+      "claims": "Final standings, points and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1920-1921 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/70",
+      "claims": "Final position, home and away figures, goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1920-1921 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/70",
+      "claims": "Leading totals and competition split",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1920-1921 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/70",
+      "claims": "League and FA Cup appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1921",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1921/",
+      "claims": "Independent totals and name variants",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1920-1921 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/70",
+      "claims": "Season ledger, dates and named clubs, excluding fees",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Frank Mitchell - 18 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/770",
+      "claims": "Incoming player’s career and signing",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Tom Miller - 146 appearances, 56 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/768",
+      "claims": "Outgoing player’s career and destination",
+      "confidence": "medium"
+    },
+    {
+      "id": "feature",
+      "label": "Manchester United 1-2 Liverpool, FA Cup 1st round replay, 12 January 1921 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4727",
+      "claims": "Match sequence and scoring",
+      "confidence": "high"
+    },
+    {
+      "id": "derby",
+      "label": "Everton 0-3 Liverpool, 1st Division, 30 October 1920 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3435",
+      "claims": "Match details and goals",
+      "confidence": "high"
+    },
+    {
+      "id": "managers",
+      "label": "Managers - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/",
+      "claims": "Manager sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of tenures",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1920-21",
+      "url": "https://www.liverweb.org.uk/season_season-192021.html",
+      "claims": "Scoring credits, secondary check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County final pairings and outcomes, checked against the match ledger",
+      "confidence": "medium"
+    },
+    {
+      "id": "echo",
+      "label": "October 1920",
+      "url": "https://bluecorrespondent.co.uk/October%201920.htm",
+      "claims": "Contemporary local press transcription for the derby, not a scan",
+      "confidence": "medium"
+    },
+    {
+      "id": "ash",
+      "label": "David Ashworth - Liverpool manager 1919–1922 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/3",
+      "claims": "Managerial handovers and match dates",
+      "confidence": "high"
+    },
+    {
+      "id": "clubash",
+      "label": "David Ashworth (1919-1922) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/david-ashworth-1919-1922",
+      "claims": "League return, Stockport appointment and titles",
+      "confidence": "high"
+    },
+    {
+      "id": "preston",
+      "label": "Liverpool 6-0 Preston North End, 1st Division, 25 September 1920 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3430",
+      "claims": "Scorers in the Preston win",
+      "confidence": "high"
+    },
+    {
+      "id": "closing",
+      "label": "Liverpool 3-0 Arsenal, 1st Division, 7 May 1921 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3465",
+      "claims": "Scoring sequence against Arsenal",
+      "confidence": "high"
+    },
+    {
+      "id": "previous",
+      "label": "Games for the 1919-1920 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/85",
+      "claims": "Prior season results and comparison",
+      "confidence": "high"
+    },
+    {
+      "id": "prior-derby",
+      "label": "LFChistory · Liverpool 3–1 Everton, 27 December 1919",
+      "url": "https://www.lfchistory.net/games/4055",
+      "confidence": "high",
+      "claims": "Tom Miller’s two goals the previous Christmas."
+    }
+  ]
+}

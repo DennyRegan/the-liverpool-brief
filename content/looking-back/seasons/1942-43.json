@@ -1,0 +1,246 @@
+{
+  "season": "1942-43",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "managerNote": "George Kay’s side finished second in the first northern championship and won the second. Scoring follows the main wartime ledger, excluding the separately filed Liverpool Senior Cup return.",
+  "league": {
+    "competitionId": "north-first-championship",
+    "position": 2,
+    "sourceIds": [
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "cyril-done",
+      "goals": 37,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "north-second-championship",
+      "kind": "other",
+      "result": "Winners with 32 points from 20 matches.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "league-war-cup",
+      "kind": "other",
+      "result": "Third in northern qualifying. Beat Bury 8–5 before losing 6–3 on aggregate to Blackpool.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Lost the final 4–6 to Manchester United over two legs.",
+      "sourceIds": [
+        "games",
+        "season"
+      ]
+    },
+    {
+      "competitionId": "liverpool-senior-cup",
+      "kind": "other",
+      "result": "Beat Everton 6–4 on aggregate.",
+      "sourceIds": [
+        "games",
+        "return",
+        "press"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "north-second-championship",
+    "liverpool-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "cyril-done",
+    "willie-fagan",
+    "michael-hulligan",
+    "richard-dorsett",
+    "jack-balmer",
+    "harry-kaye",
+    "alf-hobson"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "laurie-hughes",
+        "club": "Tranmere Rovers",
+        "deal": "free",
+        "note": "19 February 1943.",
+        "sourceIds": [
+          "hughes"
+        ]
+      }
+    ],
+    "out": []
+  },
+  "overview": [
+    "Liverpool went to Gigg Lane in March needing two goals just to draw level with Bury. They scored four before half-time. Jack Pilling got the first, Michael Hulligan the second and Cyril Done the third. An own goal a minute after Done scored made it four.",
+    "Bury had won 3–1 at Anfield in the first leg of the League War Cup tie. Hulligan had scored Liverpool’s only goal that afternoon. In the return he and Done put three more past Bury in five minutes midway through the second half. Liverpool won 7–2 on the day and 8–5 over the two Saturdays.",
+    "A fortnight later it was Liverpool’s turn to take a two-goal lead away from home. Jack Balmer had scored twice before half-time against Blackpool at Anfield, where 40,000 watched Liverpool win 3–1. At Bloomfield Road, Blackpool scored five without reply.",
+    "Blackpool had already beaten Liverpool to one championship. George Kay’s side had gone through the first twelve games of the northern competition unbeaten, dropping a point in a 4–4 draw at Goodison Park and winning the other eleven. At Goodison, Billy Liddell scored five minutes from time and Richard Dorsett three minutes later. They beat both Manchester clubs home and away in October. At Manchester United, Jim Harley scored ten minutes from time and Hulligan late in a 4–3 win.",
+    "Three defeats in the last six games left Liverpool four points behind Blackpool at Christmas. Beaten 3–1 at Burnley on 5 December, Liverpool put nine past them at Anfield a week later. Done scored three in the second half. The following Saturday Dorsett scored five of the six against Tranmere Rovers. On Christmas Day at Prenton Park, Tranmere won 3–2.",
+    "The second championship began on Boxing Day and Liverpool had another pair of games with Tranmere in February. This time Willie Fagan scored three and Done two at Prenton Park. Back at Anfield Hulligan scored in the first minute and Done got the other three in a 4–1 win. By the close of the competition on 1 May Liverpool had won fifteen of their twenty games. They finished five points clear of Lovell’s Athletic, Manchester City and Aston Villa.",
+    "There were still two cup finals to settle. Liverpool had beaten Everton 4–1 at Anfield on Easter Monday in the first leg of the Liverpool Senior Cup final. Before the return at Goodison they lost 3–1 at home to Manchester United in the Lancashire Senior Cup.",
+    "Everton won 3–2 on the Wednesday evening at Goodison. Liverpool took the cup by six goals to four. Three days later a 3–3 draw away to United left exactly the same aggregate score in the Lancashire final, this time in United’s favour. Of the four matches Liverpool had won only the first. The goals Fagan, Balmer, Done and Berry Nieuwenhuys scored at Anfield that Easter Monday had been enough to bring them one of the two cups."
+  ],
+  "events": [
+    {
+      "id": "match-1942-12-19",
+      "title": "Five for Dorsett",
+      "date": "1942-12-19",
+      "detail": "Richard Dorsett scored five in a 6–2 win against Tranmere Rovers.",
+      "personIds": [
+        "richard-dorsett"
+      ],
+      "competitionIds": [
+        "north-first-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1943-03-13",
+      "title": "Seven at Gigg Lane",
+      "date": "1943-03-13",
+      "detail": "Cyril Done scored three in a 7–2 win at Bury.",
+      "personIds": [
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "league-war-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1943-04-26",
+      "title": "Four against Everton",
+      "date": "1943-04-26",
+      "detail": "Liverpool took a three-goal lead in the first leg at Anfield.",
+      "personIds": [],
+      "competitionIds": [
+        "liverpool-senior-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1943-05-01",
+      "title": "The second championship closes",
+      "date": "1943-05-01",
+      "detail": "Liverpool beat Bolton Wanderers 4–0 at Anfield.",
+      "personIds": [
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "north-second-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Games 1942-43",
+      "url": "https://www.lfchistory.net/season-archive/games/114",
+      "confidence": "high",
+      "claims": "Dates, venues, results and competition labels."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goalscorers 1942-43",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/114",
+      "confidence": "medium",
+      "claims": "Scoring within the published categories."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1942-43",
+      "url": "https://www.lfchistory.net/season-archive/appearances/114",
+      "confidence": "medium",
+      "claims": "Participation and guest player context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · England 1942-43",
+      "url": "https://www.rsssf.org/tablese/eng43.html",
+      "confidence": "high",
+      "claims": "The separate standings and their scoring conventions."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Years of formal managerial appointments only."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-194243.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "hughes",
+      "label": "LFChistory · Following ledger",
+      "url": "https://www.lfchistory.net/season-archive/transfers/110",
+      "confidence": "medium",
+      "claims": "Hughes date and terms."
+    },
+    {
+      "id": "profile",
+      "label": "LFChistory · Laurie Hughes",
+      "url": "https://www.lfchistory.net/players/678",
+      "confidence": "high",
+      "claims": "Date joined."
+    },
+    {
+      "id": "return",
+      "label": "LFChistory · Goodison return",
+      "url": "https://www.lfchistory.net/friendly-games/9390",
+      "confidence": "high",
+      "claims": "Final second leg and aggregate."
+    },
+    {
+      "id": "press",
+      "label": "Play Up Liverpool · 13 May 1943",
+      "url": "https://playupliverpool.com/1943/05/13/liverpool-win-the-liverpool-cup/",
+      "confidence": "medium",
+      "claims": "Contemporary account transcribed, confirms the second leg and aggregate."
+    },
+    {
+      "id": "season",
+      "label": "Season index",
+      "url": "https://en.wikipedia.org/wiki/1942%E2%80%9343_Liverpool_F.C._season",
+      "confidence": "low",
+      "claims": "Lancashire final identification, secondary cross-check only."
+    }
+  ]
+}

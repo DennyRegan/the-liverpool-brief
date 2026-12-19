@@ -1,0 +1,305 @@
+{
+  "season": "1950-51",
+  "reviewedOn": "2026-12-12",
+  "managerIds": [
+    "george-kay",
+    "don-welsh"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 9,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "billy-liddell",
+      "goals": 15,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "FA Cup third round. Norwich City won 3–1 at Carrow Road.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "eddie-spicer",
+    "bob-paisley",
+    "billy-liddell",
+    "jack-balmer",
+    "albert-stubbins",
+    "jimmy-payne",
+    "bill-jones",
+    "jack-haigh"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "don-woan",
+        "club": "Bootle Athletic",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "6 Oct 1950."
+      },
+      {
+        "personId": "jack-smith",
+        "club": "Bromborough Pool",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "12 Mar 1951."
+      }
+    ],
+    "out": [
+      {
+        "personId": "frank-christie",
+        "club": "East Fife",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "17 Jan 1951."
+      },
+      {
+        "personId": "billy-watkinson",
+        "club": "Accrington Stanley",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "19 Jan 1951."
+      }
+    ]
+  },
+  "overview": [
+    "Charlton Athletic provided the opposition for George Kay’s last game as Liverpool manager and Don Welsh’s first. A single goal settled each match. At The Valley on 27 January 1951 it went to Charlton. At Anfield on Good Friday, nearly eight weeks later, Jimmy Payne provided the pass for Jack Haigh to score after a quarter of an hour and give Welsh a winning start.",
+    "In between, Liverpool had played seven league fixtures and lost only one of them. They had beaten Fulham and Portsmouth at Anfield, come away from Stoke with a 3–2 win and taken a point apiece against West Bromwich Albion and Middlesbrough. A home win against Sheffield Wednesday six days before Welsh’s first game left them eighth. They had been thirteenth when Kay’s time in charge ended through ill health.",
+    "Welsh had been appointed on 5 March, coming north from Brighton. His first two matches were barely a day apart. After beating Charlton, Liverpool travelled to St James’ Park and drew 1–1 with Newcastle United on the Saturday. The following weekend Huddersfield Town scored four at Anfield.",
+    "Early in the season Liverpool had beaten the sides who would finish first and second. Manchester United lost 2–1 at Anfield in August and Tottenham Hotspur went home by the same score a fortnight later. On 16 September Liverpool went across Stanley Park and scored three times before half-time.",
+    "Payne made the first for Albert Stubbins. In the last five minutes of the half Billy Liddell twice supplied Jack Balmer and Liverpool were three up. Eddie Wainwright missed a penalty for Everton before Tommy Eglington got one back late on. In the return at Anfield in January it took Jimmy McIntosh just two minutes to put Everton ahead. He scored again in the second half to complete a 2–0 win for a side who would finish bottom of the First Division.",
+    "Liverpool’s FA Cup run had already ended by then. At Norwich on 6 January there had been no score at half-time. Tom Docherty broke through after 63 minutes, Noel Kinsey added a second and Docherty got another before Balmer scored Liverpool’s only goal with three minutes left.",
+    "Balmer finished the season with eleven goals, four fewer than Liddell. At Highbury in April, it was Liddell’s passing that accounted for both Liverpool goals in a 2–1 win. Stubbins opened the scoring, Cliff Holton equalised and Payne got the winner twelve minutes into the second half.",
+    "A single goal against Burnley at Anfield brought Welsh his third victory. There were no more. Liverpool lost at Chelsea, drew at home to Aston Villa and ended the season at White Hart Lane, where champions Tottenham beat them 3–1. The goals at Highbury were two of the 25 Liverpool scored away from home. Liverpool finished ninth on 43 points, eleven clear of Everton and seventeen behind Spurs. Eddie Spicer had appeared in every league and cup match, 43 appearances in a season divided between two managers and the seven games that separated them."
+  ],
+  "events": [
+    {
+      "id": "match-1950-09-16",
+      "title": "Three by half-time",
+      "date": "1950-09-16",
+      "detail": "Albert Stubbins and Jack Balmer scored all three goals before half-time at Goodison.",
+      "personIds": [
+        "jack-balmer",
+        "albert-stubbins"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-8"
+      ]
+    },
+    {
+      "id": "match-1951-01-06",
+      "title": "Norwich defeat Liverpool",
+      "date": "1951-01-06",
+      "detail": "Jack Balmer replied after Norwich had scored three times.",
+      "personIds": [
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-25"
+      ]
+    },
+    {
+      "id": "match-1951-01-20",
+      "title": "Everton win at Anfield",
+      "date": "1951-01-20",
+      "detail": "Jimmy McIntosh scored both goals.",
+      "personIds": [],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-27"
+      ]
+    },
+    {
+      "id": "match-1951-03-23",
+      "title": "A winning start for Welsh",
+      "date": "1951-03-23",
+      "detail": "Jack Haigh scored the only goal against Charlton Athletic.",
+      "personIds": [
+        "jack-haigh",
+        "don-welsh"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-36"
+      ]
+    },
+    {
+      "id": "match-1951-04-07",
+      "title": "Victory at Highbury",
+      "date": "1951-04-07",
+      "detail": "Albert Stubbins and Jimmy Payne scored in a 2–1 win over Arsenal.",
+      "personIds": [
+        "jimmy-payne",
+        "albert-stubbins"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "game-39"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1950-51",
+      "url": "https://www.lfchistory.net/season-archive/games/51",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1950-51",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1951/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1950-51",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/51",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1950-51",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1951/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1950-51",
+      "url": "https://www.lfchistory.net/season-archive/appearances/51",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1950-51",
+      "url": "https://www.lfchistory.net/season-archive/league-table/51",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1950-51",
+      "url": "https://www.rsssf.org/engpaul/FLA/1950-51.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1950-51",
+      "url": "https://www.lfchistory.net/season-archive/transfers/51",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "kay",
+      "label": "LFChistory · George Kay",
+      "url": "https://www.lfchistory.net/managers/6",
+      "confidence": "high",
+      "claims": "Retirement, health and final match."
+    },
+    {
+      "id": "welsh",
+      "label": "LFChistory · Don Welsh",
+      "url": "https://www.lfchistory.net/managers/7",
+      "confidence": "high",
+      "claims": "Brighton, appointment and first match."
+    },
+    {
+      "id": "game-8",
+      "label": "LFChistory · Everton · 1950-09-16",
+      "url": "https://www.lfchistory.net/games/2507",
+      "confidence": "high",
+      "claims": "Albert Stubbins and Jack Balmer scored all three goals before half-time at Goodison."
+    },
+    {
+      "id": "game-25",
+      "label": "LFChistory · Norwich City · 1951-01-06",
+      "url": "https://www.lfchistory.net/games/4804",
+      "confidence": "high",
+      "claims": "Jack Balmer replied after Norwich had scored three times."
+    },
+    {
+      "id": "game-27",
+      "label": "LFChistory · Everton · 1951-01-20",
+      "url": "https://www.lfchistory.net/games/2525",
+      "confidence": "high",
+      "claims": "Jimmy McIntosh scored both goals."
+    },
+    {
+      "id": "game-36",
+      "label": "LFChistory · Charlton Athletic · 1951-03-23",
+      "url": "https://www.lfchistory.net/games/2534",
+      "confidence": "high",
+      "claims": "Jack Haigh scored the only goal against Charlton Athletic."
+    },
+    {
+      "id": "game-39",
+      "label": "LFChistory · Arsenal · 1951-04-07",
+      "url": "https://www.lfchistory.net/games/2537",
+      "confidence": "high",
+      "claims": "Albert Stubbins and Jimmy Payne scored in a 2–1 win over Arsenal."
+    }
+  ],
+  "managerNote": "George Kay’s last match was on 27 January. Don Welsh was appointed on 5 March and took charge of his first game on 23 March 1951."
+}

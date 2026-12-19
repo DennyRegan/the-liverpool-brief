@@ -8,7 +8,7 @@ scoreline: "2–1"
 competition: "UEFA Cup first round, first leg"
 decade: "1990s"
 excerpt: "Roy Evans left Robbie Fowler out for Liverpool’s first European tie in nearly three years. In Vladikavkaz the most awkward customers for the Russian League leaders turned out to be two midfielders in unfamiliar shirts."
-players: ["steve-mcmanaman"]
+players: ["steve-mcmanaman", "jamie-redknapp"]
 date: "2026-12-18"
 ---
 

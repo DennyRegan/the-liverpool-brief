@@ -1,0 +1,240 @@
+{
+  "season": "1941-42",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "managerNote": "George Kay managed Liverpool. Eighth in the first competition and fourth in the second, ranked on points adjusted to 23 matches. Individual totals cover wartime fixtures.",
+  "league": {
+    "competitionId": "north-regional-championship",
+    "position": 8,
+    "sourceIds": [
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "cyril-done",
+      "goals": 39,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "wartime-league-championship",
+      "kind": "other",
+      "result": "Fourth in the published table, ranked on points adjusted to 23 matches.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "league-war-cup",
+      "kind": "other",
+      "result": "Sixth in qualifying. Beat Burnley 7–1 on aggregate and lost 2–1 to Everton in the second round.",
+      "sourceIds": [
+        "games",
+        "derby"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Chester twice and lost 3–2 at home to Blackburn Rovers.",
+      "sourceIds": [
+        "games",
+        "rsssf",
+        "liverweb"
+      ]
+    },
+    {
+      "competitionId": "liverpool-senior-cup",
+      "kind": "other",
+      "result": "Beat Everton 4–1 at Anfield on 30 May 1942 in a match also counted in the wartime league championship.",
+      "sourceIds": [
+        "games",
+        "final",
+        "independent-198102f1a6",
+        "independent-c9503fb371"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "liverpool-senior-cup"
+  ],
+  "keyPlayerIds": [
+    "cyril-done",
+    "billy-liddell",
+    "harry-kaye",
+    "ray-lambert",
+    "alf-hobson",
+    "jack-balmer",
+    "richard-dorsett"
+  ],
+  "transfers": {
+    "in": [],
+    "out": []
+  },
+  "overview": [
+    "Jack Balmer scored the only goal at Goodison Park on 18 April. It earned Liverpool two points and left them a goal short of staying in the cup.",
+    "The two clubs had met at Anfield the previous Saturday and Everton had won 2–0. Both matches counted towards the wartime league championship and together they made up a second-round tie in the League War Cup. More than 33,000 went to each game. When the sides met again at Anfield six weeks later, in front of 13,761, there were another two points at stake and a different cup to be won.",
+    "By then Billy Liddell had been playing in Liverpool’s forward line for the best part of a season. He and Ray Lambert each appeared in 36 of George Kay’s 39 matches. Only Harry Kaye and Alf Hobson played more often. Liddell scored 22 times, a total comfortably bettered by a centre-forward who played seven games fewer.",
+    "Cyril Done had begun scoring in the second minute of the opening match against Wrexham, by which time Stan Palk had already put Liverpool ahead. Done scored in the return at Wrexham, twice at Manchester City and three times when City came to Anfield. Against New Brighton he scored four in a 7–2 win and another three the following Saturday. Richard Dorsett got the other two in the return and Liverpool still had to share the points, five goals apiece.",
+    "For all that scoring, Liverpool were eighth when the first northern competition ended on Christmas Day. They had scored 66 in eighteen games and conceded 44. Stoke City took three points off them in the last two fixtures, drawing at Anfield and winning 4–3 at the Victoria Ground.",
+    "Liddell scored in both Stoke games and in both victories over Bury that opened the second championship. At Gigg Lane, Len Carney, Liddell and Berry Nieuwenhuys had all scored inside a quarter of an hour. Bury got two back. Two 2–1 wins against Preston North End followed before Blackpool beat Liverpool twice.",
+    "At Rochdale in March, Balmer had a hat-trick by half-time. Done and Nieuwenhuys also scored in an 8–2 win. In the return it was Liddell who got three.",
+    "Liverpool beat Burnley twice over Easter before those two April derbies ended their interest in the War Cup. Balmer and Liddell scored in a 2–0 win at Preston in May. Liverpool went to Blackpool again on Whit Monday and lost 8–2. Five days later they were back at Anfield for the Liverpool Senior Cup final.",
+    "Liverpool led Everton 3–1 at half-time and won 4–1. Done scored twice. LFChistory credits him with 39 goals in 29 appearances. Liverpool and Northampton Town had each played 21 matches. With clubs playing different numbers of games, the table was worked out on what each would have earned over 23 matches. Northampton took third place and Liverpool fourth. The cup stayed at Anfield."
+  ],
+  "events": [
+    {
+      "id": "match-1941-09-27",
+      "title": "Four against New Brighton",
+      "date": "1941-09-27",
+      "detail": "Cyril Done scored four at Anfield.",
+      "personIds": [
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "north-regional-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1942-03-14",
+      "title": "Eight goals at Rochdale",
+      "date": "1942-03-14",
+      "detail": "Jack Balmer scored three and Cyril Done also scored in an 8–2 win.",
+      "personIds": [
+        "jack-balmer",
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "wartime-league-championship"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1942-04-18",
+      "title": "One goal short",
+      "date": "1942-04-18",
+      "detail": "Jack Balmer scored at Goodison but Everton went through.",
+      "personIds": [
+        "jack-balmer"
+      ],
+      "competitionIds": [
+        "league-war-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1942-05-30",
+      "title": "The local final",
+      "date": "1942-05-30",
+      "detail": "Liverpool beat Everton 4–1 at Anfield on the last day.",
+      "personIds": [
+        "cyril-done"
+      ],
+      "competitionIds": [
+        "liverpool-senior-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Games 1941-42",
+      "url": "https://www.lfchistory.net/season-archive/games/109",
+      "confidence": "high",
+      "claims": "Dates, venues, results and competition labels."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goalscorers 1941-42",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/109",
+      "confidence": "medium",
+      "claims": "Scoring within the published categories."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1941-42",
+      "url": "https://www.lfchistory.net/season-archive/appearances/109",
+      "confidence": "medium",
+      "claims": "Participation and guest player context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · England 1941-42",
+      "url": "https://www.rsssf.org/tablese/eng42.html",
+      "confidence": "high",
+      "claims": "The separate standings and their scoring conventions."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Years of formal managerial appointments only."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-194142.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "derby",
+      "label": "Everton Results · April",
+      "url": "https://www.evertonresults.com/match18041942.html",
+      "confidence": "high",
+      "claims": "Second leg, round and aggregate."
+    },
+    {
+      "id": "final",
+      "label": "Everton Results · May",
+      "url": "https://www.evertonresults.com/match30051942.html",
+      "confidence": "medium",
+      "claims": "Dual purpose, score, attendance, half-time and Done brace."
+    },
+    {
+      "id": "ledger",
+      "label": "LFChistory · Transfers",
+      "url": "https://www.lfchistory.net/season-archive/transfers/109",
+      "confidence": "low",
+      "claims": "No entries returned, coverage uncertain."
+    },
+    {
+      "id": "independent-198102f1a6",
+      "label": "Wartime league and cup summary: several cup entries conflict with more detailed records",
+      "url": "https://www.lfchistory.net/articles/4487/page/2",
+      "confidence": "medium",
+      "claims": "Independent review: Wartime league and cup summary: several cup entries conflict with more detailed records."
+    },
+    {
+      "id": "independent-c9503fb371",
+      "label": "30 May 1942 Liverpool 4–1 Everton match record",
+      "url": "https://www.lfchistory.net/friendly-games/8767",
+      "confidence": "medium",
+      "claims": "Independent review: 30 May 1942 Liverpool 4–1 Everton match record."
+    }
+  ]
+}

@@ -1,9 +1,12 @@
 // A documentary follows a manager, not every player from his tenure.
 // These are the same IDs used by the manager record and the biography.
 export const managerSeries: Readonly<Record<string, string>> = {
+  "george-kay": "george-kays-liverpool-the-1946-47-championship",
   "bill-shankly": "the-shankly-revolution",
   "bob-paisley": "the-paisley-era",
+  "joe-fagan": "joe-fagans-liverpool-1983-84",
   "rafael-benitez": "benitezs-first-season-the-road-to-istanbul",
+  "gerard-houllier": "gerard-houlliers-liverpool-three-cups-and-third-place",
   "jurgen-klopp": "klopps-liverpool",
 };
 

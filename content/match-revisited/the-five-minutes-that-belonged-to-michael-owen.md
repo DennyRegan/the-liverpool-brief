@@ -9,7 +9,7 @@ scoreline: "2–1"
 competition: "FA Cup final"
 decade: "2000s"
 excerpt: "For more than 80 minutes of the first FA Cup final played outside England, Arsenal were the better side and Liverpool were hanging on. Then Michael Owen scored twice."
-players: ["michael-owen"]
+players: ["michael-owen", "sander-westerveld"]
 opponents: ["arsenal"]
 ---
 The 2001 FA Cup final was the first ever played outside England. Wembley had closed for rebuilding, so the final went to the Millennium Stadium in Cardiff, where Liverpool had already won the League Cup that season, beating Birmingham City on penalties in February.

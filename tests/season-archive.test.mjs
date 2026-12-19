@@ -54,8 +54,8 @@ test("qualified scoring records keep their scope", () => {
 
 test("Each published campaign has a unique page, a verified placing and only published relations", () => {
   const { additional, seasons, conflicts, names } = seasonArchive();
-  assert.equal(additional.length, 53);
-  assert.equal(seasons.length, 120);
+  assert.equal(additional.length, 67);
+  assert.equal(seasons.length, 134);
   assert.equal(conflicts.size, 0);
   const ids = new Set(seasons.map(s => s.season));
   for (const s of additional) {
@@ -65,4 +65,17 @@ test("Each published campaign has a unique page, a verified placing and only pub
   assert.equal(names["john-miller"], "John Miller (1892–93)");
   assert.equal(names["john-miller-1918"], "John Miller (1918–21)");
   assert.notEqual(names["david-henderson"], names["alastair-henderson"]);
+});
+
+test("Every campaign follows its calendar neighbour and withheld arrivals stay absent", () => {
+  const { seasons } = seasonArchive();
+  for (const [index, season] of seasons.entries()) {
+    const year = 2025 - index;
+    assert.equal(season.season, year + "-" + String(year + 1).slice(-2));
+  }
+  for (const [id, person] of [["1907-08", "charles-hewitt"], ["1936-37", "dirk-kemp"]]) {
+    const season = seasons.find(s => s.season === id);
+    assert.ok(!season.transfers.in.some(t => t.personId === person));
+  }
+  assert.ok(seasons.find(s => s.season === "1907-08").topScorers.some(s => s.personId === "joe-hewitt"));
 });

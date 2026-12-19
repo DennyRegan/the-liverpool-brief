@@ -44,3 +44,15 @@ test("A possessive portrait without a season entry needs an exact subject match"
   assert.equal(biographyLabel(entry, { "kevin-kewley": "Other" }), title);
   assert.equal(directoryNames().names.get(entry.slug), "Kevin Kewley");
 });
+
+test("Early portraits and Colin Irwin have distinct directory names without rewriting headlines", () => {
+  const now = new Date("2026-12-18T12:00:00Z");
+  const labels = biographyNames(now), directory = directoryNames().names;
+  for (const [id, name] of [["donald-mckinlay", "Donald McKinlay"], ["sam-hardy", "Sam Hardy"], ["colin-irwin", "Colin Irwin"]]) {
+    assert.equal(labels.get(id), name);
+    assert.equal(directory.get(id), name);
+  }
+  assert.ok(!directory.has("donald-mackinlay"));
+  assert.equal(getLiveBiographies(now).find(b => b.slug === "donald-mckinlay").title, "Donald MacKinlay gives up the captaincy for a day");
+  assert.equal(biographyLabel({slug:"colin-irwin", title:"Another name"}, {}), "Another name");
+});

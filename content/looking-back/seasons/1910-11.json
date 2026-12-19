@@ -1,0 +1,442 @@
+{
+  "season": "1910-11",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 13,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "jack-parkinson",
+      "goals": 20,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Second round. Beat Gainsborough Trinity 3–2 and lost 2–1 at Everton.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Lost 1–0 to Everton at Anfield.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "jack-parkinson",
+    "arthur-goddard",
+    "sam-bowyer",
+    "sam-gilligan",
+    "bobby-robinson",
+    "jimmy-harrop"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "james-scott",
+        "club": "Ardeer Thistle",
+        "deal": "permanent",
+        "note": "1910",
+        "sourceIds": [
+          "transfers",
+          "tr59"
+        ]
+      },
+      {
+        "personId": "sam-gilligan",
+        "club": "Bristol City",
+        "deal": "permanent",
+        "note": "30 Apr 1910",
+        "sourceIds": [
+          "transfers",
+          "tr60"
+        ]
+      },
+      {
+        "personId": "alf-west",
+        "club": "Reading",
+        "deal": "permanent",
+        "note": "4 May 1910",
+        "sourceIds": [
+          "transfers",
+          "tr61"
+        ]
+      },
+      {
+        "personId": "ephraim-longworth",
+        "club": "Leyton",
+        "deal": "permanent",
+        "note": "1910",
+        "sourceIds": [
+          "transfers",
+          "tr62"
+        ]
+      },
+      {
+        "personId": "herbert-leavey",
+        "club": "Plymouth Argyle",
+        "deal": "permanent",
+        "note": "Jun 1910",
+        "sourceIds": [
+          "transfers",
+          "tr63"
+        ]
+      },
+      {
+        "personId": "joseph-brough",
+        "club": "Port Vale",
+        "deal": "permanent",
+        "note": "Aug 1910",
+        "sourceIds": [
+          "transfers",
+          "tr64"
+        ]
+      },
+      {
+        "personId": "william-stuart",
+        "club": "Bolton Wanderers",
+        "deal": "free",
+        "note": "1 Sept 1910",
+        "sourceIds": [
+          "transfers",
+          "tr65"
+        ]
+      },
+      {
+        "personId": "ralph-holden",
+        "club": "St Helens Recreationals",
+        "deal": "permanent",
+        "note": "1 Dec 1910",
+        "sourceIds": [
+          "transfers",
+          "tr66"
+        ]
+      },
+      {
+        "personId": "john-bovill",
+        "club": "Chesterfield",
+        "deal": "permanent",
+        "note": "Apr 1911",
+        "sourceIds": [
+          "transfers",
+          "tr67"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "bertram-goode",
+        "club": "Wrexham",
+        "deal": "permanent",
+        "note": "22 Jun 1910",
+        "sourceIds": [
+          "transfers",
+          "tr68"
+        ]
+      },
+      {
+        "personId": "joe-hewitt",
+        "club": "Bolton Wanderers",
+        "deal": "permanent",
+        "note": "11 Jul 1910",
+        "sourceIds": [
+          "transfers",
+          "tr69"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Everton and Liverpool met twice at Goodison Park in the space of thirty-nine days. On 27 December 1910, Jack Parkinson scored the only goal and Liverpool took the league points. On 4 February Everton won 2–1 and removed them from the FA Cup.",
+    "Tom Watson had brought in Ephraim Longworth from Leyton during the summer, along with Sam Gilligan from Bristol City and Alf West from Reading. Longworth became the lasting addition, playing 34 of the 40 league and Cup games in his first season. Joe Hewitt, who had scored heavily across seven years at Anfield, departed for Bolton Wanderers. Bertram Goode joined Wrexham.",
+    "Liverpool lost three of their opening four league games, the exception a 2–1 win at Blackburn Rovers on 10 September. Longworth made his debut nine days later at Sheffield United. Everton then won 2–0 at Anfield on 1 October, and an erratic autumn left Liverpool in the lower half of the table.",
+    "Parkinson carried the attack. He scored twenty times in the 40 national fixtures, all but one of them in the league, and finished eleven clear of Arthur Goddard. Sam Bowyer supplied six. Behind them, Bobby Robinson played all 40 matches, Longworth settled at full-back and Jimmy Harrop made 36 appearances.",
+    "Liverpool drew at Aston Villa on Christmas Eve and lost to Sunderland on Boxing Day, then won at Goodison the following afternoon. Bradford City were beaten 3–1 four days later, before Sunderland replied with a 4–0 victory at Roker Park.",
+    "Gainsborough Trinity came to Anfield for the FA Cup first round and were beaten 3–2. Sam Bowyer scored twice and Goddard once. Everton ended the run in round two, with Parkinson supplying Liverpool’s goal in a 2–1 defeat. The Lancashire Senior Cup had already ended in a 1–0 defeat by the same opponents.",
+    "Liverpool produced 3–0 wins in three successive Anfield fixtures against The Wednesday, Newcastle United and Middlesbrough, although two away matches between them yielded a draw and a defeat. Gilligan scored twice against Newcastle and Parkinson added the third.",
+    "Watson’s team closed with five unbeaten matches. On 29 April Aston Villa were beaten 3–1 at Anfield, Ronald Orr scoring twice and McDonald once. Liverpool finished thirteenth in the First Division with 37 points from 38 games. They won fifteen, drew seven and lost sixteen, with 53 goals both for and against. Eleven of their wins came at Anfield. Away they won four and lost eleven."
+  ],
+  "events": [
+    {
+      "id": "lfc-1910-12-27-jack-parkinson",
+      "date": "1910-12-27",
+      "title": "Parkinson at Goodison",
+      "detail": "Jack Parkinson scored the only goal in the league derby.",
+      "personIds": [
+        "jack-parkinson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m82",
+        "paper"
+      ]
+    },
+    {
+      "id": "lfc-1911-02-27-sam-gilligan",
+      "date": "1911-02-27",
+      "title": "Three against Newcastle",
+      "detail": "Sam Gilligan scored twice and Jack Parkinson once in a 3–0 home win.",
+      "personIds": [
+        "sam-gilligan",
+        "jack-parkinson"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m92"
+      ]
+    },
+    {
+      "id": "lfc-1911-04-29-ronald-orr",
+      "date": "1911-04-29",
+      "title": "Villa beaten at the finish",
+      "detail": "Ronald Orr scored twice and John McDonald once in a 3–1 win.",
+      "personIds": [
+        "ronald-orr",
+        "john-mcdonald"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "m102"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1910-1911 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/80",
+      "claims": "Dates, venues, league positions after games, FA Cup rounds and county fixtures",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1911",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1911/",
+      "claims": "Independent national match list and results",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1910/11",
+      "url": "https://www.rsssf.org/engpaul/FLA/1910-11.html",
+      "claims": "Final First Division table and split records",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1910-1911 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/80",
+      "claims": "Final standings, home and away figures, points and goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1910-1911 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/80",
+      "claims": "League and FA Cup appearances by player",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1910-1911 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/80",
+      "claims": "League and FA Cup goals by player",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1911",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1911/",
+      "claims": "Independent player appearance and goal comparison",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1910-1911 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/80",
+      "claims": "Season transfer ledger, direction, named club and date",
+      "confidence": "medium"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1910-11",
+      "url": "https://www.liverweb.org.uk/season_season-191011.html",
+      "claims": "Independent fixture and scorer comparison",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "Everton v Liverpool 0-1 (League match: December 27, 1910) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1910/12/27/everton-v-liverpool-0-1-league-match/",
+      "claims": "Contemporary newspaper transcription for a featured match",
+      "confidence": "medium"
+    },
+    {
+      "id": "manager",
+      "label": "Tom Watson - Liverpool manager 1896–1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Managerial tenure and career",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of Tom Watson’s tenure",
+      "confidence": "high"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County winners and finalists, used only as a cross-check",
+      "confidence": "medium"
+    },
+    {
+      "id": "m82",
+      "label": "Everton 0-1 Liverpool, 1st Division, 27 December 1910 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3863",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "m92",
+      "label": "Liverpool 3-0 Newcastle United, 1st Division, 27 February 1911 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3871",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "m102",
+      "label": "Liverpool 3-1 Aston Villa, 1st Division, 29 April 1911 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3881",
+      "claims": "Featured match score, teams and scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "tr59",
+      "label": "James Scott - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/834",
+      "claims": "Career comparison for James Scott",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr60",
+      "label": "Sam Gilligan - 40 appearances, 16 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/630",
+      "claims": "Career comparison for Sam Gilligan",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr61",
+      "label": "Alf West - 141 appearances, 6 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/880",
+      "claims": "Career comparison for Alf West",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr62",
+      "label": "Ephraim Longworth - 370 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/719",
+      "claims": "Career comparison for Ephraim Longworth",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr63",
+      "label": "Herbert Leavey - 5 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/712",
+      "claims": "Career comparison for Herbert Leavey",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr64",
+      "label": "Joseph Brough - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/551",
+      "claims": "Career comparison for Joseph Brough",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr65",
+      "label": "William Stuart - 5 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/862",
+      "claims": "Career comparison for William Stuart",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr66",
+      "label": "Ralph Holden - 2 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/670",
+      "claims": "Career comparison for Ralph Holden",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr67",
+      "label": "John Bovill - 29 appearances, 7 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/542",
+      "claims": "Career comparison for John Bovill",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr68",
+      "label": "Bertram Goode - 7 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/637",
+      "claims": "Career comparison for Bertram Goode",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr69",
+      "label": "Joe Hewitt - 164 appearances, 74 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/664",
+      "claims": "Career comparison for Joe Hewitt",
+      "confidence": "medium"
+    },
+    {
+      "id": "independent-143dd33ec9",
+      "label": "FA Cup second round at Goodison on 4 February 1911",
+      "url": "https://www.lfchistory.net/games/4704",
+      "confidence": "high",
+      "claims": "Independent review: FA Cup second round at Goodison on 4 February 1911."
+    },
+    {
+      "id": "independent-2f12784903",
+      "label": "FA Cup chronological results and historical round labels",
+      "url": "https://www.lfchistory.net/season-archive/list-games-by-type/2",
+      "confidence": "high",
+      "claims": "Independent review: FA Cup chronological results and historical round labels."
+    }
+  ]
+}

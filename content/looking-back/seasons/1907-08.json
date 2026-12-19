@@ -1,0 +1,183 @@
+{
+  "season": "1907-08",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 8,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "joe-hewitt",
+      "goals": 21,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round · lost 3–1 to Newcastle United.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "joe-hewitt",
+    "bobby-robinson",
+    "jack-parkinson",
+    "jack-cox"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "ronald-orr",
+        "club": "Newcastle United",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "john-lipsham",
+        "club": "Chester City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "sam-raybould",
+        "club": "Sunderland",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Manchester United put four past Liverpool in both league matches and came away from the second of them without a point. At Bank Street in September four had been quite sufficient. At Anfield on 25 March Liverpool scored seven. United went on to win the championship. Liverpool, beaten as often as they won, finished eighth.",
+    "Tom Watson’s side had opened with a 3–1 defeat at Nottingham Forest and the 4–0 reverse in Manchester five days later. A month later they went to Goodison Park and Alex Raisbeck scored from a free-kick in the opening minute. Everton drew level before half-time. Among the Liverpool scorers in a 4–2 win were two Hewitts, Joe and Charles. The return at Anfield on Good Friday produced no goals at all.",
+    "The scoring returns put some distance between the two men. Joe Hewitt played in 36 league matches and scored 21 times. Charles scored six league goals before leaving for West Bromwich Albion in April. At Anfield Liverpool beat Notts County 6–0 in November and Aston Villa 5–0 in December. Villa finished second.",
+    "All four of Joe Hewitt’s other appearances came in the FA Cup. Liverpool beat Derby County 4–2 and needed a replay on the south coast to get past Brighton & Hove Albion. Newcastle United put them out in the third round at St James’ Park. By the time Bury came to Anfield for the last league match, Liverpool had one more defeat than victory to their name. A 2–1 win squared the account at sixteen apiece."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Nottingham Forest 3–1 Liverpool",
+      "date": "1907-09-02",
+      "detail": "Liverpool went on to lose at Manchester United five days later before beating Blackburn at Anfield.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Everton 2–4 Liverpool",
+      "date": "1907-10-05",
+      "detail": "Alex Raisbeck scored from a free-kick in the opening minute.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "league-finale",
+      "title": "Liverpool 2–1 Bury",
+      "date": "1908-04-27",
+      "detail": "Liverpool’s sixteenth league victory brought their wins and defeats level.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/93",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/93",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/93",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/93",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/93",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1907-08.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Everton",
+      "url": "https://www.lfchistory.net/games/4328",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ]
+}

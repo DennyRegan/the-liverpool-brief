@@ -1,0 +1,312 @@
+{
+  "season": "1915-16",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-patterson"
+  ],
+  "trophyIds": [],
+  "transfers": {
+    "in": [],
+    "out": [
+      {
+        "personId": "bob-mcdougall",
+        "club": "Falkirk",
+        "deal": "permanent",
+        "note": "Left Liverpool on 22 October 1915. Falkirk start date unresolved.",
+        "sourceIds": [
+          "later",
+          "bob",
+          "war"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Arthur Goddard had left Liverpool for Cardiff City in the spring of 1914. By November 1915 he was scoring twice for Liverpool at Blackpool. The old Liverpool winger was one of the guests who made it possible to put a side out each Saturday during the first winter without a Football League championship.",
+    "The league had carried on through the first season of the war. Now the clubs were grouped by region and the FA Cup had been put aside. Liverpool had lost Tom Watson in May and his former assistant George Patterson had taken on the duties of secretary. The first programme Patterson’s club had to fulfil consisted of thirteen Lancashire Section fixtures at Anfield and thirteen away.",
+    "Fred Pagnam, who had scored both goals in Liverpool’s last First Division game, got their first in the new competition. It earned a point at Bolton on 4 September. Manchester City won at Anfield a week later and it took until the fourth Saturday, when Burnley came to Liverpool, for the home crowd to see a win. Jimmy Dawson scored twice in a 5–2 victory.",
+    "Goddard’s two goals at Blackpool came in a defeat by the same score. It was Liverpool’s third loss in succession. Before November was out they had won three on the run. They put four past Southport Central, Billy Banks got both in a 2–1 win at Oldham and on 27 November Everton came to Anfield.",
+    "Pagnam scored twice in quick succession just after the half-hour. Wilfred Watson added a third before half-time and Pagnam completed his hat-trick in a 4–1 win. The two forwards were together on the scoresheet again on Christmas Day at Burnley, where Liverpool needed all three of their goals for a point.",
+    "The return derby at Goodison Park on 26 February brought the principal tournament to a close for Liverpool. Arthur Metcalf scored the only goal. Manchester City headed the table on 35 points and Liverpool finished sixth on 29, with eleven wins, seven draws and eight defeats.",
+    "There were still nine weeks to fill. Six clubs, Liverpool and Everton among them, made up the Southern Division of a second Lancashire competition. Everybody started afresh. Within five weeks of winning at Goodison, Liverpool had been back there and lost 1–0. Defeats by Oldham and Manchester City followed. In those three April games only Watson had managed a goal.",
+    "On successive afternoons over Easter the Anfield crowd saw Liverpool score twelve. On Good Friday they beat Everton 5–2, with Pagnam twice successful from the penalty spot. On Saturday Manchester United took Everton’s place and were beaten 7–1. Watson, who had scored against Everton, opened the scoring against United and got another in the second half. Pagnam completed a hat-trick with five minutes left.",
+    "Liverpool finished third in their group after losing the last match at Stockport. Those two afternoons at Anfield accounted for more than half their goals in the ten games. Watson had played in every one of them and scored six times. Pagnam, already responsible for 21 goals in the principal tournament, was still finding the net on the last Saturday in April. He got Liverpool’s only goal at Stockport, just as he had on the first Saturday in September at Bolton."
+  ],
+  "events": [
+    {
+      "id": "lfc-1915-11-27-fred-pagnam",
+      "date": "1915-11-27",
+      "title": "Pagnam in the derby",
+      "detail": "Pagnam scored three and Wilfred Watson one in the 4–1 win.",
+      "personIds": [
+        "fred-pagnam",
+        "wilfred-watson"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m74"
+      ]
+    },
+    {
+      "id": "lfc-1916-02-26-arthur-metcalf",
+      "date": "1916-02-26",
+      "title": "The last principal fixture",
+      "detail": "Arthur Metcalf settled the match at Goodison.",
+      "personIds": [
+        "arthur-metcalf"
+      ],
+      "competitionIds": [
+        "lancashire-section-principal-tournament"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m87"
+      ]
+    },
+    {
+      "id": "lfc-1916-04-22-wilfred-watson",
+      "date": "1916-04-22",
+      "title": "Seven against United",
+      "detail": "Wilfred Watson opened the scoring and Fred Pagnam scored three.",
+      "personIds": [
+        "wilfred-watson",
+        "fred-pagnam"
+      ],
+      "competitionIds": [
+        "lancashire-section-subsidiary-competition"
+      ],
+      "sourceIds": [
+        "games",
+        "liverweb",
+        "m96",
+        "united"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1915-1916 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/112",
+      "claims": "Regional programme and competition allocation",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1915/16",
+      "url": "https://www.rsssf.org/tablese/eng16.html",
+      "claims": "Both final tables, placings and group identity",
+      "confidence": "high"
+    },
+    {
+      "id": "facup",
+      "label": "England - FA Challenge Cup Finals",
+      "url": "https://www.rsssf.org/tablese/engcuphist.html",
+      "claims": "No FA Cup competition from 1916 to 1919",
+      "confidence": "high"
+    },
+    {
+      "id": "caretaker",
+      "label": "George Patterson (First Spell) - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers/george-patterson-first-spell",
+      "claims": "Secretary from 1915 and league resumption",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1915-1916 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/112",
+      "claims": "Tournament appearances by player",
+      "confidence": "high"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1915-16",
+      "url": "https://www.liverweb.org.uk/season_season-191516.html",
+      "claims": "Second results list, some incomplete scoring credits",
+      "confidence": "medium"
+    },
+    {
+      "id": "secretary",
+      "label": "All LFC-secretaries – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1980/01/02/all-lfc-secretaries/",
+      "claims": "Secretary names by season",
+      "confidence": "medium"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1915-1916 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/112",
+      "claims": "Registration ledger, incomplete for wartime players",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County cup hiatus",
+      "confidence": "medium"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1915-1916 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/112",
+      "claims": "Wartime scoring split, compared with individual records",
+      "confidence": "medium"
+    },
+    {
+      "id": "war",
+      "label": "LFC during WWI - LFChistory.net",
+      "url": "https://www.lfchistory.net/articles/4681",
+      "claims": "Regional format and guest status. Check dates and tables against fixture lists.",
+      "confidence": "medium"
+    },
+    {
+      "id": "bob",
+      "label": "Bob McDougall - 8 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/740",
+      "claims": "Contract expiry and Falkirk career dates",
+      "confidence": "medium"
+    },
+    {
+      "id": "later",
+      "label": "Transfers for the 1919-1920 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/85",
+      "claims": "McDougall departure listed retrospectively",
+      "confidence": "medium"
+    },
+    {
+      "id": "closing",
+      "label": "Oldham Athletic 0-2 Liverpool, 1st Division, 24 April 1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4033",
+      "claims": "Pagnam at Oldham in April 1915",
+      "confidence": "medium"
+    },
+    {
+      "id": "goddard",
+      "label": "Arthur Goddard - 414 appearances, 77 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/634",
+      "claims": "Cardiff and wartime guest status",
+      "confidence": "medium"
+    },
+    {
+      "id": "pat",
+      "label": "Tom Watson - Liverpool manager 1896–1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Watson’s death",
+      "confidence": "medium"
+    },
+    {
+      "id": "season",
+      "label": "Liverpool – 1915/1916 – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1916/05/06/liverpool-19151916/",
+      "claims": "Third comparison for all 36 fixtures",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "Liverpool v Everton 5-2 (League match: April 21, 1916) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1916/04/21/liverpool-v-everton-5-2-league-match-april-21-1916/",
+      "claims": "Echo transcription of 22 April, competing attribution",
+      "confidence": "medium"
+    },
+    {
+      "id": "united",
+      "label": "Liverpool v Manchester United 7-1 (League match: April 22, 1916) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1916/04/22/liverpool-v-manchester-united-7-1-league-match-april-22-1916/",
+      "claims": "Echo of 24 April and subsequent correction note",
+      "confidence": "medium"
+    },
+    {
+      "id": "mcbio",
+      "label": "Robert 'Bob' McDougall · The Pinnace Collection Biographies",
+      "url": "https://www.pinnacebios.co.uk/players/0163-mcdougall-2.html",
+      "claims": "Falkirk destination, dates need caution",
+      "confidence": "medium"
+    },
+    {
+      "id": "m74",
+      "label": "Liverpool 4-1 Everton, Lancashire Section Principal Tournament, 27 November 1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8754",
+      "claims": "Pagnam scored three and Wilfred Watson one in the 4–1 win.",
+      "confidence": "high"
+    },
+    {
+      "id": "m87",
+      "label": "Everton 0-1 Liverpool, Lancashire Section Principal Tournament, 26 February 1916 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8963",
+      "claims": "Arthur Metcalf settled the match at Goodison.",
+      "confidence": "high"
+    },
+    {
+      "id": "m96",
+      "label": "Liverpool 7-1 Manchester United, Lancashire Section Supplementary Competition, 22 April 1916 - LFChistory.net",
+      "url": "https://www.lfchistory.net/friendly-games/8800",
+      "claims": "Wilfred Watson opened the scoring and Fred Pagnam scored three.",
+      "confidence": "medium"
+    },
+    {
+      "id": "independent-91df83b23b",
+      "label": "George Patterson biography; quotes Liverpool Echo of 14 September 1918",
+      "url": "https://www.lfchistory.net/managers/26",
+      "confidence": "medium",
+      "claims": "Independent review: George Patterson biography; quotes Liverpool Echo of 14 September 1918."
+    },
+    {
+      "id": "independent-cff386096f",
+      "label": "Official list of managerial eras",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "confidence": "high",
+      "claims": "Independent review: Official list of managerial eras."
+    }
+  ],
+  "managerNote": "George Patterson took over the club’s secretarial duties following Tom Watson’s death in 1915. His formal appointment as secretary was announced on 14 September 1918. Individual wartime team selections are not attributed. The leading scorer figure of 30 for Fred Pagnam follows the LFChistory wartime ledger; one goal attribution is disputed.",
+  "league": {
+    "competitionId": "lancashire-section-principal-tournament",
+    "position": 6,
+    "sourceIds": [
+      "rsssf",
+      "games",
+      "war"
+    ]
+  },
+  "competitions": [
+    {
+      "competitionId": "lancashire-section-subsidiary-competition",
+      "kind": "other",
+      "result": "Third in the Southern Division of the supplementary tournament.",
+      "sourceIds": [
+        "rsssf",
+        "games",
+        "liverweb"
+      ]
+    }
+  ],
+  "keyPlayerIds": [
+    "fred-pagnam",
+    "wilfred-watson",
+    "arthur-metcalf",
+    "billy-banks",
+    "donald-mckinlay",
+    "arthur-goddard",
+    "ephraim-longworth",
+    "walter-wadsworth",
+    "john-bamber"
+  ],
+  "topScorers": [
+    {
+      "personId": "fred-pagnam",
+      "goals": 30,
+      "sourceIds": [
+        "goalscorers",
+        "games"
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ scoreline: "2–1"
 competition: "Premier League"
 decade: "1990s"
 excerpt: "Before Jamie Redknapp’s free-kick there was a race back to an empty Liverpool goal. John Scales had very little to gain by winning it."
-players: ["john-barnes"]
+players: ["john-barnes", "jamie-redknapp"]
 ---
 Tim Sherwood and John Scales both came to the rescue of their goalkeepers at Anfield on the last Sunday of the season. Sherwood could have explained the importance of his to anybody in the ground. Scales might have had more difficulty finding a sympathetic hearing.
 

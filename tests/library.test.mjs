@@ -68,6 +68,30 @@ test("Library entries are unique, eligible destinations", (t) => {
     "/looking-back/match-revisited/the-goals-ian-callaghan-saved-for-everton",
   ]);
   const reports = new Set([
+    "/looking-back/match-revisited/john-barnes-portman-road-1994",
+    "/looking-back/match-revisited/erik-meijer-danny-murphy-hull-1999",
+    "/looking-back/match-revisited/johnny-walker-west-bromwich-1901",
+    "/looking-back/match-revisited/parkinson-sheffield-united-anfield-1906",
+    "/looking-back/match-revisited/grobbelaar-spurs-anfield-1993",
+    "/looking-back/match-revisited/shrewsbury-liverpool-fa-cup-1996",
+    "/looking-back/match-revisited/liverpool-coventry-dublin-anfield-1997",
+    "/looking-back/match-revisited/owen-camara-newcastle-boxing-day-1999",
+    "/looking-back/match-revisited/kevin-hales-takes-liverpool-at-their-own-pace",
+    "/looking-back/match-revisited/the-trouble-with-ronnie-whelan-coming-home",
+    "/looking-back/match-revisited/wilf-rostrons-long-afternoon-at-the-kop-end",
+    "/looking-back/match-revisited/the-half-hour-forest-spent-trying-to-get-the-ball-back",
+    "/looking-back/match-revisited/emlyn-hughes-turf-moor-1970",
+    "/looking-back/match-revisited/shankly-keegan-upton-park-1974",
+    "/looking-back/match-revisited/boersma-kennedy-stamford-bridge-1974",
+    "/looking-back/match-revisited/ray-kennedy-villa-park-1978",
+    "/looking-back/match-revisited/hickson-four-goals-villa-1960",
+    "/looking-back/match-revisited/jimmy-melia-walsall-anfield-1961",
+    "/looking-back/match-revisited/yeats-gabriel-vernon-goodison-1964",
+    "/looking-back/match-revisited/chris-wood-stamford-bridge-1966",
+    "/looking-back/match-revisited/bremner-kop-leeds-fairs-cup-1971",
+    "/looking-back/match-revisited/callaghan-phillips-chelsea-1972",
+    "/looking-back/match-revisited/bimpson-liddell-fulham-anfield-1956",
+    "/looking-back/match-revisited/johnny-wheeler-port-vale-anfield-1956",
     "/looking-back/match-revisited/phil-charnock-follows-ian-rush-into-the-record-book",
     "/looking-back/match-revisited/the-two-shots-jamie-redknapp-got-past-ian-bennett",
     "/looking-back/match-revisited/how-wide-did-khapov-have-to-take-mcmanaman",
@@ -92,7 +116,7 @@ test("Library entries are unique, eligible destinations", (t) => {
     "/looking-back/match-revisited/two-goals-for-david-fairclough-and-down-another-place",
     "/looking-back/match-revisited/sammy-lee-gets-in-between-tommy-smiths-last-two",
   ]);
-  assert.equal(allPaths().length, 132);
+  assert.equal(allPaths().length, 156);
   assert.deepEqual(new Set(allPaths().filter(p => reports.has(p))), reports);
   const prior = allPaths().filter(p => !reports.has(p));
   assert.equal(prior.length, 110);
@@ -204,4 +228,12 @@ test("The Leicester replay is a semi-final, never an FA Cup final", () => {
   assert.equal(finals.length, 8);
   assert.ok(finals.every(r => r.matchCompetition === "FA Cup final"));
   assert.equal(findRows(published, "Champions League final").length, 2);
+});
+
+
+test("The printed and registered captain names find one biography", () => {
+  const portraits = getLibrary(new Date("2026-12-18T12:00:00Z")).filter(r => r.group === "People");
+  for (const name of ["Donald McKinlay", "Donald MacKinlay"]) {
+    assert.deepEqual(findRows(portraits, name).map(r => r.href), ["/looking-back/biographies/donald-mckinlay"]);
+  }
 });

@@ -1,0 +1,517 @@
+{
+  "season": "1913-14",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "trophyIds": [],
+  "transfers": {
+    "in": [
+      {
+        "personId": "tom-fairfoul",
+        "club": "Third Lanark",
+        "deal": "permanent",
+        "note": "8 May 1913",
+        "sourceIds": [
+          "transfers",
+          "tr59"
+        ]
+      },
+      {
+        "personId": "fred-staniforth",
+        "club": "Grimsby Town",
+        "deal": "permanent",
+        "note": "28 May 1913",
+        "sourceIds": [
+          "transfers",
+          "tr60"
+        ]
+      },
+      {
+        "personId": "jackie-sheldon",
+        "club": "Manchester United",
+        "deal": "permanent",
+        "note": "26 Nov 1913",
+        "sourceIds": [
+          "transfers",
+          "profile"
+        ]
+      },
+      {
+        "personId": "jimmy-nicholl",
+        "club": "Middlesbrough",
+        "deal": "permanent",
+        "note": "22 Jan 1914",
+        "sourceIds": [
+          "transfers",
+          "nicholl"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "bobby-robinson",
+        "club": "Tranmere Rovers",
+        "deal": "permanent",
+        "note": "May 1913",
+        "sourceIds": [
+          "transfers",
+          "tr64"
+        ]
+      },
+      {
+        "personId": "hugh-lester",
+        "club": "Oldham Athletic",
+        "deal": "permanent",
+        "note": "21 May 1913",
+        "sourceIds": [
+          "transfers",
+          "tr65"
+        ]
+      },
+      {
+        "personId": "sam-gilligan",
+        "club": "Gillingham",
+        "deal": "free",
+        "note": "16 Jul 1913",
+        "sourceIds": [
+          "transfers",
+          "exit"
+        ]
+      },
+      {
+        "personId": "james-speakman",
+        "club": "South Liverpool",
+        "deal": "permanent",
+        "note": "August 1913",
+        "sourceIds": [
+          "transfers",
+          "tr67"
+        ]
+      },
+      {
+        "personId": "john-tosswill",
+        "club": "Southend United",
+        "deal": "permanent",
+        "note": "20 Aug 1913",
+        "sourceIds": [
+          "transfers",
+          "tr68"
+        ]
+      },
+      {
+        "personId": "john-bovill",
+        "club": "Linfield",
+        "deal": "permanent",
+        "note": "Joined Linfield in 1914.",
+        "sourceIds": [
+          "transfers",
+          "tr69"
+        ]
+      },
+      {
+        "personId": "jimmy-stewart",
+        "club": "Hamilton Academical",
+        "deal": "permanent",
+        "note": "29 Jan 1914",
+        "sourceIds": [
+          "transfers",
+          "tr70"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "Four days after Burnley had beaten Liverpool in the FA Cup final, the two clubs met again at Anfield. Liverpool won 1–0. It was a friendly. The same score in Liverpool’s favour on the Saturday would have brought the Cup to Anfield for the first time.",
+    "For much of the winter it had been Bill Lacey’s business to find that goal. He had already supplied both in Liverpool’s first league win of the season, at Goodison Park in September. When Barnsley came to Anfield for the first round of the Cup on 10 January, Lacey got Liverpool’s goal in a 1–1 draw. Five days later, with the replay at Oakwell still goalless in the closing minutes, it was Lacey who settled the tie.",
+    "Gillingham held out at Anfield until the last ten minutes of the second round. Lacey broke through again and Bob Ferguson put the tie beyond them. Liverpool had played three Cup matches and it had taken almost the whole of the third for anybody else in a Liverpool shirt to score.",
+    "Tom Watson had made two additions to his forward line during the season. Jackie Sheldon had come from Manchester United in November and Jimmy Nicholl from Middlesbrough in January. Both would score in the Cup before the end of March. In the league, Liverpool were still trying to make good the damage done in October and November.",
+    "Chelsea, Oldham Athletic and Manchester United had each beaten them 3–0 on successive Saturdays. A run of wins in December had taken them up to twelfth on Christmas Day, but defeats by The Wednesday and Bolton Wanderers left them seventeenth going into the third round at West Ham United.",
+    "Tom Miller’s goal at Upton Park earned a replay. At Anfield four days later Lacey opened the scoring, Syd Puddefoot equalised and Miller put Liverpool back in front. By half-time Lacey and Miller had two apiece. Arthur Metcalf added the fifth. In the fourth round Sheldon and Miller scored in the first twenty minutes against Queens Park Rangers and Liverpool held on to win 2–1.",
+    "Aston Villa had beaten Liverpool at Villa Park in December and would beat them again at Anfield in April. Between those two games they met at White Hart Lane on 28 March for a place in the final. Nicholl, barely two months into his Liverpool career, scored in each half. For the first time Liverpool would be going to Crystal Palace to play for the Cup.",
+    "Between 11 and 18 April Liverpool played four league games and lost the lot. They had scored once in the four. When Nicholl struck for goal in the first half of the final on 25 April, his drive caught Burnley full-back David Taylor in the face. The Liverpool Echo’s account on the Monday singled it out as the chance that might have changed the afternoon.",
+    "It was still goalless at half-time. Early in the second half Bert Freeman scored for Burnley and Liverpool could find no reply. There was barely time to get home before Sheffield United came to Anfield on Monday for the last league game. United scored first, but Miller replied twice to make it 2–1 and take his season’s return to twenty. Liverpool finished sixteenth, with just two days to wait for another sight of Burnley."
+  ],
+  "events": [
+    {
+      "id": "lfc-1913-09-20-bill-lacey",
+      "date": "1913-09-20",
+      "title": "Lacey at Goodison",
+      "detail": "Bill Lacey scored twice in Liverpool’s first league win.",
+      "personIds": [
+        "bill-lacey"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "derby"
+      ]
+    },
+    {
+      "id": "lfc-1914-01-15-bill-lacey",
+      "date": "1914-01-15",
+      "title": "The replay at Oakwell",
+      "detail": "Bill Lacey scored the only goal against Barnsley.",
+      "personIds": [
+        "bill-lacey"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "barn"
+      ]
+    },
+    {
+      "id": "lfc-1914-02-25-bill-lacey",
+      "date": "1914-02-25",
+      "title": "Four by half-time",
+      "detail": "Bill Lacey and Tom Miller scored twice each before the break against West Ham.",
+      "personIds": [
+        "bill-lacey",
+        "tom-miller"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "west"
+      ]
+    },
+    {
+      "id": "lfc-1914-03-28-jimmy-nicholl",
+      "date": "1914-03-28",
+      "title": "Nicholl takes Liverpool through",
+      "detail": "Jimmy Nicholl scored in both halves against Aston Villa at White Hart Lane.",
+      "personIds": [
+        "jimmy-nicholl"
+      ],
+      "competitionIds": [
+        "fa-cup"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "semi"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "Games for the 1913-1914 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/games/83",
+      "claims": "Dates, grounds, league placings after games and county results",
+      "confidence": "high"
+    },
+    {
+      "id": "matches",
+      "label": "Liverpool match record: 1914",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1914/",
+      "claims": "National match list, scores converted to Liverpool first",
+      "confidence": "high"
+    },
+    {
+      "id": "rsssf",
+      "label": "England 1913/14",
+      "url": "https://www.rsssf.org/engpaul/FLA/1913-14.html",
+      "claims": "Final league table and both splits",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "League Table for the 1913-1914 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/league-table/83",
+      "claims": "Final standings and goal average",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "Appearances for the 1913-1914 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/appearances/83",
+      "claims": "National appearances by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "Goalscorers for the 1913-1914 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/83",
+      "claims": "National scoring split",
+      "confidence": "high"
+    },
+    {
+      "id": "players",
+      "label": "All Liverpool players: 1914",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1914/",
+      "claims": "Alternate names and national player totals",
+      "confidence": "high"
+    },
+    {
+      "id": "pat",
+      "label": "Tom Watson - Liverpool manager 1896–1915 - LFChistory.net",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Tom Watson’s career dates and death",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Past Managers - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Club record of managers",
+      "confidence": "high"
+    },
+    {
+      "id": "facup",
+      "label": "England - FA Challenge Cup Finals",
+      "url": "https://www.rsssf.org/tablese/engcuphist.html",
+      "claims": "Finalists and tournament hiatus",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "Transfers for the 1913-1914 season - LFChistory.net",
+      "url": "https://www.lfchistory.net/season-archive/transfers/83",
+      "claims": "Season allocation, direction and club, checked against individual entries",
+      "confidence": "medium"
+    },
+    {
+      "id": "liverweb",
+      "label": "LIVERWEB - Liverpool Results 1913-14",
+      "url": "https://www.liverweb.org.uk/season_season-191314.html",
+      "claims": "Independent check on scoring sequence",
+      "confidence": "medium"
+    },
+    {
+      "id": "county",
+      "label": "Lancashire Senior Cup - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_Senior_Cup",
+      "claims": "County winners for cross-check only",
+      "confidence": "medium"
+    },
+    {
+      "id": "derby",
+      "label": "Everton 1-2 Liverpool, 1st Division, 20 September 1913 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3961",
+      "claims": "Lacey’s two goals at Goodison",
+      "confidence": "high"
+    },
+    {
+      "id": "barn",
+      "label": "Barnsley 0-1 Liverpool, FA Cup 1st round replay, 15 January 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4712",
+      "claims": "Late replay winner at Oakwell",
+      "confidence": "high"
+    },
+    {
+      "id": "gills",
+      "label": "Liverpool 2-0 Gillingham, FA Cup 2nd round, 31 January 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4713",
+      "claims": "Gillingham scoring sequence",
+      "confidence": "high"
+    },
+    {
+      "id": "west",
+      "label": "Liverpool 5-1 West Ham United, FA Cup 3rd round replay, 25 February 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4715",
+      "claims": "Four first-half goals and fifth after the break",
+      "confidence": "high"
+    },
+    {
+      "id": "qpr",
+      "label": "Liverpool 2-1 Queens Park Rangers, FA Cup 4th round, 7 March 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4716",
+      "claims": "Fourth round scorers",
+      "confidence": "high"
+    },
+    {
+      "id": "semi",
+      "label": "Liverpool 2-0 Aston Villa, FA Cup Semi-final, 28 March 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4717",
+      "claims": "Nicholl goals and neutral venue",
+      "confidence": "high"
+    },
+    {
+      "id": "final",
+      "label": "Liverpool 0-1 Burnley, FA Cup Final, 25 April 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/4718",
+      "claims": "Final teams, result and ground",
+      "confidence": "high"
+    },
+    {
+      "id": "last",
+      "label": "Liverpool 2-1 Sheffield United, 1st Division, 27 April 1914 - LFChistory.net",
+      "url": "https://www.lfchistory.net/games/3995",
+      "claims": "Two goals by Miller against Sheffield United",
+      "confidence": "high"
+    },
+    {
+      "id": "official0",
+      "label": "James Dawson - Liverpool FC",
+      "url": "https://www.liverpoolfc.com/james-dawson",
+      "claims": "Club confirmation of first final",
+      "confidence": "high"
+    },
+    {
+      "id": "official4",
+      "label": "Liverpool FC — Ephraim Longworth",
+      "url": "https://www.liverpoolfc.com/info/ephraim-longworth/",
+      "claims": "Longworth in the final",
+      "confidence": "high"
+    },
+    {
+      "id": "mcbio",
+      "label": "Robert 'Bob' McDougall · The Pinnace Collection Biographies",
+      "url": "https://www.pinnacebios.co.uk/players/0163-mcdougall-2.html",
+      "claims": "Early clubs and Liverpool career. Conflicting previous club.",
+      "confidence": "medium"
+    },
+    {
+      "id": "paper",
+      "label": "Burnley v Liverpool 1-0 (English FA Cup Final: April 25, 1914) – \"Play Up, Liverpool\"",
+      "url": "https://playupliverpool.com/1914/04/25/burnley-v-liverpool-1-0-english-fa-cup-final-april-25-1914/",
+      "claims": "Liverpool Echo of 27 April on Nicholl’s shot and the block by Taylor",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr59",
+      "label": "Tom Fairfoul - 71 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/615",
+      "claims": "Career comparison for Tom Fairfoul",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr60",
+      "label": "Fred Staniforth - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/856",
+      "claims": "Career comparison for Fred Staniforth",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr61",
+      "label": "Bob McDougall - 8 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/740",
+      "claims": "Career comparison for Bob McDougall",
+      "confidence": "medium"
+    },
+    {
+      "id": "profile",
+      "label": "Jackie Sheldon - 147 appearances, 20 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/839",
+      "claims": "Career comparison for Jackie Sheldon",
+      "confidence": "medium"
+    },
+    {
+      "id": "nicholl",
+      "label": "Jimmy Nicholl - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/779",
+      "claims": "Career comparison for Jimmy Nicholl",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr64",
+      "label": "Bobby Robinson - 271 appearances, 65 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/819",
+      "claims": "Career comparison for Bobby Robinson",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr65",
+      "label": "Hugh Lester - 2 appearances for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/713",
+      "claims": "Career comparison for Hugh Lester",
+      "confidence": "medium"
+    },
+    {
+      "id": "exit",
+      "label": "Sam Gilligan - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/630",
+      "claims": "Career comparison for Sam Gilligan",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr67",
+      "label": "James Speakman - 8 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/853",
+      "claims": "Career comparison for James Speakman",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr68",
+      "label": "John Tosswill - 11 appearances, 1 goal for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/869",
+      "claims": "Career comparison for John Tosswill",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr69",
+      "label": "John Bovill - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/542",
+      "claims": "Career comparison for John Bovill",
+      "confidence": "medium"
+    },
+    {
+      "id": "tr70",
+      "label": "Jimmy Stewart - 63 appearances, 26 goals for Liverpool FC - LFChistory.net",
+      "url": "https://www.lfchistory.net/players/859",
+      "claims": "Career comparison for Jimmy Stewart",
+      "confidence": "medium"
+    }
+  ],
+  "keyPlayerIds": [
+    "tom-miller",
+    "bill-lacey",
+    "jackie-sheldon",
+    "jimmy-nicholl",
+    "tom-fairfoul",
+    "bob-ferguson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 16,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "tom-miller",
+      "goals": 20,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Runners-up. Beat Barnsley in a replay, Gillingham, West Ham United in a replay, Queens Park Rangers and Aston Villa. Lost 1–0 to Burnley at Crystal Palace.",
+      "sourceIds": [
+        "games",
+        "matches",
+        "final",
+        "semi"
+      ]
+    },
+    {
+      "competitionId": "lancashire-senior-cup",
+      "kind": "other",
+      "result": "Beat Oldham Athletic 1–0 and lost 3–1 to Manchester United.",
+      "sourceIds": [
+        "games",
+        "county"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "season": "1905-06",
+  "reviewedOn": "2026-12-14",
+  "managerIds": [
+    "tom-watson"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 1,
+    "sourceIds": [
+      "games",
+      "league-table",
+      "rsssf"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "joe-hewitt",
+      "goals": 28,
+      "sourceIds": [
+        "goalscorers"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Semi-final · lost 2–0 to Everton.",
+      "sourceIds": [
+        "games"
+      ]
+    },
+    {
+      "competitionId": "sheriff-of-london-charity-shield",
+      "kind": "other",
+      "result": "Winners · beat the Corinthians 5–1.",
+      "sourceIds": [
+        "games"
+      ]
+    }
+  ],
+  "trophyIds": [
+    "first-division",
+    "sheriff-of-london-charity-shield"
+  ],
+  "keyPlayerIds": [
+    "joe-hewitt",
+    "sam-raybould",
+    "bobby-robinson",
+    "arthur-goddard"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "sam-hardy",
+        "club": "Chesterfield",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "james-bradley",
+        "club": "Stoke City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ],
+    "out": [
+      {
+        "personId": "richard-morris",
+        "club": "Leeds City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      },
+      {
+        "personId": "david-murray",
+        "club": "Leeds City",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ]
+      }
+    ]
+  },
+  "overview": [
+    "It took Liverpool ten days to lose as many league matches as they had lost in the whole of the previous season. Woolwich Arsenal and Blackburn Rovers each beat them 3–1. On 11 September Aston Villa put five past them without reply. The Second Division champions had conceded eleven goals and scored two. They finished the season as champions of England.",
+    "A 2–1 win at Sunderland got Liverpool off the mark. One of the summer’s recruits was Sam Hardy, a goalkeeper from Chesterfield. James Bradley came from Stoke. At the other end Joe Hewitt scored 24 league goals, more than twice as many as Sam Raybould. Middlesbrough conceded eleven to Liverpool in two matches, five on Teesside in November and six at Anfield in March.",
+    "In three meetings with Everton, Liverpool failed to win once. They lost 4–2 at Goodison in September. Four home ties then took them past Leicester Fosse, Barnsley, Brentford and Southampton in the FA Cup. Having conceded a single goal in the four, they went to Villa Park on 31 March and conceded two to Everton in the semi-final. The league derby at Anfield on 13 April ended 1–1.",
+    "Liverpool finished their league programme with a 3–1 win over Sheffield United. Jack Parkinson scored twice and Bobby Robinson once. Both had been in double figures in the Second Division a year earlier. Liverpool finished four points clear of Preston North End, with 23 wins from 38 matches. There was another engagement in London a week later. Liverpool beat the Corinthians 5–1 at Craven Cottage to win the Sheriff of London Charity Shield. Three of Hewitt’s 28 goals for the season came in that match."
+  ],
+  "events": [
+    {
+      "id": "opening-day",
+      "title": "Woolwich Arsenal 3–1 Liverpool",
+      "date": "1905-09-02",
+      "detail": "Liverpool conceded eleven goals in their first three fixtures. All three ended in defeat.",
+      "sourceIds": [
+        "games"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "featured-match",
+      "title": "Liverpool 3–1 Sheffield United",
+      "date": "1906-04-21",
+      "detail": "Jack Parkinson scored twice as Liverpool completed their league programme.",
+      "sourceIds": [
+        "games",
+        "match"
+      ],
+      "competitionIds": [
+        "first-division"
+      ]
+    },
+    {
+      "id": "shield",
+      "title": "A second trophy in April",
+      "date": "1906-04-28",
+      "detail": "Joe Hewitt scored three of the five goals against the Corinthians.",
+      "sourceIds": [
+        "games",
+        "goalscorers"
+      ],
+      "competitionIds": [
+        "sheriff-of-london-charity-shield"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures, venues and scores",
+      "url": "https://www.lfchistory.net/season-archive/games/91",
+      "claims": "Fixtures, venues and scores",
+      "confidence": "high"
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · Final table and home and away records",
+      "url": "https://www.lfchistory.net/season-archive/league-table/91",
+      "claims": "Final table and home and away records",
+      "confidence": "high"
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Goals by competition",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/91",
+      "claims": "Goals by competition",
+      "confidence": "high"
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Player appearances",
+      "url": "https://www.lfchistory.net/season-archive/appearances/91",
+      "claims": "Player appearances",
+      "confidence": "high"
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Selected player movements",
+      "url": "https://www.lfchistory.net/season-archive/transfers/91",
+      "claims": "Selected player movements",
+      "confidence": "medium"
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · English league tables",
+      "url": "https://www.rsssf.org/engpaul/FLA/1905-06.html",
+      "claims": "League position, goals and points",
+      "confidence": "high"
+    },
+    {
+      "id": "club",
+      "label": "Liverpool FC · Past managers",
+      "url": "https://www.liverpoolfc.com/history/past-managers",
+      "claims": "Management periods",
+      "confidence": "high"
+    },
+    {
+      "id": "manager",
+      "label": "LFChistory · Management history",
+      "url": "https://www.lfchistory.net/managers/2",
+      "claims": "Roles and appointment chronology",
+      "confidence": "medium"
+    },
+    {
+      "id": "match",
+      "label": "LFChistory · Sheffield United",
+      "url": "https://www.lfchistory.net/games/4283",
+      "claims": "Featured match and scorers",
+      "confidence": "high"
+    }
+  ]
+}

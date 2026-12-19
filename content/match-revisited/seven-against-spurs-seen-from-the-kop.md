@@ -9,7 +9,7 @@ scoreline: "7–0"
 competition: "First Division"
 decade: "1970s"
 excerpt: "On the Anfield tour Terry McDermott could show visitors exactly where he had been standing when the move for his goal against Tottenham began. To see where he had finished it they had to look the length of the pitch."
-players: ["terry-mcdermott", "kenny-dalglish", "steve-heighway"]
+players: ["terry-mcdermott", "kenny-dalglish", "steve-heighway", "david-johnson"]
 ---
 Liverpool had played three away games in seven days before Tottenham came to Anfield. They had gone to Ipswich on the Tuesday and won 3–0, to Manchester City on the Saturday and won 4–1, and two days later to Bramall Lane, where Sheffield United put them out of the League Cup.
 

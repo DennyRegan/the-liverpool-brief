@@ -1,0 +1,295 @@
+{
+  "season": "1936-37",
+  "reviewedOn": "2026-12-13",
+  "managerIds": [
+    "george-kay"
+  ],
+  "league": {
+    "competitionId": "first-division",
+    "position": 18,
+    "sourceIds": [
+      "rsssf",
+      "league-table",
+      "games"
+    ]
+  },
+  "topScorers": [
+    {
+      "personId": "fred-howe",
+      "goals": 16,
+      "sourceIds": [
+        "goalscorers",
+        "players"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "competitionId": "fa-cup",
+      "kind": "domestic",
+      "result": "Third round. Lost 3–0 to Norwich City at Carrow Road.",
+      "sourceIds": [
+        "games",
+        "matches"
+      ]
+    }
+  ],
+  "trophyIds": [],
+  "keyPlayerIds": [
+    "fred-howe",
+    "alf-hanson",
+    "berry-nieuwenhuys",
+    "jimmy-mcdougall",
+    "tom-cooper",
+    "jack-balmer"
+  ],
+  "transfers": {
+    "in": [
+      {
+        "personId": "matthew-fitzsimmons",
+        "club": "Mather United",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "14 Oct 1936."
+      },
+      {
+        "personId": "john-shafto",
+        "club": "Hexham",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "26 Nov 1936."
+      },
+      {
+        "personId": "alexander-smith",
+        "club": "Buckie Thistle",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "Feb 1937."
+      },
+      {
+        "personId": "william-hood",
+        "club": "Cliftonville",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "8 Mar 1937."
+      }
+    ],
+    "out": [
+      {
+        "personId": "tommy-johnson",
+        "club": "Darwen",
+        "deal": "free",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "18 Aug 1936."
+      },
+      {
+        "personId": "john-shield",
+        "club": "Bishop Auckland",
+        "deal": "free",
+        "sourceIds": [
+          "transfers",
+          "independent-e66dcb1b13"
+        ],
+        "note": "1 Oct 1936."
+      },
+      {
+        "personId": "lance-carr",
+        "club": "Newport County",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "22 Oct 1936."
+      },
+      {
+        "personId": "norman-low",
+        "club": "Newport County",
+        "deal": "permanent",
+        "sourceIds": [
+          "transfers"
+        ],
+        "note": "13 Nov 1936."
+      }
+    ]
+  },
+  "overview": [
+    "Manchester City came to Anfield on Good Friday and won 5–0. Manchester United came the following afternoon and lost 2–0. By Easter Monday Liverpool were at Maine Road, where Fred Howe scored after five minutes and City put another five past them.",
+    "In four days Liverpool had finished their business with the two Manchester clubs. City took all four points off them and went on to win the First Division. United, beaten twice by Liverpool, went down. When the season ended there were three points between Liverpool and United.",
+    "George Kay had started work at Anfield on 21 August, eight days before the opening match. He had left Southampton to take over from George Patterson. The two wingers, Alf Hanson and Berry Nieuwenhuys, scored the goals that beat Stoke City on his first Saturday. Each would finish with thirteen goals. Hanson played in every league game and in the only FA Cup tie Liverpool played that season.",
+    "In September the two of them had a rather different view of the scoring against Grimsby Town. Nieuwenhuys got the first and Howe two more before half-time. In the space of three minutes in the second half Vic Wright scored, Jack Balmer scored and Wright scored again. Liverpool won 7–1. They then went to Chelsea, Everton and Leeds United in succession and lost 2–0 each time.",
+    "It took until 21 November to win away. Hanson and Harry Eastham scored at Old Trafford before Howe got the first of his three just short of half-time. His last came in the final minute of a 5–2 win. A week later he scored again in a 3–3 draw with Derby County at Anfield.",
+    "Liverpool were still unbeaten at home when they put four past Sunderland in December. Within a week Huddersfield Town had beaten them by the same score at Leeds Road. West Bromwich Albion took away the unbeaten home record over Christmas and by the middle of January Liverpool had lost three successive league matches 2–1 and gone out of the cup at Norwich.",
+    "Howe and Phil Taylor had both scored inside twelve minutes when Everton came to Anfield the following Saturday. Balmer got Liverpool’s third in a 3–2 win. They beat Leeds a week later but had to wait until a Wednesday afternoon at Bolton in February for a second away victory. An own goal settled it.",
+    "The third came at Hillsborough a week before Easter. Balmer and Hanson scored against Sheffield Wednesday, the other side who would go down. That left Liverpool with three away wins, all of them against the three clubs who would finish at the foot of the table. They had taken six points from those three journeys and only three from the other eighteen.",
+    "After Easter, Nieuwenhuys scored five minutes from time to beat Wolves. It was Liverpool’s last win. Two 1–1 draws at Anfield, Howe scoring against Huddersfield and Balmer against Chelsea, took them to 35 points and eighteenth place."
+  ],
+  "events": [
+    {
+      "id": "match-1936-09-12",
+      "title": "Seven against Grimsby",
+      "date": "1936-09-12",
+      "detail": "Vic Wright scored twice in three minutes.",
+      "personIds": [
+        "vic-wright"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1936-11-21",
+      "title": "Howe at Old Trafford",
+      "date": "1936-11-21",
+      "detail": "Fred Howe scored three in a 5–2 win.",
+      "personIds": [
+        "fred-howe"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1937-01-23",
+      "title": "The return derby",
+      "date": "1937-01-23",
+      "detail": "Fred Howe and Phil Taylor scored inside twelve minutes.",
+      "personIds": [
+        "fred-howe",
+        "phil-taylor"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    },
+    {
+      "id": "match-1937-03-27",
+      "title": "United at Anfield",
+      "date": "1937-03-27",
+      "detail": "Hanson and Howe scored in a 2–0 win.",
+      "personIds": [
+        "alf-hanson",
+        "fred-howe"
+      ],
+      "competitionIds": [
+        "first-division"
+      ],
+      "sourceIds": [
+        "games",
+        "matches",
+        "liverweb"
+      ]
+    }
+  ],
+  "relatedSeasons": [],
+  "sources": [
+    {
+      "id": "games",
+      "label": "LFChistory · Fixtures 1936-37",
+      "url": "https://www.lfchistory.net/season-archive/games/67",
+      "confidence": "high",
+      "claims": "Competitive dates, opponents, venues, cup rounds and results."
+    },
+    {
+      "id": "matches",
+      "label": "11v11 · Match record 1936-37",
+      "url": "https://www.11v11.com/teams/liverpool/tab/matches/season/1937/",
+      "confidence": "high",
+      "claims": "Independent comparison of opponents, scores and fixture dates."
+    },
+    {
+      "id": "goalscorers",
+      "label": "LFChistory · Scorers 1936-37",
+      "url": "https://www.lfchistory.net/season-archive/goalscorers/67",
+      "confidence": "high",
+      "claims": "Goals by competition and all-competition leader."
+    },
+    {
+      "id": "players",
+      "label": "11v11 · Players 1936-37",
+      "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1937/",
+      "confidence": "high",
+      "claims": "Independent player appearances and scoring totals."
+    },
+    {
+      "id": "appearances",
+      "label": "LFChistory · Appearances 1936-37",
+      "url": "https://www.lfchistory.net/season-archive/appearances/67",
+      "confidence": "high",
+      "claims": "First-team involvement and principal players."
+    },
+    {
+      "id": "league-table",
+      "label": "LFChistory · League table 1936-37",
+      "url": "https://www.lfchistory.net/season-archive/league-table/67",
+      "confidence": "high",
+      "claims": "Position, points and divisional context."
+    },
+    {
+      "id": "rsssf",
+      "label": "RSSSF · Football League 1936-37",
+      "url": "https://www.rsssf.org/engpaul/FLA/1936-37.html",
+      "confidence": "high",
+      "claims": "Final standings and home and away records."
+    },
+    {
+      "id": "transfers",
+      "label": "LFChistory · Transfers 1936-37",
+      "url": "https://lfchistory.net/season-archive/transfers/67",
+      "confidence": "medium",
+      "claims": "Listed moves and dates. Fees excluded."
+    },
+    {
+      "id": "managers",
+      "label": "LFChistory · Liverpool managers",
+      "url": "https://www.lfchistory.net/managers/",
+      "confidence": "high",
+      "claims": "Managerial sequence and tenure years."
+    },
+    {
+      "id": "liverweb",
+      "label": "Liverweb · Results and scorers",
+      "url": "https://www.liverweb.org.uk/season_season-193637.html",
+      "confidence": "medium",
+      "claims": "Comparison of scores and individual scorers. Competition labels can differ."
+    },
+    {
+      "id": "kay",
+      "label": "LFChistory · George Kay",
+      "url": "https://lfchistory.net/managers/6",
+      "confidence": "high",
+      "claims": "Appointment and start date."
+    },
+    {
+      "id": "independent-e66dcb1b13",
+      "label": "John Shield player profile records Dec 1935 registration, Apr 1936 debut and Oct 1936 departure; reproduced contemporary account describes amateur status.",
+      "url": "https://www.lfchistory.net/players/841",
+      "confidence": "medium",
+      "claims": "John Shield player profile records Dec 1935 registration, Apr 1936 debut and Oct 1936 departure; reproduced contemporary account describes amateur status."
+    }
+  ]
+}

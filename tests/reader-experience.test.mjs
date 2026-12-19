@@ -97,3 +97,18 @@ test("Missing, ambiguous, mismatched or unreviewed fixtures stay unlinked", () =
       0,
     );
 });
+
+test("The 1906 Sheffield United Moment requires its cited league fixture", () => {
+  const season = getSeason("1905-06");
+  const event = season.events.find(e => e.id === "featured-match");
+  const report = reports.find(r => r.eventDate === "1906-04-21");
+  const link = (items, change = {}) =>
+    momentReports({ ...season, events: [{ ...event, ...change }] }, names, items).get(event.id);
+  assert.equal(link([report]).href, MATCH_REVISITED_PATH + "/parkinson-sheffield-united-anfield-1906");
+  assert.equal(link([]), undefined);
+  assert.equal(link([report, report]), undefined);
+  for (const change of [{ opponent: "Sheffield Wednesday" }, { scoreline: "1–3" }, { competition: "FA Cup" }])
+    assert.equal(link([{ ...report, ...change }]), undefined);
+  for (const change of [{ sourceIds: ["games"] }, { competitionIds: [] }, { date: "1906-04-28" }])
+    assert.equal(link([report], change), undefined);
+});

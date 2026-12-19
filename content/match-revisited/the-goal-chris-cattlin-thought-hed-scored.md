@@ -8,7 +8,7 @@ scoreline: "2–1"
 competition: "First Division"
 decade: "1970s"
 excerpt: "Phil Boersma had just put Liverpool two up at Highfield Road when Chris Cattlin came forward for a corner. By the end of the evening Coventry had every reason to remember what happened to his header."
-players: ["chris-lawler", "kevin-keegan"]
+players: ["chris-lawler", "kevin-keegan", "phil-boersma"]
 date: "2026-12-18"
 ---
 
