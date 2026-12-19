@@ -170,3 +170,15 @@ test("The 1901 and 1906 title reports have the correct venue and league destinat
     assert.equal(hosts[0].games.find(g => g.date === date).href, reports[date].href);
   }
 });
+
+test("Porto 2018 belongs to the away first leg in the Champions League", () => {
+  const date = "2018-02-14";
+  const city = places().find(p => p.games.some(game => game.date === date));
+  assert.equal(city?.name, "Porto");
+  const game = matches().rows.find(row => row.date === date);
+  assert.equal(game?.club, "FC Porto");
+  assert.equal(game.venue, "A");
+  assert.equal(game.competition, "Champions League");
+  assert.equal(game.reportCompetition, "Champions League round of 16, first leg");
+  assert.equal(game.href, "/looking-back/match-revisited/the-part-lovren-played-in-manes-first");
+});

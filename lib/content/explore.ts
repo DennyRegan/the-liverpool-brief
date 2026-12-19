@@ -118,6 +118,7 @@ const cities = [
   ["Leicester", 52.64, -1.13, "2019-12-26"],
   ["Barcelona", 41.38, 2.18, "1976-03-30"],
   ["Newcastle upon Tyne", 54.97, -1.61, "1987-09-20 1999-12-26 2023-08-27 2019-05-04"],
+  ["Porto", 41.15, -8.61, "2018-02-14"],
   ["Villarreal", 39.94, -0.1, "2022-05-03"],
   ["Tbilisi", 41.72, 44.82, "1979-10-03"],
   ["Rotterdam", 51.92, 4.48, "1965-03-24"],
@@ -191,6 +192,7 @@ const cupVenues = new Map<string, "N" | "A">([
   ["1981-04-22", "A"],
   ["1978-03-29", "A"],
   ["2006-03-21", "A"],
+  ["2018-02-14", "A"],
   ["2022-01-20", "A"],
 ] as const);
 export function matches() {
@@ -213,7 +215,7 @@ export function matches() {
             score: m.scoreline,
             alias: "",
             competition: m.competition.split(
-              / (?:final|semi-final|quarter-final|first round|second round|sixth round|third round|fourth[- ]round|fifth round|second group |last |group )/,
+              / (?:final|semi-final|quarter-final|first round|second round|sixth round|third round|fourth[- ]round|fifth round|second group |last |round of 16|group )/,
             )[0],
             href: g.href,
           },

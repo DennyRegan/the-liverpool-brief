@@ -116,9 +116,13 @@ test("Library entries are unique, eligible destinations", (t) => {
     "/looking-back/match-revisited/two-goals-for-david-fairclough-and-down-another-place",
     "/looking-back/match-revisited/sammy-lee-gets-in-between-tommy-smiths-last-two",
   ]);
-  assert.equal(allPaths().length, 156);
-  assert.deepEqual(new Set(allPaths().filter(p => reports.has(p))), reports);
-  const prior = allPaths().filter(p => !reports.has(p));
+  // Porto shares the same Monday visibility boundary as the December batch.
+  const porto = "/looking-back/match-revisited/the-part-lovren-played-in-manes-first";
+  assert.equal(allPaths().filter(p => p === porto).length, 1);
+  const beforePorto = allPaths().filter(p => p !== porto);
+  assert.equal(beforePorto.length, 156);
+  assert.deepEqual(new Set(beforePorto.filter(p => reports.has(p))), reports);
+  const prior = beforePorto.filter(p => !reports.has(p));
   assert.equal(prior.length, 110);
   assert.deepEqual(new Set(prior.filter(p => additional.has(p))), additional);
   const paths = () => prior.filter(p => !additional.has(p));
