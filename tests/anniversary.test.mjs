@@ -28,7 +28,15 @@ test("missing dates, duplicate destinations, holds, future years", () => {
   }
 });
 test("exact season moment supplies a destination without new copy", () => {
-  assert.equal(day("2026-12-19")[0]?.href, "/looking-back/seasons/1942-43#events");
+  assert.equal(day("2025-12-19")[0]?.href, "/looking-back/seasons/1942-43#events");
+});
+test("Dorsett’s full story takes priority after publication and preserves the wartime event", () => {
+  for (const year of [2026, 2027]) {
+    const entries = day(year + "-12-19");
+    assert.equal(entries[0].href, "/looking-back/1942-12-19-dorsett");
+    assert.equal(entries[0].event, "1942-12-19");
+    assert.equal(entries.filter(item => item.event === "1942-12-19").length, 1);
+  }
 });
 test("June selections reuse the founding milestone and the published championship chapter", () => {
   const [foundation] = day("2027-06-03");
