@@ -17,7 +17,7 @@ export function ArticleMeta({ category, matchType, date, body, tags, aiAssisted,
       {showCategory && <span className="article-type">{categoryLabel(category)}</span>}
       {matchType && <span className="match-type">{matchType}</span>}
       <time dateTime={date} aria-label={`Published ${formatListDate(date)}`}>{formatListDate(date)}</time>
-      {(author || aiAssisted) && <span className="article-author">By {aiAssisted ? "The Liverpool Brief" : "Denny Regan"}</span>}
+      {(author || aiAssisted) && <span className="article-author">{aiAssisted ? "By The Liverpool Brief" : "By Denny Regan"}</span>}
       <span className="reading-time">{getReadingTime(body)} min read</span>
       {showColumn && <ReganOnFootballLabel article={{ category, tags }} />}
     </p>

@@ -86,6 +86,7 @@ export function parentSection(path: string) {
     ),
   );
   if (match) return match;
+  if (path.startsWith("/matches/")) return sections[2];
   if (path.startsWith("/archive/")) return sections[0];
   if (path.startsWith("/looking-back/")) return sections[1];
 }

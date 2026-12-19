@@ -31,6 +31,7 @@ test('sitemap lists only the public pages and retained articles', () => {
     '/', '/about', '/articles', '/regan-on-football', '/matchday', '/looking-back', '/looking-back/results', '/library', '/looking-back/your-years', '/looking-back/timeline', '/looking-back/on-this-day', '/looking-back/on-this-day/previous', '/looking-back/biographies', '/looking-back/series', '/looking-back/match-revisited', '/looking-back/features', '/looking-back/seasons', '/calls',
     ...(getNewsletterConfig() ? ['/newsletter', '/newsletter/privacy'] : []),
     ...getArticles().map(a => `/articles/${a.slug}`),
+    ...JSON.parse(fs.readFileSync("content/fixtures.json","utf8")).map(f => `/matches/${f.id}`),
     ...getArchiveFeatures().map(a => `/archive/${a.slug}`),
     ...getLiveLookingBack().map(p => `/looking-back/${p.slug}`),
     ...getLiveBiographies().map(b => `/looking-back/biographies/${b.slug}`),
