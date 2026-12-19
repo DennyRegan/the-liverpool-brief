@@ -53,6 +53,7 @@ test("no crossovers or report leaks, held and future articles hidden, preview re
     slug: "p",
     title: "Test",
     body: "Test",
+    excerpt: "Test",
     fixtureId: spurs.id,
     date: spurs.date,
     matchType: "Preview",

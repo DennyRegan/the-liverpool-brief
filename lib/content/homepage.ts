@@ -1,15 +1,9 @@
+import { getLondonToday } from "./london.ts";
+export { getLondonToday };
 import { z } from 'zod';
 import { isReganOnFootball } from './regan-on-football.ts';
 
 const HOUR = 3600000;
-
-export function getLondonToday(now = new Date()) {
-  const parts = new Intl.DateTimeFormat("en-GB", {
-    timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit",
-  }).formatToParts(now);
-  const part = (type: string) => parts.find(p => p.type === type)!.value;
-  return `${part("year")}-${part("month")}-${part("day")}`;
-}
 
 export const LeadOverrideSchema = z.object({
   href: z.string().regex(/^(?:\/(?:articles|archive)\/[a-z0-9]+(?:-[a-z0-9]+)*|\/looking-back\/series\/[a-z0-9]+(?:-[a-z0-9]+)*\/[a-z0-9]+(?:-[a-z0-9]+)*)$/),

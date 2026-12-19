@@ -77,8 +77,9 @@ export default async function ArticlePage({
         <h1 className="article-title">{article.title}</h1>
         {/* Every article and Football Observed edition carries the byline under its headline. */}
         <ArticleMeta {...article} author showColumn={false} />
-        {article.aiAssisted && <p>Produced with AI assistance by The Liverpool Brief.</p>}
-        {fixture && <Link className="ink-link" href={centrePath(fixture)}>Match Centre · {pairing(fixture)} →</Link>}
+        {article.aiAssisted && <p className="centre-disclosure">Written with AI assistance for The Liverpool Brief.</p>}
+        {article.aiAssisted && article.excerpt && <p className="centre-deck">{article.excerpt}</p>}
+        {fixture && <Link className="centre-back" href={centrePath(fixture)}>Match Centre · {pairing(fixture)} →</Link>}
         </header>
         {article.researchCutoff && <p className="text-sm text-[var(--muted)] mb-8">Research checked to {formatLongDate(article.researchCutoff)}.</p>}
 

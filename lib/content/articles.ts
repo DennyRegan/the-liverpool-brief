@@ -1,5 +1,5 @@
 import { visibleWriting } from "./fixtures.ts";
-import { getLondonToday } from "./homepage.ts";
+import { getLondonToday } from "./london.ts";
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";

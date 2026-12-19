@@ -74,7 +74,7 @@ export default async function MatchCentre({ params }: Props) {
         <div className="centre-tools">
           <Link href="/matches">‹ Matches</Link>
           <Link href="/matchday">Matchday</Link>
-          <TypeSize offline={false} />
+          <TypeSize article={false} offline={false} />
         </div>
         <header>
           <small>Match Centre</small>

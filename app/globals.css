@@ -173,16 +173,16 @@ button { cursor: pointer; }
 .centre-invite,.centre-event,.centre-tools,.centre-list li a {display:flex;align-items:baseline;justify-content:space-between;gap:.55rem 1.5rem;flex-wrap:wrap}
 .centre-invite,.centre-list,.centre {overflow-wrap:anywhere}
 .centre-invite {border-top:3px solid var(--accent);padding:1.25rem 0 1.5rem}
-.centre-invite h2,.centre small:not(.league-credit),.centre-event time {color:var(--accent);font:600 .8125rem/1.5 var(--font-geist-sans),sans-serif;letter-spacing:.09em;text-transform:uppercase}
-.centre-invite p,.centre-list li span {font-size:.94rem;color:var(--muted)}
-.centre-invite a,.centre-event a {display:block;font:600 clamp(1.3rem,2.5vw,2rem)/1.18 var(--book);letter-spacing:-.02em}
+main .centre-invite > div > h2,.centre small:not(.league-credit),.centre-event time {color:var(--accent);font:600 .8125rem/1.5 var(--font-geist-sans),sans-serif;letter-spacing:.09em;text-transform:uppercase}
+main .centre-invite > div > p,.centre-list li span {font-size:.94rem;color:var(--muted)}
+main .centre-invite > a,.centre-event a {display:block;font:600 clamp(1.3rem,2.5vw,2rem)/1.18 var(--book);letter-spacing:-.02em}
 .centre-list,.centre section,.centre-event {border-top:1px solid var(--line);padding:1rem 0}
 .centre-list {margin-bottom:1.25rem}
 .centre summary,.centre-list summary {cursor:pointer;font-weight:600;color:var(--accent);padding:.55rem 0}
 .centre-list li a {padding:.7rem 0;border-bottom:1px solid var(--line)}
 .centre {max-width:850px;padding-bottom:3rem}
 .centre-tools {padding:1rem 0;align-items:center;font-size:.95rem}
-.centre header {padding:1.5rem 0;border-top:3px solid var(--accent)}
+.centre > header {padding:1.5rem 0;border-top:3px solid var(--accent)}
 .centre h1,.centre h2 {font:600 1.8em/1.1 var(--book);letter-spacing:-.03em;margin:.4em 0}
 .centre h1 {font-size:clamp(2em,5vw,3.6em);margin:.18em 0}
 .centre p:not(.article-meta) {margin:.45em 0}
@@ -191,4 +191,9 @@ button { cursor: pointer; }
 .centre-event>div {flex:1 1 25rem}
 .centre-event a {font-size:1.35em}
 .centre-event>div>div+div {margin-top:1em}
+.centre .league-credit {display:block;font-size:.84rem;color:var(--muted);margin-top:1rem;line-height:1.55}
+.centre .league-credit a,.centre .ink-link,.centre-tools a,.essay-title .centre-back {text-decoration:underline}
+.centre .ink-link,.essay-title .centre-back {display:inline-block;color:var(--accent);font-weight:600;margin:.6rem 0}
+.essay-title .centre-disclosure {font-size:.94rem;color:var(--muted)}
+.essay-title .centre-deck {font:italic 1.22rem/1.45 var(--book);margin:1rem 0}
 .centre:has(.type-size[aria-pressed=true]) {font-size:1.3rem}

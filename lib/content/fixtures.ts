@@ -1,7 +1,7 @@
 import { z } from "zod";
 import records from "../../content/fixtures.json" with { type: "json" };
 import { FixtureSchema, type Article } from "./types.ts";
-import { getLondonToday } from "./homepage.ts";
+import { getLondonToday } from "./london.ts";
 import { formatListDate } from "../format.ts";
 
 // IDs are permanent. Neither the scheduled date nor the ground is a lookup key for new writing.
@@ -103,6 +103,7 @@ export function visibleWriting(a: Article, today: string, now: Date) {
     return (
       !!f.completed &&
       !!f.date &&
+      f.date <= a.date &&
       f.date <= today &&
       (!f.kickoff || Date.parse(f.kickoff) < now.getTime())
     );

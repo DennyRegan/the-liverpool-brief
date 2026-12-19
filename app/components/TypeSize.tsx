@@ -7,9 +7,11 @@ import { usePreference } from "./preferences";
 export { usePreference } from "./preferences";
 export function TypeSize({
   offline = true,
+  article = true,
   readingPath,
 }: {
   offline?: boolean;
+  article?: boolean;
   readingPath?: string;
 }) {
   const [large, size] = usePreference("tlb.large"),
@@ -52,8 +54,8 @@ export function TypeSize({
         </button>
         {offline && <Offline key="offline" />}
       </dialog>
-      <ReadingGuide />
-      <ReadingPosition readingPath={readingPath} />
+      {article && <ReadingGuide />}
+      {article && <ReadingPosition readingPath={readingPath} />}
     </>
   );
 }
