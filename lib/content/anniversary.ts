@@ -1,7 +1,8 @@
 import { gamePath } from "../league.ts";
 import { getArchiveFeatures } from "./archive.ts";
+import cards from "../../content/looking-back/anniversary-cards.json" with { type: "json" };
 import milestones from "../../content/timeline/milestones.json" with { type: "json" };
-import { getLiveMatchRevisited, getLiveSeriesPartItem, MATCH_REVISITED_PATH, SERIES_PATH } from "./history.ts";
+import { BIOGRAPHIES_PATH, getLiveBiographies, getLiveMatchRevisited, getLiveSeriesPartItem, MATCH_REVISITED_PATH, SERIES_PATH } from "./history.ts";
 import { getLondonToday } from "./homepage.ts";
 import { getResultArchive } from "./league.ts";
 import { getLiveLookingBack, LOOKING_BACK_PATH } from "./looking-back.ts";
@@ -21,6 +22,11 @@ const reserved = new Set(milestones.flatMap(m =>
 ));
 
 function editorialChoice(today: string, now: Date): Reading[] {
+  const card = cards.find(item => item.eventDate.slice(5) === today.slice(5));
+  if (card && getLiveBiographies(now).some(person => person.slug === card.slug)) {
+    return [{ event: card.eventDate, title: card.title, excerpt: card.excerpt,
+      href: BIOGRAPHIES_PATH + "/" + card.slug, label: "Biography" }];
+  }
   const foundation = milestones.find(m => m.id === "foundation");
   if (foundation?.when === "1892-06-03" && today.endsWith("-06-03")) {
     return [{ event: foundation.when, title: foundation.title, excerpt: foundation.text,
