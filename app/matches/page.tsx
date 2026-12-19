@@ -1,3 +1,4 @@
+import { MatchCentreInvitation, FixtureList } from "@/app/components/MatchCentre";
 import Link from "next/link";
 import { SiteHeader } from "../components/SiteHeader";
 import { Heading, Pages, Plate } from "../components/Edition";
@@ -34,6 +35,8 @@ export default function Matches() {
             Find a match →
           </Link>
         </div>
+        <MatchCentreInvitation />
+        <FixtureList />
         <section className="match-bill">
           <div>
             <small>

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "2026-27-newcastle-united-away-premier-league",
+    "date": "2026-08-23",
+    "opponent": "Newcastle United",
+    "venue": "Away",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-nottingham-forest-home-premier-league",
+    "date": "2026-08-29",
+    "opponent": "Nottingham Forest",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-ipswich-town-away-premier-league",
+    "date": "2026-09-04",
+    "opponent": "Ipswich Town",
+    "venue": "Away",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-atletico-madrid-home-uefa-champions-league",
+    "date": "2026-09-09",
+    "opponent": "Atletico Madrid",
+    "venue": "Home",
+    "competition": "UEFA Champions League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-fulham-home-premier-league",
+    "date": "2026-09-12",
+    "opponent": "Fulham",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-tottenham-hotspur-home-league-cup",
+    "date": "2026-09-15",
+    "opponent": "Tottenham Hotspur",
+    "venue": "Home",
+    "competition": "League Cup",
+    "completed": true
+  },
+  {
+    "id": "2026-27-afc-bournemouth-away-premier-league",
+    "date": "2026-09-20",
+    "opponent": "AFC Bournemouth",
+    "venue": "Away",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-manchester-city-home-premier-league",
+    "date": "2026-10-11",
+    "opponent": "Manchester City",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-lask-linz-away-uefa-champions-league",
+    "date": "2026-10-14",
+    "opponent": "LASK Linz",
+    "venue": "Away",
+    "competition": "UEFA Champions League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-brentford-away-premier-league",
+    "date": "2026-10-17",
+    "opponent": "Brentford",
+    "venue": "Away",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-villarreal-home-uefa-champions-league",
+    "date": "2026-10-20",
+    "opponent": "Villarreal",
+    "venue": "Home",
+    "competition": "UEFA Champions League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-brighton-hove-albion-home-premier-league",
+    "date": "2026-10-25",
+    "opponent": "Brighton & Hove Albion",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-chelsea-home-league-cup",
+    "date": "2026-10-28",
+    "opponent": "Chelsea",
+    "venue": "Home",
+    "competition": "League Cup",
+    "completed": true
+  },
+  {
+    "id": "2026-27-arsenal-home-premier-league",
+    "date": "2026-11-01",
+    "opponent": "Arsenal",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-fenerbahce-away-uefa-champions-league",
+    "date": "2026-11-04",
+    "opponent": "Fenerbahce",
+    "venue": "Away",
+    "competition": "UEFA Champions League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-crystal-palace-away-premier-league",
+    "date": "2026-11-08",
+    "opponent": "Crystal Palace",
+    "venue": "Away",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-manchester-united-home-premier-league",
+    "date": "2026-11-22",
+    "opponent": "Manchester United",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-club-brugge-away-uefa-champions-league",
+    "date": "2026-11-25",
+    "opponent": "Club Brugge",
+    "venue": "Away",
+    "competition": "UEFA Champions League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-everton-away-premier-league",
+    "date": "2026-11-29",
+    "opponent": "Everton",
+    "venue": "Away",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-sunderland-home-premier-league",
+    "date": "2026-12-02",
+    "opponent": "Sunderland",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-chelsea-away-premier-league",
+    "date": "2026-12-05",
+    "opponent": "Chelsea",
+    "venue": "Away",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-fc-porto-home-uefa-champions-league",
+    "date": "2026-12-09",
+    "opponent": "FC Porto",
+    "venue": "Home",
+    "competition": "UEFA Champions League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-leeds-united-home-premier-league",
+    "date": "2026-12-12",
+    "opponent": "Leeds United",
+    "venue": "Home",
+    "competition": "Premier League",
+    "completed": true
+  },
+  {
+    "id": "2026-27-afc-bournemouth-home-league-cup",
+    "date": "2026-12-16",
+    "opponent": "AFC Bournemouth",
+    "venue": "Home",
+    "competition": "League Cup",
+    "completed": true
+  },
+  {
+    "id": "2026-27-tottenham-hotspur-home-premier-league",
+    "date": "2026-12-19",
+    "opponent": "Tottenham Hotspur",
+    "venue": "Home",
+    "competition": "Premier League",
+    "ground": "Anfield",
+    "kickoff": "2026-12-19T17:30:00Z"
+  }
+]

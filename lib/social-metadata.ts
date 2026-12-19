@@ -28,17 +28,18 @@ export function socialMetadata(title: string, description: string, path: string)
 }
 
 export function articleMetadata(article: Article, description: string): Metadata {
+  const author = article.aiAssisted ? 'The Liverpool Brief' : 'Denny Regan';
   const metadata = socialMetadata(article.title, description, `/articles/${article.slug}`);
   return {
     ...metadata,
     title: article.seoTitle ?? article.title,
-    authors: [{ name: 'Denny Regan' }],
+    authors: [{ name: author }],
     keywords: article.tags,
     openGraph: {
       ...metadata.openGraph,
       type: 'article',
       publishedTime: article.date,
-      authors: ['Denny Regan'],
+      authors: [author],
       section: article.category,
       tags: article.tags,
     },

@@ -1,3 +1,5 @@
+import { visibleWriting } from "./fixtures.ts";
+import { getLondonToday } from "./homepage.ts";
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
@@ -15,7 +17,8 @@ export function assertCallsQuoted(calls: readonly { claim: string }[] | undefine
   }
 }
 
-export function getArticles(root = process.cwd()) {
+export function getArticles(root = process.cwd(), now = new Date()) {
+  const today = getLondonToday(now);
   const directory = path.join(root, "content/articles/liverpool");
   if (!fs.existsSync(directory)) return [];
   return fs.readdirSync(directory).filter(f => f.endsWith(".md")).map(filename => {
@@ -28,7 +31,7 @@ export function getArticles(root = process.cwd()) {
       assertCallsQuoted(article.calls, article.body);
       return article;
     } catch (error) { throw new Error(`Invalid article ${filename}: ${String(error)}`); }
-  }).sort((a,b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+  }).filter(article => visibleWriting(article, today, now)).sort((a,b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
 export function getArticle(slug: string, root = process.cwd()) {

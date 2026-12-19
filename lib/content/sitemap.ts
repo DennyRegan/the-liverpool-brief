@@ -7,6 +7,7 @@ import {machinePath} from "../machine-path.ts";
 import {tools, explorePath} from "../explore.ts";
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "../site.ts";
+import { centres, centrePath } from "./fixtures.ts";
 import { getArticles } from "./articles.ts";
 import { getArchiveFeatures } from "./archive.ts";
 import { getNewsletterConfig } from "../newsletter-config.ts";
@@ -34,6 +35,7 @@ export function getPublicSitemap(root = process.cwd(), env = process.env): Metad
     "/", "/about", "/articles", "/regan-on-football", "/matchday", "/looking-back", "/looking-back/results", "/library", "/looking-back/your-years", "/looking-back/timeline", "/looking-back/on-this-day", "/looking-back/on-this-day/previous", "/looking-back/biographies", "/looking-back/series", "/looking-back/match-revisited", "/looking-back/features", "/looking-back/seasons", "/calls",
     // The newsletter pages are public only while signup is configured.
     ...(getNewsletterConfig(env) ? ["/newsletter", "/newsletter/privacy"] : []),
+    ...centres.map(centrePath),
     ...getArticles(root).map(article => `/articles/${article.slug}`),
     // Retained Archive pieces keep their original canonical URLs.
     ...getArchiveFeatures(root).map(article => `/archive/${article.slug}`),

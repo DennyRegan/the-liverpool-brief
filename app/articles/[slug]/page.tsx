@@ -1,3 +1,4 @@
+import { centreFor, centrePath, pairing } from "@/lib/content/fixtures";
 import {TypeSize} from "@/app/components/TypeSize";
 import { Save } from "@/app/components/Save";
 import { articleMetadata } from '@/lib/social-metadata';
@@ -57,6 +58,7 @@ export default async function ArticlePage({
   } catch {
     notFound();
   }
+  const fixture = centreFor(article);
   const column = isReganOnFootball(article);
   const { neighbours, suggestions } = articleReadingLinks(getArticles(), article.slug);
   return (
@@ -75,6 +77,8 @@ export default async function ArticlePage({
         <h1 className="article-title">{article.title}</h1>
         {/* Every article and Football Observed edition carries the byline under its headline. */}
         <ArticleMeta {...article} author showColumn={false} />
+        {article.aiAssisted && <p>Produced with AI assistance by The Liverpool Brief.</p>}
+        {fixture && <Link className="ink-link" href={centrePath(fixture)}>Match Centre · {pairing(fixture)} →</Link>}
         </header>
         {article.researchCutoff && <p className="text-sm text-[var(--muted)] mb-8">Research checked to {formatLongDate(article.researchCutoff)}.</p>}
 

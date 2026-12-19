@@ -1,3 +1,4 @@
+import { MatchCentreInvitation } from "@/app/components/MatchCentre";
 import { MuseumInvitation } from "@/app/components/MuseumInvitation";
 import { featuredMuseum } from "@/lib/exhibition/published";
 import Image from "next/image";
@@ -23,7 +24,7 @@ export default function Home() {
   const essay =
     writing.find(
       (article) => article.slug === "liverpool-sold-their-best-player",
-    ) ?? writing[0];
+    ) ?? writing.find(a => !("aiAssisted" in a && a.aiAssisted))!;
   const count = getLiveMatchRevisited().length;
   const lines = [
     "From the founding of the club in 1892 to the story of each season.",
@@ -61,6 +62,8 @@ export default function Home() {
             alt="An illustrated view of supporters walking between terraced houses towards Anfield"
           />
         </section>
+        <MatchCentreInvitation />
+        {/* Daily history slot */}
         <MuseumInvitation museum={featuredMuseum()} illustrated />
         <nav className="home-fold" aria-label="Explore the club">
           {sections.slice(1).map((s, i) => (
