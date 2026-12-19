@@ -1,3 +1,4 @@
+import { OnThisDayFeature } from "@/app/components/OnThisDayFeature";
 import { MatchCentreInvitation } from "@/app/components/MatchCentre";
 import { MuseumInvitation } from "@/app/components/MuseumInvitation";
 import { featuredMuseum } from "@/lib/exhibition/published";
@@ -63,7 +64,7 @@ export default function Home() {
           />
         </section>
         <MatchCentreInvitation />
-        {/* Daily history slot */}
+        <OnThisDayFeature />
         <MuseumInvitation museum={featuredMuseum()} illustrated />
         <nav className="home-fold" aria-label="Explore the club">
           {sections.slice(1).map((s, i) => (

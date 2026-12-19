@@ -1,0 +1,37 @@
+.feature {
+  border-top: 1px solid var(--foreground);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 1.5rem;
+  padding: 1.6rem 0 2rem;
+  overflow-wrap: anywhere;
+}
+.dateline, .kind {
+  color: var(--accent);
+  font-size: .8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.dateline time {
+  display: block;
+  font: 600 1.3rem/1.4 var(--book);
+  color: var(--foreground);
+  letter-spacing: normal;
+  text-transform: none;
+  margin-top: .3rem;
+}
+.kind { color: var(--muted); }
+.feature .title {
+  margin: .25rem 0 .6rem;
+  font: 600 clamp(1.55rem, 3vw, 2.25rem)/1.15 var(--book);
+  letter-spacing: -.025em;
+  text-wrap: pretty;
+}
+.feature .deck { font: 1.2rem/1.5 var(--book); max-width: 65ch; }
+.more { display: block; width: fit-content; color: var(--accent); padding: .8rem 0; font-size: .9375rem; }
+@media (max-width: 46rem) {
+  .feature { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .dateline { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 1rem; }
+}

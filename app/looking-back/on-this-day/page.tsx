@@ -1,3 +1,5 @@
+import { dailyReading } from "@/lib/content/anniversary";
+import { OnThisDayFeature } from "@/app/components/OnThisDayFeature";
 import { Today } from "@/app/components/Today";
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -30,11 +32,17 @@ function PieceList({ pieces }: { pieces: Piece[] }) {
 
 /** This Monday–Sunday week only (Europe/London), in date order. Earlier weeks are on Previous weeks. */
 export default function OnThisDayPage() {
-  const { week, thisWeek, previousWeeks, upcoming } = splitOnThisDay(getVisibleLookingBack());
+  const now = new Date();
+  const readings = dailyReading(now);
+  const featured = new Set(readings.map(item => item.href));
+  const { week, thisWeek, previousWeeks, upcoming } = splitOnThisDay(
+    getVisibleLookingBack(now).filter(p => !featured.has(LOOKING_BACK_PATH + "/" + p.slug)), now,
+  );
   return <>
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
       <HistoryHeader plate="annuals" title="On This Day" standfirst={thisWeek.length ? `This week · ${week.range}` : "Anniversaries from Liverpool’s history."} />
+      <OnThisDayFeature collection readings={readings} />
       <Today/>
       {thisWeek.length ? <PieceList pieces={thisWeek} /> : previousWeeks.slice(0, 2).map(group =>
         <section className="history-decade" key={group.sunday}>

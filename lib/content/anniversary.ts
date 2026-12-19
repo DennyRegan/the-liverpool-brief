@@ -1,0 +1,90 @@
+import { gamePath } from "../league.ts";
+import { getArchiveFeatures } from "./archive.ts";
+import milestones from "../../content/timeline/milestones.json" with { type: "json" };
+import { getLiveMatchRevisited, getLiveSeriesPartItem, MATCH_REVISITED_PATH, SERIES_PATH } from "./history.ts";
+import { getLondonToday } from "./homepage.ts";
+import { getResultArchive } from "./league.ts";
+import { getLiveLookingBack, LOOKING_BACK_PATH } from "./looking-back.ts";
+import { getSeasonRecords, SEASONS_PATH, seasonLabel } from "./seasons.ts";
+
+type Reading = {
+  event: string;
+  title: string;
+  href: string;
+  excerpt: string;
+  label: string;
+};
+
+// Only exact calendar dates warrant an automatic anniversary or a reserved day.
+const reserved = new Set(milestones.flatMap(m =>
+  m.topic === "Remembrance" && m.when?.length === 10 ? [m.when.slice(5)] : [],
+));
+
+function editorialChoice(today: string, now: Date): Reading[] {
+  const foundation = milestones.find(m => m.id === "foundation");
+  if (foundation?.when === "1892-06-03" && today.endsWith("-06-03")) {
+    return [{ event: foundation.when, title: foundation.title, excerpt: foundation.text,
+      href: "/looking-back/timeline#foundation", label: "Club history" }];
+  }
+  if (today.endsWith("-06-14")) {
+    const chapter = getLiveSeriesPartItem(
+      SERIES_PATH + "/george-kays-liverpool-the-1946-47-championship/keep-off-the-grass", now,
+    );
+    if (chapter) return [{ event: "1947-06-14", title: chapter.title, excerpt: chapter.excerpt,
+      href: chapter.href, label: chapter.label }];
+  }
+  return [];
+}
+
+// Input order is editorial priority. Do not feature two accounts of one match.
+export function selectAnniversary(today: string, candidates: Reading[]) {
+  const day = today.slice(5);
+  if (reserved.has(day)) return [];
+  const events = new Set<string>(), links = new Set<string>();
+  return candidates.filter(({ event, href, title, excerpt }) => {
+    if (event >= today || event.slice(5) !== day || events.has(event) || links.has(href)) return false;
+    if (/Hillsborough|Heysel/i.test([title, excerpt, href].join(" "))) return false;
+    events.add(event);
+    links.add(href);
+    return true;
+  });
+}
+
+export function dailyReading(now = new Date()) {
+  const today = getLondonToday(now);
+  const articles = selectAnniversary(today, [
+    ...editorialChoice(today, now),
+    ...getArchiveFeatures().flatMap(p => p.historicalEventDate && p.date <= today ? [{
+      event: p.historicalEventDate, title: p.title, excerpt: p.excerpt,
+      href: "/archive/" + p.slug, label: "From the archive",
+    }] : []),
+    ...getLiveLookingBack(now).map(p => ({
+      event: p.eventDate, title: p.title, excerpt: p.excerpt,
+      href: LOOKING_BACK_PATH + "/" + p.slug, label: "Anniversary story",
+    })),
+    ...getLiveMatchRevisited(now).map(p => ({
+      event: p.eventDate, title: p.headline ?? p.title, excerpt: p.excerpt,
+      href: MATCH_REVISITED_PATH + "/" + p.slug, label: "Match Revisited",
+    })),
+  ]);
+  if (articles.length) return articles;
+  const moments = selectAnniversary(today, getSeasonRecords().flatMap(s =>
+    s.events.flatMap(e => e.date ? [{
+      event: e.date, title: e.title, excerpt: e.detail,
+      href: SEASONS_PATH + "/" + s.season + "#events", label: seasonLabel(s.season) + " season",
+    }] : [])));
+  if (moments.length) return moments.slice(0, 1);
+
+  // The History and On This Day pages already have their own league results list.
+  const games = getResultArchive(now).seasons.flatMap(s => s.games
+    .filter(g => g[0].slice(5) === today.slice(5))
+    .map(([event, team, venue, scored, conceded, old]) => {
+      const opponent = old || team;
+      return {
+        event, href: gamePath(s.id, event), label: "League record",
+        title: venue === "H" ? `Liverpool ${scored}–${conceded} ${opponent}` : `${opponent} ${conceded}–${scored} Liverpool`,
+        excerpt: s.division + " · " + seasonLabel(s.id),
+      };
+    }));
+  return selectAnniversary(today, games.reverse()).slice(0, 1);
+}

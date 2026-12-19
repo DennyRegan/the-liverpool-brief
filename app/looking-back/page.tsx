@@ -15,8 +15,8 @@ import {
 import {
   LOOKING_BACK_PATH,
   ON_THIS_DAY_PATH,
-  getLiveLookingBack,
 } from "@/lib/content/looking-back";
+import { dailyReading } from "@/lib/content/anniversary";
 import { getLondonToday } from "@/lib/content/homepage";
 import { getResultArchive } from "@/lib/content/league";
 import { dateName, gamePath } from "@/lib/league";
@@ -43,9 +43,7 @@ export default function LookingBackHub() {
   const matches = ["1977-05-25", "2005-05-25", "2019-05-07"].flatMap((date) =>
     matchRevisited.filter((m) => m.eventDate === date),
   );
-  const stories = getLiveLookingBack(now).filter(
-    (p) => p.eventDate.slice(5) === day.slice(5),
-  );
+  const stories = dailyReading(now).filter(p => p.label !== "League record");
   const games = getResultArchive(now)
     .seasons.flatMap((s) =>
       s.games
@@ -171,10 +169,10 @@ export default function LookingBackHub() {
             {stories.map((p) => (
               <a
                 className="hub-today"
-                href={LOOKING_BACK_PATH + "/" + p.slug}
-                key={p.slug}
+                href={p.href}
+                key={p.href}
               >
-                {p.title} →
+                {p.event.slice(0, 4)} · {p.title} →
               </a>
             ))}
             {games.length > 0 ? (
