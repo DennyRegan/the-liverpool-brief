@@ -60,7 +60,6 @@ export function HistoryArticle({ references, record, masthead, back, kicker, tit
           {scoreline && !masthead && <p className="ha-scoreline">{scoreline}</p>}
           {standfirst && <p className="ha-standfirst">{standfirst}</p>}
           {byline && <p className="ha-byline">{byline}</p>}
-          {aiAssisted && <p className="ha-assistance">Written with AI assistance for The Liverpool Brief.</p>}
           <p className="ha-dateline">{dateline.map((part, index) => <span key={part}>{index > 0 && <span aria-hidden="true"> · </span>}<Caps text={part} /></span>)}</p>
         </header>{typeof record === "function" ? record(related) : record}</div>
         <div className="ha-body"><ReactMarkdown remarkPlugins={[remarkGfm]} components={aiAssisted ? {table:({children})=><div className="ha-route-table" role="region" aria-label="Cup fixtures" tabIndex={0}><table>{children}</table></div>} : undefined}>{body}</ReactMarkdown></div>

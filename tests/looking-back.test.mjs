@@ -179,7 +179,20 @@ test('keepsakes carry the publication byline and no AI disclosure; the disclosur
   assert.match(fs.readFileSync('lib/looking-back-card.tsx', 'utf8'), /THE LIVERPOOL BRIEF/);
   assert.doesNotMatch(fs.readFileSync('lib/looking-back-card.tsx', 'utf8'), /Denny Regan|Written with AI|drafted with AI/);
   for (const file of fs.readdirSync('content/looking-back').filter(name => name.endsWith('.md'))) assert.doesNotMatch(fs.readFileSync(path.join('content/looking-back', file), 'utf8'), disclosure);
-  assert.match(fs.readFileSync('app/about/page.tsx', 'utf8'), /Looking Back pieces are researched and drafted with AI tools from published sources, then checked and edited before publication\./);
+});
+
+test('About explains assisted writing once across formats and keeps illustration credits separate', () => {
+  const read = file => fs.readFileSync(file, 'utf8');
+  const about = read('app/about/page.tsx');
+  assert.ok(about.includes('Looking Back brings together series, On This Day pieces, Match Revisited write-ups, biographies and season-by-season records of Liverpool’s past.</p>'));
+  assert.equal(about.split('<h2>How we use AI</h2>').length, 2);
+  assert.equal(about.split('The Liverpool Brief uses AI tools to help research and draft historical articles, match previews, reports and analysis from published sources. These pieces are checked and edited before publication.').length, 2);
+  assert.ok(read('app/components/SiteHeader.tsx').includes('href="/about"'));
+  for (const file of ['app/components/HistoryArticle.tsx', 'app/articles/[slug]/page.tsx', 'app/components/ArticleMeta.tsx', 'app/looking-back/match-revisited/[slug]/page.tsx', 'app/looking-back/explore/trophies/[slug]/page.tsx']) {
+    assert.doesNotMatch(read(file), /written with AI|drafted with AI|AI assistance|How we use AI|centre-disclosure|ha-assistance/i, file);
+  }
+  assert.match(read('app/looking-back/explore/Collection.tsx'), /AI-generated illustrations/);
+  assert.match(read('app/components/HistoryArticle.tsx'), /ha-route-table/);
 });
 
 test('The History retains Looking Back as its canonical hub in the five sections', async () => {

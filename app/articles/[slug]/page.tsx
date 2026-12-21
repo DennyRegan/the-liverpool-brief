@@ -82,7 +82,6 @@ export default async function ArticlePage({
         <h1 className="article-title">{article.title}</h1>
         {/* Every article and Football Observed edition carries the byline under its headline. */}
         <ArticleMeta {...article} author showColumn={false} />
-        {(article.aiAssisted || article.assistedAnalysis) && <p className="centre-disclosure">Written with AI assistance for The Liverpool Brief.</p>}
         {article.aiAssisted && article.excerpt && <p className="centre-deck">{article.excerpt}</p>}
         {fixture && <Link className="centre-back" href={centrePath(fixture)}>Match Centre · {pairing(fixture)} →</Link>}
         </header>

@@ -206,6 +206,43 @@ function Shelves({ cups }: { cups: Cups }) {
     </nav>
   );
 }
+type Decision = NonNullable<Cups[number]["wins"][number]["decision"]>;
+
+function Championship({ decision }: { decision: Decision }) {
+  const { date, result, elsewhere, remaining, last, report, lastReport, reading } = decision;
+  return (
+    <div className="championship">
+      <h4>How the title was won</h4>
+      <p>
+        <time dateTime={date}>{dateName(date)}</time>
+        <strong>{result ?? elsewhere?.[0]}</strong>
+      </p>
+      {result && elsewhere?.map(score => <p key={score}>Elsewhere · {score}</p>)}
+      {!result && <p>No Liverpool league fixture that day.</p>}
+      <p className="title-close">
+        {!last ? "Liverpool’s final league game" : (
+          <>
+            {remaining > 0 && (
+              <span>{remaining} league {remaining === 1 ? "game" : "games"} remaining</span>
+            )}
+            Final league game · <time dateTime={last.date}>{dateName(last.date)}</time>
+            <span>{last.result}</span>
+          </>
+        )}
+      </p>
+      {report && (
+        <a href={report.href}>
+          {report.kind} · {report.title} →
+        </a>
+      )}
+      {lastReport && (
+        <a href={lastReport.href}>Final league game · {lastReport.title} →</a>
+      )}
+      {reading && <a href={reading.href}>{reading.title} →</a>}
+    </div>
+  );
+}
+
 export function Room({
   guides,
   cups,
@@ -346,6 +383,7 @@ export function Room({
                     >
                       <div>
                         <a href={w.href}>{w.season} →</a>
+                        {w.results && <a href={w.results}>League results →</a>}
                         {w.managers.map((m) => (
                           <a key={m.id} href={"/looking-back/managers/" + m.id}>
                             {m.name}
@@ -354,6 +392,7 @@ export function Room({
                       </div>
                       <div>
                         <h3>{w.detail}</h3>
+                        {w.decision && <Championship decision={w.decision} />}
                         {guideLinks(c.key, w.id)}
                         {w.final && (
                           <a href={w.final.href}>

@@ -195,7 +195,6 @@ main .centre-invite > a,.centre-event a {display:block;font:600 clamp(1.3rem,2.5
 .centre .league-credit {display:block;font-size:.84rem;color:var(--muted);margin-top:1rem;line-height:1.55}
 .centre .league-credit a,.centre .ink-link,.centre-tools a,.essay-title .centre-back {text-decoration:underline}
 .centre .ink-link,.essay-title .centre-back {display:inline-block;color:var(--accent);font-weight:600;margin:.6rem 0}
-.essay-title .centre-disclosure {font-size:.94rem;color:var(--muted)}
 .essay-title .centre-deck {font:italic 1.22rem/1.45 var(--book);margin:1rem 0}
 .centre:has(.type-size[aria-pressed=true]) {font-size:1.3rem}
 

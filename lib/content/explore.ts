@@ -1,5 +1,7 @@
+import { championshipIndex } from "./championships.ts";
 import { seasonOf } from "./related.ts";
-import { getSeasons, getSeasonNames } from "./seasons.ts";
+import { seasonArchive } from "./season-archive.ts";
+import { getSeasons, getSeasonNames, SEASONS_PATH } from "./seasons.ts";
 import {
   getLiveBiographies,
   getLiveMatchRevisited,
@@ -34,7 +36,7 @@ export function people() {
   };
 }
 export function trophies() {
-  const records = getSeasons();
+  const { published: records, additional, conflicts } = seasonArchive();
   const years = getYears(),
     reports = getLiveMatchRevisited();
   const finals: Record<string, string[]> = {
@@ -63,7 +65,9 @@ export function trophies() {
           y.title,
       })),
     }));
-  const { seasons } = getResultArchive();
+  const archive = getResultArchive();
+  const { seasons } = archive;
+  const titles = championshipIndex(archive);
   return [
     ...["League titles", "Second Division"].map((label) => ({
       label,
@@ -87,6 +91,9 @@ export function trophies() {
     key: c.label.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
     wins: c.wins.reverse().map((w) => {
       const y = years.find((y) => y.id === w.id);
+      const decision = c.label === "League titles" ? titles.get(w.id) : undefined;
+      const early = decision && !conflicts.has(w.id) && additional.some(s => s.season === w.id);
+      const history = early ? SEASONS_PATH + "/" + w.id : w.href;
       const final = reports.find(
         (m) =>
           seasonOf(m.eventDate) === w.id &&
@@ -97,6 +104,9 @@ export function trophies() {
         : undefined;
       return {
         ...w,
+        href: history,
+        results: history !== w.href ? w.href : undefined,
+        decision,
         leg: leg && { href: MATCH_REVISITED_PATH + "/" + leg.slug, title: leg.headline ?? leg.title },
         season: seasonName(w.id),
         managers: y?.managers ?? [],

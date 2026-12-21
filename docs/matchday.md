@@ -12,7 +12,7 @@ For a confirmed cup week without a fixed date, use `weekCommencing` (Monday) and
 
 Use one entry in `content/fixtures.json` for each verified competitive first-team game. Keep its ID and `/matches/[id]` URL even when a game moves. Use the exact league opponent name where available. Omit unknown dates, grounds or times. Kick-off requires an ISO timestamp with offset matching the London date. Neutral is a distinct venue. When postponed, remove the kick-off and mark `postponed` until rescheduled.
 
-For new writing, use `category: Matchday`, `fixtureId` and the applicable `matchType`. Keep publication dates separate. Set `aiAssisted: true` on assisted previews and reports for the publication byline and disclosure. Keep drafts outside the site. Check the fixture again before publication. Never first publish a preview after kick-off. Leave a published preview available at its own URL. Only mark `completed: true` after verified full time. Only then add a checked report, with the score in the report alone. The report leads automatically. No scheduled publishing.
+For new writing, use `category: Matchday`, `fixtureId` and the applicable `matchType`. Keep publication dates separate. Set `aiAssisted: true` on assisted previews and reports for the publication byline and author metadata. Keep the writing disclosure on About under “How we use AI”. Keep drafts outside the site. Check the fixture again before publication. Never first publish a preview after kick-off. Leave a published preview available at its own URL. Only mark `completed: true` after verified full time. Only then add a checked report, with the score in the report alone. The report leads automatically. No scheduled publishing.
 
 Existing inline fixtures remain supported:
 
