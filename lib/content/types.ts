@@ -101,6 +101,7 @@ export type LookingBack = z.infer<typeof LookingBackSchema>;
 // shared connection tags (players, opponents). The retired History taxonomy
 // (entities, eras, relatedMatches) is deliberately not part of it.
 export const MatchRevisitedSchema = z.object({
+    aiAssisted: z.literal(true).optional(),
     title: z.string().trim().min(1),
     // The big display headline on the piece's own page; title stays for lists and search.
     headline: z.string().trim().min(1).optional(),

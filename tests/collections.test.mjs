@@ -32,7 +32,19 @@ import { trophies } from "../lib/content/explore.ts";
 test("Honours link only to the final for that trophy and season", () => {
   const cups = trophies();
   assert.equal(new Set(cups.map((c) => c.key)).size, cups.length);
-  const linked = cups.flatMap((c) => c.wins.filter((w) => w.final));
+  const newFinals = [
+    ["league-cup","2021-22","chelsea-liverpool-2022-league-cup-shootout"],
+    ["fifa-club-world-cup","2019-20","liverpool-flamengo-2019-world-champions"],
+    ["european-super-cup","2019-20","liverpool-chelsea-2019-super-cup-shootout"],
+    ["charity-community-shield","2022-23","liverpool-manchester-city-2022-community-shield"],
+  ].map(([key,id,slug])=>{
+    const win=cups.find(c=>c.key===key).wins.find(w=>w.id===id);
+    assert.equal(win.final.href,"/looking-back/match-revisited/"+slug);
+    return win;
+  });
+  const all=cups.flatMap(c=>c.wins.filter(w=>w.final));
+  assert.equal(new Set(all.map(w=>w.final.href)).size,21);
+  const linked=all.filter(w=>!newFinals.includes(w));
   const derby = cups.find(c => c.label === "League Cup").wins.find(w => w.id === "1983-84");
   assert.equal(derby.final.href, "/looking-back/match-revisited/a-lap-of-honour-without-the-cup");
   const sunderland = cups.find(c => c.label === "FA Cup").wins.find(w => w.id === "1991-92");

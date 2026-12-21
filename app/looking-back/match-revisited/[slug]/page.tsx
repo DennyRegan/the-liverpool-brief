@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const piece = getVisibleMatchRevisitedPiece((await params).slug);
   if (!piece) return {};
   const metadata = socialMetadata(`Liverpool v ${piece.opponent}, ${piece.eventDate.slice(0, 4)} ${piece.competition} | ${piece.headline ?? piece.title}`, piece.excerpt, `${MATCH_REVISITED_PATH}/${piece.slug}`);
-  return { ...metadata, openGraph: { ...metadata.openGraph, type: "article", publishedTime: piece.date } };
+  return { ...metadata, ...(piece.aiAssisted && {authors:[{name:"The Liverpool Brief"}]}), openGraph: { ...metadata.openGraph, ...(piece.aiAssisted && {authors:["The Liverpool Brief"]}), type: "article", publishedTime: piece.date } };
 }
 
 export default async function MatchRevisitedPiecePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -53,6 +53,8 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
       kicker={`Match Revisited · ${piece.competition} · ${piece.eventDate.slice(0, 4)}`}
       title={piece.headline ?? piece.title}
       scoreline={`Liverpool ${piece.scoreline} ${piece.opponent}`}
+      byline={piece.aiAssisted ? "By The Liverpool Brief" : undefined}
+      aiAssisted={piece.aiAssisted}
       standfirst={piece.excerpt}
       dateline={[formatDayMonthYear(piece.eventDate), "Match Revisited", readTime(piece.body)]}
       references={matchReferences(piece.eventDate)}

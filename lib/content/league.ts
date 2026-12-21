@@ -39,7 +39,7 @@ export function getResultArchive(now = new Date()) {
     if (row && matchesLeagueGame(row.game, row.division, r))
       reports[r.eventDate] = { title: r.headline ?? r.title, href, kind: "Match Revisited" };
     // The date finder also presents non-league reading under its own competition name.
-    else if (!row && (r.competition === "Test Match" || /Cup|Champions League|Europa League/.test(r.competition)))
+    else if (!row && (r.competition === "Test Match" || /Cup|Champions League|Europa League|Community Shield/.test(r.competition)))
       cupReading[r.eventDate] = { title: r.competition + " · " + r.opponent, href };
   }
   for (const r of getLiveLookingBack(now)) {

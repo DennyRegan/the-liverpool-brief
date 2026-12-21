@@ -1,3 +1,4 @@
+import {guideIndex} from "@/lib/content/trophy-guides";
 import { trophyReading } from "@/lib/content/trophy-reading";
 import { TypeSize } from "@/app/components/TypeSize";
 import { romeJourney } from "@/lib/content/rome-journey";
@@ -36,7 +37,7 @@ function Feature({ tool }: { tool: Tool }) {
     case "xi":
       return <XI players={people().list.filter((p) => p.player)} />;
     case "trophies":
-      return <Room cups={trophies()} journey={romeJourney()} reading={trophyReading()} />;
+      return <Room guides={guideIndex()} cups={trophies()} journey={romeJourney()} reading={trophyReading()} />;
     case "atlas":
       return (
         <Atlas

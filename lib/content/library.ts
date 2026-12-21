@@ -83,6 +83,7 @@ export function getLibrary(now = new Date()) {
         ...(bio && people[id] && !p.title.includes(people[id]) ? [people[id]] : []),
         ...p.players.map(playerName),
         ...p.opponents.map(opponentName),
+        p.competition,
         match?.headline,
         match?.eventDate,
         p.season,

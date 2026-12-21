@@ -25,7 +25,7 @@ export type HistoryLink = { href: string; label: string; detail?: string };
  * previous/next and section links. Only the words passed in vary by type.
  * Current-day articles and Football Observed never use it.
  */
-export function HistoryArticle({ references, record, masthead, back, kicker, title, scoreline, standfirst, byline, dateline, body, scheduledFor, previous, next, links, related = [], extras, children }: {
+export function HistoryArticle({ references, record, masthead, back, kicker, title, scoreline, standfirst, byline, aiAssisted, dateline, body, scheduledFor, previous, next, links, related = [], extras, children }: {
   /** Optional season links or match result alongside the opening. */
   record?: ReactNode | ((related: RelatedPiece[]) => ReactNode);
   references?: Reference[];
@@ -36,6 +36,7 @@ export function HistoryArticle({ references, record, masthead, back, kicker, tit
   scoreline?: string;
   standfirst: string;
   byline?: string;
+  aiAssisted?: boolean;
   dateline: string[];
   body: string;
   scheduledFor?: string;
@@ -57,11 +58,12 @@ export function HistoryArticle({ references, record, masthead, back, kicker, tit
           <p className="ha-kicker"><Caps text={kicker} /></p>
           <h1 id="ha-headline" className="ha-headline">{title}</h1>
           {scoreline && !masthead && <p className="ha-scoreline">{scoreline}</p>}
-          <p className="ha-standfirst">{standfirst}</p>
+          {standfirst && <p className="ha-standfirst">{standfirst}</p>}
           {byline && <p className="ha-byline">{byline}</p>}
+          {aiAssisted && <p className="ha-assistance">Written with AI assistance for The Liverpool Brief.</p>}
           <p className="ha-dateline">{dateline.map((part, index) => <span key={part}>{index > 0 && <span aria-hidden="true"> · </span>}<Caps text={part} /></span>)}</p>
         </header>{typeof record === "function" ? record(related) : record}</div>
-        <div className="ha-body"><ReactMarkdown remarkPlugins={[remarkGfm]}>{body}</ReactMarkdown></div>
+        <div className="ha-body"><ReactMarkdown remarkPlugins={[remarkGfm]} components={aiAssisted ? {table:({children})=><div className="ha-route-table" role="region" aria-label="Cup fixtures" tabIndex={0}><table>{children}</table></div>} : undefined}>{body}</ReactMarkdown></div>
         {references?.length ? <details className="record-references" id="references">
           <summary>Sources and records</summary>
           <ul>{references.map(({href, label, scope}) => <li key={href}><a href={href}>{label}</a> · {scope}</li>)}</ul>

@@ -167,3 +167,11 @@ body .ha-page .ha-head {border-bottom:3px double var(--foreground)}
 .record-references summary { padding-block: .8rem; cursor: pointer; }
 .record-references li { margin-bottom: .75rem; overflow-wrap: anywhere; }
 .record-references a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: .2em; }
+
+.ha-assistance{font:400 16px/1.5 var(--book);color:var(--foreground);margin:8px auto}
+.ha-route-table{overflow-x:auto;max-width:100%;margin-block:1.6em}
+.ha-route-table:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ha-body .ha-route-table table{width:100%;border-collapse:collapse;font:400 max(16px, 0.85em)/1.4 var(--book);text-align:left}
+.ha-route-table :is(td,th){border-bottom:1px solid var(--line);padding:.65em .55em;vertical-align:top;min-width:7em}
+.ha-route-table th{background:var(--panel);color:var(--foreground)}
+.ha-route-table :is(td,th):last-child{white-space:nowrap;min-width:4em}

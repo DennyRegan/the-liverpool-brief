@@ -207,10 +207,12 @@ function Shelves({ cups }: { cups: Cups }) {
   );
 }
 export function Room({
+  guides,
   cups,
   journey,
   reading,
 }: {
+  guides: ReturnType<typeof import("@/lib/content/trophy-guides").guideIndex>;
   cups: Cups;
   journey: Journey;
   reading: Reading;
@@ -221,6 +223,21 @@ export function Room({
     () => "",
   );
   const [key, range] = hash.split("/");
+  const guideLinks = (shelf: string, season?: string) =>
+    guides
+      .filter(
+        (g) =>
+          g.shelf === shelf && (shelf === "heritage" || g.season === season),
+      )
+      .map((g) => (
+        <Link key={g.href} className="guide-link" href={g.href}>
+          <small>
+            {shelf === "heritage" ? g.season?.replace("-", "–") : "Trophy Room"}{" "}
+            · Read the story
+          </small>
+          {g.title}&nbsp;→
+        </Link>
+      ));
   // Reveal the chosen decade before moving focus to a previously hidden year.
   useEffect(() => {
     if (!hash) return;
@@ -250,6 +267,9 @@ export function Room({
         <a href={"#" + europeKey}>Explore the European Cup&nbsp;→</a>
       </div>
       <Shelves cups={cups} />
+      <div id="heritage" className="heritage-reading" tabIndex={-1}>
+        {guideLinks("heritage")}
+      </div>
       <nav className="trophy-index" aria-label="All competitions">
         {cups.map((c) => (
           <a key={c.key} href={"#" + c.key}>
@@ -295,6 +315,7 @@ export function Room({
                   </Link>
                 </p>
               )}
+              {guideLinks(c.key)}
               <nav className="cup-ranges" aria-label={c.label + " decades"}>
                 {["", ...decades].map((d) => (
                   <a
@@ -333,6 +354,7 @@ export function Room({
                       </div>
                       <div>
                         <h3>{w.detail}</h3>
+                        {guideLinks(c.key, w.id)}
                         {w.final && (
                           <a href={w.final.href}>
                             {w.final.label} · {w.final.title} →

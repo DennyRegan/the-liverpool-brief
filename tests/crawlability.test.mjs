@@ -1,3 +1,4 @@
+import {liveGuides} from "../lib/content/trophy-guides.ts";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -54,6 +55,7 @@ test('sitemap lists only the public pages and retained articles', () => {
     ...getArchiveFeatures().map(a => `/archive/${a.slug}`),
     ...getLiveLookingBack().map(p => `/looking-back/${p.slug}`),
     ...getLiveBiographies().map(b => `/looking-back/biographies/${b.slug}`),
+    ...liveGuides().map(g => '/looking-back/explore/trophies/'+g.slug),
     ...getLiveMatchRevisited().map(m => `/looking-back/match-revisited/${m.slug}`),
     ...getSeasonRecords().map(s => `/looking-back/seasons/${s.season}`),
     '/looking-back/seasons/1976-77/map',

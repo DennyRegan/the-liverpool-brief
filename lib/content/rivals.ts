@@ -53,7 +53,10 @@ export function cupReport(row: (typeof cups)[number], matches: ReturnType<typeof
   const candidates = matches.filter(m => m.eventDate === row.date);
   if (candidates.length !== 1) return;
   const [m] = candidates;
-  if (m.opponent !== opponent || !m.competition.startsWith(competition + " ") ||
+  const sameCompetition = m.competition.startsWith(competition + " ") ||
+    (competition === "UEFA Super Cup" && m.competition === competition) ||
+    (competition === "FA Community Shield" && m.competition === "Community Shield");
+  if (m.opponent !== opponent || !sameCompetition ||
       m.scoreline.split(" ")[0] !== score) return;
   const pens = row.shootoutLiverpoolFirst?.replace("-", "–");
   if (pens !== m.scoreline.match(/\((\d+–\d+) pens\)/)?.[1]) return;

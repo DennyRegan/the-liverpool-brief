@@ -1,3 +1,4 @@
+import {liveGuides} from "./trophy-guides.ts";
 import { exhibitionEnabled } from "../exhibition/published.ts";
 import {sections} from "../navigation.ts";
 import {rivals} from "./rivals.ts";
@@ -43,6 +44,7 @@ export function getPublicSitemap(root = process.cwd(), env = process.env): Metad
     ...getLiveLookingBack(new Date(), root).map(piece => `/looking-back/${piece.slug}`),
     // Biographies and series (Looking Back): only pieces whose Monday has arrived; a series page exists once it has a live part.
     ...getLiveBiographies(new Date(), root).map(item => `/looking-back/biographies/${item.slug}`),
+    ...liveGuides(new Date(), root).map(g=>g.href),
     ...getLiveMatchRevisited(new Date(), root).map(item => `/looking-back/match-revisited/${item.slug}`),
     ...getSeasonRecords(root).map(item => `/looking-back/seasons/${item.season}`),
     ...getSeasonMapSeasons(root).map(seasonMapPath),

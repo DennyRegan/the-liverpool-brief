@@ -491,3 +491,7 @@
     outline: 1px solid CanvasText;
   }
 }
+
+.fieldbook a.guide-link{display:block;padding:14px 16px;margin-block:14px;background:var(--panel);border-left:3px solid var(--accent);font:700 1.35rem/1.24 var(--book)}
+.fieldbook .guide-link small{display:block;margin-bottom:6px;color:var(--foreground);font:600 0.93rem/1.4 var(--book)}
+.heritage-reading{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));column-gap:16px}

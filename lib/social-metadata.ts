@@ -11,7 +11,7 @@ export function socialMetadata(title: string, description: string, path: string)
   const sectionPage = path.startsWith("/looking-back/") && RESERVED_LOOKING_BACK_SEGMENTS.includes(path.split("/")[2]);
   // Looking Back pieces each have their own vintage-newspaper image route
   // (lib/looking-back-card.tsx): Match Revisited, biographies and series parts too.
-  const lookingBackPiece = /^\/looking-back\/(match-revisited|biographies)\/[a-z0-9-]+$/.test(path) || /^\/looking-back\/series\/[a-z0-9-]+\/[a-z0-9-]+$/.test(path);
+  const lookingBackPiece = /^\/looking-back\/explore\/trophies\/[a-z0-9-]+$/.test(path) || /^\/looking-back\/(match-revisited|biographies)\/[a-z0-9-]+$/.test(path) || /^\/looking-back\/series\/[a-z0-9-]+\/[a-z0-9-]+$/.test(path);
   const image = lookingBackPiece || (!sectionPage && /^\/(articles|archive|looking-back)\/[a-z0-9-]+$/.test(path))
     ? { url: new URL(`${path}/opengraph-image?v=${SOCIAL_IMAGE_VERSION}`, SITE_URL).href, ...socialImageSize, alt: title }
     // Every other page (Looking Back hub, sections, biographies and series parts,

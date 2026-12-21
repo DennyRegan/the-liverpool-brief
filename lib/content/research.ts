@@ -1,3 +1,4 @@
+import {liveGuides} from "./trophy-guides.ts";
 import { getWriting } from "./writing.ts";
 import { getLiveLookingBack } from "./looking-back.ts";
 import {
@@ -42,6 +43,7 @@ export function research(now = new Date()) {
       href: "/looking-back/series/" + a.seriesSlug + "/" + a.slug,
       kind: "Series",
     })),
+    ...liveGuides(now).map(g=>({...g,kind:"Trophy Room",matchTerms:g.label})),
     ...getLiveMatchRevisited(now).map((a) => ({
       ...a,
       href: "/looking-back/match-revisited/" + a.slug,

@@ -22,7 +22,7 @@ export function matchReferences(date: string): Reference[] {
   const href = fixtureRecord(date);
   if (!href) return [];
   const host = new URL(href).hostname;
-  const label = host.endsWith("uefa.com")
+  const label = host.endsWith("liverpoolfc.com") ? "Liverpool FC match report" : host.endsWith("uefa.com")
     ? "UEFA match sheet (PDF)"
     : host.endsWith("dfb.de")
       ? "DFB match record"

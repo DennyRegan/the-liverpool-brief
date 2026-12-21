@@ -1,3 +1,4 @@
+import {liveGuides} from "./trophy-guides.ts";
 import { chapterSeasons, managerSeries } from "./series-subject.ts";
 import { getArticles } from "./articles.ts";
 import { getArchiveFeatures } from "./archive.ts";
@@ -61,6 +62,10 @@ export function getConnectedPieces(now = new Date(), root = process.cwd()): Conn
     ...getLiveLookingBack(now, root).map(p => ({
       href: `${LOOKING_BACK_PATH}/${p.slug}`, title: p.title, kind: "On This Day", date: p.date,
       players: p.players ?? [], opponents: p.opponents ?? [], history: true, season: seasonOf(p.eventDate),
+    })),
+    ...liveGuides(now,root).map(g=>({
+      href:g.href,title:g.title,kind:"Trophy Room",date:g.date,history:true,season:g.season,
+      players:[],opponents:[],competition:g.label,
     })),
     ...getLiveMatchRevisited(now, root).map(m => ({
       href: `${MATCH_REVISITED_PATH}/${m.slug}`, title: m.title, kind: "Match Revisited", competition: m.competition, date: m.date,

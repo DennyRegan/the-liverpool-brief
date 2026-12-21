@@ -219,7 +219,7 @@ test("Cabinet honours, leg distinctions and the nine games to Rome", async () =>
   const wins = cups.flatMap(c=>c.wins);
   assert.equal(cups.length,10);
   assert.equal(wins.length,73);
-  assert.equal(wins.filter(w=>w.final).length,17);
+  assert.equal(wins.filter(w=>w.final).length,21);
   assert.equal(wins.filter(w=>w.leg).length,1);
   assert.equal(cups.find(c=>c.key==="european-cup-champions-league").wins.filter(w=>w.final).length,6);
   assert.match(cups.find(c=>c.key==="league-cup").wins.find(w=>w.id==="1983-84").final.label,/draw/);
