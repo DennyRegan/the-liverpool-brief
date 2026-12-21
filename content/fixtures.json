@@ -198,7 +198,8 @@
     "venue": "Home",
     "competition": "Premier League",
     "ground": "Anfield",
-    "kickoff": "2026-12-19T17:30:00Z"
+    "kickoff": "2026-12-19T17:30:00Z",
+    "completed": true
   },
   {
     "id": "2026-27-hull-city-away-premier-league",
