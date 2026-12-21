@@ -7,6 +7,7 @@ import type { LookingBackSeason } from "./seasons.ts";
 // Moments have no opponent field. Only these reviewed season/event pairs
 // identify a fixture. Never infer a match from a date or prose alone.
 const fixtures = new Map<string, [date: string, opponent: string | { leagueClub: string }]>([
+  ["1900-01/featured-match", ["1901-04-29", { leagueClub: "West Bromwich Albion" }]],
   ["1905-06/featured-match", ["1906-04-21", { leagueClub: "Sheffield United" }]],
   ["1964-65/first-fa-cup", ["1965-05-01", "leeds-united"]],
   ["1964-65/inter-anfield", ["1965-05-04", "inter-milan"]],
@@ -37,7 +38,7 @@ export function momentReports(
     if (typeof opponent === "string") {
       if (report.opponents?.length !== 1 || report.opponents[0] !== opponent) continue;
     } else {
-      // Sheffield United has no opponent tag. Require the same match sheet
+      // For clubs without an opponent tag, use the league record. Require the same match sheet
       // in the Moment and the report, plus the recorded league fixture.
       const source = fixtureRecord(event.date);
       const game = leagueGames(season.season).find(g => g[0] === event.date);

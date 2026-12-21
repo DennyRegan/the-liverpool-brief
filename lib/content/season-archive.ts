@@ -28,3 +28,20 @@ export function additionalRows() {
     keywords: [s.season, ...[...(conflicts.has(s.season) ? [] : s.trophyIds), ...s.keyPlayerIds, ...s.topScorers.map(p => p.personId)].map(id => names[id])].join(" "),
   }));
 }
+
+// Mirror the named links on early season pages without importing early or
+// regional figures into modern career statistics or inferring a player's role.
+export function earlySeasonReferences(id: string) {
+  return getSeasonRecords()
+    .filter(s => s.season < "1959-60" && (
+      s.managerIds.includes(id) || s.keyPlayerIds.includes(id) ||
+      s.topScorers.some(p => p.personId === id) ||
+      s.transfers.in.some(t => t.personId === id) ||
+      s.transfers.out.some(t => t.personId === id)
+    ))
+    .reverse()
+    .map(s => ({
+      season: s.season,
+      label: campaignScope(s.season, s.league.competitionId).context || "Season record",
+    }));
+}

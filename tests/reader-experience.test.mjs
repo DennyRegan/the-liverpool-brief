@@ -112,3 +112,13 @@ test("The 1906 Sheffield United Moment requires its cited league fixture", () =>
   for (const change of [{ sourceIds: ["games"] }, { competitionIds: [] }, { date: "1906-04-28" }])
     assert.equal(link([report], change), undefined);
 });
+
+test("The 1901 title Moment needs the cited West Bromwich fixture and one eligible report", () => {
+  const season = getSeason("1900-01");
+  const report = reports.find(r => r.eventDate === "1901-04-29");
+  const link = (items, record = season) => momentReports(record, names, items).get("featured-match");
+  assert.equal(link([report]).href, MATCH_REVISITED_PATH + "/johnny-walker-west-bromwich-1901");
+  for (const items of [[], [report, report], [{ ...report, opponent: "Wolves" }], [{ ...report, scoreline: "0–1" }]])
+    assert.equal(link(items), undefined);
+  assert.equal(link([report], { ...season, sources: [] }), undefined);
+});

@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { campaignScope, campaignTitle } from "../lib/season-display.ts";
 import { leagueGames } from "../lib/content/league.ts";
-import { seasonArchive } from "../lib/content/season-archive.ts";
+import { earlySeasonReferences, seasonArchive } from "../lib/content/season-archive.ts";
 
 test("full century years are unambiguous without changing canonical IDs", () => {
   assert.equal(campaignTitle("1899-00"), "1899–1900");
@@ -78,4 +78,13 @@ test("Every campaign follows its calendar neighbour and withheld arrivals stay a
     assert.ok(!season.transfers.in.some(t => t.personId === person));
   }
   assert.ok(seasons.find(s => s.season === "1907-08").topScorers.some(s => s.personId === "joe-hewitt"));
+});
+
+test("Early biography returns use exact IDs, unique seasons and regional context", () => {
+  assert.deepEqual(earlySeasonReferences("sam-hardy").map(r => r.season), ["1905-06", "1911-12", "1912-13"]);
+  assert.deepEqual(earlySeasonReferences("hardy"), []);
+  const rows = earlySeasonReferences("billy-liddell");
+  assert.equal(rows.length, new Set(rows.map(r => r.season)).size);
+  assert.ok(rows.every(r => r.season < "1959-60"));
+  assert.equal(rows.find(r => r.season === "1940-41").label, "Regional football");
 });

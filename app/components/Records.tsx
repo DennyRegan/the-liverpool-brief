@@ -1,3 +1,5 @@
+import { campaignTitle } from "@/lib/season-display";
+import { earlySeasonReferences } from "@/lib/content/season-archive";
 import { directoryNames } from "@/lib/content/directory";
 import { getResultArchive } from "@/lib/content/league";
 import { campaignAnchor, europeanCompetition } from "@/lib/content/europe";
@@ -21,7 +23,7 @@ import {
 import { getTimeline } from "@/lib/content/timeline";
 
 export function Career({ id, recommended = [] }: { id: string; recommended?: string[] }) {
-  const rows = getSeasons()
+  const modern = getSeasons()
     .reverse()
     .flatMap((s) => {
       const scorer = s.topScorers.find((p) => p.personId === id);
@@ -34,6 +36,7 @@ export function Career({ id, recommended = [] }: { id: string; recommended?: str
       ].filter(Boolean);
       return roles.length ? [{ label: roles.join(" · "), season: s.season }] : [];
     });
+  const rows = [...earlySeasonReferences(id), ...modern];
   const reports = getLiveMatchRevisited()
     .filter((m) => m.players?.includes(id) && !recommended.includes(MATCH_REVISITED_PATH + "/" + m.slug))
     .sort((a, b) => a.eventDate.localeCompare(b.eventDate));
@@ -41,10 +44,10 @@ export function Career({ id, recommended = [] }: { id: string; recommended?: str
     (m) => m.topic !== "Season" && !m.id.startsWith("story-") && m.reading.some((r) => r.href === BIOGRAPHIES_PATH + "/" + id),
   );
   if (!rows.length && !reports.length && !events.length) return null;
-  // Early careers can predate all published seasons. Only pair biographies
+  // Preserve shared timeline links for early careers. Only pair biographies
   // credited together in more than one sourced timeline entry.
   const peers = new Map<string, string>();
-  if (!rows.length && !reports.length) {
+  if (!modern.length && !reports.length) {
     const seen = new Set<string>();
     for (const event of events) {
       for (const { href, label } of event.reading) {
@@ -62,10 +65,10 @@ export function Career({ id, recommended = [] }: { id: string; recommended?: str
           {rows.length ? rows.length + " " + (rows.length === 1 ? "season" : "seasons") : events.length ? "Timeline" : "Match Revisited"}
         </span>
       </summary>
-      <p>Selected references in the archive. Season records begin in 1959–60.</p>
+      <p>Selected references in the archive.</p>
       {rows.map((r) => (
         <Link key={r.season} href={SEASONS_PATH + "/" + r.season}>
-          <strong>{seasonLabel(r.season)}</strong>
+          <strong>{r.season < "1959-60" ? campaignTitle(r.season) : seasonLabel(r.season)}</strong>
           {r.label} →
         </Link>
       ))}
