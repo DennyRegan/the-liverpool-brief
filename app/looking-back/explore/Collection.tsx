@@ -5,6 +5,8 @@ import {
   useSyncExternalStore,
   type ReactNode,
 } from "react";
+import Image from "next/image";
+import type { romeJourney } from "@/lib/content/rome-journey";
 import Link from "next/link";
 import { dateName, seasonName } from "@/lib/league";
 import type { people, trophies, places } from "@/lib/content/explore";
@@ -93,130 +95,357 @@ function subscribeRoom(update: () => void) {
   window.addEventListener("hashchange", update);
   return () => window.removeEventListener("hashchange", update);
 }
-export function Room({ cups }: { cups: ReturnType<typeof trophies> }) {
+type Cups = ReturnType<typeof trophies>;
+type Journey = ReturnType<typeof romeJourney>;
+const europeKey = "european-cup-champions-league";
+type Reading = ReturnType<
+  typeof import("@/lib/content/trophy-reading").trophyReading
+>;
+function Stories({ label, items }: { label: string; items: Reading[string] }) {
+  if (!items?.length) return null;
+  return (
+    <details className="roll trophy-reading">
+      <summary>
+        {label} · Match Revisited ({items.length})
+      </summary>
+      {items.map((m) => (
+        <a href={m.href} key={m.href}>
+          <small>
+            <time dateTime={m.date}>{dateName(m.date)}</time> · {m.opponent}
+          </small>
+          {m.title}&nbsp;→
+        </a>
+      ))}
+    </details>
+  );
+}
+const heritageDates = ["1892–93", "1906", "1986"] as const;
+function CabinetArt({ shelf, index }: { shelf: string; index: number }) {
+  if (shelf === "heritage")
+    return (
+      <span className="brass-case">
+        <span className="engraved-date" aria-hidden={index === 0}>
+          {heritageDates[index]}
+        </span>
+      </span>
+    );
+  if (shelf === "england" && index === 2)
+    return (
+      <span className="brass-case shield-bay" aria-hidden="true">
+        <span className="shield-rim">
+          <span className="shield-field">
+            <span />
+          </span>
+        </span>
+      </span>
+    );
+  return (
+    <span className="silverware">
+      <Image
+        src={"/trophies/" + shelf + "-" + (index + 1) + ".webp"}
+        alt=""
+        width={557}
+        height={941}
+        loading="lazy"
+        sizes="(max-width:350px) 90vw, (max-width:800px) 44vw, (max-width:1200px) 31vw, 370px"
+      />
+    </span>
+  );
+}
+function Shelves({ cups }: { cups: Cups }) {
+  const bay = (key: string, label: string, division?: string) => {
+    const wins =
+      cups
+        .find((c) => c.key === key)
+        ?.wins.filter((w) => !division || w.detail === division) ?? [];
+    return {
+      label: label + " · " + wins.length,
+      href: "#" + key + (division && wins.length ? "-" + wins[0].id : ""),
+    };
+  };
+  const shelves = [
+    [
+      "league",
+      [
+        bay("league-titles", "First Division", "First Division"),
+        bay("league-titles", "Premier League", "Premier League"),
+        bay("second-division", "Second Division"),
+      ],
+    ],
+    [
+      "england",
+      [
+        bay("fa-cup", "FA Cup"),
+        bay("league-cup", "League Cup"),
+        bay("charity-community-shield", "Charity Shield"),
+      ],
+    ],
+    [
+      "world",
+      [
+        bay("uefa-cup", "UEFA Cup"),
+        bay("european-super-cup", "UEFA Super Cup"),
+        bay("fifa-club-world-cup", "Club World Cup"),
+      ],
+    ],
+    [
+      "heritage",
+      [
+        {
+          label: "Lancashire League · 1892–93",
+          href: "/looking-back/seasons/1892-93",
+        },
+        {
+          label: "Sheriff of London · 1905–06",
+          href: "/looking-back/seasons/1905-06",
+        },
+        bay("football-league-super-cup", "Football League Super Cup"),
+      ],
+    ],
+  ] as const;
+  return (
+    <nav className="cabinet" aria-label="Competition entrances">
+      {shelves.flatMap(([image, entries]) =>
+        entries.map((entry, index) => (
+          <a key={entry.href} href={entry.href}>
+            <CabinetArt shelf={image} index={index} />
+            <span>{entry.label.replace(" · ", "\u00a0·\u00a0")}</span>
+          </a>
+        )),
+      )}
+    </nav>
+  );
+}
+export function Room({
+  cups,
+  journey,
+  reading,
+}: {
+  cups: Cups;
+  journey: Journey;
+  reading: Reading;
+}) {
   const hash = useSyncExternalStore(
     subscribeRoom,
     () => location.hash.slice(1),
     () => "",
   );
   const [key, range] = hash.split("/");
-  const i = Math.max(
-    0,
-    cups.findIndex((c) => c.key === key),
-  );
-  const c = cups[i];
-  const decades = [...new Set(c.wins.map((w) => w.id.slice(0, 3) + "0s"))];
-  const decade = decades.includes(range) ? range : "";
-  const wins = c.wins.filter(
-    (w) => !decade || w.id.startsWith(decade.slice(0, 3)),
-  );
-  function show(id: string) {
-    location.assign("#"+id);
-    document.getElementById("honours")?.focus();
-  }
+  // Reveal the chosen decade before moving focus to a previously hidden year.
+  useEffect(() => {
+    if (!hash) return;
+    const target = document.getElementById(hash);
+    if (target?.closest(".honour-list")) {
+      target.focus({ preventScroll: true });
+      target.scrollIntoView();
+    }
+  }, [hash]);
+  const chronological = cups
+    .flatMap((c) => c.wins.map((w) => ({ cup: c, win: w })))
+    .sort((a, b) => a.win.id.localeCompare(b.win.id));
   return (
     <>
-      <div className="cabinet">
-        {cups.map(({ label, wins }, n) => (
-          <button
-            aria-pressed={n === i}
-            key={label}
-            onClick={() => show(cups[n].key)}
-          >
-            <svg
-              viewBox="0 0 64 74"
-              width="53"
-              height="65"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              aria-hidden="true"
-            >
-              {label.includes("Shield") ? (
-                <>
-                  <circle cx="32" cy="35" r="28" />
-                  <circle cx="32" cy="35" r="23" />
-                  <path d="M32 17l5 12 13 1-10 9 3 13-11-7-11 7 3-13-10-9 13-1Z" />
-                </>
-              ) : label === "UEFA Cup" ? (
-                <path d="M13 7H51L39 43L36 54H28L25 43ZM20 7L30 51M44 7L34 51M32 7V54M20 58H44V68H20Z" />
-              ) : label === "FIFA Club World Cup" ? (
-                <>
-                  <circle cx="32" cy="16" r="13" />
-                  <path d="M14 15Q23 44 30 53H34Q41 44 50 15M24 29L32 53L40 29M20 58H44V68H20Z" />
-                </>
-              ) : label === "League titles" ? (
-                <>
-                  <path d="M14 10L18 3L24 10L32 2L40 10L46 3L50 10V16H14ZM16 16Q14 37 29 43V51H35V43Q50 37 48 16M16 21H48M15 19C0 6 1 32 21 36M49 19C64 6 63 32 43 36M16 55H48V69H16ZM16 62H48M25 56V69M39 56V69" />
-                </>
-              ) : (
-                <>
-                  <path
-                    d={
-                      label.startsWith("European Cup /")
-                        ? "M15 14C-6 -8 1 37 22 36M49 14C70 -8 63 37 42 36"
-                        : "M16 18H5Q5 36 21 36M48 18H59Q59 36 43 36"
-                    }
-                  />
-                  <path d="M14 11H50Q48 38 36 44L35 53L44 58H20L29 53L28 44Q16 38 14 11ZM15 16H49M17 62H47V68H17Z" />
-                  <path d="M21 19Q24 38 31 40M26 19L29 33" />
-                  {n % 2 === 0 && <path d="M14 10Q32 -2 50 10M32 6V1" />}
-                </>
-              )}
-            </svg>
-            <strong>{wins.length}</strong>
-            {label}
-          </button>
-        ))}
+      <p className="study-note">
+        AI-generated illustrations interpret the trophies. Historical shapes and
+        details may differ.
+      </p>
+      <div className="room-entrance" id="cabinet">
+        <Image
+          src="/trophies/cabinet.webp"
+          sizes="(max-width:1200px) 92vw, 1080px"
+          width={1672}
+          height={941}
+          alt=""
+        />
+        <a href={"#" + europeKey}>Explore the European Cup&nbsp;→</a>
       </div>
-      <h2 id="honours" tabIndex={-1} aria-live="polite">
-        {c.label} · {wins.length}
-      </h2>
-      {c.label.includes("Shield") && <p>Shared Shields count once.</p>}
-      {decades.length > 1 && (
-        <div className="cup-ranges">
-          {["", ...decades].map((d) => (
-            <a
-              key={d}
-              aria-current={d === decade ? "true" : undefined}
-              href={"#" + c.key + (d ? "/" + d : "")}
+      <Shelves cups={cups} />
+      <nav className="trophy-index" aria-label="All competitions">
+        {cups.map((c) => (
+          <a key={c.key} href={"#" + c.key}>
+            {c.label} · {c.wins.length}
+          </a>
+        ))}
+      </nav>
+      <details className="roll">
+        <summary>All honours by season · {chronological.length}</summary>
+        {chronological.map(({ cup, win }) => (
+          <a key={cup.key + win.id} href={"#" + cup.key + "-" + win.id}>
+            {win.season} · {cup.label}
+          </a>
+        ))}
+      </details>
+      {[...cups]
+        .sort(
+          (a, b) => Number(b.key === europeKey) - Number(a.key === europeKey),
+        )
+        .map((c) => {
+          const decades = [
+            ...new Set(c.wins.map((w) => w.id.slice(0, 3) + "0s")),
+          ];
+          const decade = key === c.key && decades.includes(range) ? range : "";
+          const european = c.key === europeKey;
+          return (
+            <section
+              className="honour-list"
+              key={c.key}
+              id={c.key}
+              tabIndex={-1}
             >
-              {d || "All years"}
-            </a>
-          ))}
-        </div>
-      )}
-      {wins.map((w) => (
-        <article key={w.id} className="cup-win">
-          <div>
-            <a href={w.href}>{w.season} →</a>
-            {w.managers.map((m) => (
-              <a key={m.id} href={"/looking-back/managers/" + m.id}>
-                {m.name}
-              </a>
-            ))}
-          </div>
-          <div>
-            <h3>{w.title || w.detail}</h3>
-            {w.title && <p>{w.detail}</p>}
-            {w.final && (
-              <a href={w.final.href}>Read the final · {w.final.title} →</a>
-            )}
-            <div className="cup-others">
-              {cups
-                .filter((o) => o !== c && o.wins.some((v) => v.id === w.id))
-                .map((o) => (
+              <h2>
+                {c.label} · {c.wins.length}
+              </h2>
+              {c.label.includes("Shield") && <p>Shared Shields count once.</p>}
+              {european && (
+                <p>
+                  From Rome to Madrid ·{" "}
+                  <a href="#rome-1977">The nine games of 1976–77 ↓</a> ·{" "}
+                  <Link href="/looking-back/europe#campaigns">
+                    All European campaigns →
+                  </Link>
+                </p>
+              )}
+              <nav className="cup-ranges" aria-label={c.label + " decades"}>
+                {["", ...decades].map((d) => (
                   <a
-                    key={o.key}
-                    href={"#" + o.key + "/" + w.id.slice(0, 3) + "0s"}
+                    key={d}
+                    href={"#" + c.key + (d ? "/" + d : "")}
+                    aria-current={d === decade ? "true" : undefined}
                   >
-                    Also won · {o.label} ↗
+                    {d || "All years"}
                   </a>
                 ))}
-            </div>
-          </div>
-        </article>
-      ))}
+              </nav>
+              {c.wins.map((w, i) => {
+                const period = w.id.slice(0, 3) + "0s";
+                return (
+                  <div key={w.id} hidden={!!decade && period !== decade}>
+                    {(!i ||
+                      c.wins[i - 1].id.slice(0, 3) !== w.id.slice(0, 3)) && (
+                      <div id={c.key + "/" + period} tabIndex={-1}>
+                        <a className="range-back" href={"#" + c.key}>
+                          ↑ {c.label} · All years
+                        </a>
+                      </div>
+                    )}
+                    <article
+                      className="cup-win"
+                      id={c.key + "-" + w.id}
+                      tabIndex={-1}
+                    >
+                      <div>
+                        <a href={w.href}>{w.season} →</a>
+                        {w.managers.map((m) => (
+                          <a key={m.id} href={"/looking-back/managers/" + m.id}>
+                            {m.name}
+                          </a>
+                        ))}
+                      </div>
+                      <div>
+                        <h3>{w.detail}</h3>
+                        {w.final && (
+                          <a href={w.final.href}>
+                            {w.final.label} · {w.final.title} →
+                          </a>
+                        )}
+                        {w.leg && (
+                          <a href={w.leg.href}>First leg · {w.leg.title} →</a>
+                        )}
+                        {european && (
+                          <p>
+                            <a
+                              aria-label={"European campaign " + w.season}
+                              href={"/looking-back/europe#european-cup-" + w.id}
+                            >
+                              European campaign →
+                            </a>
+                          </p>
+                        )}
+                        <div className="cup-others">
+                          {cups
+                            .filter(
+                              (o) =>
+                                o !== c && o.wins.some((v) => v.id === w.id),
+                            )
+                            .map((o) => (
+                              <a key={o.key} href={"#" + o.key + "-" + w.id}>
+                                Also won · {o.label} ↗
+                              </a>
+                            ))}
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+                );
+              })}
+              {european && (
+                <section className="rome-case" id="rome-1977" tabIndex={-1}>
+                  <Image
+                    src="/trophies/rome.webp"
+                    loading="eager"
+                    sizes="(max-width:800px) 90vw, 470px"
+                    alt=""
+                    width={1672}
+                    height={941}
+                  />
+                  <h2>The road to Rome</h2>
+                  <p>1976–77 · Liverpool’s score first</p>
+                  {journey.destinations.map((link) => (
+                    <a key={link.href} href={link.href}>
+                      {link.title}&nbsp;→
+                    </a>
+                  ))}
+                  <ol>
+                    {journey.games.map((g) => (
+                      <li key={g.date}>
+                        <a href={g.href}>
+                          <time dateTime={g.date}>{dateName(g.date)}</time> ·{" "}
+                          {g.round}
+                          <br />
+                          <strong>
+                            {g.opponent} · {g.score}
+                          </strong>{" "}
+                          →
+                        </a>
+                        {g.report && (
+                          <a
+                            href={g.report}
+                            aria-label={
+                              "Match Revisited · " +
+                              g.opponent +
+                              " · " +
+                              dateName(g.date)
+                            }
+                          >
+                            Match Revisited →
+                          </a>
+                        )}
+                      </li>
+                    ))}
+                  </ol>
+                  {journey.links.length > 0 && (
+                    <nav aria-label="Rome reading">
+                      {journey.links.map((l) => (
+                        <a key={l.href} href={l.href}>
+                          {l.title} →
+                        </a>
+                      ))}
+                    </nav>
+                  )}
+                </section>
+              )}
+              <Stories label={c.label} items={reading[c.key]} />
+              <a className="range-back" href="#cabinet">
+                ↑ Back to the cabinet
+              </a>
+            </section>
+          );
+        })}
+      {Object.entries(reading)
+        .filter(([id]) => !cups.some((c) => c.key === id))
+        .map(([id, items]) => (
+          <Stories key={id} label={id} items={items} />
+        ))}
     </>
   );
 }
@@ -233,12 +462,12 @@ export function Atlas({
   if (!active) return null;
   // Nearby grounds can project to the same point at European scale.
   const dense = cities.length > 7;
-  const pins = cities.map((city, i) => ({city, i})).sort((a,b) =>
-    Number(a.i === index) - Number(b.i === index)
-  );
+  const pins = cities
+    .map((city, i) => ({ city, i }))
+    .sort((a, b) => Number(a.i === index) - Number(b.i === index));
   function selectPin(city: City, i: number) {
     const nearby = cities.flatMap((other, j) =>
-      Math.hypot(city.x - other.x, city.y - other.y) < 7 ? [j] : []
+      Math.hypot(city.x - other.x, city.y - other.y) < 7 ? [j] : [],
     );
     pick(i === index ? nearby[(nearby.indexOf(i) + 1) % nearby.length] : i);
   }
@@ -247,24 +476,30 @@ export function Atlas({
       <div className="atlas">
         <svg aria-hidden="true" viewBox="55 305 780 490">
           {children}
-          {pins.map(({city: c, i}) => (
+          {pins.map(({ city: c, i }) => (
             <g
               key={c.name}
               transform={"translate(" + c.x + " " + c.y + ")"}
-              onClick={() => selectPin(c,i)}
+              onClick={() => selectPin(c, i)}
             >
               <title>{c.name}</title>
               <circle r={dense ? 7 : 14} fill="transparent" />
               <circle
-                r={dense ? (index === i ? 6 : 4) : (index === i ? 10 : 7)}
+                r={dense ? (index === i ? 6 : 4) : index === i ? 10 : 7}
                 stroke="white"
                 strokeWidth={dense ? 1.5 : 3}
                 fill={index === i ? "#b01d26" : "#161c26"}
               />
             </g>
           ))}
-          <text x={Math.max(155,Math.min(735, active.x))} y={active.y - 19}
-            textAnchor="middle" fontSize="21" fontWeight="600" pointerEvents="none">
+          <text
+            x={Math.max(155, Math.min(735, active.x))}
+            y={active.y - 19}
+            textAnchor="middle"
+            fontSize="21"
+            fontWeight="600"
+            pointerEvents="none"
+          >
             {active.name}
           </text>
         </svg>

@@ -68,6 +68,7 @@ export default function LookingBackHub() {
               items={[
                 ...(museum ? [[museum.href, "The Museum"] as const] : []),
                 [SEASONS_PATH, "Season by season"],
+                ["/looking-back/explore/trophies", "Trophy Room"],
                 ["/looking-back/time-machine/1988", "Liverpool Time Machine"],
                 ["/looking-back/managers", "Managerial eras"],
                 ["/looking-back/anfield", "Anfield history"],

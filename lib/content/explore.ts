@@ -89,15 +89,20 @@ export function trophies() {
           seasonOf(m.eventDate) === w.id &&
           finals[c.label]?.includes(m.competition),
       );
+      const leg = c.label === "UEFA Cup" && w.id === "1975-76"
+        ? reports.find(m => m.eventDate === "1976-04-28" && m.opponent === "Club Brugge" && m.competition === "UEFA Cup final, first leg")
+        : undefined;
       return {
         ...w,
+        leg: leg && { href: MATCH_REVISITED_PATH + "/" + leg.slug, title: leg.headline ?? leg.title },
         season: seasonName(w.id),
         managers: y?.managers ?? [],
         title: y?.title,
         final: final
           ? {
               href: MATCH_REVISITED_PATH + "/" + final.slug,
-              title: final.headline,
+              title: final.headline ?? final.title,
+              label: final.eventDate === "1984-03-25" && final.opponent === "Everton" ? "Wembley draw · 0–0 after extra time" : "Read the final",
             }
           : undefined,
       };

@@ -1,3 +1,6 @@
+import { trophyReading } from "@/lib/content/trophy-reading";
+import { TypeSize } from "@/app/components/TypeSize";
+import { romeJourney } from "@/lib/content/rome-journey";
 import {parentSection} from "@/lib/navigation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -33,7 +36,7 @@ function Feature({ tool }: { tool: Tool }) {
     case "xi":
       return <XI players={people().list.filter((p) => p.player)} />;
     case "trophies":
-      return <Room cups={trophies()} />;
+      return <Room cups={trophies()} journey={romeJourney()} reading={trophyReading()} />;
     case "atlas":
       return (
         <Atlas
@@ -88,6 +91,7 @@ export default async function Explore({ params }: Props) {
           </Link>
           <h1>{title}</h1>
           <p>{sub}</p>
+          {tool === "trophies" && <TypeSize article={false} offline={false} />}
         </header>
         <Feature tool={tool} />
         {["quiz", "lifetime", "finder", "trophies"].includes(tool) && <LeagueCredit />}

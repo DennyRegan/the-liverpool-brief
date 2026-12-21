@@ -212,3 +212,28 @@ test("The 1894 Test Match stays neutral and distinct from league results", () =>
   assert.equal(reports[game.date], undefined);
   assert.equal(places().find(p => p.games.some(g => g.date === game.date))?.name, "Blackburn");
 });
+
+test("Cabinet honours, leg distinctions and the nine games to Rome", async () => {
+  const { romeJourney } = await import("../lib/content/rome-journey.ts");
+  const cups = trophies();
+  const wins = cups.flatMap(c=>c.wins);
+  assert.equal(cups.length,10);
+  assert.equal(wins.length,73);
+  assert.equal(wins.filter(w=>w.final).length,17);
+  assert.equal(wins.filter(w=>w.leg).length,1);
+  assert.equal(cups.find(c=>c.key==="european-cup-champions-league").wins.filter(w=>w.final).length,6);
+  assert.match(cups.find(c=>c.key==="league-cup").wins.find(w=>w.id==="1983-84").final.label,/draw/);
+  assert.equal(romeJourney().games.length,9);
+  assert.deepEqual(romeJourney().games.filter(g=>g.report).map(g=>g.date),["1977-03-16","1977-04-06","1977-05-25"]);
+  assert.ok(romeJourney(new Date("2020-01-01")).games.every(g=>!g.report));
+});
+
+test("The competition shelves account for every published report once, with separate Cup Winners’ Cup ties", async () => {
+  const { trophyReading } = await import("../lib/content/trophy-reading.ts");
+  const groups = trophyReading();
+  const slugs = Object.values(groups).flat().map(r=>r.href.split("/").pop()).sort();
+  assert.deepEqual(slugs,getLiveMatchRevisited().map(r=>r.slug).sort());
+  assert.ok(groups["Cup Winners’ Cup"].length);
+  assert.ok(groups["Test Match"].some(r=>r.date==="1894-04-28"));
+  assert.equal(Object.values(trophyReading(new Date("2020-01-01"))).flat().length,0);
+});
