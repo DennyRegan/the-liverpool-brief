@@ -23,9 +23,9 @@ import { ground } from "../lib/content/ground.ts";
 import { timeMachineIndex } from "../lib/content/time-machine.ts";
 test("Anfield chapters lead to a recorded year and distinct reports", () => {
   const { events, games: current } = ground();
-  const home = ["1906-04-21", "1956-10-20", "1956-11-03", "1961-10-14", "1971-04-14", "1982-12-11", "1993-05-08", "1997-04-06", "1992-09-16", "1995-01-18", "1996-12-17", "1983-01-03", "1973-04-10", "1973-09-22", "1976-03-27", "1978-04-08", "1979-02-03", "1985-11-26", "1986-11-26", "1966-04-19", "1971-03-10", "1973-11-06", "1989-09-12"];
-  assert.equal(current.length, 73);
-  assert.equal(new Set(current.map(g => g.href)).size, 73);
+  const home = ["1933-02-11", "1906-04-21", "1956-10-20", "1956-11-03", "1961-10-14", "1971-04-14", "1982-12-11", "1993-05-08", "1997-04-06", "1992-09-16", "1995-01-18", "1996-12-17", "1983-01-03", "1973-04-10", "1973-09-22", "1976-03-27", "1978-04-08", "1979-02-03", "1985-11-26", "1986-11-26", "1966-04-19", "1971-03-10", "1973-11-06", "1989-09-12"];
+  assert.equal(current.length, 74);
+  assert.equal(new Set(current.map(g => g.href)).size, 74);
   for (const date of home) assert.equal(current.filter(g => g.date === date).length, 1, date);
   assert.ok(!current.some(g => g.date === "1980-10-18" || g.date === "1964-02-08"), "Goodison Park is not Anfield");
   const allGames = current.filter(g => !home.includes(g.date));

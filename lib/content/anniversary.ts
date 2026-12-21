@@ -63,6 +63,9 @@ export function dailyReading(now = new Date()) {
   if (today.endsWith("-03-10")) {
     reports.sort((a, b) => Number(a.eventDate === "1971-03-10") - Number(b.eventDate === "1971-03-10"));
   }
+  // Preserve the title match and derby leads when adding later reports.
+  const preferred = today.endsWith("-04-29") ? "1901-04-29" : today.endsWith("-09-25") ? "1965-09-25" : undefined;
+  if (preferred) reports.sort((a, b) => Number(b.eventDate === preferred) - Number(a.eventDate === preferred));
   const articles = selectAnniversary(today, [
     ...editorialChoice(today, now),
     ...getArchiveFeatures().flatMap(p => p.historicalEventDate && p.date <= today ? [{

@@ -267,7 +267,7 @@ test('history article kickers and read times come from existing frontmatter', as
   assert.equal(helpers.onThisDayKicker({ dateline: 'Anfield · Saturday 15 November 1969', eventDate: '1969-11-15' }), undefined);
   // A birthday and two contract announcements have no competition to display.
   assert.deepEqual(looking.getLookingBack().filter(p => !helpers.onThisDayKicker(p))
-    .map(p => p.slug).sort(), ['1935-06-23-burkinshaw', '2020-06-10-owen-beck', '2025-06-20-wirtz']);
+    .map(p => p.slug).sort(), ['1935-06-23-burkinshaw', '2020-06-10-owen-beck', '2025-06-20-wirtz', '2025-08-01-shield']);
   assert.equal(helpers.formatDayMonthYear('1967-11-07'), '7 November 1967');
   assert.equal(helpers.readMinutes('word '.repeat(450)), 2);
   assert.equal(helpers.readMinutes('one'), 1);
