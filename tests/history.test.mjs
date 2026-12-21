@@ -265,7 +265,9 @@ test('history article kickers and read times come from existing frontmatter', as
   const helpers = await import('../lib/content/history-article.ts');
   assert.equal(helpers.onThisDayKicker({ dateline: 'Anfield · Tuesday 7 November 1967 · Inter-Cities Fairs Cup, second round, first leg', eventDate: '1967-11-07' }), 'Inter-Cities Fairs Cup · 1967');
   assert.equal(helpers.onThisDayKicker({ dateline: 'Anfield · Saturday 15 November 1969', eventDate: '1969-11-15' }), undefined);
-  for (const piece of looking.getLookingBack()) assert.ok(helpers.onThisDayKicker(piece), `${piece.slug} has no competition in its dateline`);
+  // A birthday and two contract announcements have no competition to display.
+  assert.deepEqual(looking.getLookingBack().filter(p => !helpers.onThisDayKicker(p))
+    .map(p => p.slug).sort(), ['1935-06-23-burkinshaw', '2020-06-10-owen-beck', '2025-06-20-wirtz']);
   assert.equal(helpers.formatDayMonthYear('1967-11-07'), '7 November 1967');
   assert.equal(helpers.readMinutes('word '.repeat(450)), 2);
   assert.equal(helpers.readMinutes('one'), 1);

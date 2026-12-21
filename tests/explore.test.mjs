@@ -199,3 +199,16 @@ test("Palace and Sunderland reports distinguish neutral cup grounds from league 
     assert.deepEqual(cities.filter(p => p.games.some(g => g.date === date)).map(p => p.name), [city]);
   }
 });
+
+test("The 1894 Test Match stays neutral and distinct from league results", () => {
+  const { rows, reports } = matches();
+  const games = rows.filter(row => row.date === "1894-04-28");
+  assert.equal(games.length, 1);
+  const [game] = games;
+  assert.equal(game.club, "Newton Heath");
+  assert.equal(game.competition, "Test Match");
+  assert.equal(game.venue, "N");
+  assert.equal(game.href, "/looking-back/match-revisited/the-free-kick-nobody-touched-at-ewood-park");
+  assert.equal(reports[game.date], undefined);
+  assert.equal(places().find(p => p.games.some(g => g.date === game.date))?.name, "Blackburn");
+});

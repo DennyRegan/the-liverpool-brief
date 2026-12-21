@@ -94,6 +94,7 @@ test('the staged collection has distinct fixtures, verified season links and uni
   // require a published record, a unique sitemap entry and a reading link.
   assert.deepEqual(pieces.filter(p => seasonOf(p.eventDate) < '1959-60')
     .map(p => [p.eventDate, seasonOf(p.eventDate)]).sort(), [
+    ['1894-04-28', '1893-94'],
     ['1901-04-29', '1900-01'],
     ['1906-04-21', '1905-06'],
     ['1947-05-31', '1946-47'],

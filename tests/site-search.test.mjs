@@ -91,6 +91,8 @@ test("Finder splits combined supporter queries without losing the club", () => {
     "Manchester United",
   );
   assert.equal(query("Everton 1986").until, "1986-12-31");
+  assert.equal(query("Newton Heath 1894").club, "Newton Heath");
+  assert.equal(query("Newton Heath 1894").from, "1894-01-01");
   assert.equal(query("Munich 1860").club, "Munich 1860");
 });
 

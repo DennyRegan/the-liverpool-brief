@@ -143,7 +143,7 @@ export function finderFilters(params: URLSearchParams) {
     filters.score = query.replace(/[-:]/, "–");
   } else {
     // Parse a final score or calendar year, keeping quoted club names intact.
-    const suffix = query.match(/^(.+?)\s+(\d{1,2}[-–:]\d{1,2}|(?:19|20)\d{2})$/);
+    const suffix = query.match(/^(.+?)\s+(\d{1,2}[-–:]\d{1,2}|(?:189\d|(?:19|20)\d{2}))$/);
     if (suffix) {
       const term = suffix[2];
       if (/^\d{4}$/.test(term)) {
