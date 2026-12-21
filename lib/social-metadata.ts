@@ -28,7 +28,7 @@ export function socialMetadata(title: string, description: string, path: string)
 }
 
 export function articleMetadata(article: Article, description: string): Metadata {
-  const author = article.aiAssisted ? 'The Liverpool Brief' : 'Denny Regan';
+  const author = (article.aiAssisted || article.assistedAnalysis) ? 'The Liverpool Brief' : 'Denny Regan';
   const metadata = socialMetadata(article.title, description, `/articles/${article.slug}`);
   return {
     ...metadata,

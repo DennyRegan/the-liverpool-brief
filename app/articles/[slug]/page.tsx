@@ -5,6 +5,7 @@ import { articleMetadata } from '@/lib/social-metadata';
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { AnalysisChart } from "@/app/components/AnalysisChart";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { getArticle, getArticles } from "@/lib/content/articles";
@@ -81,7 +82,7 @@ export default async function ArticlePage({
         <h1 className="article-title">{article.title}</h1>
         {/* Every article and Football Observed edition carries the byline under its headline. */}
         <ArticleMeta {...article} author showColumn={false} />
-        {article.aiAssisted && <p className="centre-disclosure">Written with AI assistance for The Liverpool Brief.</p>}
+        {(article.aiAssisted || article.assistedAnalysis) && <p className="centre-disclosure">Written with AI assistance for The Liverpool Brief.</p>}
         {article.aiAssisted && article.excerpt && <p className="centre-deck">{article.excerpt}</p>}
         {fixture && <Link className="centre-back" href={centrePath(fixture)}>Match Centre · {pairing(fixture)} →</Link>}
         </header>
@@ -91,6 +92,10 @@ export default async function ArticlePage({
         <div className="article-body" id={column ? EDITION_OPENING_ID : undefined} tabIndex={column ? -1 : undefined}>
           <ReactMarkdown remarkPlugins={column ? [remarkGfm, remarkEditionHeadings] : [remarkGfm]} components={{
             img: ({ src, alt, title }) => {
+              if (article.category === "Analysis" && typeof src === "string" &&
+                src.startsWith("/images/analysis/") && !src.startsWith("/images/analysis/bundesliga/")) {
+                return <AnalysisChart src={src} alt={alt ?? ""} />;
+              }
               const chart = typeof src === 'string' && src.startsWith('/images/analysis/bundesliga/') && src.endsWith('.png');
               return <picture className={chart ? 'article-chart' : undefined}>
                 {chart && <source media="(max-width: 600px)" srcSet={src.replace(/\.png$/, '_mobile.png')} />}

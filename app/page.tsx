@@ -24,11 +24,12 @@ export const dynamic = "force-dynamic";
 export default function Home() {
   const today = getLondonToday(),
     writing = getWriting().filter((a) => a.date <= today);
+  const analysis = writing.find(a => a.category === "Analysis");
   const report = latestReport(writing.flatMap(a => "matchType" in a ? [a] : []));
   const essay =
     writing.find(
       (article) => article.slug === "liverpool-sold-their-best-player",
-    ) ?? writing.find(a => !("aiAssisted" in a && a.aiAssisted))!;
+    ) ?? writing.find(a => !("aiAssisted" in a && a.aiAssisted) && !("assistedAnalysis" in a && a.assistedAnalysis))!;
   const count = getLiveMatchRevisited().length;
   const lines = [
     "From the founding of the club in 1892 to the story of each season.",
@@ -66,6 +67,12 @@ export default function Home() {
             alt="An illustrated view of supporters walking between terraced houses towards Anfield"
           />
         </section>
+        {analysis && analysis !== essay && (
+          <Link className="feature-row home-analysis" href={analysis.href}>
+            <small>Analysis{"assistedAnalysis" in analysis && analysis.assistedAnalysis && " · By The Liverpool Brief"}</small>
+            <h2>{analysis.title} →</h2>
+          </Link>
+        )}
         <MatchCentreInvitation report={report} />
         <OnThisDayFeature />
         <MuseumInvitation museum={featuredMuseum()} illustrated />

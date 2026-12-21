@@ -114,7 +114,7 @@ export function centreFor(article: Article) {
   );
 }
 export function visibleWriting(a: Article, today: string, now: Date) {
-  if (a.held || (a.category === "Matchday" && a.date > today)) return false;
+  if (a.held || ((a.category === "Matchday" || a.assistedAnalysis) && a.date > today)) return false;
   const f = centreFor(a);
   if (a.fixtureId && !f) throw Error("Unknown fixture for " + a.slug);
   if (a.aiAssisted && a.matchType === "Preview" && f?.date && a.date > f.date)

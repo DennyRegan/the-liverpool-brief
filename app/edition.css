@@ -700,3 +700,9 @@ main.hub #records nav a {
     height: 44px;
   }
 }
+
+.home-edition .home-analysis h2 {
+  margin: 0.25em 0 0;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  line-height: 1.2;
+}

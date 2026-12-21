@@ -69,7 +69,7 @@ export default function Magazine() {
               href="/articles"
               more="All writing"
             />
-            {["Opinion", "Matchday", "History"].map((kind) => {
+            {["Opinion", "Analysis", "Matchday", "History"].map((kind) => {
               const a = writing.find(
                 (x) =>
                   x.category === kind && !isReganOnFootball(x) && x !== lead,
@@ -77,7 +77,7 @@ export default function Magazine() {
               return (
                 a && (
                   <Link key={kind} className="feature-row" href={a.href}>
-                    <small>{kind === "History" ? "Feature" : kind}</small>
+                    <small>{kind === "History" ? "Feature" : kind}{"assistedAnalysis" in a && a.assistedAnalysis && " · By The Liverpool Brief"}</small>
                     <h3>{a.title}</h3>
                   </Link>
                 )

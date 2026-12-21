@@ -59,6 +59,7 @@ export const ArticleSchema = z.object({
     fixtureId: SlugSchema.optional(),
     held: z.boolean().optional(),
     aiAssisted: z.boolean().optional(),
+    assistedAnalysis: z.literal(true).optional(),
     seoTitle: z.string().min(1).optional(),
     tags: z.array(z.string().min(1)).optional(),
     researchCutoff: z.iso.date().optional(),
@@ -69,7 +70,10 @@ export const ArticleSchema = z.object({
     opponents: OpponentsSchema,
     calls: z.array(CallSchema).optional(),
     body: z.string(),
-}).refine(a => !(a.fixture && a.fixtureId) && (!a.aiAssisted || (a.category === "Matchday" && !!a.excerpt?.trim() && !!a.fixtureId && (a.matchType === "Preview" || a.matchType === "Report"))), "Use one fixture reference and identify assisted Matchday writing");
+}).refine(a => !(a.fixture && a.fixtureId) && (!a.aiAssisted || (a.category === "Matchday" && !!a.excerpt?.trim() && !!a.fixtureId && (a.matchType === "Preview" || a.matchType === "Report"))), "Use one fixture reference and identify assisted Matchday writing")
+  .refine(a => !a.assistedAnalysis || (a.category === "Analysis" && !!a.excerpt?.trim() &&
+    !a.fixture && !a.fixtureId && !a.matchType && a.aiAssisted === undefined),
+    "Assisted Analysis needs a standfirst and no Matchday fields");
 export type Article = z.infer<typeof ArticleSchema>;
 
 // Looking Back: one short keepsake a week. Strict, so unknown keys (such as a

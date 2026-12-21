@@ -21,7 +21,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   if (!getPlayerPageSlugs().includes(slug)) return {};
   const name = playerName(slug);
-  return socialMetadata(`${name} | The Liverpool Brief`, `Articles about ${name} by Denny Regan.`, `${PLAYERS_PATH}/${slug}`);
+  const mixed = getPlayerArticles(slug).some(a => "assistedAnalysis" in a && a.assistedAnalysis);
+  return socialMetadata(`${name} | The Liverpool Brief`, mixed ? `Articles about ${name} in The Liverpool Brief.` : `Articles about ${name} by Denny Regan.`, `${PLAYERS_PATH}/${slug}`);
 }
 
 export default async function PlayerPage({ params }: { params: Promise<{ slug: string }> }) {

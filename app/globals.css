@@ -198,3 +198,14 @@ main .centre-invite > a,.centre-event a {display:block;font:600 clamp(1.3rem,2.5
 .essay-title .centre-disclosure {font-size:.94rem;color:var(--muted)}
 .essay-title .centre-deck {font:italic 1.22rem/1.45 var(--book);margin:1rem 0}
 .centre:has(.type-size[aria-pressed=true]) {font-size:1.3rem}
+
+.article-chart button {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  padding: 0.5em 0;
+  cursor: pointer;
+}
+.chart-window { display: block; overflow: auto; }
+.chart-window[tabindex] img { min-width: 62rem; max-width: none; }
+.chart-window:focus-visible { outline: 3px solid currentColor; }
