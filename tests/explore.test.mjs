@@ -182,3 +182,20 @@ test("Porto 2018 belongs to the away first leg in the Champions League", () => {
   assert.equal(game.reportCompetition, "Champions League round of 16, first leg");
   assert.equal(game.href, "/looking-back/match-revisited/the-part-lovren-played-in-manes-first");
 });
+
+test("Palace and Sunderland reports distinguish neutral cup grounds from league venues", () => {
+  const { rows, reports } = matches();
+  const cities = places();
+  for (const [date, city, venue, slug] of [
+    ["1989-09-12", "Liverpool", "H", "the-width-of-a-post-between-one-apiece-and-two-up"],
+    ["1990-04-08", "Birmingham", "N", "the-free-kick-liverpool-left-to-the-substitutes"],
+    ["1992-05-09", "London", "N", "the-goal-steve-mcmanaman-barely-saw"],
+    ["2014-05-05", "London", "A", "damien-delaney-scores-for-both-sides"],
+  ]) {
+    const games = rows.filter(row => row.date === date);
+    assert.equal(games.length, 1, date);
+    assert.equal(games[0].venue, venue, date);
+    assert.equal(venue === "N" ? games[0].href : reports[date].href, "/looking-back/match-revisited/" + slug);
+    assert.deepEqual(cities.filter(p => p.games.some(g => g.date === date)).map(p => p.name), [city]);
+  }
+});
