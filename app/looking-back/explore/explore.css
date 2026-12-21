@@ -391,6 +391,8 @@
   overflow: hidden;
 }
 .silverware img {
+  aspect-ratio: 557/941;
+  object-fit: cover;
   display: block;
   width: 100%;
   max-width: none;
@@ -484,69 +486,6 @@
   margin: 6% auto 0;
 }
 
-.shield-rim,
-.shield-field,
-.shield-field span {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1;
-  clip-path: polygon(
-    29.29% 0,
-    70.71% 0,
-    100% 29.29%,
-    100% 70.71%,
-    70.71% 100%,
-    29.29% 100%,
-    0 70.71%,
-    0 29.29%
-  );
-  background: conic-gradient(
-    from 22.5deg,
-    #fdf7e7,
-    #515055 12.5%,
-    #ede2d3 20%,
-    #77797b 25%,
-    white 37.5%,
-    #646568 50%,
-    #fdf7e7 62.5%,
-    #66676c 75%,
-    white 87.5%,
-    #fdf7e7
-  );
-}
-.shield-rim {
-  width: 84%;
-  background: linear-gradient(
-    115deg,
-    #77716b,
-    #fffcec 29%,
-    #868988 57%,
-    #fffefa 83%,
-    #8b786d
-  );
-}
-.shield-field {
-  width: 96%;
-}
-.shield-field span {
-  width: 76%;
-  background: linear-gradient(
-    135deg,
-    #efece0,
-    #94999d 19%,
-    #fffdfa 45%,
-    #bbbcb7 58%,
-    #777e84 80%,
-    #f0dcc4
-  );
-}
-.shield-field span::before {
-  content: "";
-  width: 48%;
-  aspect-ratio: 1;
-  clip-path: inherit;
-  background: conic-gradient(#fff6da, #74706b, #fff, #8a8a8a, #fff6da);
-}
 @media (forced-colors: active) {
   .engraved-date {
     outline: 1px solid CanvasText;

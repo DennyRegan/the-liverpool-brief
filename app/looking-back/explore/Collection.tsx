@@ -129,16 +129,6 @@ function CabinetArt({ shelf, index }: { shelf: string; index: number }) {
         </span>
       </span>
     );
-  if (shelf === "england" && index === 2)
-    return (
-      <span className="brass-case shield-bay" aria-hidden="true">
-        <span className="shield-rim">
-          <span className="shield-field">
-            <span />
-          </span>
-        </span>
-      </span>
-    );
   return (
     <span className="silverware">
       <Image
@@ -147,7 +137,7 @@ function CabinetArt({ shelf, index }: { shelf: string; index: number }) {
         width={557}
         height={941}
         loading="lazy"
-        sizes="(max-width:350px) 90vw, (max-width:800px) 44vw, (max-width:1200px) 31vw, 370px"
+        unoptimized
       />
     </span>
   );
