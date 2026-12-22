@@ -33,6 +33,12 @@ test("Honours link only to the final for that trophy and season", () => {
   const cups = trophies();
   assert.equal(new Set(cups.map((c) => c.key)).size, cups.length);
   const newFinals = [
+    ["league-cup","1994-95","1995-04-02-liverpool-bolton-wanderers"],
+    ["league-cup","2000-01","liverpool-birmingham-2001-league-cup-final"],
+    ["european-super-cup","2001-02","liverpool-bayern-2001-super-cup"],
+    ["league-cup","2002-03","liverpool-manchester-united-2003-league-cup-final"],
+    ["european-super-cup","2005-06","liverpool-cska-moscow-2005-cisse-super-cup"],
+    ["league-cup","2011-12","liverpool-cardiff-league-cup-final-2012"],
     ["league-cup","2021-22","chelsea-liverpool-2022-league-cup-shootout"],
     ["fifa-club-world-cup","2019-20","liverpool-flamengo-2019-world-champions"],
     ["european-super-cup","2019-20","liverpool-chelsea-2019-super-cup-shootout"],
@@ -43,7 +49,7 @@ test("Honours link only to the final for that trophy and season", () => {
     return win;
   });
   const all=cups.flatMap(c=>c.wins.filter(w=>w.final));
-  assert.equal(new Set(all.map(w=>w.final.href)).size,21);
+  assert.equal(new Set(all.map(w=>w.final.href)).size,27);
   const linked=all.filter(w=>!newFinals.includes(w));
   const derby = cups.find(c => c.label === "League Cup").wins.find(w => w.id === "1983-84");
   assert.equal(derby.final.href, "/looking-back/match-revisited/a-lap-of-honour-without-the-cup");

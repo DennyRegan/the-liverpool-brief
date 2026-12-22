@@ -48,10 +48,12 @@ export function HistoryArticle({ references, record, masthead, back, kicker, tit
   extras?: ReactNode;
   children?: ReactNode;
 }) {
+  // Native fragment navigation avoids restoring the previous shelf hash before the new one.
+  const BackLink = back.href.includes("#") ? "a" : Link;
   return (
     <main id="main-content" className={`ha-page ${historyFonts}${masthead ? " ha-edition" : ""}`}>
       {masthead && <p className="ha-masthead">{masthead}</p>}
-      <div className="ha-backline book-actions"><p><Link href={back.href}>{back.label} <span aria-hidden="true">→</span></Link></p><div className="book-actions"><TypeSize offline={!scheduledFor}/>{!scheduledFor&&<Save title={title}/>}</div></div>
+      <div className="ha-backline book-actions"><p><BackLink href={back.href}>{back.label} <span aria-hidden="true">→</span></BackLink></p><div className="book-actions"><TypeSize offline={!scheduledFor}/>{!scheduledFor&&<Save title={title}/>}</div></div>
       {scheduledFor && <p className="ha-scheduled" role="note">Scheduled for {scheduledFor}</p>}
       <article aria-labelledby="ha-headline">
         <div className={masthead?"story-title match-title":"story-title"}><header className="ha-head">

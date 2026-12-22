@@ -21,9 +21,9 @@ test("Trophy readings and match accounts share one address each across discovery
   assert.equal(liveGuides(before).length, 0);
   assert.equal(getLiveMatchRevisited(before).length, 160);
   assert.equal(getLiveMatchRevisited(now).filter(m=>!m.aiAssisted).length,172);
-  assert.equal(getLiveMatchRevisited(now).length,179);
-  assert.equal(guides.length, 25);
-  assert.equal(reports.length, 7);
+  assert.equal(getLiveMatchRevisited(now).length,185);
+  assert.equal(guides.length, 36);
+  assert.equal(reports.length, 13);
   const rows = getLibrary(now),
     docs = research(now),
     paths = new Set(getPublicSitemap().map((x) => new URL(x.url).pathname));
@@ -34,7 +34,7 @@ test("Trophy readings and match accounts share one address each across discovery
       href: "/looking-back/match-revisited/" + m.slug,
     })),
   ];
-  assert.equal(new Set(list.map((a) => a.href)).size, 32);
+  assert.equal(new Set(list.map((a) => a.href)).size, 49);
   for (const a of list) {
     assert.ok(paths.has(a.href), a.href);
     assert.equal(new URL(socialMetadata(a.title, a.title, a.href).openGraph.images[0].url).pathname,a.href+"/opengraph-image");
@@ -90,4 +90,31 @@ test("New results keep fixture identity, venue, shootouts, map and evidence", ()
       );
     }
   }
+});
+
+test("Ten League Cup journeys, companions and six neutral finals retain their destinations", () => {
+  const guides = liveGuides(now).filter(g => g.shelf === "league-cup");
+  const wins = trophies().find(c => c.key === "league-cup").wins;
+  assert.equal(wins.length, 10);
+  for (const w of wins)
+    assert.equal(guides.filter(g => g.slug === w.id+"-league-cup" && g.season === w.id).length, 1);
+  assert.equal(guides.filter(g => g.season === "2021-22").length, 2);
+  assert.deepEqual(guides.filter(g => !g.season).map(g => g.slug), ["eight-hours-at-wembley","four-league-cups"]);
+  const rows = matches().rows, cities = places(), reports = getLiveMatchRevisited(now);
+  const { cupReading } = getResultArchive(now);
+  for (const [date, city] of [
+    ["1995-04-02","London"], ["2001-02-25","Cardiff"], ["2003-03-02","Cardiff"],
+    ["2012-02-26","London"], ["2001-08-24","Monaco"], ["2005-08-26","Monaco"],
+  ]) {
+    assert.deepEqual(rows.filter(r => r.date === date).map(r => r.venue), ["N"]);
+    assert.deepEqual(cities.filter(c => c.games.some(g => g.date === date)).map(c => c.name), [city]);
+    const games = reports.filter(r => r.eventDate === date);
+    assert.equal(games.length, 1);
+    assert.ok(cupReading[date].href.endsWith("/"+games[0].slug));
+    assert.ok(matchReferences(date).length);
+    const row = cups.find(c => c.date === date);
+    if (row) assert.ok(cupReport(row, reports));
+  }
+  assert.deepEqual(reports.find(r => r.eventDate === "2005-08-26").players,
+    ["dietmar-hamann","jamie-carragher","djibril-cisse","luis-garcia"]);
 });
