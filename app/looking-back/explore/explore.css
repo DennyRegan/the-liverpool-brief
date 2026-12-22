@@ -320,9 +320,8 @@
   min-height: 44px;
 }
 .fieldbook .honour-list {
-  margin-top: 44px;
-  scroll-margin: 24px;
-  border-top: 4px double var(--accent);
+  padding: 0 clamp(4px, 2vw, 24px) 16px;
+  scroll-margin-top: 5rem;
 }
 .fieldbook .cup-win h3 {
   font-size: clamp(20px, 2vw, 26px);
@@ -364,12 +363,6 @@
     margin: 0;
   }
 }
-@media (max-width: 350px) {
-  .fieldbook .cabinet {
-    grid-template-columns: 1fr;
-  }
-}
-
 .fieldbook .rome-case nav {
   display: grid;
   gap: 6px;
@@ -420,39 +413,93 @@
   font-size: 1rem;
 }
 .fieldbook .trophy-index {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  gap: 0 32px;
+  margin-block: 24px 8px;
   scroll-margin-top: 12px;
-  border-top: 4px double var(--accent);
+  border-block: 4px double var(--accent);
 }
-.trophy-index h2 {
-  grid-column: 1 / -1;
-  margin-top: 0;
+.trophy-index > h2 {
+  margin: 18px 0;
 }
-.trophy-index a {
+:is(.cup-panel, .cup-row) > summary {
   display: flex;
+  gap: 0.75rem;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 0;
-  min-height: 48px;
+  min-height: 52px;
+  padding: 14px 6px;
   border-top: 1px solid var(--line);
-  font: 600 1.18rem/1.3 var(--book);
+  font: 650 1.38rem/1.2 var(--book);
+  cursor: pointer;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 12px;
 }
-.trophy-index strong {
-  color: var(--foreground);
+:is(.cup-panel, .cup-row) > summary::-webkit-details-marker {
+  display: none;
+}
+:is(.cup-panel, .cup-row) > summary::after {
+  content: "";
+  width: 0.52em;
+  height: 0.52em;
+  margin: 0 6px 4px;
+  flex-shrink: 0;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+:is(.cup-panel, .cup-row)[open] > summary::after {
+  transform: rotate(225deg);
+  margin-block: 4px 0;
+}
+:is(.cup-panel, .cup-row) > summary:is(:hover, :focus-visible),
+.cup-panel[open] > summary {
+  background: var(--panel);
+}
+.trophy-index summary:focus-visible {
+  outline: 3px solid var(--foreground);
+  outline-offset: 2px;
+}
+.cup-panel > summary strong {
+  flex: none;
+  white-space: nowrap;
+  margin-left: auto;
+  color: var(--accent);
   font-variant-numeric: tabular-nums;
 }
-.fieldbook .cup-period:not(:target) .range-back,
+.cup-row > summary {
+  font-size: 1.18rem;
+  color: var(--accent);
+}
+.cup-row > summary small {
+  margin-left: auto;
+  text-align: right;
+  color: var(--foreground);
+  font: 400 1rem/1.25 var(--book);
+}
+.cup-row > summary span {
+  flex-shrink: 0;
+  max-width: 55%;
+}
+.cup-win, .rome-case {
+  scroll-margin-top: 5rem;
+}
+.cup-years:has(> .cup-period:target) > .cup-period:not(:target),
+.fieldbook .cup-period:not(:target) > .range-back,
 .fieldbook .cup-win:not(:target) .era-return {
   display: none;
 }
 .fieldbook .cup-period {
   scroll-margin-top: 12px;
 }
-.fieldbook:has(.type-size[aria-pressed="true"]) :is(.trophy-index a, .choose-cup, .cup-index-back, .study-note) {
+.fieldbook:has(.type-size[aria-pressed="true"]) :is(.trophy-index summary, .cup-row summary small, .choose-cup, .cup-index-back, .study-note) {
   font-size: 1.35rem;
+}
+@media (max-width: 420px) {
+  .fieldbook .cabinet {
+    gap: 10px;
+  }
+  .fieldbook .cabinet a > span:last-child {
+    padding-inline: 2px;
+    font-size: 1rem;
+  }
 }
 .trophy-reading {
   border-top: 1px solid var(--line);
