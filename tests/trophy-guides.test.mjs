@@ -21,9 +21,9 @@ test("Trophy readings and match accounts share one address each across discovery
   assert.equal(liveGuides(before).length, 0);
   assert.equal(getLiveMatchRevisited(before).length, 160);
   assert.equal(getLiveMatchRevisited(now).filter(m=>!m.aiAssisted).length,172);
-  assert.equal(getLiveMatchRevisited(now).length,185);
-  assert.equal(guides.length, 36);
-  assert.equal(reports.length, 13);
+  assert.equal(getLiveMatchRevisited(now).length,187);
+  assert.equal(guides.length, 37);
+  assert.equal(reports.length, 15);
   const rows = getLibrary(now),
     docs = research(now),
     paths = new Set(getPublicSitemap().map((x) => new URL(x.url).pathname));
@@ -34,7 +34,7 @@ test("Trophy readings and match accounts share one address each across discovery
       href: "/looking-back/match-revisited/" + m.slug,
     })),
   ];
-  assert.equal(new Set(list.map((a) => a.href)).size, 49);
+  assert.equal(new Set(list.map((a) => a.href)).size, 52);
   for (const a of list) {
     assert.ok(paths.has(a.href), a.href);
     assert.equal(new URL(socialMetadata(a.title, a.title, a.href).openGraph.images[0].url).pathname,a.href+"/opengraph-image");
@@ -60,6 +60,8 @@ test("New results keep fixture identity, venue, shootouts, map and evidence", ()
     reports = getLiveMatchRevisited(now);
   const { cupReading } = getResultArchive(now);
   for (const [date, city, venue] of [
+    ["1966-08-13", "Liverpool", "A"],
+    ["1977-12-06", "Liverpool", "H"],
     ["1922-04-17", "Liverpool", "H"],
     ["2025-04-27", "Liverpool", "H"],
     ["2019-08-14", "Istanbul", "N"],
@@ -117,4 +119,23 @@ test("Ten League Cup journeys, companions and six neutral finals retain their de
   }
   assert.deepEqual(reports.find(r => r.eventDate === "2005-08-26").players,
     ["dietmar-hamann","jamie-carragher","djibril-cisse","luis-garcia"]);
+});
+
+test("the Shield and Hamburg link to the specific honour and the UEFA essay spans seasons", () => {
+  const room = trophies();
+  for (const [shelf, season, slug, label, date] of [
+    ["charity-community-shield", "1966-67", "a-city-divided-a-shield-between-them", "Read the match", "1966-08-13"],
+    ["european-super-cup", "1977-78", "the-night-keegan-came-home", "Second leg", "1977-12-06"],
+  ]) {
+    const href = "/looking-back/match-revisited/" + slug;
+    const win = room.find(c => c.key === shelf).wins.find(w => w.id === season);
+    assert.equal(win.final.href, href);
+    assert.equal(win.final.label, label);
+    assert.equal(room.flatMap(c => c.wins).filter(w => w.final?.href === href).length, 1);
+    assert.equal(getResultArchive(now).cupReading[date].href, href);
+  }
+  const essay = liveGuides(now).filter(g => g.slug === "the-other-european-treble");
+  assert.equal(essay.length, 1);
+  assert.equal(essay[0].shelf, "uefa-cup");
+  assert.equal(essay[0].season, undefined);
 });

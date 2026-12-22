@@ -55,6 +55,7 @@ export function cupReport(row: (typeof cups)[number], matches: ReturnType<typeof
   const [m] = candidates;
   const sameCompetition = m.competition.startsWith(competition + " ") ||
     (competition === "UEFA Super Cup" && m.competition === competition) ||
+    (competition === "FA Charity Shield" && m.competition === "Charity Shield") ||
     (competition === "FA Community Shield" && m.competition === "Community Shield");
   if (m.opponent !== opponent || !sameCompetition ||
       m.scoreline.split(" ")[0] !== score) return;

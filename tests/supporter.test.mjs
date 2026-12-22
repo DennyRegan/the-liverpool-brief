@@ -23,11 +23,11 @@ import { ground } from "../lib/content/ground.ts";
 import { timeMachineIndex } from "../lib/content/time-machine.ts";
 test("Anfield chapters lead to a recorded year and distinct reports", () => {
   const { events, games: current } = ground();
-  const home = ["1922-04-17", "2025-04-27", "1933-02-11", "1906-04-21", "1956-10-20", "1956-11-03", "1961-10-14", "1971-04-14", "1982-12-11", "1993-05-08", "1997-04-06", "1992-09-16", "1995-01-18", "1996-12-17", "1983-01-03", "1973-04-10", "1973-09-22", "1976-03-27", "1978-04-08", "1979-02-03", "1985-11-26", "1986-11-26", "1966-04-19", "1971-03-10", "1973-11-06", "1989-09-12"];
-  assert.equal(current.length, 76);
-  assert.equal(new Set(current.map(g => g.href)).size, 76);
+  const home = ["1977-12-06", "1922-04-17", "2025-04-27", "1933-02-11", "1906-04-21", "1956-10-20", "1956-11-03", "1961-10-14", "1971-04-14", "1982-12-11", "1993-05-08", "1997-04-06", "1992-09-16", "1995-01-18", "1996-12-17", "1983-01-03", "1973-04-10", "1973-09-22", "1976-03-27", "1978-04-08", "1979-02-03", "1985-11-26", "1986-11-26", "1966-04-19", "1971-03-10", "1973-11-06", "1989-09-12"];
+  assert.equal(current.length, 77);
+  assert.equal(new Set(current.map(g => g.href)).size, 77);
   for (const date of home) assert.equal(current.filter(g => g.date === date).length, 1, date);
-  assert.ok(!current.some(g => g.date === "1980-10-18" || g.date === "1964-02-08"), "Goodison Park is not Anfield");
+  assert.ok(!current.some(g => g.date === "1966-08-13" || g.date === "1980-10-18" || g.date === "1964-02-08"), "Goodison Park is not Anfield");
   const allGames = current.filter(g => !home.includes(g.date));
   const trial = ["2018-01-14", "2018-12-02", "1964-02-29", "1976-04-28", "1981-01-31", "1988-04-04", "2016-05-05", "1979-05-08", "1987-10-17", "2018-12-11", "1974-01-05", "2023-12-03", "1962-01-13", "1982-05-15", "2008-04-08", "2009-04-21"];
   const additional = ["2019-10-30", "1960-04-16", "1967-11-07", "1975-09-30", "1963-09-28"];
