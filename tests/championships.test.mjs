@@ -34,7 +34,8 @@ test("Only the 20 top-flight winners have decisions, with separate final games",
 
 test("Championship links use eligible fixture accounts and published context", () => {
   const titles = championshipIndex(getResultArchive());
-  assert.equal([...titles.values()].filter(d => d.report).length, 9);
+  assert.equal([...titles.values()].filter(d => d.report).length, 10);
+  assert.match(titles.get("1922-23").report.href, /the-fourth-draw-won-liverpool-the-league$/);
   assert.equal([...titles.values()].filter(d => d.reading).length, 11);
   assert.equal([...titles.values()].filter(d => d.lastReport).length, 2);
   assert.equal(titles.get("1946-47").report, undefined);

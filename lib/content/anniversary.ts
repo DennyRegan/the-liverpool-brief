@@ -1,3 +1,5 @@
+import links from "../../content/looking-back/anniversary-links.json" with { type: "json" };
+import { getArticles } from "./articles.ts";
 import { gamePath } from "../league.ts";
 import { getArchiveFeatures } from "./archive.ts";
 import cards from "../../content/looking-back/anniversary-cards.json" with { type: "json" };
@@ -42,6 +44,26 @@ function editorialChoice(today: string, now: Date): Reading[] {
   return [];
 }
 
+// An anniversary can refer to one passage rather than the subject of the
+// whole piece. Use the published title and require the destination to be live.
+function datedReading(today: string, now: Date): Reading[] {
+  const link = links.find(item => item.eventDate.slice(5) === today.slice(5));
+  if (!link) return [];
+  const { eventDate: event, href, excerpt } = link;
+  if (href.startsWith(BIOGRAPHIES_PATH + "/")) {
+    const person = getLiveBiographies(now).find(p => BIOGRAPHIES_PATH + "/" + p.slug === href);
+    return person && excerpt ? [{ event, href, excerpt, title: person.title, label: "Biography" }] : [];
+  }
+  if (href.startsWith(SERIES_PATH + "/")) {
+    const part = getLiveSeriesPartItem(href, now);
+    return part && excerpt ? [{ event, href, excerpt, title: part.title, label: part.label }] : [];
+  }
+  const article = getArticles(process.cwd(), now).find(p => "/articles/" + p.slug === href);
+  return article?.matchType === "Report" && article.excerpt ? [{
+    event, href, excerpt: article.excerpt, title: article.title, label: "Match report",
+  }] : [];
+}
+
 // Input order is editorial priority. Do not feature two accounts of one match.
 export function selectAnniversary(today: string, candidates: Reading[]) {
   const day = today.slice(5);
@@ -81,13 +103,15 @@ export function dailyReading(now = new Date()) {
       href: MATCH_REVISITED_PATH + "/" + p.slug, label: "Match Revisited",
     })),
   ]);
-  if (articles.length) return articles;
+  // Keep full stories first. Retain the existing season or result as an alternative.
+  const dated = datedReading(today, now);
+  if (articles.length) return selectAnniversary(today, [...articles, ...dated]);
   const moments = selectAnniversary(today, getSeasonRecords().flatMap(s =>
     s.events.flatMap(e => e.date ? [{
       event: e.date, title: e.title, excerpt: e.detail,
       href: SEASONS_PATH + "/" + s.season + "#events", label: seasonLabel(s.season) + " season",
     }] : [])));
-  if (moments.length) return moments.slice(0, 1);
+  if (moments.length) return selectAnniversary(today, [...dated, moments[0]]);
 
   // The History and On This Day pages already have their own league results list.
   const games = getResultArchive(now).seasons.flatMap(s => s.games
@@ -100,5 +124,6 @@ export function dailyReading(now = new Date()) {
         excerpt: s.division + " · " + seasonLabel(s.id),
       };
     }));
-  return selectAnniversary(today, games.reverse()).slice(0, 1);
+  const result = selectAnniversary(today, games.reverse()).slice(0, 1);
+  return selectAnniversary(today, [...dated, ...result]);
 }

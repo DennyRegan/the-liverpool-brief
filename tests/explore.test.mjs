@@ -237,3 +237,17 @@ test("The competition shelves account for every published report once, with sepa
   assert.ok(groups["Test Match"].some(r=>r.date==="1894-04-28"));
   assert.equal(Object.values(trophyReading(new Date("2020-01-01"))).flat().length,0);
 });
+
+test("the four historical reports have one correct venue and city each", () => {
+  const rows = matches().rows;
+  const cities = places();
+  for (const [date, city, venue] of [
+    ["1914-04-25", "London", "N"],
+    ["1923-04-21", "Liverpool", "H"],
+    ["1930-12-06", "Sunderland", "A"],
+    ["2014-11-04", "Madrid", "A"],
+  ]) {
+    assert.deepEqual(rows.filter(g => g.date === date).map(g => g.venue), [venue]);
+    assert.deepEqual(cities.filter(c => c.games.some(g => g.date === date)).map(c => c.name), [city]);
+  }
+});

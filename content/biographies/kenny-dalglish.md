@@ -7,7 +7,7 @@ decade: "1980s"
 role: "Forward"
 excerpt: "Kenny Dalglish replaced Kevin Keegan in 1977, scored the winner in the 1978 European Cup final and, as player-manager, won the 1986 Double with a goal at Chelsea."
 ---
-Bob Paisley bought Kenny Dalglish in August 1977, when Liverpool were already European champions and Kevin Keegan had left for Hamburg. Liverpool needed a forward who could replace Keegan without disturbing a winning side. Dalglish scored 31 goals in all competitions in his first season, and the most important was the winner in the European Cup final nine months after he signed. He left in 1990 with 172 goals in 515 appearances in all competitions, according to Liverpool's records.
+Bob Paisley bought Kenny Dalglish in August 1977, when Liverpool were already European champions and Kevin Keegan had left for Hamburg. Liverpool needed a forward who could replace Keegan without disturbing a winning side. Dalglish scored 31 goals in all competitions in his first season, and the most important was the winner in the European Cup final nine months after he signed. He scored 172 goals in 515 appearances for Liverpool in all competitions.
 
 ## From Glasgow to Anfield
 
@@ -35,6 +35,6 @@ Liverpool won the league and League Cup in both 1982 and 1983. In the latter sea
 
 Under Joe Fagan, Dalglish won another league title, League Cup and European Cup in 1984. He became player-manager in 1985, and his most important goal in that role came on the field. At Chelsea on 3 May 1986, in the 23rd minute, he chested down Jim Beglin's flick and volleyed past Tony Godden. The 1–0 win secured the championship. A week later he played in the FA Cup final victory over Everton, completing Liverpool's first Double.
 
-His appearances became less frequent as management took precedence. His final Liverpool game was against Derby County at Anfield on 1 May 1990, when he came on as a substitute in a 1–0 win. He was 39.
+His appearances became less frequent as management took precedence. He was 39 when he made his last appearance for Liverpool, coming on as a substitute in a 1–0 win over Derby County at Anfield on 1 May 1990. He stayed on as manager until he resigned in February 1991.
 
 Dalglish arrived in 1977 to replace Keegan and made his last appearance 13 years later. In between came three European Cups as a player and the 1986 Double as player-manager.

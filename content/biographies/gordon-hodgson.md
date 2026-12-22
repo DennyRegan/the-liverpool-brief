@@ -36,7 +36,7 @@ Set those summers alongside the football seasons. In 1928–29 he scored thirty 
 
 In the autumn of that record season Hodgson also won the first of his three England caps. His parents were English and he had already represented South Africa. In a year in which Lancashire, Liverpool and England all had a use for him, Liverpool had an extraordinary capacity for giving away goals.
 
-Liverpool beat Sheffield United 6–1 on the last Saturday in November. A week later they scored five at Sunderland and lost. Fred Hopkin had to go off with a broken collarbone and came back for the second half with an arm strapped to his side. Several others were hurt. Hodgson’s goal made it 4–3 to Sunderland. There were still another four goals to come.
+Liverpool beat Sheffield United 6–1 on the last Saturday in November. A week later they scored five at Sunderland and lost. Fred Hopkin had to go off with a broken collarbone and came back for the second half with an arm strapped to his side. Several others were hurt. Hodgson’s goal made it 4–2 to Sunderland. There were still another five goals to come.
 
 The next time Liverpool scored five away from home in the League, at Hillsborough on 14 February, they needed every bit of the cushion Hodgson kept trying to give them. Dave Wright put Liverpool ahead and Jack Ball equalised. Hodgson restored the lead before the interval. Two minutes into the second half Ball levelled again.
 

@@ -67,3 +67,44 @@ test("The 1901 title and 1965 derby remain first alongside later matches", () =>
     assert.equal(new Set(readings.map(r => r.href)).size, 2);
   }
 });
+import links from "../content/looking-back/anniversary-links.json" with { type: "json" };
+import { readFileSync } from "node:fs";
+
+test("Dated links use distinct live destinations and extracts from the linked text", () => {
+  assert.equal(new Set(links.map(l => l.eventDate.slice(5))).size, links.length);
+  assert.equal(new Set(links.map(l => l.eventDate)).size, links.length);
+  for (const { eventDate, href, excerpt } of links) {
+    const date = "2027-" + eventDate.slice(5);
+    const start = Date.parse(date + "T12:00:00Z");
+    const readings = dailyReading(new Date(start));
+    const entry = readings.find(r => r.href === href);
+    assert.equal(entry?.event, eventDate, date);
+    assert.ok(entry.excerpt);
+    const file = href.replace("/looking-back/", "content/").replace("/articles/", "content/articles/liverpool/");
+    assert.ok(readFileSync(file + ".md", "utf8").includes(entry.excerpt), href);
+    if (excerpt) assert.equal(entry.excerpt, excerpt);
+    assert.equal(new Set(readings.map(r => r.event)).size, readings.length);
+    assert.equal(new Set(readings.map(r => r.href)).size, readings.length);
+  }
+});
+
+test("Summer readings preserve full stories, reserved dates and publication gates", () => {
+  for (const date of ["04-15", "04-26", "05-29", "07-03"])
+    assert.deepEqual(day("2027-" + date + "T12:00:00Z"), []);
+  assert.equal(day("2027-05-22")[0].href, "/looking-back/2022-05-22-wolves");
+  assert.equal(day("2027-05-20")[0].href, "/looking-back/biographies/roberto-firmino");
+  assert.equal(day("2027-05-23")[0].href, "/looking-back/biographies/tommy-smith");
+  assert.equal(day("2027-09-04")[0].href, "/articles/2026-09-04-ipswich-town-report");
+  assert.ok(!day("2026-09-04").some(r => r.href.endsWith("ipswich-town-report")));
+});
+
+test("the Brighton story opens on the London Monday and leads only on its anniversary", async () => {
+  const { getVisibleLookingBack } = await import("../lib/content/looking-back.ts");
+  const slug = "2019-11-30-brighton";
+  const visible = instant => getVisibleLookingBack(new Date(instant), { VERCEL_ENV: "production" })
+    .some(p => p.slug === slug);
+  assert.equal(visible("2027-11-28T23:59:59Z"), false);
+  assert.equal(visible("2027-11-29T00:00:00Z"), true);
+  assert.equal(day("2027-11-30")[0].href, "/looking-back/" + slug);
+  assert.ok(!day("2027-11-29").some(r => r.href.endsWith(slug)));
+});
