@@ -271,8 +271,9 @@ export function Room({
       .map((g) => (
         <Link key={g.href} className="guide-link" href={g.href}>
           <small>
-            {shelf === "heritage" ? g.season?.replace("-", "–") : "Trophy Room"}{" "}
-            · Read the story
+            {shelf === "league-cup"
+              ? g.season && g.href.endsWith("/" + g.season + "-league-cup") ? "Campaign guide" : "Feature"
+              : shelf === "heritage" ? g.season?.replace("-", "–") + " · Read the story" : "Trophy Room · Read the story"}
           </small>
           {g.title}&nbsp;→
         </Link>
@@ -291,11 +292,7 @@ export function Room({
     .sort((a, b) => a.win.id.localeCompare(b.win.id));
   return (
     <>
-      <p className="study-note">
-        AI-generated illustrations interpret the trophies. Historical shapes and
-        details may differ.
-      </p>
-      <div className="room-entrance" id="cabinet">
+      <figure className="room-entrance" id="cabinet" tabIndex={-1}>
         <Image
           src="/trophies/cabinet.webp"
           sizes="(max-width:1200px) 92vw, 1080px"
@@ -304,15 +301,19 @@ export function Room({
           alt=""
         />
         <a href={"#" + europeKey}>Explore the European Cup&nbsp;→</a>
-      </div>
+        <figcaption className="study-note">
+          AI-generated illustrations interpret the trophies. Historical shapes and details may differ.
+        </figcaption>
+      </figure>
       <Shelves cups={cups} />
       <div id="heritage" className="heritage-reading" tabIndex={-1}>
         {guideLinks("heritage")}
       </div>
-      <nav className="trophy-index" aria-label="All competitions">
+      <nav className="trophy-index" id="competitions" aria-labelledby="competition-heading" tabIndex={-1}>
+        <h2 id="competition-heading">Competitions</h2>
         {cups.map((c) => (
           <a key={c.key} href={"#" + c.key}>
-            {c.label} · {c.wins.length}
+            <span>{c.label}</span> <strong>{c.wins.length}</strong>
           </a>
         ))}
       </nav>
@@ -344,6 +345,7 @@ export function Room({
               <h2>
                 {c.label} · {c.wins.length}
               </h2>
+              <a className="cup-index-back" href="#competitions">↑ Competitions</a>
               {c.label.includes("Shield") && <p>Shared Shields count once.</p>}
               {european && (
                 <p>
@@ -356,7 +358,7 @@ export function Room({
               )}
               {c.key === "league-cup" && leagueSeries && (
                 <a className="guide-link" href={leagueSeries.href}>
-                  <small>Documentary · The four successive wins in {leagueSeries.total} parts</small>
+                  <small>Four-part series</small>
                   {leagueSeries.title}&nbsp;→
                 </a>
               )}
@@ -378,7 +380,7 @@ export function Room({
                   <div key={w.id} hidden={!!decade && period !== decade}>
                     {(!i ||
                       c.wins[i - 1].id.slice(0, 3) !== w.id.slice(0, 3)) && (
-                      <div id={c.key + "/" + period} tabIndex={-1}>
+                      <div className="cup-period" id={c.key + "/" + period} tabIndex={-1}>
                         <a className="range-back" href={"#" + c.key}>
                           ↑ {c.label} · All years
                         </a>
@@ -400,6 +402,9 @@ export function Room({
                       </div>
                       <div>
                         <h3>{w.detail}</h3>
+                        {c.key === "league-titles" && (!i || c.wins[i - 1].detail !== w.detail) && (
+                          <a className="era-return" href="#league-titles">↑ All league titles</a>
+                        )}
                         {w.decision && <Championship decision={w.decision} />}
                         {guideLinks(c.key, w.id)}
                         {w.final && (

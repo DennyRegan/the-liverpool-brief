@@ -93,6 +93,9 @@ export default async function Explore({ params }: Props) {
           </Link>
           <h1>{title}</h1>
           <p>{sub}</p>
+          {tool === "trophies" && (
+            <a className="choose-cup" href="#competitions">Choose a competition&nbsp;↓</a>
+          )}
           {tool === "trophies" && <TypeSize article={false} offline={false} />}
         </header>
         <Feature tool={tool} />

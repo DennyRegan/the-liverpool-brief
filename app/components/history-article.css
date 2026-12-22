@@ -174,3 +174,9 @@ body .ha-page .ha-head {border-bottom:3px double var(--foreground)}
 .ha-route-table :is(td,th){border-bottom:1px solid var(--line);padding:.65em .55em;vertical-align:top;min-width:7em}
 .ha-route-table th{background:var(--panel);color:var(--foreground)}
 .ha-route-table :is(td,th):last-child{white-space:nowrap;min-width:4em}
+
+/* Keep the short contents link together and let reading controls wrap below it. */
+.ha-backline > p:has(a[href="/looking-back/series/four-in-a-row"]) {
+  flex: 0 0 auto;
+  margin-block: 0;
+}
