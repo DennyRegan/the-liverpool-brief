@@ -73,7 +73,7 @@ import { readFileSync } from "node:fs";
 test("Dated links use distinct live destinations and extracts from the linked text", () => {
   assert.equal(new Set(links.map(l => l.eventDate.slice(5))).size, links.length);
   assert.equal(new Set(links.map(l => l.eventDate)).size, links.length);
-  for (const { eventDate, href, excerpt } of links) {
+  for (const { eventDate, href, excerpt, context, hook } of links) {
     const date = "2027-" + eventDate.slice(5);
     const start = Date.parse(date + "T12:00:00Z");
     const readings = dailyReading(new Date(start));
@@ -81,8 +81,9 @@ test("Dated links use distinct live destinations and extracts from the linked te
     assert.equal(entry?.event, eventDate, date);
     assert.ok(entry.excerpt);
     const file = href.replace("/looking-back/", "content/").replace("/articles/", "content/articles/liverpool/");
-    assert.ok(readFileSync(file + ".md", "utf8").includes(entry.excerpt), href);
-    if (excerpt) assert.equal(entry.excerpt, excerpt);
+    assert.ok(readFileSync(file + ".md", "utf8").includes(excerpt ?? entry.excerpt), href);
+    if (excerpt) assert.equal(entry.excerpt, hook ?? excerpt);
+    if (context) assert.ok(entry.title.startsWith(context + " · "));
     assert.equal(new Set(readings.map(r => r.event)).size, readings.length);
     assert.equal(new Set(readings.map(r => r.href)).size, readings.length);
   }
@@ -107,4 +108,11 @@ test("the Brighton story opens on the London Monday and leads only on its annive
   assert.equal(visible("2027-11-29T00:00:00Z"), true);
   assert.equal(day("2027-11-30")[0].href, "/looking-back/" + slug);
   assert.ok(!day("2027-11-29").some(r => r.href.endsWith(slug)));
+});
+
+test("the transfer anniversary distinguishes the subsequent derby and the unrelated July hold remains closed", () => {
+  const [item] = day("2027-07-09");
+  assert.equal(item.event, "2003-07-09");
+  assert.match(item.excerpt, /25 March 2006/);
+  assert.equal(day("2027-07-27")[0].href, "/looking-back/biographies/dejan-lovren");
 });

@@ -69,8 +69,8 @@ export function biographyLabel(b: { slug: string; title: string }, names: Record
     b.title.startsWith(name + " ") ||
     b.title.endsWith(" " + name) ||
     b.title.endsWith(" " + name + "?") ||
-    // This headline also names Fowler. Use the verified subject of the portrait.
-    (b.slug === "stan-collymore" && b.title.includes(" " + name + " "))
+    // Use the verified subject when its full name is inside the headline.
+    (["stan-collymore", "geoff-twentyman", "jimmy-melia"].includes(b.slug) && b.title.includes(" " + name + " "))
   )) return name;
   return b.title.split(":")[0];
 }

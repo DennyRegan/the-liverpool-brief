@@ -49,14 +49,20 @@ function editorialChoice(today: string, now: Date): Reading[] {
 function datedReading(today: string, now: Date): Reading[] {
   const link = links.find(item => item.eventDate.slice(5) === today.slice(5));
   if (!link) return [];
-  const { eventDate: event, href, excerpt } = link;
+  const { eventDate: event, href, context } = link;
+  const excerpt = link.hook ?? link.excerpt;
+  const title = (name: string) => context ? context + " · " + name : name;
+  if (href.startsWith(MATCH_REVISITED_PATH + "/")) {
+    const match = getLiveMatchRevisited(now).find(p => MATCH_REVISITED_PATH + "/" + p.slug === href);
+    return match && link.hook ? [{ event, href, excerpt: link.hook, title: match.headline ?? match.title, label: "Match Revisited" }] : [];
+  }
   if (href.startsWith(BIOGRAPHIES_PATH + "/")) {
     const person = getLiveBiographies(now).find(p => BIOGRAPHIES_PATH + "/" + p.slug === href);
-    return person && excerpt ? [{ event, href, excerpt, title: person.title, label: "Biography" }] : [];
+    return person && excerpt ? [{ event, href, excerpt, title: title(person.title), label: "Biography" }] : [];
   }
   if (href.startsWith(SERIES_PATH + "/")) {
     const part = getLiveSeriesPartItem(href, now);
-    return part && excerpt ? [{ event, href, excerpt, title: part.title, label: part.label }] : [];
+    return part && excerpt ? [{ event, href, excerpt, title: title(part.title), label: part.label }] : [];
   }
   const article = getArticles(process.cwd(), now).find(p => "/articles/" + p.slug === href);
   return article?.matchType === "Report" && article.excerpt ? [{
