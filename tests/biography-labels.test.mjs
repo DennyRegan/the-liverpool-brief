@@ -56,3 +56,13 @@ test("Early portraits and Colin Irwin have distinct directory names without rewr
   assert.equal(getLiveBiographies(now).find(b => b.slug === "donald-mckinlay").title, "Donald MacKinlay gives up the captaincy for a day");
   assert.equal(biographyLabel({slug:"colin-irwin", title:"Another name"}, {}), "Another name");
 });
+
+test("Hughes, Lucas and Bromilow keep distinct headlines and verified directory labels", () => {
+  const now = new Date("2026-12-22T12:00:00Z");
+  const labels = biographyNames(now), directory = directoryNames().names;
+  for (const [slug, name] of [["laurie-hughes", "Laurie Hughes"], ["lucas-leiva", "Lucas Leiva"], ["tom-bromilow", "Tom Bromilow"]]) {
+    assert.equal(labels.get(slug), name);
+    assert.equal(directory.get(slug), name);
+    assert.notEqual(getLiveBiographies(now).find(b => b.slug === slug).title, name);
+  }
+});

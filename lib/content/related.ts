@@ -91,6 +91,14 @@ export function coversSeason(piece: ConnectedPiece, id: string) {
   return piece.history && (piece.season === id || !!piece.chapterSeasons?.includes(id));
 }
 
+/** Early records require a player connection for general reading. A fixture
+ * date, a campaign guide or a chapter's explicit season already supplies one. */
+export function seasonReading(piece: ConnectedPiece, id: string, earlySubjects?: ReadonlySet<string>) {
+  if (!coversSeason(piece, id)) return false;
+  return !earlySubjects || piece.kind === "Trophy Room" || piece.kind === "Match Revisited" ||
+    (!!piece.series && piece.season === id) || piece.players.some(player => earlySubjects.has(player));
+}
+
 const shared = (a: readonly string[], b: readonly string[]) => a.filter(x => b.includes(x));
 
 /** Scores one candidate against the current piece; undefined when they share nothing. */

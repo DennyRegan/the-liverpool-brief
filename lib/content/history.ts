@@ -59,6 +59,7 @@ export function biographyLabel(b: { slug: string; title: string }, names: Record
   if (b.slug === "donald-mckinlay" && name === "Donald McKinlay" && b.title.startsWith("Donald MacKinlay ")) return name;
   if (b.slug === "sam-hardy" && name === "Sam Hardy" && b.title === "The first game Sam Hardy remembered") return name;
   if (b.slug === "colin-irwin" && !name && b.title.startsWith("Colin Irwin ")) return "Colin Irwin";
+  if (b.slug === "tom-bromilow" && name && b.title === `The next pass was ${name}’s`) return name;
   // A portrait can precede a season entry. Keep the exact printed name only
   // when its possessive prefix matches the supplied biography slug.
   const possessive = b.title.match(/^([^:]+)’s /)?.[1];
@@ -70,7 +71,7 @@ export function biographyLabel(b: { slug: string; title: string }, names: Record
     b.title.endsWith(" " + name) ||
     b.title.endsWith(" " + name + "?") ||
     // Use the verified subject when its full name is inside the headline.
-    (["stan-collymore", "geoff-twentyman", "jimmy-melia"].includes(b.slug) && b.title.includes(" " + name + " "))
+    (["stan-collymore", "geoff-twentyman", "jimmy-melia", "laurie-hughes", "lucas-leiva"].includes(b.slug) && b.title.includes(" " + name + " "))
   )) return name;
   return b.title.split(":")[0];
 }

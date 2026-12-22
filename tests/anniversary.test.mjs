@@ -59,12 +59,12 @@ test("New European reports retain existing anniversary leads and return once", (
 
 test("The 1901 title and 1965 derby remain first alongside later matches", () => {
   for (const [date, events] of [
-    ["2027-04-29", ["1901-04-29", "1950-04-29"]],
+    ["2027-04-29", ["1901-04-29", "1899-04-29", "1950-04-29"]],
     ["2027-09-25", ["1965-09-25", "2021-09-25"]],
   ]) {
     const readings = day(date);
     assert.deepEqual(readings.map(r => r.event), events);
-    assert.equal(new Set(readings.map(r => r.href)).size, 2);
+    assert.equal(new Set(readings.map(r => r.href)).size, events.length);
   }
 });
 import links from "../content/looking-back/anniversary-links.json" with { type: "json" };

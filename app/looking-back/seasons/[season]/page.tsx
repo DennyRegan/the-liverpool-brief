@@ -9,7 +9,7 @@ import { MuseumEntrance } from "@/app/components/MuseumInvitation";
 import { directoryPlayerIds } from "@/lib/content/directory";
 import {LeagueRun} from "@/app/components/LeagueRun";
 import { BIOGRAPHIES_PATH, getLiveBiographies } from "@/lib/content/history";
-import { coversSeason, getConnectedPieces } from "@/lib/content/related";
+import { getConnectedPieces, seasonReading } from "@/lib/content/related";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -79,7 +79,7 @@ export default async function SeasonPage({ params }: Params) {
   };
   const subjects = new Set([...season.keyPlayerIds, ...season.topScorers.map(p => p.personId)]);
   const reading = [
-    ...getConnectedPieces().filter(p => coversSeason(p, slug) && (!extended || p.kind === "Trophy Room" || p.players.some(id => subjects.has(id)))),
+    ...getConnectedPieces().filter(p => seasonReading(p, slug, extended ? subjects : undefined)),
     ...getLiveBiographies().filter(b => season.managerIds.includes(b.slug) || (extended && subjects.has(b.slug)))
       .map(b => ({ href: BIOGRAPHIES_PATH + "/" + b.slug, title: b.title, kind: season.managerIds.includes(b.slug) ? "Manager biography" : "Player biography" })),
   ];

@@ -251,3 +251,34 @@ test("the four historical reports have one correct venue and city each", () => {
     assert.deepEqual(cities.filter(c => c.games.some(g => g.date === date)).map(c => c.name), [city]);
   }
 });
+
+test("Four early reports match the existing results, including the recorded Woolwich name", () => {
+  const { reports } = getResultArchive();
+  const rows = matches().rows, cities = places();
+  for (const [date, city, venue] of [
+    ["1893-10-28", "London", "A"],
+    ["1909-12-04", "Liverpool", "H"],
+    ["1928-02-25", "Liverpool", "H"],
+    ["1954-12-11", "Birmingham", "A"],
+  ]) {
+    assert.equal(reports[date]?.kind, "Match Revisited", date);
+    if (date === "1893-10-28") assert.equal(reports[date].href, "/looking-back/match-revisited/five-goals-with-the-wind-at-woolwich");
+    assert.deepEqual(rows.filter(g => g.date === date).map(g => g.venue), [venue]);
+    assert.deepEqual(cities.filter(c => c.games.some(g => g.date === date)).map(c => c.name), [city]);
+  }
+});
+
+test("Four early league results retain their correct opponent, ground and report", () => {
+  const { reports } = getResultArchive();
+  const rows = matches().rows, cities = places();
+  for (const [date, city, venue, opponent] of [
+    ["1893-09-02", "Middlesbrough", "A", "Middlesbrough Ironopolis"],
+    ["1899-04-29", "Birmingham", "A", "Aston Villa"],
+    ["1908-03-25", "Liverpool", "H", "Manchester United"],
+    ["1954-04-17", "Liverpool", "H", "Cardiff City"],
+  ]) {
+    assert.equal(reports[date]?.kind, "Match Revisited", date);
+    assert.deepEqual(rows.filter(g => g.date === date).map(g => [g.club, g.venue]), [[opponent, venue]]);
+    assert.deepEqual(cities.filter(c => c.games.some(g => g.date === date)).map(c => c.name), [city]);
+  }
+});

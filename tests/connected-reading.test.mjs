@@ -80,3 +80,17 @@ test('chronological reading links reserve their destinations before the related 
     assert.ok(suggestions.every(item => item.href !== href));
   }
 });
+
+test('early seasons retain dated match reports and exact chapters without requiring a shared player', () => {
+  const subjects = new Set(['jack-cox']);
+  const report = piece({ kind: 'Match Revisited', season: '1922-23' });
+  const chapter = piece({ series: 'george-kays-liverpool-the-1946-47-championship', season: '1946-47' });
+  assert.ok(related.seasonReading(report, '1922-23', subjects));
+  assert.ok(related.seasonReading(chapter, '1946-47', subjects));
+  assert.ok(!related.seasonReading(report, '1921-22', subjects));
+  assert.ok(!related.seasonReading({ ...report, history: false }, '1922-23', subjects));
+  const feature = piece({ season: '1900-01' });
+  assert.ok(!related.seasonReading(feature, '1900-01', subjects));
+  assert.ok(related.seasonReading({ ...feature, players: ['jack-cox'] }, '1900-01', subjects));
+  assert.ok(related.seasonReading(feature, '1900-01'));
+});

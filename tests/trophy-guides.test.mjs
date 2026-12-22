@@ -21,9 +21,9 @@ test("Trophy readings and match accounts share one address each across discovery
   assert.equal(liveGuides(before).length, 0);
   assert.equal(getLiveMatchRevisited(before).length, 160);
   assert.equal(getLiveMatchRevisited(now).filter(m=>!m.aiAssisted).length,172);
-  assert.equal(getLiveMatchRevisited(now).length,191);
+  assert.equal(getLiveMatchRevisited(now).length,199);
   assert.equal(guides.length, 37);
-  assert.equal(reports.length, 19);
+  assert.equal(reports.length, 27);
   const rows = getLibrary(now),
     docs = research(now),
     paths = new Set(getPublicSitemap().map((x) => new URL(x.url).pathname));
@@ -34,7 +34,7 @@ test("Trophy readings and match accounts share one address each across discovery
       href: "/looking-back/match-revisited/" + m.slug,
     })),
   ];
-  assert.equal(new Set(list.map((a) => a.href)).size, 56);
+  assert.equal(new Set(list.map((a) => a.href)).size, 64);
   for (const a of list) {
     assert.ok(paths.has(a.href), a.href);
     assert.equal(new URL(socialMetadata(a.title, a.title, a.href).openGraph.images[0].url).pathname,a.href+"/opengraph-image");

@@ -12,7 +12,7 @@ const games = z.record(SeasonIdSchema, z.array(row).min(1)).parse(data);
 type Report = ReturnType<typeof getLiveMatchRevisited>[number];
 
 export function matchesLeagueGame(game: Game, division: string, report: Report) {
-  return game[0] === report.eventDate && game[1] === report.opponent &&
+  return game[0] === report.eventDate && (game[1] === report.opponent || (game[5] !== "" && game[5] === report.opponent)) &&
     division === report.competition && game[3] + "–" + game[4] === report.scoreline;
 }
 

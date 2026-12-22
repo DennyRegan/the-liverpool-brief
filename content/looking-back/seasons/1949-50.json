@@ -50,12 +50,14 @@
     "in": [
       {
         "personId": "jack-haigh",
-        "club": "Gainsborough Town",
+        "club": "Gainsborough Trinity",
         "deal": "free",
         "sourceIds": [
-          "transfers"
+          "transfers",
+          "echo-staff",
+          "haigh-profile"
         ],
-        "note": "28 Oct 1949."
+        "note": "October 1949."
       },
       {
         "personId": "sam-shields",
@@ -336,6 +338,20 @@
       "url": "https://www.lfchistory.net/games/3045",
       "confidence": "high",
       "claims": "Liverpool lost their last league match 3–2."
+    },
+    {
+      "id": "echo-staff",
+      "label": "Liverpool Echo · 18 August 1951 · staff list via Play Up, Liverpool",
+      "url": "https://playupliverpool.com/1951/08/18/liverpool-f-c-staff-list-for-1951-52/",
+      "claims": "Previous clubs and listed dates of professional terms. Distinct from registration or announcement.",
+      "confidence": "medium"
+    },
+    {
+      "id": "haigh-profile",
+      "label": "LFChistory · Jack Haigh",
+      "url": "https://www.lfchistory.net/players/896",
+      "claims": "Names Gainsborough Trinity and confirms October 1949.",
+      "confidence": "medium"
     }
   ],
   "researchNotes": []

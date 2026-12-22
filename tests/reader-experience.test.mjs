@@ -122,3 +122,31 @@ test("The 1901 title Moment needs the cited West Bromwich fixture and one eligib
     assert.equal(link(items), undefined);
   assert.equal(link([report], { ...season, sources: [] }), undefined);
 });
+
+test("Three additional early Moments lead to their dated reports only once eligible", () => {
+  const current = getLiveMatchRevisited(new Date("2026-12-22T12:00:00Z"));
+  for (const [season, date] of [["1909-10", "1909-12-04"], ["1927-28", "1928-02-25"], ["1954-55", "1954-12-11"]]) {
+    const record = getSeason(season);
+    const match = current.find(r => r.eventDate === date);
+    const event = record.events.find(e => e.date === date);
+    assert.equal(momentReports(record, names, current).get(event.id)?.href, MATCH_REVISITED_PATH + "/" + match.slug);
+    assert.equal(momentReports(record, names, reports).has(event.id), false);
+    assert.equal(momentReports(record, names, [match, match]).has(event.id), false);
+  }
+});
+
+test("Villa and Cardiff use the correct Moment, with the Cardiff relegation report tied to the cited home defeat", () => {
+  const current = getLiveMatchRevisited(new Date("2026-12-22T12:00:00Z"));
+  for (const [season, date, slug] of [
+    ["1898-99", "1899-04-29", "the-championship-on-a-pedestal-at-villa-park"],
+    ["1953-54", "1954-04-17", "the-two-saves-alf-sherwood-made-from-billy-liddell"],
+  ]) {
+    const record = getSeason(season);
+    const event = record.events.find(e => e.date === date);
+    assert.equal(momentReports(record, names, current).get(event.id)?.href, MATCH_REVISITED_PATH + "/" + slug);
+    assert.equal(momentReports(record, names, reports).has(event.id), false);
+  }
+  const record = getSeason("1953-54");
+  const event = record.events.find(e => e.date === "1954-04-17");
+  assert.equal(momentReports({ ...record, events: [{ ...event, sourceIds: [] }] }, names, current).size, 0);
+});
