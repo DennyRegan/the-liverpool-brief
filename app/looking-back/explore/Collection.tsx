@@ -416,7 +416,7 @@ export function Room({
                           <a href={w.leg.href}>First leg · {w.leg.title} →</a>
                         )}
                         {w.chapter && (
-                          <div>
+                          <div className="honour-chapter">
                             <a href={w.chapter.href}>Series · {w.chapter.title} →</a>
                           </div>
                         )}
