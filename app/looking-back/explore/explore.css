@@ -589,7 +589,7 @@
   margin-block: 18px 8px;
   overflow-wrap: anywhere;
 }
-.championship h4 {
+.fieldbook .cup-win .championship h3 {
   color: var(--accent);
   font: 700 1rem/1.4 var(--book);
   font-variant-caps: small-caps;

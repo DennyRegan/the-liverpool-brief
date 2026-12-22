@@ -212,7 +212,7 @@ function Championship({ decision }: { decision: Decision }) {
   const { date, result, elsewhere, remaining, last, report, lastReport, reading } = decision;
   return (
     <div className="championship">
-      <h4>How the title was won</h4>
+      <h3>How the title was won</h3>
       <p>
         <time dateTime={date}>{dateName(date)}</time>
         <strong>{result ?? elsewhere?.[0]}</strong>
