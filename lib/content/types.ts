@@ -85,6 +85,8 @@ export const LookingBackSchema = z.object({
     eventDate: z.iso.date(),
     dateline: z.string().trim().min(1),
     scoreline: z.string().trim().min(1).optional(),
+    // Only an explicitly approved companion Short; construct the embed URL on the site.
+    youtubeShortId: z.string().regex(/^[A-Za-z0-9_-]{11}$/).optional(),
     // Connection tags; the season comes from eventDate automatically.
     players: PlayersSchema,
     opponents: OpponentsSchema,

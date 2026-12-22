@@ -18,6 +18,15 @@ test('a complete keepsake parses; the scoreline is optional', () => {
   assert.equal(LookingBackSchema.parse(noScore).scoreline, undefined);
 });
 
+test('companion Shorts accept only a YouTube video ID and retain existing article visibility', () => {
+  assert.equal(LookingBackSchema.parse(valid).youtubeShortId, undefined);
+  assert.equal(LookingBackSchema.parse({ ...valid, youtubeShortId: 'Qlnc8q_gWA4' }).youtubeShortId, 'Qlnc8q_gWA4');
+  for (const invalid of ['https://example.com/video', 'abc', 'Qlnc8q/gWA4']) {
+    assert.throws(() => LookingBackSchema.parse({ ...valid, youtubeShortId: invalid }));
+  }
+  assert.equal(getLookingBack().find(p => p.slug === '1962-12-22-blackburn').youtubeShortId, 'Qlnc8q_gWA4');
+});
+
 test('the schema rejects missing fields, bad dates, extra fields and multi-sentence excerpts', () => {
   for (const field of ['title', 'slug', 'date', 'eventDate', 'dateline', 'excerpt']) {
     const rest = { ...valid }; delete rest[field];

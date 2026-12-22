@@ -97,6 +97,12 @@
 
 .ha-extras { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; }
 .ha-extras .player-tags { margin: 0; }
+/* Companion Shorts are optional and keep the original portrait framing. */
+.ha-short { flex: 0 0 100%; margin: 0; padding-block: 1rem; border-block: 1px solid var(--ha-rule); text-align: center; }
+.ha-short figcaption { margin-bottom: 1rem; font: 1rem/1.5 var(--lb-body); }
+.ha-short a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: .2em; }
+.ha-short iframe { display: block; width: min(100%, 320px); height: auto; aspect-ratio: 9 / 16; margin-inline: auto; border: 0; background: #161616; }
+
 
 /* Bottom: a hairline, then previous/next and section links. */
 .ha-foot { border-top: 1px solid var(--ha-rule); margin-top: 32px; padding-top: 8px; }

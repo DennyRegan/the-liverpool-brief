@@ -5,6 +5,7 @@ title: "The Saturday Roger Hunt drew a blank"
 eventDate: "1962-12-22"
 dateline: "Anfield · Saturday 22 December 1962 · First Division"
 scoreline: "Liverpool 3 Blackburn Rovers 1"
+youtubeShortId: "Qlnc8q_gWA4"
 excerpt: "Roger Hunt had scored in every game of Liverpool’s winning run until Blackburn came to Anfield and Ronnie Moran made sure of a seventh win."
 ---
 

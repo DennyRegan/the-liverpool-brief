@@ -50,6 +50,19 @@ export default async function LookingBackPiecePage({ params }: { params: Promise
       previous={previous}
       next={next}
       links={[...seasonLinks(seasonOf(piece.eventDate)), { href: ON_THIS_DAY_PREVIOUS_PATH, label: "Previous weeks" }]}
+      extras={piece.youtubeShortId && <figure className="ha-short">
+        <figcaption>Watch the Short · <a href={`https://www.youtube.com/shorts/${piece.youtubeShortId}`}>Open on YouTube</a></figcaption>
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${piece.youtubeShortId}?playsinline=1`}
+          title={`Video: ${piece.title}`}
+          width={320}
+          height={568}
+          loading="lazy"
+          allow="encrypted-media; picture-in-picture; fullscreen"
+          allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
+      </figure>}
       related={getRelatedPieces(`${LOOKING_BACK_PATH}/${piece.slug}`, { exclude: [previous?.href, next?.href] })}
     >
       <p className="lb-actions">
