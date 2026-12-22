@@ -1,3 +1,4 @@
+import { leagueCupSeries, leagueCupShelf } from "@/lib/content/league-cup-series";
 import { ChapterGuide } from "@/app/components/SeriesReader";
 import { seriesGuide } from "@/lib/content/series-guide";
 import type { Metadata } from "next";
@@ -56,6 +57,7 @@ export default async function SeriesPage({
         <HistoryHeader
           plate="kop"
           title={series.title}
+          dateline={series.slug === leagueCupSeries ? "By The Liverpool Brief" : undefined}
           standfirst={`A series in ${series.totalParts} parts.`}
           count={
             published.length === series.totalParts
@@ -63,6 +65,9 @@ export default async function SeriesPage({
               : `${published.length} published so far.`
           }
         />
+        {series.slug === leagueCupSeries && (
+          <a className="back-link" href={leagueCupShelf}>‹ Trophy Room · League Cup</a>
+        )}
         <ChapterGuide
           guide={seriesGuide(series)}
           excerpts={published.map((p) => p.excerpt)}

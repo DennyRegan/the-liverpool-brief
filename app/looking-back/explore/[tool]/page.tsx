@@ -1,3 +1,4 @@
+import { leagueCupFeature } from "@/lib/content/league-cup-series";
 import {guideIndex} from "@/lib/content/trophy-guides";
 import { trophyReading } from "@/lib/content/trophy-reading";
 import { TypeSize } from "@/app/components/TypeSize";
@@ -37,7 +38,7 @@ function Feature({ tool }: { tool: Tool }) {
     case "xi":
       return <XI players={people().list.filter((p) => p.player)} />;
     case "trophies":
-      return <Room guides={guideIndex()} cups={trophies()} journey={romeJourney()} reading={trophyReading()} />;
+      return <Room leagueSeries={leagueCupFeature()} guides={guideIndex()} cups={trophies()} journey={romeJourney()} reading={trophyReading()} />;
     case "atlas":
       return (
         <Atlas

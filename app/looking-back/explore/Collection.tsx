@@ -244,11 +244,13 @@ function Championship({ decision }: { decision: Decision }) {
 }
 
 export function Room({
+  leagueSeries,
   guides,
   cups,
   journey,
   reading,
 }: {
+  leagueSeries: ReturnType<typeof import("@/lib/content/league-cup-series").leagueCupFeature>;
   guides: ReturnType<typeof import("@/lib/content/trophy-guides").guideIndex>;
   cups: Cups;
   journey: Journey;
@@ -351,6 +353,12 @@ export function Room({
                     All European campaigns →
                   </Link>
                 </p>
+              )}
+              {c.key === "league-cup" && leagueSeries && (
+                <a className="guide-link" href={leagueSeries.href}>
+                  <small>Documentary · The four successive wins in {leagueSeries.total} parts</small>
+                  {leagueSeries.title}&nbsp;→
+                </a>
               )}
               {guideLinks(c.key)}
               <nav className="cup-ranges" aria-label={c.label + " decades"}>

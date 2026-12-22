@@ -1,3 +1,4 @@
+import { leagueCupSeries, leagueCupShelf } from "@/lib/content/league-cup-series";
 import Link from "next/link";
 import { chapterReading } from "@/lib/content/chapter-reading";
 import { chapterReferences } from "@/lib/content/references";
@@ -24,7 +25,17 @@ export async function generateMetadata({ params }: { params: Promise<{ series: s
   const found = getVisibleSeriesPart(series, slug);
   if (!found) return {};
   const metadata = socialMetadata(found.part.title, found.part.excerpt, `${SERIES_PATH}/${series}/${slug}`);
-  return { ...metadata, openGraph: { ...metadata.openGraph, type: "article", publishedTime: found.part.date } };
+  const credit = series === leagueCupSeries ? "The Liverpool Brief" : undefined;
+  return {
+    ...metadata,
+    ...(credit && { authors: [{ name: credit }] }),
+    openGraph: {
+      ...metadata.openGraph,
+      ...(credit && { authors: [credit] }),
+      type: "article",
+      publishedTime: found.part.date,
+    },
+  };
 }
 
 export default async function SeriesPartPage({ params }: { params: Promise<{ series: string; slug: string }> }) {
@@ -40,6 +51,7 @@ export default async function SeriesPartPage({ params }: { params: Promise<{ ser
       back={{ href: seriesPath, label: `Back to ${series.title}` }}
       kicker={`${series.title} · Part ${part.partNumber} of ${series.totalParts}`}
       title={part.title}
+      byline={series.slug === leagueCupSeries ? "By The Liverpool Brief" : undefined}
       standfirst={part.excerpt}
       dateline={[formatDayMonthYear(part.date), "Series", readTime(part.body)]}
       record={profiles.length > 0 && (
@@ -54,7 +66,14 @@ export default async function SeriesPartPage({ params }: { params: Promise<{ ser
       scheduledFor={part.scheduled ? formatDayDate(part.liveFrom) : undefined}
       previous={previous && { href: `${seriesPath}/${previous.slug}`, label: `Part ${previous.partNumber}`, detail: previous.title }}
       next={next && { href: `${seriesPath}/${next.slug}`, label: `Part ${next.partNumber}`, detail: next.title }}
-      links={[...seasons, { href: seriesPath, label: "All parts" }]}
+      links={[
+        ...seasons,
+        { href: seriesPath, label: "All parts" },
+        ...(series.slug === leagueCupSeries ? [{
+          href: leagueCupShelf + (part.season ? "-" + part.season : ""),
+          label: "Trophy Room · League Cup",
+        }] : []),
+      ]}
       related={getRelatedPieces(`${seriesPath}/${part.slug}`, { exclude })}
     />
   </>;
