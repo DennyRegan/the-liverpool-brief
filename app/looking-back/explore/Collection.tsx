@@ -415,6 +415,11 @@ export function Room({
                         {w.leg && (
                           <a href={w.leg.href}>First leg · {w.leg.title} →</a>
                         )}
+                        {w.chapter && (
+                          <div>
+                            <a href={w.chapter.href}>Series · {w.chapter.title} →</a>
+                          </div>
+                        )}
                         {european && (
                           <p>
                             <a

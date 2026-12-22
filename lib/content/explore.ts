@@ -1,3 +1,4 @@
+import { honourChapters } from "./honour-chapters.ts";
 import { championshipIndex } from "./championships.ts";
 import { seasonOf } from "./related.ts";
 import { seasonArchive } from "./season-archive.ts";
@@ -68,6 +69,7 @@ export function trophies() {
   const archive = getResultArchive();
   const { seasons } = archive;
   const titles = championshipIndex(archive);
+  const chapter = honourChapters();
   return [
     ...["League titles", "Second Division"].map((label) => ({
       label,
@@ -86,9 +88,8 @@ export function trophies() {
         })),
     })),
     ...cups,
-  ].map((c) => ({
+  ].map(c => ({ ...c, key: c.label.toLowerCase().replace(/[^a-z0-9]+/g, "-") })).map((c) => ({
     ...c,
-    key: c.label.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
     wins: c.wins.reverse().map((w) => {
       const y = years.find((y) => y.id === w.id);
       const decision = c.label === "League titles" ? titles.get(w.id) : undefined;
@@ -107,6 +108,7 @@ export function trophies() {
         href: history,
         results: history !== w.href ? w.href : undefined,
         decision,
+        chapter: chapter(c.key + "-" + w.id),
         leg: leg && { href: MATCH_REVISITED_PATH + "/" + leg.slug, title: leg.headline ?? leg.title },
         season: seasonName(w.id),
         managers: y?.managers ?? [],
