@@ -1,5 +1,6 @@
 /** Use the competition and role wording already verified in the published records. */
 export function competitionFamily(value: string): string {
+  if (value === "Lancashire Section Principal Tournament") return "Lancashire Section Principal Tournament (wartime)";
   if (/^(European Cup Winners’ Cup|Cup Winners’ Cup)( |$)/.test(value)) return "Cup Winners’ Cup";
   if (/^(European Cup|Champions League)( |$)/.test(value)) return "European Cup / Champions League";
   if (/^(UEFA Cup|Europa League)( |$)/.test(value)) return "UEFA Cup / Europa League";

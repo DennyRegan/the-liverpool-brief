@@ -19,3 +19,11 @@ test("biography browsing retains dual roles and distinguishes reserve team manag
   assert.equal(biographySurname("Ian St John"),"St John");
   assert.equal(surnameInitial("Šmicer"),"S");
 });
+
+test("Lancashire Section reports use one filter without absorbing other competitions", () => {
+  const wartime = "Lancashire Section Principal Tournament (wartime)";
+  assert.equal(competitionFamily("Lancashire Section Principal Tournament"), wartime);
+  assert.equal(competitionFamily(wartime), wartime);
+  for (const name of ["Lancashire League", "Lancashire Section Subsidiary Competition", "First Division (expunged)"])
+    assert.equal(competitionFamily(name), name);
+});
