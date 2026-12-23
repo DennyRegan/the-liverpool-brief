@@ -21,9 +21,13 @@ test("Trophy readings and match accounts share one address each across discovery
   assert.equal(liveGuides(before).length, 0);
   assert.equal(getLiveMatchRevisited(before).length, 160);
   assert.equal(getLiveMatchRevisited(now).filter(m=>!m.aiAssisted).length,172);
-  assert.equal(getLiveMatchRevisited(now).length,199);
+  // The early reports share the same Monday visibility window as the original release.
+  const original = getLiveMatchRevisited(now).filter(m => m.date <= "2026-12-22");
+  assert.equal(original.length, 199);
+  assert.equal(original.filter(m => m.aiAssisted).length, 27);
+  assert.equal(getLiveMatchRevisited(now).length, 216);
   assert.equal(guides.length, 37);
-  assert.equal(reports.length, 27);
+  assert.equal(reports.length, 44);
   const rows = getLibrary(now),
     docs = research(now),
     paths = new Set(getPublicSitemap().map((x) => new URL(x.url).pathname));
@@ -34,7 +38,7 @@ test("Trophy readings and match accounts share one address each across discovery
       href: "/looking-back/match-revisited/" + m.slug,
     })),
   ];
-  assert.equal(new Set(list.map((a) => a.href)).size, 64);
+  assert.equal(new Set(list.map((a) => a.href)).size, guides.length + reports.length);
   for (const a of list) {
     assert.ok(paths.has(a.href), a.href);
     assert.equal(new URL(socialMetadata(a.title, a.title, a.href).openGraph.images[0].url).pathname,a.href+"/opengraph-image");
