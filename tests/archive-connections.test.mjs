@@ -1,3 +1,4 @@
+import { getConnectedPieces, seasonReading } from "../lib/content/related.ts";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { managers } from "../lib/content/managers.ts";
@@ -42,4 +43,13 @@ test("Evans to Houllier keeps both shared chapters and the later documentary", (
   const shared = "dalglish-rodgers-and-the-nearly-men";
   assert.deepEqual(guides("kenny-dalglish"), ["kenny-dalglish-the-player-manager", shared]);
   assert.deepEqual(guides("brendan-rodgers"), [shared]);
+});
+
+test("McNab’s opening connects only its two early seasons without assigning one principal campaign", () => {
+  const slug = "liverpools-first-back-to-back-championships";
+  const part = getConnectedPieces().find(p => p.series === slug && p.href.endsWith("/one-game-for-jock-mcnab"));
+  assert.equal(part.season, undefined);
+  assert.deepEqual(part.chapterSeasons, ["1920-21", "1921-22"]);
+  for (const id of part.chapterSeasons) assert.ok(seasonReading(part, id, new Set()));
+  assert.equal(seasonReading(part, "1922-23", new Set()), false);
 });

@@ -27,10 +27,10 @@ test("Anfield chapters lead to a recorded year and distinct reports", () => {
   const early = ["1894-11-17", "1896-02-18", "1914-02-25", "1928-12-26", "1932-02-27", "1935-09-07", "1950-03-04"];
   early.push("1892-09-03", "1893-09-09", "1894-04-14", "1899-10-21", "1902-12-06", "1905-04-22", "1905-04-29", "1909-02-06", "1911-04-29", "1911-11-18", "1912-10-19", "1914-10-31", "1917-10-06", "1922-09-06", "1925-02-07", "1926-09-11", "1927-01-12", "1934-05-02", "1935-04-20", "1937-05-01", "1938-09-10", "1939-09-02", "1940-12-25", "1943-11-13", "1945-03-24", "1948-03-06", "1949-01-29", "1953-04-25", "1954-08-21", "1955-11-26", "1956-02-22", "1957-05-01", "1957-11-23", "1959-09-09", "1959-11-21");
   assert.ok(!current.some(g => g.date === "1948-01-24"));
-  home.push(...early, "1993-01-13", "1995-10-31", "1997-11-04", "1999-01-16", "2000-03-25", "2002-05-08", "2003-02-05", "2007-10-03", "2008-08-27", "1992-09-22", "2009-10-20");
+  home.push(...early, "1992-04-26", "1994-01-04", "1993-01-13", "1995-10-31", "1997-11-04", "1999-01-16", "2000-03-25", "2002-05-08", "2003-02-05", "2007-10-03", "2008-08-27", "1992-09-22", "2009-10-20");
   assert.ok(!current.some(g => g.date === "1998-11-03" || g.date === "2003-10-29"));
-  assert.equal(current.length, 93 + early.length);
-  assert.equal(new Set(current.map(g => g.href)).size, 93 + early.length);
+  assert.equal(current.length, 95 + early.length);
+  assert.equal(new Set(current.map(g => g.href)).size, 95 + early.length);
   for (const date of home) assert.equal(current.filter(g => g.date === date).length, 1, date);
   assert.ok(!current.some(g => g.date === "1966-08-13" || g.date === "1980-10-18" || g.date === "1964-02-08"), "Goodison Park is not Anfield");
   const allGames = current.filter(g => !home.includes(g.date));

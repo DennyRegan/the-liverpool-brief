@@ -1,6 +1,7 @@
 // A documentary follows a manager, not every player from his tenure.
 // These are the same IDs used by the manager record and the biography.
 export const managerSeries: Readonly<Record<string, string>> = {
+  "david-ashworth": "liverpools-first-back-to-back-championships",
   "george-kay": "george-kays-liverpool-the-1946-47-championship",
   "bill-shankly": "the-shankly-revolution",
   "bob-paisley": "the-paisley-era",
@@ -16,6 +17,7 @@ export const managerSeries: Readonly<Record<string, string>> = {
 // The same reviewed campaigns supply chapter sources and reading links.
 // A chapter spanning seasons still has no single season for ranking.
 export function chapterSeasons(series: string, slug: string, season?: string) {
+  if (series === managerSeries["david-ashworth"] && slug === "one-game-for-jock-mcnab") return ["1920-21", "1921-22"];
   const primary = season ? [season] : [];
   if (series === "evans-to-houllier") {
     if (slug === "the-place-for-neil-ruddock") return ["1993-94", "1994-95"];

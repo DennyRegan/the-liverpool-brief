@@ -9,6 +9,15 @@ const nextConfig: NextConfig = {
   // permanently to their Looking Back equivalents. Specific rules come first.
   async redirects() {
     return [
+      ...[
+        "1994-08-20-crystal-palace-liverpool",
+        "liverpool-manchester-united-1992-title-ended",
+        "liverpool-manchester-united-1994-comeback",
+      ].map(slug => ({
+        source: `/archive/${slug}`,
+        destination: `/looking-back/match-revisited/${slug}`,
+        permanent: true,
+      })),
       { source: "/history", destination: "/looking-back", statusCode: 301 },
       { source: "/history/biographies", destination: "/looking-back/biographies", statusCode: 301 },
       { source: "/history/biographies/:slug", destination: "/looking-back/biographies/:slug", statusCode: 301 },
