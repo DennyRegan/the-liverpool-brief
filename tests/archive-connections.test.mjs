@@ -30,3 +30,13 @@ test("The five multi-season chapters span the transition from Kay to Shankly", (
     .flatMap(slug => chapterSeasons("from-kay-to-shankly", slug));
   assert.deepEqual(seasons, Array.from({length: 14}, (_, i) => (1946+i) + "-" + (47+i)));
 });
+
+test("Evans to Houllier keeps both shared chapters and the later documentary", () => {
+  const slug = "evans-to-houllier";
+  assert.deepEqual(chapterSeasons(slug, "the-place-for-neil-ruddock"), ["1993-94", "1994-95"]);
+  assert.deepEqual(chapterSeasons(slug, "a-game-in-hand"), ["1996-97", "1997-98"]);
+  const rows = managers();
+  const guides = id => rows.find(m => m.id === id).guides.map(g => g.href.split("/").pop());
+  assert.deepEqual(guides("roy-evans"), [slug]);
+  assert.deepEqual(guides("gerard-houllier"), [slug, "gerard-houlliers-liverpool-three-cups-and-third-place"]);
+});

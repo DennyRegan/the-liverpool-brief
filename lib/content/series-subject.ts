@@ -7,6 +7,7 @@ export const managerSeries: Readonly<Record<string, string>> = {
   "kenny-dalglish": "kenny-dalglish-the-player-manager",
   "joe-fagan": "joe-fagans-liverpool-1983-84",
   "rafael-benitez": "benitezs-first-season-the-road-to-istanbul",
+  "roy-evans": "evans-to-houllier",
   "gerard-houllier": "gerard-houlliers-liverpool-three-cups-and-third-place",
   "jurgen-klopp": "klopps-liverpool",
 };
@@ -15,6 +16,10 @@ export const managerSeries: Readonly<Record<string, string>> = {
 // A chapter spanning seasons still has no single season for ranking.
 export function chapterSeasons(series: string, slug: string, season?: string) {
   const primary = season ? [season] : [];
+  if (series === "evans-to-houllier") {
+    if (slug === "the-place-for-neil-ruddock") return ["1993-94", "1994-95"];
+    if (slug === "a-game-in-hand") return ["1996-97", "1997-98"];
+  }
   if (series === "from-kay-to-shankly") {
     switch (slug) {
       case "the-same-eleven": return ["1946-47", "1947-48", "1948-49", "1949-50"];
