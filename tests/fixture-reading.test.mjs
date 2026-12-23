@@ -120,3 +120,20 @@ test("Glossop FC resolves only through the established Glossop North End fixture
   assert.equal(matchesLeagueGame(game, "First Division", { ...report, opponent: "Other FC" }), false);
   assert.equal(matchesLeagueGame(game, "First Division", { ...report, scoreline: "1–2" }), false);
 });
+
+test("Both Tottenham results reach the same published reading only after release", () => {
+  const away = "1921-10-22", home = "1921-10-29";
+  const hidden = getResultArchive(new Date("2026-12-20T23:59:59Z"));
+  const live = getResultArchive(new Date("2026-12-21T00:00:00Z"));
+  const href = "/looking-back/match-revisited/a-week-against-tottenham";
+  for (const day of [away, home]) {
+    assert.notEqual(hidden.reports[day]?.href, href);
+    assert.equal(live.reports[day].href, href);
+  }
+  const campaign = live.seasons.find(s => s.id === "1921-22");
+  assert.deepEqual(campaign.games.filter(([d]) => d === away || d === home), [
+    [away, "Tottenham Hotspur", "A", 1, 0, ""],
+    [home, "Tottenham Hotspur", "H", 1, 1, ""],
+  ]);
+  assert.deepEqual(getLiveMatchRevisited().filter(m => m.slug === "a-week-against-tottenham").map(m => m.eventDate), [away]);
+});

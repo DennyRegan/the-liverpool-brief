@@ -30,6 +30,10 @@ export function matchReferences(date: string): Reference[] {
         ? "11v11 results"
         : "LFChistory match record";
   const refs = [{ href, label, scope: "Date, opponents and result" }];
+  if (date === "1921-10-22") {
+    const second = fixtureRecord("1921-10-29");
+    if (second) refs.push({ href: second, label: "LFChistory · 29 October 1921", scope: "Return fixture at Anfield" });
+  }
   if (date === "1947-05-31")
     refs.push({
       href: "https://lfchistory.net/articles/343",

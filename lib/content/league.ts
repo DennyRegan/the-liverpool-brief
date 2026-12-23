@@ -49,6 +49,19 @@ export function getResultArchive(now = new Date()) {
     if (!reports[r.eventDate] && row && r.scoreline?.includes(row.game[1]))
       reports[r.eventDate] = { title: r.title, kind: "On This Day", href: LOOKING_BACK_PATH + "/" + r.slug };
   }
+  // This one report covers both Saturdays. Keep the return's own result and
+  // never displace independent reading, including a future dedicated report.
+  const first = reports["1921-10-22"];
+  const home = "1921-10-29";
+  const campaign = seasons.find(s => s.id === "1921-22");
+  if (first?.href === MATCH_REVISITED_PATH + "/a-week-against-tottenham" &&
+      !reports[home] && !byDate.has(home) && campaign?.division === "First Division" &&
+      campaign.games.some(([d, club, venue, gf, ga]) =>
+        d === "1921-10-22" && club === "Tottenham Hotspur" && venue === "A" && gf === 1 && ga === 0) &&
+      campaign.games.some(([d, club, venue, gf, ga]) =>
+        d === home && club === "Tottenham Hotspur" && venue === "H" && gf === 1 && ga === 1)) {
+    reports[home] = first;
+  }
   return { seasons, reports, cupReading };
 }
 export function leagueGames(id: string) {

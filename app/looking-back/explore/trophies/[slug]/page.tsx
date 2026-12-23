@@ -67,6 +67,11 @@ export default async function Guide({ params }: Props) {
           exclude: [previous?.href, next?.href, ...inText],
         })}
         links={[
+          ...(g.slug === "twenty-goals-on-the-road" ? [
+            { href: "/looking-back/seasons/1921-22", label: "1921–22 season" },
+            { href: "/looking-back/seasons/1922-23", label: "1922–23 season" },
+            { href: "/looking-back/series/liverpools-first-back-to-back-championships", label: "Liverpool’s first back-to-back championships" },
+          ] : []),
           ...(g.season
             ? [
                 {
