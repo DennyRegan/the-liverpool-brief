@@ -231,6 +231,9 @@ test("Cabinet honours, leg distinctions and the nine games to Rome", async () =>
 test("The competition shelves account for every published report once, with separate Cup Winners’ Cup ties", async () => {
   const { trophyReading } = await import("../lib/content/trophy-reading.ts");
   const groups = trophyReading();
+  assert.deepEqual(groups["Wartime football"].map(r => r.date), ["1915-11-06", "1916-10-14", "1917-10-06", "1919-01-01", "1919-05-31", "1940-12-25", "1942-04-18", "1943-03-13", "1943-11-13", "1944-05-13", "1945-03-24", "1945-04-28"]);
+  assert.deepEqual(groups["Lancashire League"].map(r => r.date), ["1892-09-03"]);
+  assert.deepEqual(groups["Expunged fixtures"].map(r => r.date), ["1939-09-02"]);
   const slugs = Object.values(groups).flat().map(r=>r.href.split("/").pop()).sort();
   assert.deepEqual(slugs,getLiveMatchRevisited().map(r=>r.slug).sort());
   assert.ok(groups["Cup Winners’ Cup"].length);

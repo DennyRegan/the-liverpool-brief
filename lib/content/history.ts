@@ -247,3 +247,5 @@ export function getVisibleMatchRevisitedPiece(slug: string, now = new Date(), en
 export function getLatestMatchRevisited(now = new Date(), root = process.cwd()) {
   return getLiveMatchRevisited(now, root)[0];
 }
+
+export const wartimeCompetition = /\(wartime\)$|^(Lancashire Cup final|Lancashire Section (Principal Tournament|Subsidiary Competition)|North Regional League|Football League Northern Section|League War Cup Knockout Competition)$/;

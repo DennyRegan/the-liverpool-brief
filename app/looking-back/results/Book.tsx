@@ -376,7 +376,7 @@ function Compare({ a, b }: { a: SeasonGames; b: SeasonGames }) {
 }
 function DayFinder({ fixtures, reports, cupReading }: Pick<Data, "reports" | "cupReading"> & { fixtures: Fixture[] }) {
   const [day, setDay] = useState("");
-  const first = fixtures[0].game[0],
+  const first = [fixtures[0].game[0], ...Object.keys(cupReading)].sort()[0],
     last = fixtures.at(-1)!.game[0];
   const nearest = day >= first && day <= last ? nearestGame(fixtures, day) : undefined;
   const matches = nearest ? fixtures.filter((f) => f.game[0].slice(5) === day.slice(5)).reverse() : [];

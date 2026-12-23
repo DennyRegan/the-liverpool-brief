@@ -42,6 +42,11 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
   // The list is newest first, so the next index is the previous (older) piece.
   const older = pieces[index + 1], newer = pieces[index - 1];
   const step = (item: typeof piece | undefined, label: string) => item ? { href: `${MATCH_REVISITED_PATH}/${item.slug}`, label, detail: item.title } : undefined;
+  // Preserve the two return journeys when intervening wartime reports separate them.
+  const pairs = [["1915-04-24", "1919-08-30"], ["1945-03-24", "1946-01-05"]];
+  const partnerDate = pairs.find(pair => pair.includes(piece.eventDate))?.find(date => date !== piece.eventDate);
+  const partner = pieces.find(item => item.eventDate === partnerDate && item !== older && item !== newer && !item.scheduled);
+  const paired = partner ? [{ href: MATCH_REVISITED_PATH + "/" + partner.slug, label: partner.title }] : [];
   const profiles = [...(piece.players ?? []), ...(season?.managerIds ?? [])];
   const previous = step(older, "Earlier"), next = step(newer, "Later");
   return <>
@@ -63,9 +68,9 @@ export default async function MatchRevisitedPiecePage({ params }: { params: Prom
       previous={previous}
       next={next}
       related={getRelatedPieces(`${MATCH_REVISITED_PATH}/${piece.slug}`, {
-        exclude: [previous?.href, next?.href, ...profiles.map(id => BIOGRAPHIES_PATH + "/" + id)],
+        exclude: [previous?.href, next?.href, paired[0]?.href, ...profiles.map(id => BIOGRAPHIES_PATH + "/" + id)],
       })}
-      links={[...moments.map(m => ({ href: "/looking-back/timeline#" + m.id, label: m.date + " · " + m.title })), ...(season ? [{ href: SEASONS_PATH + "/" + season.season, label: seasonLabel(season.season) + " season" }] : []), { href: MATCH_REVISITED_PATH, label: "All matches" }]}
+      links={[...paired, ...moments.map(m => ({ href: "/looking-back/timeline#" + m.id, label: m.date + " · " + m.title })), ...(season ? [{ href: SEASONS_PATH + "/" + season.season, label: seasonLabel(season.season) + " season" }] : []), { href: MATCH_REVISITED_PATH, label: "All matches" }]}
     />
   </>;
 }

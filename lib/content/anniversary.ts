@@ -46,7 +46,7 @@ function editorialChoice(today: string, now: Date): Reading[] {
 
 // An anniversary can refer to one passage rather than the subject of the
 // whole piece. Use the published title and require the destination to be live.
-function datedReading(today: string, now: Date): Reading[] {
+export function datedReading(today: string, now: Date): Reading[] {
   const link = links.find(item => item.eventDate.slice(5) === today.slice(5));
   if (!link) return [];
   const { eventDate: event, href, context } = link;

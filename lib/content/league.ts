@@ -2,7 +2,7 @@ import { z } from "zod";
 import data from "../../content/league/games.json" with { type: "json" };
 import { getTimeline } from "./timeline.ts";
 import { SeasonIdSchema } from "./seasons.ts";
-import { getLiveMatchRevisited, MATCH_REVISITED_PATH } from "./history.ts";
+import { wartimeCompetition, getLiveMatchRevisited, MATCH_REVISITED_PATH } from "./history.ts";
 import { getLiveLookingBack, LOOKING_BACK_PATH } from "./looking-back.ts";
 import type { Game, SeasonGames } from "../league.ts";
 
@@ -12,7 +12,9 @@ const games = z.record(SeasonIdSchema, z.array(row).min(1)).parse(data);
 type Report = ReturnType<typeof getLiveMatchRevisited>[number];
 
 export function matchesLeagueGame(game: Game, division: string, report: Report) {
-  return game[0] === report.eventDate && (game[1] === report.opponent || (game[5] !== "" && game[5] === report.opponent)) &&
+  const glossop = game[1] === "Glossop North End" && game[5] === "Glossop" && report.opponent === "Glossop FC";
+  const sameClub = game[1] === report.opponent || (game[5] !== "" && game[5] === report.opponent) || glossop;
+  return game[0] === report.eventDate && sameClub &&
     division === report.competition && game[3] + "–" + game[4] === report.scoreline;
 }
 
@@ -39,7 +41,7 @@ export function getResultArchive(now = new Date()) {
     if (row && matchesLeagueGame(row.game, row.division, r))
       reports[r.eventDate] = { title: r.headline ?? r.title, href, kind: "Match Revisited" };
     // The date finder also presents non-league reading under its own competition name.
-    else if (!row && (r.competition === "Test Match" || /Cup|Champions League|Europa League|Community Shield|Charity Shield/.test(r.competition)))
+    else if (!row && (r.competition === "Test Match" || r.competition.endsWith("(expunged)") || r.competition === "Lancashire League" || wartimeCompetition.test(r.competition) || /Cup|Champions League|Europa League|Community Shield|Charity Shield/.test(r.competition)))
       cupReading[r.eventDate] = { title: r.competition + " · " + r.opponent, href };
   }
   for (const r of getLiveLookingBack(now)) {

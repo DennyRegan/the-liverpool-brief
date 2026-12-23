@@ -111,3 +111,12 @@ test("Historic cups keep distinct European campaigns and exact fixture matches",
   for (const competition of ["European Cup", "UEFA Cup", "Inter-Cities Fairs Cup"])
     assert.equal(cupReport({ ...row, competition }, live), undefined);
 });
+
+test("Glossop FC resolves only through the established Glossop North End fixture", () => {
+  const report = live.find(m => m.eventDate === "1900-04-28");
+  const game = seasons.find(s => s.id === "1899-00").games.find(g => g[0] === report.eventDate);
+  assert.equal(report.opponent, "Glossop FC");
+  assert.ok(matchesLeagueGame(game, "First Division", report));
+  assert.equal(matchesLeagueGame(game, "First Division", { ...report, opponent: "Other FC" }), false);
+  assert.equal(matchesLeagueGame(game, "First Division", { ...report, scoreline: "1–2" }), false);
+});

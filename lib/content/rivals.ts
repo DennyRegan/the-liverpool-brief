@@ -23,7 +23,9 @@ export function rivalry(slug: string, venue = "") {
       .map((game) => ({ game, season: s.id })),
   );
   const games = all.filter((f) => !venue || f.game[2] === venue);
-  const matches = getLiveMatchRevisited().filter((m) => m.opponent === name);
+  const matches = getLiveMatchRevisited().filter((m) =>
+    m.opponent === name || (slug === "arsenal" && m.opponent === "Woolwich Arsenal"),
+  );
   const reading = getConnectedPieces().filter(
     (p) => p.opponents.includes(slug) && p.kind !== "Match Revisited",
   );

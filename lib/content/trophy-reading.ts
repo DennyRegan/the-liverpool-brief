@@ -1,4 +1,4 @@
-import { getLiveMatchRevisited, MATCH_REVISITED_PATH } from "./history.ts";
+import { wartimeCompetition, getLiveMatchRevisited, MATCH_REVISITED_PATH } from "./history.ts";
 
 // Match the full competition name before the stage. The Cup Winners’ Cup
 // must never be counted as a European Cup campaign.
@@ -16,6 +16,9 @@ const families: Record<string, RegExp> = {
   "football-league-super-cup": /^Football League Super Cup\b/,
   "Inter-Cities Fairs Cup": /^Inter-Cities Fairs Cup\b/,
   "Cup Winners’ Cup": /^(?:European )?Cup Winners[’'] Cup\b/,
+  "Lancashire League": /^Lancashire League$/,
+  "Wartime football": wartimeCompetition,
+  "Expunged fixtures": /\(expunged\)$/,
   "Test Match": /^Test Match$/,
 };
 export function trophyReading(now = new Date()) {

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { dailyReading, selectAnniversary } from "../lib/content/anniversary.ts";
+import { dailyReading, datedReading, selectAnniversary } from "../lib/content/anniversary.ts";
 
 const day = iso => dailyReading(new Date(iso));
 test("London midnight, historical month and day, permanent archive before replay", () => {
@@ -53,13 +53,13 @@ test("June selections reuse the founding milestone and the published championshi
 
 test("New European reports retain existing anniversary leads and return once", () => {
   assert.deepEqual(day("2027-03-10").map(r => r.event), ["1997-03-10", "2009-03-10", "1971-03-10"]);
-  assert.deepEqual(day("2027-11-06").map(r => r.event), ["2007-11-06", "1982-11-06", "1973-11-06"]);
+  assert.deepEqual(day("2027-11-06").map(r => r.event), ["2007-11-06", "1982-11-06", "1915-11-06", "1973-11-06"]);
   assert.equal(day("2027-04-19").filter(r => r.href.endsWith("/geoff-strongs-six-words")).length, 1);
 });
 
 test("The 1901 title and 1965 derby remain first alongside later matches", () => {
   for (const [date, events] of [
-    ["2027-04-29", ["1901-04-29", "1899-04-29", "1950-04-29"]],
+    ["2027-04-29", ["1901-04-29", "1911-04-29", "1905-04-29", "1899-04-29", "1950-04-29"]],
     ["2027-09-25", ["1965-09-25", "2021-09-25"]],
   ]) {
     const readings = day(date);
@@ -77,7 +77,18 @@ test("Dated links use distinct live destinations and extracts from the linked te
     const date = "2027-" + eventDate.slice(5);
     const start = Date.parse(date + "T12:00:00Z");
     const readings = dailyReading(new Date(start));
-    const entry = readings.find(r => r.href === href);
+    // The full report takes priority over the biography for the same event.
+    const pair = {
+      "1959-09-09": ["roger-hunt", "1959-09-09-scunthorpe-united"],
+      "1926-09-11": ["gordon-hodgson", "1926-09-11-sheffield-united"],
+    }[eventDate];
+    if (pair) {
+      assert.equal(href, "/looking-back/biographies/" + pair[0]);
+      assert.equal(readings.find(r => r.event === eventDate)?.href,
+        "/looking-back/match-revisited/" + pair[1]);
+      assert.ok(!readings.some(r => r.href === href));
+    }
+    const entry = (pair ? datedReading(date, new Date(start)) : readings).find(r => r.href === href);
     assert.equal(entry?.event, eventDate, date);
     assert.ok(entry.excerpt);
     const file = href.replace("/looking-back/", "content/").replace("/articles/", "content/articles/liverpool/");

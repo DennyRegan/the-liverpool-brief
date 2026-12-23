@@ -55,3 +55,12 @@ test("The historical aliases are discoverable in the Library", () => {
   assert.equal(leagueGames("1893-94")[2][5], "Ardwick");
   assert.ok(findRows(getLibrary(), "Newton Heath").some((r) => r.href.endsWith("/Manchester%20United")));
 });
+
+test("Lancashire League and wartime readings remain outside official League results", () => {
+  const archive = getResultArchive(new Date("2026-12-23T12:00:00Z"));
+  for (const day of ["1892-09-03", "1915-11-06", "1916-10-14", "1917-10-06", "1919-01-01", "1919-05-31", "1939-09-02", "1940-12-25", "1942-04-18", "1943-03-13", "1943-11-13", "1944-05-13", "1945-03-24", "1945-04-28"]) {
+    assert.ok(!all.some(row => row.game[0] === day), day);
+    assert.equal(archive.reports[day], undefined);
+    assert.ok(archive.cupReading[day].href.startsWith("/looking-back/match-revisited/"), day);
+  }
+});

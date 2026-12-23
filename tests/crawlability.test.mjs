@@ -30,8 +30,12 @@ test('wartime anniversary years enter the sitemap with their publication week', 
     for (const offset of [-1, 0]) {
       t.mock.timers.setTime(midnight + offset);
       const listed = new Set(urls(sitemap()));
-      for (const path of [slug, 'time-machine/' + year]) {
-        assert.equal(listed.has(origin + '/looking-back/' + path), offset === 0, path);
+      assert.equal(listed.has(origin + '/looking-back/' + slug), offset === 0, slug);
+      // A published match can open the year before the anniversary story.
+      const alreadyCovered = getLiveMatchRevisited().some(m => m.eventDate.startsWith(year + '-'));
+      assert.equal(listed.has(origin + '/looking-back/time-machine/' + year), alreadyCovered || offset === 0);
+      if (year === 1944 && offset === -1) {
+        assert.equal(listed.has(origin + '/looking-back/match-revisited/done-welsh-burnden-1944'), alreadyCovered);
       }
     }
   }
@@ -45,7 +49,8 @@ test('sitemap lists only the public pages and retained articles', () => {
     ...["everton","arsenal","chelsea","manchester-united","manchester-city","real-madrid","ac-milan","barcelona","borussia-dortmund"].map(slug=>"/looking-back/rivalries/"+slug),
     "/looking-back/managers",...getSeasons().flatMap(s=>s.managerIds.map(id=>"/looking-back/managers/"+id)),
     ...Array.from({length:135},(_,i)=>1892+i).filter(y=>!(y>1915&&y<1919||y>1939&&y<1946)).map(y=>"/looking-back/time-machine/"+y),
-    // A live anniversary also supplies its event year during a league hiatus.
+    // Published reading also supplies its event year during a league hiatus.
+    ...getLiveMatchRevisited().map(piece => "/looking-back/time-machine/" + piece.eventDate.slice(0, 4)),
     ...getLiveLookingBack().map(piece => "/looking-back/time-machine/" + piece.eventDate.slice(0, 4)),
     ...['finder','trophies','quiz','lifetime','atlas','connections','xi'].map(k=>'/looking-back/explore/'+k),
     '/', '/about', '/articles', '/regan-on-football', '/matchday', '/looking-back', '/looking-back/results', '/library', '/looking-back/your-years', '/looking-back/timeline', '/looking-back/on-this-day', '/looking-back/on-this-day/previous', '/looking-back/biographies', '/looking-back/series', '/looking-back/match-revisited', '/looking-back/features', '/looking-back/seasons', '/calls',
