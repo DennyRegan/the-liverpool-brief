@@ -153,6 +153,7 @@
 .hub-era nav a {
   font-variant-numeric: tabular-nums;
   text-align: center;
+  white-space: nowrap;
   flex: 1 0 60px;
   padding: 13px 0;
   font-weight: 600;
@@ -205,6 +206,10 @@
 }
 .hub-plot a:hover span {
   background: #9d6518;
+}
+.hub-plot .hub-history-gap small {
+  color: var(--accent);
+  text-decoration: underline;
 }
 .hub-plot small {
   width: 100%;
@@ -305,7 +310,7 @@
 @media (max-width: 960px) {
   .hub-era nav {
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(3.1rem, 1fr));
   }
   .hub-columns,
   .hub-spread {
@@ -447,5 +452,22 @@
   .hub .subline span {
     width: 100%;
     padding-top: 6px;
+  }
+}
+@media (min-width: 721px) {
+  .hub-books {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 0;
+  }
+  .hub-books article {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    min-width: 0;
+  }
+  .hub-cover h3 {
+    font-size: clamp(24px, 2.7vw, 34px);
+    text-wrap: balance;
   }
 }

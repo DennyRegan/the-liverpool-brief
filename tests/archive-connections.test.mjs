@@ -38,5 +38,8 @@ test("Evans to Houllier keeps both shared chapters and the later documentary", (
   const rows = managers();
   const guides = id => rows.find(m => m.id === id).guides.map(g => g.href.split("/").pop());
   assert.deepEqual(guides("roy-evans"), [slug]);
-  assert.deepEqual(guides("gerard-houllier"), [slug, "gerard-houlliers-liverpool-three-cups-and-third-place"]);
+  assert.deepEqual(guides("gerard-houllier"), [slug, "gerard-houlliers-liverpool-three-cups-and-third-place", "houllier-after-the-treble"]);
+  const shared = "dalglish-rodgers-and-the-nearly-men";
+  assert.deepEqual(guides("kenny-dalglish"), ["kenny-dalglish-the-player-manager", shared]);
+  assert.deepEqual(guides("brendan-rodgers"), [shared]);
 });

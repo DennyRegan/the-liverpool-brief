@@ -49,7 +49,7 @@ export default async function SeriesPartPage({ params }: { params: Promise<{ ser
     <SiteHeader active="looking-back" />
     <HistoryArticle
       back={{ href: seriesPath, label: series.slug === leagueCupSeries ? "All four chapters" : `Back to ${series.title}` }}
-      kicker={`${series.title} · Part ${part.partNumber} of ${series.totalParts}`}
+      kicker={`${series.title} · Part\u00a0${part.partNumber}\u00a0of\u00a0${series.totalParts}`}
       title={part.title}
       byline={series.slug === leagueCupSeries ? "By The Liverpool Brief" : undefined}
       standfirst={part.excerpt}

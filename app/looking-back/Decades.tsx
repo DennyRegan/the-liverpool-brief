@@ -18,7 +18,7 @@ export function Decades({ items }: { items: Decade[] }) {
   const hash = useSyncExternalStore(
     subscribe,
     () => location.hash,
-    () => "",
+    () => null,
   );
   const d =
     items.find((i) => hash === "#" + i.start + "s") ??
@@ -33,7 +33,9 @@ export function Decades({ items }: { items: Decade[] }) {
           <a
             key={i.start}
             id={i.start + "s"}
-            href={"#" + i.start + "s"}
+            href={hash === null && i.histories.length
+              ? "/looking-back/seasons#" + i.histories[0]
+              : "#" + i.start + "s"}
             aria-current={i === d ? "true" : undefined}
           >
             {i.start}s
@@ -53,6 +55,7 @@ export function Decades({ items }: { items: Decade[] }) {
             {Array.from({ length: 10 }, (_, n) => {
               const y = d.start + n;
               const s = d.seasons.find((c) => c.year === y);
+              const history = d.histories.find(id => id.startsWith(String(y)));
               const caption =
                 s && [seasonName(s.id), s.division, s.finish].join(" · ");
               return s ? (
@@ -80,6 +83,16 @@ export function Decades({ items }: { items: Decade[] }) {
                     <em className="hub-division">{code(s.division)}</em>
                   )}
                 </a>
+              ) : history ? (
+                <a
+                  key={y}
+                  className="hub-history-gap"
+                  href={"/looking-back/seasons/" + history}
+                  aria-label={seasonName(history) + " season history · no League finish"}
+                >
+                  –<small>{String(y).slice(-2)}</small>
+                  {mixed && <em className="hub-division">–</em>}
+                </a>
               ) : (
                 <span
                   key={y}
@@ -94,7 +107,7 @@ export function Decades({ items }: { items: Decade[] }) {
           <p>
             Select a bar to open its record.
             {d.seasons.length < 10
-              ? " A dash marks a year without a completed season in the records."
+              ? " A dash means no League finish is shown. Select a linked year to read its season history."
               : ""}
           </p>
         </div>

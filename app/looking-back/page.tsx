@@ -37,7 +37,7 @@ export default function LookingBackHub() {
   const now = new Date(),
     day = getLondonToday(now);
   const museum = featuredMuseum();
-  const books = hubBooks(now);
+  const books = hubBooks(now).slice(0, 3);
   const people = getLiveBiographies(now);
   const matchRevisited = getLiveMatchRevisited(now);
   const matches = ["1977-05-25", "2005-05-25", "2019-05-07"].flatMap((date) =>

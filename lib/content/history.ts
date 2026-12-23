@@ -55,6 +55,7 @@ export function getLiveBiographies(now = new Date(), root = process.cwd()) {
 /** Narrative headlines keep their full title. Use only an exact registry match for labels. */
 export function biographyLabel(b: { slug: string; title: string }, names: Record<string, string>) {
   const name = names[b.slug];
+  if (b.slug === "yossi-benayoun" && name && b.title === `Where ${name} turned up next`) return name;
   if (b.slug === "brad-jones" && name && b.title === `The four days ${name} had the goal to himself`) return name;
   if (b.slug === "erik-meijer" && b.title === "Who bought an Erik Meijer shirt?") return "Erik Meijer";
   if (b.slug === "bobby-robinson" && name && b.title === `What ${name} knew about wingers`) return name;

@@ -258,7 +258,10 @@ test('Looking Back pages use The Back Pages typefaces (no blackletter), loaded o
   assert.match(fs.readFileSync('app/components/HistoryArticle.tsx', 'utf8'), /historyFonts/);
   assert.doesNotMatch(fs.readFileSync('app/layout.tsx', 'utf8'), /Fell|Old_Standard/);
   const index = fs.readFileSync('app/looking-back/history.css', 'utf8');
-  for (const rule of ['.history-list h3', '.history-index .history-headline']) assert.match(index, new RegExp(`${rule.replace(/[.]/g, '\\.')} \\{[^}]*var\\(--lb-head\\)`), rule);
+  // Series titles sit below the page h1. Other lists retain their grouped h3 titles.
+  assert.match(fs.readFileSync('app/looking-back/series/page.tsx', 'utf8'), /<h2><Link href=\{guide\.href\}>/);
+  assert.match(index, /\.history-list :is\(h2,h3\) \{[^}]*var\(--lb-head\)/);
+  for (const rule of ['.history-index .history-headline']) assert.match(index, new RegExp(`${rule.replace(/[.]/g, '\\.')} \\{[^}]*var\\(--lb-head\\)`), rule);
 });
 
 test('history article kickers and read times come from existing frontmatter', async () => {

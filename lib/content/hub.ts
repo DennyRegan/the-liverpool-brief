@@ -1,7 +1,7 @@
 import { timeMachineIndex } from "./time-machine.ts";
 import { getVisibleSeries } from "./history.ts";
 import { seriesGuide } from "./series-guide.ts";
-import { leagueFinish } from "./seasons.ts";
+import { getSeasonRecords, leagueFinish, SEASONS_PATH } from "./seasons.ts";
 import { machinePath } from "../machine-path.ts";
 import { gamePath } from "../league.ts";
 
@@ -16,9 +16,11 @@ export function hubBooks(now = new Date()) {
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 export function hubDecades(now = new Date()) {
+  const records = getSeasonRecords().map(s => s.season);
   const { league, years, moments } = timeMachineIndex(now);
   return [...new Set(years.map((y) => y - (y % 10)))].map((start) => {
     const within = (year: number) => year >= start && year < start + 10;
+    const histories = records.filter(id => within(Number(id.slice(0, 4))));
     const seasons = league
       .filter((s) => within(Number(s.season.slice(0, 4))))
       .map((s) => {
@@ -29,7 +31,7 @@ export function hubDecades(now = new Date()) {
           division: s.division,
           position: s.position,
           finish: leagueFinish(s.position),
-          href: s.href ?? (y === 1892 ? machinePath(y) : gamePath(s.season)),
+          href: histories.includes(s.season) ? SEASONS_PATH + "/" + s.season : s.href ?? (y === 1892 ? machinePath(y) : gamePath(s.season)),
         };
       });
     const events = moments.filter((m) => within(m.year));
@@ -40,6 +42,7 @@ export function hubDecades(now = new Date()) {
       events[0];
     return {
       start,
+      histories,
       seasons,
       years: years.filter(within),
       story: selected

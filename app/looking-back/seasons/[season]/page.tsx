@@ -107,6 +107,7 @@ export default async function SeasonPage({ params }: Params) {
       {hasMap && <p className="season-map-link"><Link href={seasonMapPath(season.season)}>The season on a map, game by game <span aria-hidden="true">→</span></Link></p>}
 
       <nav className="season-contents" aria-label="In this season">
+        <a href="#other-seasons">Other seasons</a>
         <a href="#record">The record</a>
         {results && <Link href={"/looking-back/results#season/"+season.season}>League results →</Link>}
         {season.competitions.length > 0 && <a href="#competitions">Competitions</a>}
@@ -184,7 +185,7 @@ export default async function SeasonPage({ params }: Params) {
           <small className="reading-kind">{item.kind}</small><Link href={item.href}>{item.title} →</Link>
         </li>)}</ul>
       </section>}
-      <nav className="season-nav" aria-label="Other seasons">
+      <nav id="other-seasons" tabIndex={-1} className="season-nav" aria-label="Other seasons">
         {older ? <Link href={`${SEASONS_PATH}/${older.season}`}>← {seasonLabel(older.season)}</Link> : <span />}
         <Link href={back}>All seasons</Link>
         {newer ? <Link href={`${SEASONS_PATH}/${newer.season}`}>{seasonLabel(newer.season)} →</Link> : <span />}

@@ -24,7 +24,11 @@ export function managers() {
       }));
     const solo = campaigns.filter((y) => y.managers.length === 1);
     const series = [managerSeries[id]];
-    if (id === "gerard-houllier") series.unshift(managerSeries["roy-evans"]);
+    if (id === "gerard-houllier") {
+      series.unshift(managerSeries["roy-evans"]);
+      series.push("houllier-after-the-treble");
+    }
+    if (id === "kenny-dalglish") series.push(managerSeries["brendan-rodgers"]);
     if (id === "rafael-benitez") series.push("benitez-after-istanbul");
     return {
       id,

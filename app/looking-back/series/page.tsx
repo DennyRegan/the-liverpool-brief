@@ -1,3 +1,5 @@
+import { BookLink } from "@/app/components/SeriesReader";
+import { seriesGuide } from "@/lib/content/series-guide";
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { HistoryHeader } from "@/app/components/HistoryHeader";
@@ -16,11 +18,20 @@ export default function SeriesIndexPage() {
     <main id="main-content" className="site-width collection history-index">
       <HistoryHeader plate="manager" title="Series" standfirst="Longer stories told part by part." />
       {series.length ? <ol className="history-list">
-        {series.map(item => <li key={item.slug}>
-          <p className="history-list-meta">{item.parts.filter(p => !p.scheduled).length} of {item.totalParts} parts published</p>
-          <h3><Link href={`${SERIES_PATH}/${item.slug}`}>{item.title}</Link></h3>
-          <p className="history-list-excerpt">Latest: part {item.parts[item.parts.length - 1].partNumber}, {item.parts[item.parts.length - 1].title}.</p>
-        </li>)}
+        {series.map(item => {
+          const guide = seriesGuide(item);
+          const latest = guide.chapters.at(-1);
+          return (
+            <li key={item.slug}>
+              <p className="history-list-meta">{guide.chapters.length} of {item.totalParts} parts published</p>
+              <h2><Link href={guide.href}>{item.title}</Link></h2>
+              <p className="history-list-excerpt">
+                {guide.chapters.length === guide.total ? <BookLink guide={guide} /> :
+                  latest && <>Latest: part {latest.number}, {latest.title}.</>}
+              </p>
+            </li>
+          );
+        })}
       </ol> : <p className="empty-state">The first series will appear here when published.</p>}
     </main>
   </>;

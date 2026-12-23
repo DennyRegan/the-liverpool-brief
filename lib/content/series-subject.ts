@@ -4,6 +4,7 @@ export const managerSeries: Readonly<Record<string, string>> = {
   "george-kay": "george-kays-liverpool-the-1946-47-championship",
   "bill-shankly": "the-shankly-revolution",
   "bob-paisley": "the-paisley-era",
+  "brendan-rodgers": "dalglish-rodgers-and-the-nearly-men",
   "kenny-dalglish": "kenny-dalglish-the-player-manager",
   "joe-fagan": "joe-fagans-liverpool-1983-84",
   "rafael-benitez": "benitezs-first-season-the-road-to-istanbul",

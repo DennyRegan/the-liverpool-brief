@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { hubBooks, hubDecades } from "../lib/content/hub.ts";
 import { timeMachineIndex } from "../lib/content/time-machine.ts";
 import { leagueGames } from "../lib/content/league.ts";
-import { getSeasons } from "../lib/content/seasons.ts";
+import { getSeasonRecords } from "../lib/content/seasons.ts";
 import { getLiveSeriesParts } from "../lib/content/history.ts";
 const now = new Date("2026-12-13T12:00Z");
 test("The hub only features published chapters, using the original opening and order", () => {
@@ -28,7 +28,7 @@ test("The hub only features published chapters, using the original opening and o
 });
 test("Every decade preserves gaps, league divisions, finishes and real destinations", () => {
   const { years, league, moments } = timeMachineIndex(now);
-  const records = new Set(getSeasons().map((s) => s.season));
+  const records = new Set(getSeasonRecords().map((s) => s.season));
   const decades = hubDecades(now);
   assert.deepEqual(
     decades.flatMap((d) => d.years),
@@ -60,4 +60,19 @@ test("Every decade preserves gaps, league divisions, finishes and real destinati
       else assert.equal(s.href, "/looking-back/time-machine/1892");
     }
   }
+});
+
+
+test("Every archived campaign is reachable without giving regional seasons a League placing", () => {
+  const decades = hubDecades(now);
+  const ids = decades.flatMap(d => d.histories);
+  const bars = decades.flatMap(d => d.seasons);
+  assert.deepEqual(ids.sort(), getSeasonRecords().map(s => s.season).sort());
+  assert.equal(ids.length, 134);
+  assert.equal(bars.length, 123);
+  for (const bar of bars) assert.equal(bar.href, "/looking-back/seasons/" + bar.id);
+  const gaps = ids.filter(id => !bars.some(bar => bar.id === id));
+  assert.equal(gaps.length, 11);
+  assert.ok(gaps.every(id => (id >= "1915-16" && id <= "1918-19") ||
+    (id >= "1939-40" && id <= "1945-46")));
 });
