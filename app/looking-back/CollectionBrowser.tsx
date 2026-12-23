@@ -50,6 +50,12 @@ export function CollectionBrowser({ entries, kind }: {entries: CollectionEntry[]
   const facets = [...new Set(entries.flatMap(entry => entry.facet))].sort();
   const opponents = [...new Set(entries.flatMap(entry => entry.opponent ? [entry.opponent] : []))].sort((a,b)=>a.localeCompare(b,"en-GB"));
   const letters = [...new Set(entries.map(entry=>entry.initial).filter(Boolean))].sort() as string[];
+  // Native selects can clip long historical names. Keep the active filters readable at any width.
+  const selection = [
+    facets.includes(facet) && facet,
+    opponents.includes(opponent) && opponent,
+    letters.includes(initial) && initial,
+  ].filter(Boolean).join(" · ");
   const prefix = kind === "matches" ? "games-" : "decade-";
   const groupId = (key: string) => alpha ? "surname-" + key : prefix + key;
   useEffect(() => {
@@ -79,7 +85,9 @@ export function CollectionBrowser({ entries, kind }: {entries: CollectionEntry[]
       {alpha && <label>Surname begins with<select value={initial} onChange={e=>changeQuery({letter:e.target.value})}><option value="">All letters</option>{letters.map(value=><option key={value}>{value}</option>)}</select></label>}
       {(facet || opponent || alpha || initial) && <button type="button" onClick={()=>changeQuery({filter:"",opponent:"",view:"",letter:""})}>Clear filters</button>}
     </div>
-    <p className="collection-total" role="status">{filtered.length} of {entries.length} {kind === "matches" ? "matches" : "biographies"}</p>
+    <p className="collection-total" role="status">{filtered.length} of {entries.length} {kind === "matches" ? "matches" : "biographies"}
+      {selection && <> · {selection}</>}
+    </p>
     {filtered.length ? <>
       <nav className="era-links" aria-label={alpha ? "Jump to surname initial" : "Jump to decade"}>
         {[...grouped.keys()].map(key=><a key={key} href={"#"+groupId(key)}>{key}</a>)}
