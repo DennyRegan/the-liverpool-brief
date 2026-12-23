@@ -9,7 +9,7 @@ scoreline: "1–1"
 competition: "European Cup semi-final, second leg"
 decade: "1980s"
 excerpt: "Bob Paisley had used both substitutes and his centre-forward could hardly run. With a European Cup semi-final still goalless after nearly three hours, Liverpool found another forward in the side."
-players: ["david-johnson"]
+players: ["colin-irwin", "david-johnson"]
 ---
 David Johnson had the advantage of seeing Ray Kennedy start his run. The ball was still a considerable way from Johnson at the time. Ray Clemence had just kicked it up the field.
 

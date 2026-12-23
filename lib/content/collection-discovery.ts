@@ -16,8 +16,8 @@ export function biographyRoles(role: string | undefined, slug: string, firstTeam
   const groups = [];
   if (/goalkeeper/i.test(role)) groups.push("Goalkeeper");
   if (/defender|full-back|left-back|right-back|centre-back|centre-half/i.test(role)) groups.push("Defender");
-  if (/midfielder|half-back|left-half|right-half/i.test(role)) groups.push("Midfielder");
-  if (/forward|winger|inside-left|outside-left/i.test(role)) groups.push("Forward");
+  if (/midfielder|inside-right and right-half|half-back|left-half|right-half/i.test(role)) groups.push("Midfielder");
+  if (/forward|winger|inside-right|inside-left|outside-left/i.test(role)) groups.push("Forward");
   if (/reserve team manager/i.test(role)) groups.push("Reserve-team manager");
   if (firstTeamManager || (/manager/i.test(role) && !/reserve team manager/i.test(role))) groups.push("Manager");
   if (/utility player/i.test(role)) groups.push("Utility player");

@@ -21,7 +21,7 @@ Craig Johnston crossed from the Liverpool right and Ray Houghton got to the near
 
 The last time Liverpool had been in London on League business the previous season, Ian Rush and John Aldridge had made a goal apiece for one another at Chelsea. By the time they came back in August Rush was in Italy and two men had arrived at Anfield to keep Aldridge company. Between them Peter Beardsley and Barnes took less than ten minutes of the new League season to make him another.
 
-At Highbury Beardsley got the ball out to Barnes on the left. Aldridge headed in the cross. Paul Davis equalised for Arsenal and there was very little of the match left when Tony Adams headed away a free kick from Barnes. Steve Nicol headed it back over John Lukic.
+At Highbury Beardsley got the ball out to Barnes on the left. Aldridge headed in the cross. Paul Davis equalised for Arsenal and there was very little of the match left when Tony Adams headed away a free kick from Barnes. [Steve Nicol headed it back over John Lukic](/looking-back/match-revisited/nicol-at-highbury-1987).
 
 It was a considerable distance to be beaten from with a header. There was also the question of what Nicol was doing up there. In his account of the match Dalglish has Nicol back in the side at left-back. The Sunday Times singled out a lovely pass Beardsley played him from the left. Nicol crossed and Johnston headed over. There was a fair bit to learn about playing behind the new forwards and Nicol had already had a look at the job from the front.
 

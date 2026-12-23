@@ -10,7 +10,7 @@ competition: "FA Cup sixth round"
 decade: "1950s"
 excerpt: "Blackpool played twice at Anfield in five days. In the Cup it was Liverpool’s outside-right who supplied both goals. In the League Blackpool found a centre-forward Liverpool hadn’t faced on Saturday."
 aiAssisted: true
-players: ["albert-stubbins", "billy-liddell"]
+players: ["willie-fagan", "albert-stubbins", "billy-liddell"]
 ---
 
 The Blackpool right wing at Anfield on 4 March 1950 belonged to Albert Hobson. Anybody who’d made the trip to Bloomfield Road in October had seen Stanley Matthews in the position against Liverpool. Eddie Spicer was still Liverpool’s left-back. On the opposite wing Jimmy Payne still wore the seven.

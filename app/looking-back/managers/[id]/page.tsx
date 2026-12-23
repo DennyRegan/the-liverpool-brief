@@ -28,7 +28,7 @@ export default async function Manager(props: Props) {
     name,
     id,
     bio,
-    guide,
+    guides,
     record: r,
     campaigns,
     titles,
@@ -46,11 +46,11 @@ export default async function Manager(props: Props) {
           {bio && (
             <a href={"/looking-back/biographies/" + id}>Read the biography →</a>
           )}
-          {guide && (
-            <a href={guide.href}>
+          {guides.map((guide) => (
+            <a key={guide.href} href={guide.href}>
               {guide.title} · {guide.chapters.length} parts →
             </a>
-          )}
+          ))}
           <a href="#campaigns">Season record ↓</a>
         </nav>
         {r.played > 0 ? (

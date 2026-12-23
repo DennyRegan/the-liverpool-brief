@@ -55,6 +55,8 @@ export function getLiveBiographies(now = new Date(), root = process.cwd()) {
 /** Narrative headlines keep their full title. Use only an exact registry match for labels. */
 export function biographyLabel(b: { slug: string; title: string }, names: Record<string, string>) {
   const name = names[b.slug];
+  if (b.slug === "erik-meijer" && b.title === "Who bought an Erik Meijer shirt?") return "Erik Meijer";
+  if (b.slug === "bobby-robinson" && name && b.title === `What ${name} knew about wingers`) return name;
   // The approved portrait uses MacKinlay. Keep one directory entry under the season ID.
   if (b.slug === "donald-mckinlay" && name === "Donald McKinlay" && b.title.startsWith("Donald MacKinlay ")) return name;
   if (b.slug === "sam-hardy" && name === "Sam Hardy" && b.title === "The first game Sam Hardy remembered") return name;

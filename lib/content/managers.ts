@@ -23,14 +23,18 @@ export function managers() {
         note: seasons.find((s) => s.season === y.id)?.managerNote,
       }));
     const solo = campaigns.filter((y) => y.managers.length === 1);
-    const series = managerSeries[id];
+    const series = [managerSeries[id]];
+    if (id === "rafael-benitez") series.push("benitez-after-istanbul");
     return {
       id,
       name: names[id],
       campaigns,
       record: summary(solo.flatMap((y) => leagueGames(y.id))),
       bio: bios.find((b) => b.slug === id),
-      guide: books.find((b) => b.guide.href.endsWith("/" + series))?.guide,
+      guides: series.flatMap((slug) => {
+        const book = books.find((b) => b.guide.href.endsWith("/" + slug));
+        return book ? [book.guide] : [];
+      }),
       titles: solo.filter((y) =>
         y.honours.some((h) =>
           ["first-division", "premier-league"].includes(h.id),

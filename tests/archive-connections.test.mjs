@@ -1,0 +1,32 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { managers } from "../lib/content/managers.ts";
+import { getLiveMatchRevisited, getLiveBiographies } from "../lib/content/history.ts";
+import { chapterSeasons } from "../lib/content/series-subject.ts";
+
+test("Benítez documentaries follow campaign order and retain their distinct indexes", () => {
+  const manager = managers().find(m => m.id === "rafael-benitez");
+  assert.deepEqual(manager.guides.map(g => [g.href, g.chapters.length]), [
+    ["/looking-back/series/benitezs-first-season-the-road-to-istanbul", 6],
+    ["/looking-back/series/benitez-after-istanbul", 5],
+  ]);
+});
+
+test("Career links use the individual named in each match", () => {
+  const matches = getLiveMatchRevisited(), bios = getLiveBiographies();
+  for (const [person, match] of [
+    ["colin-irwin", "munich-april-1981"],
+    ["dick-forshaw", "1926-09-11-sheffield-united"],
+    ["willie-fagan", "jimmy-payne-and-the-blackpool-quarter-final"],
+  ]) {
+    assert.ok(bios.some(b => b.slug === person));
+    assert.ok(matches.find(m => m.slug === match).players.includes(person));
+  }
+});
+
+test("The five multi-season chapters span the transition from Kay to Shankly", () => {
+  const seasons = ["the-same-eleven", "a-point-for-all-that", "ten-new-men",
+    "the-price-of-third-place", "seven-days-in-october"]
+    .flatMap(slug => chapterSeasons("from-kay-to-shankly", slug));
+  assert.deepEqual(seasons, Array.from({length: 14}, (_, i) => (1946+i) + "-" + (47+i)));
+});

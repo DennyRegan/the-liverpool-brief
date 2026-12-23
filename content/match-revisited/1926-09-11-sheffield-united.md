@@ -2,6 +2,7 @@
 date: "2026-12-23"
 title: "A pair for Forshaw and a first for Hodgson"
 headline: "A pair for Forshaw and a first for Hodgson"
+players: ["dick-forshaw"]
 slug: "1926-09-11-sheffield-united"
 eventDate: "1926-09-11"
 opponent: "Sheffield United"

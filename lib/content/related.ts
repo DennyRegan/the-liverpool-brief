@@ -96,7 +96,7 @@ export function coversSeason(piece: ConnectedPiece, id: string) {
 export function seasonReading(piece: ConnectedPiece, id: string, earlySubjects?: ReadonlySet<string>) {
   if (!coversSeason(piece, id)) return false;
   return !earlySubjects || piece.kind === "Trophy Room" || piece.kind === "Match Revisited" ||
-    (!!piece.series && piece.season === id) || piece.players.some(player => earlySubjects.has(player));
+    (!!piece.series && (piece.season === id || piece.series === "from-kay-to-shankly")) || piece.players.some(player => earlySubjects.has(player));
 }
 
 const shared = (a: readonly string[], b: readonly string[]) => a.filter(x => b.includes(x));
