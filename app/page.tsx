@@ -76,6 +76,17 @@ export default function Home() {
         <MatchCentreInvitation report={report} />
         <OnThisDayFeature />
         <MuseumInvitation museum={featuredMuseum()} illustrated />
+        <section className="museum-invite illustrated trophy-invite" aria-labelledby="trophy-invite-title">
+          <figure>
+            <Image src="/trophies/cabinet.webp" width={1672} height={941} sizes="(max-width:760px) 92vw, 46vw" alt="Illustrated cabinet of Liverpool's trophies" />
+            <figcaption>AI-generated interpretation of the trophies.</figcaption>
+          </figure>
+          <div>
+            <h2 id="trophy-invite-title">Trophy Room</h2>
+            <p>Explore the honours, the title-winning seasons and the stories behind Liverpool’s trophies.</p>
+            <Link className="museum-enter" href="/looking-back/explore/trophies">Enter the Trophy Room <span aria-hidden="true">→</span></Link>
+          </div>
+        </section>
         <nav className="home-fold" aria-label="Explore the club">
           {sections.slice(1).map((s, i) => (
             <Link key={s.href} href={s.href}>

@@ -6,6 +6,9 @@ import { formatDayDate } from "@/lib/content/go-live";
 import { formatDayMonthYear } from "@/lib/content/history-article";
 import { socialMetadata } from "@/lib/social-metadata";
 import "../history.css";
+import { CollectionBrowser } from "../CollectionBrowser";
+import { opponentName } from "@/lib/content/opponents";
+import { competitionFamily } from "@/lib/content/collection-discovery";
 
 // Regenerated at most hourly, so a Monday piece appears without a new deploy.
 export const revalidate = 3600;
@@ -19,22 +22,21 @@ export default function MatchRevisitedPage() {
     <main id="main-content" className="site-width collection history-index">
       <HistoryHeader plate="striker" title="Match Revisited" standfirst="Classic Liverpool matches, from the first whistle to the last." count={plural(pieces.filter(p => !p.scheduled).length, "match", "matches")} />
       <Link className="collection-search" href="/library?section=Matches">Search Match Revisited →</Link>
-      <nav className="era-links" aria-label="Jump to decade">
-        {Array.from(new Set(pieces.map(p => p.decade))).map(decade =>
-          <a key={decade} href={"#games-" + decade}>{decade}</a>)}
-      </nav>
-      {pieces.length ? <ol className="match-register">
-        {pieces.map((piece, i) => <li key={piece.slug} id={pieces[i-1]?.decade !== piece.decade ? "games-" + piece.decade : undefined}>
-          {piece.scheduled && <ScheduledNote date={formatDayDate(piece.liveFrom)} />}
+      <section className="collection-landmarks" aria-labelledby="landmarks">
+        <h2 id="landmarks">Landmark matches</h2>
+        <ul>{["1965-05-01","1977-05-25","2005-05-25","2019-05-07"].map(date=>pieces.find(piece=>piece.eventDate===date && !piece.scheduled)).filter(piece=>piece!==undefined).map(piece=><li key={piece.slug}><Link href={`${MATCH_REVISITED_PATH}/${piece.slug}`}><small>{formatDayMonthYear(piece.eventDate)} · {piece.opponent}</small><strong>{piece.title}&nbsp;→</strong></Link></li>)}</ul>
+      </section>
+      <CollectionBrowser kind="matches" entries={pieces.map(piece=>({
+        id:piece.slug, decade:piece.decade, facet:[competitionFamily(piece.competition)], opponent:piece.opponents?.length === 1 ? opponentName(piece.opponents[0]) : piece.opponent,
+        card:<>{piece.scheduled && <ScheduledNote date={formatDayDate(piece.liveFrom)} />}
           <Link href={`${MATCH_REVISITED_PATH}/${piece.slug}`}>
             <time dateTime={piece.eventDate}>{formatDayMonthYear(piece.eventDate)}</time>
             <div><p className="history-list-meta">{piece.competition}</p>
-              <h2>{piece.title}</h2><p className="history-list-excerpt">{piece.excerpt}</p>
+              <h3>{piece.title}</h3><p className="history-list-excerpt">{piece.excerpt}</p>
             </div>
             <div className="result">Liverpool<strong>{piece.scoreline}</strong>{piece.opponent}</div>
-          </Link>
-        </li>)}
-      </ol> : <p className="empty-state">The first Match Revisited will appear here when published.</p>}
+          </Link></>
+      }))} />
     </main>
   </>;
 }

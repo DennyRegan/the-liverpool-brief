@@ -3,6 +3,7 @@ import { Save } from "@/app/components/Save";
 import {TypeSize} from "./TypeSize";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { CollectionBackLink } from "./CollectionBackLink";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { ShareButton } from "@/app/components/ShareButton";
@@ -49,7 +50,7 @@ export function HistoryArticle({ references, record, masthead, back, kicker, tit
   children?: ReactNode;
 }) {
   // Native fragment navigation avoids restoring the previous shelf hash before the new one.
-  const BackLink = back.href.includes("#") ? "a" : Link;
+  const BackLink = back.href.includes("#") ? "a" : ["/looking-back/match-revisited", "/looking-back/biographies"].includes(back.href) ? CollectionBackLink : Link;
   return (
     <main id="main-content" className={`ha-page ${historyFonts}${masthead ? " ha-edition" : ""}`}>
       {masthead && <p className="ha-masthead">{masthead}</p>}
