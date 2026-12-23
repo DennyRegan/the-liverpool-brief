@@ -27,3 +27,11 @@ test("Lancashire Section reports use one filter without absorbing other competit
   for (const name of ["Lancashire League", "Lancashire Section Subsidiary Competition", "First Division (expunged)"])
     assert.equal(competitionFamily(name), name);
 });
+
+test("New portraits retain their printed roles and browse by established groups", () => {
+  assert.deepEqual(biographyRoles("Centre-back", "daniel-agger"), ["Defender"]);
+  assert.deepEqual(biographyRoles("Centre-back", "mark-wright"), ["Defender"]);
+  assert.deepEqual(biographyRoles("Secretary-manager", "george-patterson"), ["Manager"]);
+  assert.deepEqual(biographyRoles("Goalkeeper", "jerzy-dudek"), ["Goalkeeper"]);
+  assert.equal(surnameInitial(biographySurname("George Patterson")), "P");
+});
