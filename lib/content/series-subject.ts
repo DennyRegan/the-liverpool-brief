@@ -19,6 +19,7 @@ export const managerSeries: Readonly<Record<string, string>> = {
 // A chapter spanning seasons still has no single season for ranking.
 export function chapterSeasons(series: string, slug: string, season?: string) {
   if (series === managerSeries["david-ashworth"] && slug === "one-game-for-jock-mcnab") return ["1920-21", "1921-22"];
+  if (series === "how-liverpool-came-to-anfield" && slug === "the-last-saturday-in-april") return ["1893-94", "1894-95", "1895-96"];
   const primary = season ? [season] : [];
   if (series === "evans-to-houllier") {
     if (slug === "the-place-for-neil-ruddock") return ["1993-94", "1994-95"];

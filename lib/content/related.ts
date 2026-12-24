@@ -97,7 +97,7 @@ export function seasonReading(piece: ConnectedPiece, id: string, earlySubjects?:
   if (!coversSeason(piece, id)) return false;
   return !earlySubjects || piece.kind === "Trophy Room" || piece.kind === "Match Revisited" ||
     (!!piece.series && (piece.season === id || piece.series === "from-kay-to-shankly" ||
-      piece.series === managerSeries["david-ashworth"])) || piece.players.some(player => earlySubjects.has(player));
+      piece.series === "how-liverpool-came-to-anfield" || piece.series === managerSeries["david-ashworth"])) || piece.players.some(player => earlySubjects.has(player));
 }
 
 const shared = (a: readonly string[], b: readonly string[]) => a.filter(x => b.includes(x));
