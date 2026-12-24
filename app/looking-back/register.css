@@ -190,3 +190,4 @@
 .career-table tbody tr:first-child { border-top:2px solid var(--accent) }
 .career-table tbody strong { font:700 22px var(--book) }
 @media(max-width:550px){ .career-table { font-size:14px } .career-table tr > :last-child {font-size:12px} }
+.reg-person nav.early-records { display: block; }

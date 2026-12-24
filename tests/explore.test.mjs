@@ -285,3 +285,16 @@ test("Four early league results retain their correct opponent, ground and report
     assert.deepEqual(cities.filter(c => c.games.some(g => g.date === date)).map(c => c.name), [city]);
   }
 });
+
+test("The two early FA Cup reports keep their own venue and direct destination", () => {
+  const { rows, reports } = matches();
+  for (const [date, venue, slug] of [
+    ["1914-01-31", "H", "the-wind-behind-gillingham"],
+    ["1932-01-23", "A", "chesterfields-guide-to-harold-barton"],
+  ]) {
+    const game = rows.find(row => row.date === date);
+    assert.equal(game.venue, venue);
+    assert.equal(game.href, "/looking-back/match-revisited/" + slug);
+    assert.equal(reports[date], undefined);
+  }
+});

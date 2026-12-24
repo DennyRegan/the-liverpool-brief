@@ -23,8 +23,8 @@ Emile Heskey doubled the lead just before half-time, going past Thomas Linke and
 
 The record gives Heskey the 45th minute and Owen the 46th. Bayern had the whole of half-time between the two. One long pass from Jamie Carragher put Owen through to beat Kahn again.
 
-Bayern’s response came through the air. Hasan Salihamidžić headed in an Owen Hargreaves corner, and substitute Carsten Jancker later looped a header over Sander Westerveld.
+Hasan Salihamidžić was unmarked when Owen Hargreaves swung over a corner in the 57th minute. He glanced it past Sander Westerveld. Markus Babbel was close enough to Carsten Jancker for Bayern’s second. Jancker backed into him as the ball came across from the right, by way of Roque Santa Cruz and Giovane Élber, and looped his header over Westerveld.
 
-Jancker had been on the pitch for sixteen minutes when he scored. Eight remained. Within a minute of the goal, Houllier took off Owen and sent on Robbie Fowler.
+Jancker had been on the pitch for sixteen minutes. Robbie Fowler, on for Owen a minute after Jancker scored, had rather less time to get his head to one at the other end. Danny Murphy found Gary McAllister on the left and McAllister picked out Fowler, unmarked on the edge of the six-yard box. He headed down into the turf and Oliver Kahn gathered comfortably.
 
 Bayern found room for one more man up front too. Oliver Kahn finished up in Liverpool’s penalty area, looking for the goal that would take the Super Cup to extra time. Liverpool held on to win 3–2 at the Stade Louis II.

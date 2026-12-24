@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { SiteHeader } from "@/app/components/SiteHeader";
-import { directory } from "@/lib/content/directory";
+import { directoryWithHistory } from "@/lib/content/directory";
 import { socialMetadata } from "@/lib/social-metadata";
 import { Directory } from "./Directory";
 import "../looking-back/register.css";
@@ -22,11 +22,11 @@ export default function Players() {
           Player <em>directory</em>
         </h1>
         <p>
-          Find a biography or explore key players and top scorers named in the
-          season records since 1959–60. Season references are selections, not
-          full playing histories.
+          Find a biography or explore selected season records. Before 1959–60,
+          the directory also includes arrivals and departures. A transfer alone
+          gives no evidence of an appearance. These lists are incomplete.
         </p>
-        <Directory rows={directory()} />
+        <Directory rows={directoryWithHistory()} />
       </main>
     </>
   );

@@ -19,6 +19,10 @@ Liverpool had put the two men alongside one another at Anfield, with Forshaw lea
 
 Jack Alderson in the United goal could only half stop one drive from Forshaw. It was Hodgson who got the first goal and Forshaw who supplied the second, eight minutes or so before half-time. The Liverpool Echo had been sufficiently impressed with the improvement in the home forwards to make a comparison with their work at Derby. That was only a week earlier and Liverpool had lost 2–1.
 
-United had scarcely begun the second half when Harris handled. Forshaw beat Alderson from the spot. Liverpool had taken most of the first half over the first two goals. Hodgson scored again in the 55th minute and once more six minutes later.
+Liverpool had changed just one of their five forwards since Derby. Walsh had taken Dick Edmed’s place outside Hodgson. He kept Green busy and once forced Birks to kick out of play. When Birks tried to get some distance on a clearance early in the second half he did Liverpool a better turn still.
+
+Walsh and Hodgson had taken Liverpool up the right. Birks sliced the ball across to Hopkin on the left, Harris handled the centre and Forshaw scored from the spot.
+
+Forshaw’s part in the fourth was to stand still. The Echo’s man thought him well offside as play developed from a throw-in. United stopped too. Hodgson, who was onside, carried on and beat Alderson. That was the 55th minute. Six minutes later another mistake let Hodgson in to squeeze the ball between Alderson and the post.
 
 It was his first hat-trick for Liverpool. Harry Johnson’s late goal for United gave the score a familiar look when the teams met again in February. At Bramall Lane Liverpool managed four instead of five. United, once more, could manage only one.

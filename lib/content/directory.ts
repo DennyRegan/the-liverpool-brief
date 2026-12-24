@@ -1,7 +1,8 @@
 import { biographyLabel, getLiveBiographies } from "./history.ts";
 import { getPlayerPageSlugs } from "./players.ts";
 import { getConnectedPieces } from "./related.ts";
-import { getSeasonNames, getSeasons } from "./seasons.ts";
+import { campaignScope } from "../season-display.ts";
+import { getSeasonRecords, getSeasonNames, getSeasons } from "./seasons.ts";
 
 /** Key players and leading scorers form the season-based part of the directory. */
 export function directoryPlayerIds(seasons = getSeasons()) {
@@ -51,4 +52,31 @@ export function directory() {
       };
     })
     .sort((a, b) => a.name.localeCompare(b.name, "en-GB"));
+}
+
+// Only the directory needs these selected references. Keep them out of
+// My Liverpool's post-1959 records and never extend the player roster here.
+export function directoryWithHistory() {
+  const early = getSeasonRecords().filter(s => s.season < "1959-60");
+  return directory().map(player => ({
+    ...player,
+    early: early.flatMap(s => {
+      const named = (row: { personId: string }) => row.personId === player.id;
+      const goals = s.topScorers.find(named)?.goals;
+      const key = s.keyPlayerIds.includes(player.id);
+      const arrival = s.transfers.in.some(named);
+      const departure = s.transfers.out.some(named);
+      if (!key && goals === undefined && !arrival && !departure) return [];
+      const { context, scoring } = campaignScope(s.season, s.league.competitionId);
+      const label = [
+        context,
+        key && "Key player",
+        goals !== undefined && "Top scorer, " + goals + (goals === 1 ? "\u00a0goal" : "\u00a0goals"),
+        goals !== undefined && scoring,
+        arrival && "Arrival",
+        departure && "Departure",
+      ].filter(Boolean).join(" · ");
+      return [{ season: s.season, goals, label }];
+    }),
+  }));
 }

@@ -1,10 +1,30 @@
 "use client";
 import { useEffect, useState } from "react";
-import { filterPlayers, type Entry } from "@/lib/content/directory-filter";
-export function Directory({ rows }: { rows: Entry[] }) {
+import { filterPlayers, seasonRows, type DirectoryEntry } from "@/lib/content/directory-filter";
+export function Directory({ rows }: { rows: DirectoryEntry[] }) {
   const [q, search] = useState(""),
     [season, choose] = useState(""),
     [kind, select] = useState("");
+  // Keep the search private to this history entry. Restore it before
+  // returning focus to the link the reader followed.
+  useEffect(() => {
+    const saved = history.state?.playerDirectory;
+    if (!saved || saved.hash !== location.hash) return;
+    queueMicrotask(() => {
+      search(saved.q);
+      choose(saved.season);
+      select(saved.kind);
+    });
+    const frame = requestAnimationFrame(() => {
+      const entry = document.getElementById(saved.id);
+      if (!(entry instanceof HTMLDetailsElement)) return;
+      entry.open = true;
+      const link = Array.from(entry.querySelectorAll("a")).find(a => a.href === saved.href);
+      link?.focus({ preventScroll: true });
+      link?.scrollIntoView({ block: "center" });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
   // A fragment targets the existing directory entry, including on Back/Forward.
   // Keep the native disclosure interactive afterwards.
   useEffect(() => {
@@ -36,7 +56,7 @@ export function Directory({ rows }: { rows: Entry[] }) {
           Season
           <select value={season} onChange={(e) => choose(e.target.value)}>
             <option value="">All seasons</option>
-            {[...new Set(rows.flatMap((p) => p.rows.map((r) => r.season)))]
+            {[...new Set(rows.flatMap((p) => seasonRows(p).map((r) => r.season)))]
               .sort()
               .reverse()
               .map((s) => (
@@ -70,17 +90,29 @@ export function Directory({ rows }: { rows: Entry[] }) {
         by first name
       </p>
       {filtered.map((p) => (
-        <details className="reg-person" id={p.id} key={p.id}>
+        <details
+          className="reg-person"
+          id={p.id}
+          key={p.id}
+          onClick={(event) => {
+            const link = event.target instanceof Element && event.target.closest("a");
+            if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
+            history.replaceState({
+              ...history.state,
+              playerDirectory: { q, season, kind, id: p.id, href: link.href, hash: location.hash },
+            }, "");
+          }}
+        >
           <summary>
             {p.name}
             <small>
               {[
                 p.role,
                 p.bio && "Biography",
-                p.rows.length > 0 &&
-                  p.rows.length +
+                seasonRows(p).length > 0 &&
+                  seasonRows(p).length +
                     " season " +
-                    (p.rows.length === 1 ? "record" : "records"),
+                    (seasonRows(p).length === 1 ? "record" : "records"),
               ]
                 .filter(Boolean)
                 .join(" · ")}
@@ -103,6 +135,18 @@ export function Directory({ rows }: { rows: Entry[] }) {
                 </a>
               ))}
             </nav>
+          )}
+          {p.early.length > 0 && (
+            <>
+              <p><strong>Early season records</strong></p>
+              <nav className="early-records" aria-label={p.name + " before 1959–60"}>
+                {p.early.map((r) => (
+                  <a key={r.season} href={"/looking-back/seasons/" + r.season}>
+                    {r.season.replace("-", "–")} · {r.label}
+                  </a>
+                ))}
+              </nav>
+            </>
           )}
           {p.writing.map((w) => (
             <a key={w.href} href={w.href}>
