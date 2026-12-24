@@ -249,3 +249,32 @@ test("The printed and registered captain names find one biography", () => {
     assert.deepEqual(findRows(portraits, name).map(r => r.href), ["/looking-back/biographies/donald-mckinlay"]);
   }
 });
+
+test("competition searches use the same fixtures as Match Revisited", async () => {
+  const { competitionFamily } = await import("../lib/content/collection-discovery.ts");
+  const matches = getLibrary(new Date("2026-12-24T12:00:00Z")).filter(r => r.group === "Matches");
+  for (const query of ["FA Cup", "League Cup", "UEFA Cup", "European Cup", "Champions League"]) {
+    const expected = matches.filter(r => competitionFamily(r.matchCompetition) === competitionFamily(query));
+    assert.deepEqual(findRows(matches, query).map(r => r.href).sort(), expected.map(r => r.href).sort());
+  }
+  assert.ok(findRows(matches, "fa cup").every(r => r.matchCompetition.startsWith("FA Cup")));
+});
+
+test("common names put fixtures first and chapter seasons survive long date formats", () => {
+  const visible = getLibrary(new Date("2026-12-24T12:00:00Z"));
+  const matches = visible.filter(r => r.group === "Matches");
+  for (const [name, alias] of [["Manchester United","Man Utd"], ["Tottenham Hotspur","Spurs"]]) {
+    const direct = matches.filter(r => r.matchOpponent === name);
+    assert.ok(direct.length);
+    for (const q of [name,alias]) assert.deepEqual(findRows(matches,q).slice(0,direct.length),direct);
+  }
+  for (const q of ["1921/22","1921–22","1921-1922"]) {
+    const found = findRows(visible,q);
+    assert.ok(found.some(r=>r.href==="/looking-back/seasons/1921-22"));
+    assert.ok(found.filter(r=>r.group==="Series").slice(0,2).every(r=>r.chapterSeasons?.includes("1921-22")));
+  }
+  const chapters = visible.filter(r=>r.group==="Series");
+  for (const r of chapters) for (const year of r.chapterSeasons ?? []) {
+    assert.equal(findRows(chapters, year).filter(row=>row.href===r.href).length,1);
+  }
+});

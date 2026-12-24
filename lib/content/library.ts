@@ -19,6 +19,8 @@ export type LibraryRow = {
   detail: string;
   keywords: string;
   matchCompetition?: string;
+  matchOpponent?: string;
+  chapterSeasons?: string[];
   destinationAliases?: string[];
   reading?: { title: string; detail: string };
 };
@@ -71,6 +73,8 @@ export function getLibrary(now = new Date()) {
       group,
       title: p.title,
       matchCompetition: match?.competition,
+      matchOpponent: match?.opponent,
+      chapterSeasons: p.chapterSeasons,
       reading: match
         ? {
             title: match.headline ?? match.title,

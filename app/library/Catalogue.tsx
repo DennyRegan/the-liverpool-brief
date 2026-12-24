@@ -72,7 +72,7 @@ export function Catalogue({
         )
         .slice(0, 5)
     : [];
-  const collection = group === "Matches" || group === "People";
+  const collection = group !== "All" && group !== "Saved";
   const entries = findRows(rows, query);
   const results =
     group === "Saved"

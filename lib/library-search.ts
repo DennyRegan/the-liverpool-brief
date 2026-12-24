@@ -1,3 +1,4 @@
+import { competitionFamily } from "./content/collection-discovery.ts";
 import type { LibraryRow } from "./content/library.ts";
 // Keep catalogue and search titles intact outside personal reading lists.
 export function readingRow(row: LibraryRow): LibraryRow {
@@ -70,16 +71,43 @@ function fixtureRequest(phrase: string) {
   };
 }
 
+// Keep named competitions consistent with the collection's filter labels.
+const cups = new Map(
+  ["FA Cup", "League Cup", "European Cup", "Champions League", "UEFA Cup",
+   "Europa League", "European Super Cup", "UEFA Super Cup", "Cup Winners’ Cup",
+   "Inter-Cities Fairs Cup", "FIFA Club World Cup"].map(
+    (name) => [fold(name), competitionFamily(name)] as const,
+  ),
+);
+
+const opponentAliases = new Map([
+  ["man utd", "Manchester United"],
+  ["man united", "Manchester United"],
+  ["spurs", "Tottenham Hotspur"],
+]);
+
+// Treat a full range as a season only if the years are consecutive.
+function cataloguePhrase(query: string) {
+  const text = fold(query);
+  const range = /^(\d{4}) (\d{4})$/.exec(text);
+  return range && Number(range[2]) === Number(range[1]) + 1
+    ? text.slice(0, 5) + range[2].slice(-2)
+    : text;
+}
+
 export function findRows(
   rows: LibraryRow[],
   query: string,
   exact = quoted(query),
 ) {
   const day = searchDate(query);
-  const phrase = fold(day || query);
+  const phrase = day || exact ? fold(day || query) : cataloguePhrase(query);
   if (!phrase) return rows;
   const words = phrase.split(" ");
   const request = fixtureRequest(phrase);
+  const cup = !exact && !request ? cups.get(phrase) : undefined;
+  const opponent = !exact && opponentAliases.get(phrase);
+  const season = !exact && /^\d{4} \d{2}$/.test(phrase) ? phrase.replace(" ", "-") : "";
   const variants = day ? datePhrases(day) : [];
   function rank(row: LibraryRow) {
     const title = fold(row.title);
@@ -87,6 +115,12 @@ export function findRows(
     const body = fold(row.keywords);
     const heading = title + " " + detail;
     const all = heading + " " + body;
+    if (opponent && row.matchOpponent === opponent) return 7;
+    if (!exact && row.matchOpponent && fold(row.matchOpponent) === phrase) return 7;
+    if (season && row.chapterSeasons?.includes(season)) return 5;
+    if (cup && row.matchCompetition) {
+      return competitionFamily(row.matchCompetition) === cup ? 3 : 0;
+    }
     if (request && row.matchCompetition) {
       const competition = fold(row.matchCompetition.split(",")[0]);
       // A replay belongs to its original round. Keep “replay” searchable in the full label.
