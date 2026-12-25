@@ -61,7 +61,20 @@ export function isDestinationAlias(row: LibraryRow, phrase: string) {
 
 // Competition labels include the round and sometimes a leg. Keep "fa"
 // distinct from "uefa" and "final" distinct from the earlier rounds.
+const ordinals: Record<string, string> = {
+  "1st": "first", "2nd": "second", "3rd": "third",
+  "4th": "fourth", "5th": "fifth", "6th": "sixth",
+};
+function roundName(value: string) {
+  return value.replace(/\b(1st|2nd|3rd|4th|5th|6th)(?= (?:qualifying )?round\b)/g, n => ordinals[n]);
+}
+
 function fixtureRequest(phrase: string) {
+  const round = /\b(fa cup|league cup|uefa cup|european cup|champions league|europa league|cup winners cup|inter cities fairs cup) (?:first|second|third|fourth|fifth|sixth) (?:qualifying )?round\b/.exec(roundName(phrase));
+  if (round) return {
+    label: round[0],
+    remaining: roundName(phrase).replace(round[0], "").split(" ").filter(Boolean),
+  };
   const match = /\b(fa cup|uefa cup|european cup|champions league|league cup|europa league) ((?:semi|quarter) ?)?finals?\b/.exec(phrase);
   if (!match) return;
   const stage = match[2] ? match[2].trim() + " final" : "final";
@@ -104,7 +117,7 @@ export function findRows(
   const phrase = day || exact ? fold(day || query) : cataloguePhrase(query);
   if (!phrase) return rows;
   const words = phrase.split(" ");
-  const request = fixtureRequest(phrase);
+  const request = exact ? undefined : fixtureRequest(phrase);
   const cup = !exact && !request ? cups.get(phrase) : undefined;
   const opponent = !exact && opponentAliases.get(phrase);
   const season = !exact && /^\d{4} \d{2}$/.test(phrase) ? phrase.replace(" ", "-") : "";
@@ -122,7 +135,7 @@ export function findRows(
       return competitionFamily(row.matchCompetition) === cup ? 3 : 0;
     }
     if (request && row.matchCompetition) {
-      const competition = fold(row.matchCompetition.split(",")[0]);
+      const competition = roundName(fold(row.matchCompetition.split(",")[0]));
       // A replay belongs to its original round. Keep “replay” searchable in the full label.
       if (competition.replace(/ replay$/, "") !== request.label) return 0;
       if (request.remaining.includes("replay") && !competition.endsWith(" replay")) return 0;

@@ -278,3 +278,21 @@ test("common names put fixtures first and chapter seasons survive long date form
     assert.equal(findRows(chapters, year).filter(row=>row.href===r.href).length,1);
   }
 });
+
+test("Cup round aliases include replays and legs, never other rounds or qualifiers", () => {
+  const all = getLibrary(new Date("2026-12-25T12:00:00Z"));
+  const matches = all.filter(r => r.group === "Matches");
+  const urls = rows => rows.map(r => r.href).sort();
+  for (const [word, digit] of [["first","1st"],["second","2nd"],["third","3rd"],["fourth","4th"]]) {
+    const expected = matches.filter(r => new RegExp("^FA Cup ("+word+"|"+digit+")[ -]round\\b").test(r.matchCompetition));
+    assert.ok(expected.length);
+    for (const rows of [all, matches]) for (const n of [word,digit]) {
+      const found = findRows(rows,"FA Cup "+n+" round").filter(r=>r.group==="Matches");
+      assert.deepEqual(urls(found),urls(expected));
+    }
+  }
+  assert.equal(findRows(matches,"FA Cup 1st qualifying round").length,1);
+  assert.equal(findRows(matches,"FA Cup final").length,11);
+  assert.equal(findRows(matches,"FA Cup 3rd round Everton").length,1);
+  assert.equal(findRows(matches,"FA Cup 3rd round replay").length,4);
+});
