@@ -117,7 +117,7 @@ export function findRows(
   const phrase = day || exact ? fold(day || query) : cataloguePhrase(query);
   if (!phrase) return rows;
   const words = phrase.split(" ");
-  const request = exact ? undefined : fixtureRequest(phrase);
+  const request = fixtureRequest(phrase);
   const cup = !exact && !request ? cups.get(phrase) : undefined;
   const opponent = !exact && opponentAliases.get(phrase);
   const season = !exact && /^\d{4} \d{2}$/.test(phrase) ? phrase.replace(" ", "-") : "";
