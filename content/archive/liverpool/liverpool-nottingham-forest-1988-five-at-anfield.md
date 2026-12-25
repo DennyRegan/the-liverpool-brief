@@ -25,8 +25,6 @@ sources:
   - 'https://www.lfchistory.net/images/newspapers/riley/19880413vnottmf.pdf'
   - 'https://www.lfchistory.net/articles/439'
   - 'https://www.lfchistory.net/articles/706'
-  - >-
-    https://www.liverpoolfc.com/news/classic-match-dalglishs-reds-peak-perfect-anfield-performance
 date: '2026-09-15'
 editorialMode: factual
 themeIds: ["attacking-football"]
@@ -52,4 +50,3 @@ A crowd of 39,535 watched Liverpool move to 80 points. Forest remained fifth, se
 - [The Times — contemporary report, archived transcription](https://www.lfchistory.net/images/newspapers/riley/19880413vnottmf.pdf)
 - [Brian Pead, Complete Record — match account reproduced by LFChistory](https://www.lfchistory.net/articles/439)
 - [Alan Green — BBC World Service report transcription](https://www.lfchistory.net/articles/706)
-- [Liverpool FC — retrospective and league context](https://www.liverpoolfc.com/news/classic-match-dalglishs-reds-peak-perfect-anfield-performance)

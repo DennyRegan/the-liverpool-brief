@@ -77,7 +77,6 @@
         "deal": "permanent",
         "note": "Recruited in May 1973 ahead of this campaign; his first competitive appearance came in 1975.",
         "sourceIds": [
-          "lfc-summer",
           "lfch-case"
         ]
       },
@@ -88,7 +87,6 @@
         "note": "Joined in June 1973.",
         "sourceIds": [
           "lfch-transfers",
-          "lfc-summer",
           "lfc-waddle"
         ],
         "fee": "£40,000"
@@ -230,7 +228,7 @@
       "label": "LFChistory: 1973–74 transfers",
       "url": "https://www.lfchistory.net/season-archive/transfers/15",
       "confidence": "high",
-      "claims": "Waddle arrived from Halifax in June 1973; Thompson’s permanent move to Bolton was in January 1974. Spiring’s entry bears a March 1973 date and is not treated as an arrival in this campaign."
+      "claims": "Waddle arrived from Halifax in June 1973; Thompson’s permanent move to Bolton was in January 1974. Spiring’s entry bears a March 1973 date and is not treated as an arrival in this campaign. Fee £40,000."
     },
     {
       "id": "afv-scorers",
@@ -238,13 +236,6 @@
       "url": "https://www.11v11.com/teams/liverpool/tab/players/season/1974/",
       "confidence": "high",
       "claims": "Independently corroborates Keegan’s leading total of 19 competitive goals."
-    },
-    {
-      "id": "lfc-summer",
-      "label": "Liverpool FC: Shankly’s final season, August",
-      "url": "https://www.liverpoolfc.com/news/bill-shanklys-final-season-champions-begin-mixed-august?amp=1",
-      "confidence": "high",
-      "claims": "Places Case’s May 1973 recruitment among summer additions, with no debut until almost two years later. Confirms Waddle’s £40,000 move from Halifax Town and that 1973–74 was Shankly’s final season."
     },
     {
       "id": "lfch-case",

@@ -20,7 +20,6 @@ locationIds: ["goodison-park"]
 sources:
   - "https://www.lfchistory.net/games/1479"
   - "https://www.lfchistory.net/stats/fastest-goals"
-  - "https://www.liverpoolfc.com/news/features/339442-five-memorable-liverpool-wins-at-goodison-park"
   - "https://www.liverpoolfc.com/info/kenny-dalglish-first-spell"
 players: ["kenny-dalglish"]
 opponents: ["everton"]
@@ -101,5 +100,4 @@ Literally.
 
 - [LFChistory: Everton 2–3 Liverpool match record](https://www.lfchistory.net/games/1479)
 - [LFChistory: fastest Liverpool goals](https://www.lfchistory.net/stats/fastest-goals)
-- [Liverpool FC: memorable Goodison victories](https://www.liverpoolfc.com/news/features/339442-five-memorable-liverpool-wins-at-goodison-park)
 - [Liverpool FC: Dalglish’s first managerial spell](https://www.liverpoolfc.com/info/kenny-dalglish-first-spell)

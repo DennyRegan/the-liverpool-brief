@@ -23,7 +23,7 @@ themeIds:
   - "attacking-football"
 sources:
   - "https://www.liverpoolfc.com/news/features/343161-missing-men-tottenham-hotspur-1978"
-  - "https://www.liverpoolfc.com/news/anfield-road-end-goals-mcdermotts-header-leaves-paisley-awe"
+  - "https://www.lfchistory.net/articles/2431"
   - "https://www.lfchistory.net/games/1046"
   - "https://www.lfchistory.net/articles/595"
   - "https://www.lfchistory.net/players/342"
@@ -99,6 +99,6 @@ Two things were true at Anfield that afternoon, and neither takes anything from 
 ## Sources
 
 - [LFChistory: Liverpool 7–0 Tottenham match record](https://www.lfchistory.net/games/1046)
-- [Liverpool FC: McDermott’s Anfield Road end header](https://www.liverpoolfc.com/news/anfield-road-end-goals-mcdermotts-header-leaves-paisley-awe)
+- [LFChistory — McDermott’s headed seventh](https://www.lfchistory.net/articles/2431)
 - [LFChistory: seven-goal match retrospective](https://www.lfchistory.net/articles/595)
 - [FourFourTwo: Ardiles, Villa and the 1978 overseas arrivals](https://www.fourfourtwo.com/features/ossie-ardiles-ricky-villa-tottenham-british-footballs-first-foreign-footballers)

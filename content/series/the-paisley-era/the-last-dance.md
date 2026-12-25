@@ -51,7 +51,7 @@ When Paisley retired, Joe Fagan inherited a side in which Grobbelaar, Neal and K
 ## Sources
 
 **High confidence**  
-[The Goodison derby on LFChistory](<https://www.lfchistory.net/games/1300>) · [Liverpool FC on the League Cup final](<https://www.liverpoolfc.com/news/first-team/115865-league-cup-final-memories-1983>) · [Paisley’s last home league match](<https://www.lfchistory.net/games/1339>) · [The 1982–83 table](<https://www.lfchistory.net/season-archive/league-table/23>)
+[The Goodison derby on LFChistory](<https://www.lfchistory.net/games/1300>) · [Alan Kennedy on the League Cup final, via LFChistory](<https://www.lfchistory.net/games/1330>) · [Paisley’s last home league match](<https://www.lfchistory.net/games/1339>) · [The 1982–83 table](<https://www.lfchistory.net/season-archive/league-table/23>)
 
 **From The Liverpool Brief**  
 [1982–83 season record](/looking-back/seasons/1982-83) · [League results](/looking-back/results#season/1982-83) · [Phil Neal](/looking-back/biographies/phil-neal)

@@ -156,8 +156,7 @@
       ],
       "sourceIds": [
         "uefa-final",
-        "rsssf-europe",
-        "lfc-double"
+        "rsssf-europe"
       ]
     }
   ],
@@ -245,10 +244,10 @@
     },
     {
       "id": "lfc-double",
-      "label": "Liverpool FC: Shankly’s Second Coming",
-      "url": "https://www.liverpoolfc.com/news/five-more-stories-shanklys-second-coming-documentary",
+      "label": "LFChistory — Liverpool 0–0 Leicester City",
+      "url": "https://www.lfchistory.net/games/742",
       "confidence": "high",
-      "claims": "First European trophy and league title; Cormack’s arrival and ten goals; championship clinched by the 0–0 draw with Leicester at Anfield on 28 April; the final’s 3–0 and 0–2 legs. The Keegan fee elsewhere in the article is not used."
+      "claims": "League title clinched at Anfield on 28 April 1973."
     },
     {
       "id": "uefa-final",
