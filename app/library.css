@@ -815,7 +815,7 @@ body .ha-page:not(.sm-sheet) .story-title + .ha-body {
 .league-run dd{font:650 28px var(--book)}
 .league-run [data-form]{min-height:32px;background:#891627;color:white;text-align:center;font:550 11px/32px var(--font-geist-mono)}
 .league-run [data-form="D"]{color:#161c26;background:#d8c9b0}
-.league-run [data-form="L"]{background:#303744}}
+.league-run [data-form="L"]{background:#303744}
 .league-run [data-form]:hover{outline:2px solid var(--foreground);outline-offset:1px}
 .league-run>a{color:var(--accent-dark);font-size:14px;font-weight:550}
 .league-run small{display:block;font-size:12px;color:var(--muted);margin-top:14px;line-height:1.55}
