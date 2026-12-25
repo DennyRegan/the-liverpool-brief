@@ -62,7 +62,7 @@ export function Career({ id, recommended = [] }: { id: string; recommended?: str
       <summary>
         In the Liverpool records{" "}
         <span>
-          {rows.length ? rows.length + " " + (rows.length === 1 ? "season" : "seasons") : events.length ? "Timeline" : "Match Revisited"}
+          {rows.length ? rows.length + " " + (rows.length === 1 ? "season linked" : "seasons linked") : events.length ? "Timeline" : "Match Revisited"}
         </span>
       </summary>
       <p>Selected references in the archive.</p>

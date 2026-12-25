@@ -1,3 +1,4 @@
+import { readingReason } from "./reading-pairs.ts";
 import {liveGuides} from "./trophy-guides.ts";
 import { chapterSeasons, managerSeries } from "./series-subject.ts";
 import { getArticles } from "./articles.ts";
@@ -109,6 +110,8 @@ export function connection(current: ConnectedPiece, other: ConnectedPiece) {
   if (other.href === current.href || (current.series && other.series === current.series)) return undefined;
   if (current.studyReading?.includes(other.href) || other.studyReading?.includes(current.href))
     return { score: 30, reasons: ["How Liverpool Played"] };
+  const reason = readingReason(current.href, other.href);
+  if (reason) return { score: 25, reasons: [reason] };
   const subject = current.series && other.subjectOf === current.series ? other
     : other.series && current.subjectOf === other.series ? current : undefined;
   if (subject) return { score: 5, reasons: [subject.title.split(":")[0]] };
@@ -145,7 +148,7 @@ export function getRelatedPieces(
     .slice(0, limit)
     .map(({ piece, link }) => ({
       href: piece.href, title: piece.title, kind: piece.kind,
-      reasons: piece.competition && piece.season
+      reasons: link.score >= 25 ? link.reasons : piece.competition && piece.season
         ? [piece.competition, piece.season.replace("-", "–"), ...link.reasons.filter(r => !r.endsWith(" season"))]
         : link.reasons,
     }));
