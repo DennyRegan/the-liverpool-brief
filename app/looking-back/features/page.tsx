@@ -27,9 +27,9 @@ export default function FeaturesPage() {
   return <>
     <SiteHeader active="looking-back" />
     <main id="main-content" className="site-width collection history-index">
-      <HistoryHeader plate="mersey" title="Historical Features" standfirst="Essays tracing a question across Liverpool’s history, beyond a single match or one player’s life." count={plural(features.length, "feature")} />
-      {studies.length > 0 && <section><h2>How Liverpool Played</h2>{list(studies)}</section>}
-      <section><h2>From the archive</h2>{list(retained)}</section>
+      <HistoryHeader plate="mersey" title="Historical Features" standfirst="The games, the players and the seasons that shaped the way Liverpool played." count={plural(features.length, "feature")} />
+      {studies.length > 0 && <section><h2 className="feature-section-title">How Liverpool Played</h2>{list(studies)}</section>}
+      <section><h2 className="feature-section-title">From the archive</h2>{list(retained)}</section>
     </main>
   </>;
 }
