@@ -80,6 +80,7 @@ export default function LookingBackHub() {
         <nav className="subline" aria-label="History sections">
           <span>Explore History</span>
           <a href="#books">Series</a>
+          <Link href="/looking-back/features">Historical Features</Link>
           <a href="#decades">By decade</a>
           <a href="#records">Club records</a>
           <a href="#matches">Match Revisited</a>

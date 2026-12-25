@@ -7,7 +7,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { getArchiveCategory, getArchiveFeature, getArchiveFeatures } from "@/lib/content/archive";
+import { featureAuthor, getArchiveCategory, getArchiveFeature, getArchiveFeatures } from "@/lib/content/archive";
 import { formatLongDate } from "@/lib/format";
 import { SiteHeader } from "@/app/components/SiteHeader";
 import { ShareButton } from "@/app/components/ShareButton";
@@ -42,8 +42,8 @@ export async function generateMetadata({
   const metadata = socialMetadata(feature.title, feature.excerpt, `/archive/${feature.slug}`);
   return {
     ...metadata,
-    authors: [{ name: "Denny Regan" }],
-    openGraph: { ...metadata.openGraph, type: "article", publishedTime: feature.date, authors: ["Denny Regan"], section: getArchiveCategory(feature) },
+    authors: [{ name: featureAuthor(feature) }],
+    openGraph: { ...metadata.openGraph, type: "article", publishedTime: feature.date, authors: [featureAuthor(feature)], section: getArchiveCategory(feature) },
   };
 }
 
@@ -69,14 +69,14 @@ export default async function ArchiveFeaturePage({
     return <>
       <SiteHeader active="looking-back" />
       <HistoryArticle
-        back={{ href: FEATURES_PATH, label: "Back to Features" }}
-        kicker={feature.decade ?? "Feature"}
+        back={{ href: FEATURES_PATH, label: "Back to Historical Features" }}
+        kicker={feature.strand ?? feature.decade ?? "Feature"}
         title={feature.title}
         standfirst={feature.excerpt}
-        byline="By Denny Regan"
+        byline={"By " + featureAuthor(feature)}
         dateline={[feature.historicalEventDate ? formatDayMonthYear(feature.historicalEventDate) : feature.historicalPeriod, "Feature", readTime(feature.body)]}
         body={feature.body}
-        links={[...campaigns, { href: FEATURES_PATH, label: "All Features" }]}
+        links={[...campaigns, { href: FEATURES_PATH, label: "All Historical Features" }]}
         related={getRelatedPieces(`/archive/${feature.slug}`)}
         extras={<PlayerTags players={feature.players} />}
       />

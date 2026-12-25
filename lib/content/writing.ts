@@ -7,6 +7,6 @@ import { getArchiveCategory, getArchiveFeatures } from "./archive.ts";
 export function getWriting(root = process.cwd()) {
   return [
     ...getArticles(root).map(article => ({ ...article, href: `/articles/${article.slug}` })),
-    ...getArchiveFeatures(root).map(article => ({ ...article, category: getArchiveCategory(article), href: `/archive/${article.slug}` })),
+    ...getArchiveFeatures(root).map(article => ({ ...article, category: getArchiveCategory(article), staffFeature: !!article.strand, href: `/archive/${article.slug}` })),
   ].sort((a, b) => b.date.localeCompare(a.date) || a.href.localeCompare(b.href));
 }

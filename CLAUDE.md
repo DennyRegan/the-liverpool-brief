@@ -94,3 +94,7 @@ At Denny's request a season can have an interactive map at `/looking-back/season
 - No map library or tile service: the base map is drawn once from Natural Earth data by `scripts/build-season-map.mjs` into `lib/season-map/base.json`. One season per page; no season-map index, accounts, comments, sound or autoplay.
 
 See `docs/season-map.md`.
+
+### How Liverpool Played
+
+Keep the four retained Archive files unchanged. Only approved factual staff studies use content/how-liverpool-played/[slug].md and the shared /archive/[slug] reader. Use ArchiveFeatureSchema with strand "How Liverpool Played", editorialMode "factual", title (the football question), historicalPeriod, one-sentence excerpt, London publication date, slug and one to three distinct reading paths to published biographies or Match Revisited articles. Check both directions before publication. Only use existing player IDs. Supply season for a single campaign and omit it for a cross-era study. Omit historicalEventDate unless one event is the subject. Keep future drafts outside the site. Staff credit follows the strand, with writing disclosure on About.

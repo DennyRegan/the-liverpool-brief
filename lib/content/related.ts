@@ -26,6 +26,7 @@ export type ConnectedPiece = {
   history: boolean;
   /** Series slug, so parts of one series don't suggest each other (they have previous/next). */
   series?: string;
+  studyReading?: string[];
   chapterSeasons?: string[];
   competition?: string;
   /** Only the biography of the manager whose career is the subject of a series. */
@@ -54,7 +55,8 @@ export function getConnectedPieces(now = new Date(), root = process.cwd()): Conn
       href: `/articles/${a.slug}`, title: a.title, kind: a.category, date: a.date,
       players: a.players ?? [], opponents: a.opponents ?? [], history: false,
     })),
-    ...getArchiveFeatures(root).map(a => ({
+    ...getArchiveFeatures(root, now).map(a => ({
+      studyReading: a.reading,
       href: `/archive/${a.slug}`, title: a.title, kind: a.editorialMode === "factual" ? "Feature" : "Opinion", date: a.date,
       players: a.players ?? [], opponents: a.opponents ?? [], history: true,
       season: a.historicalEventDate ? seasonOf(a.historicalEventDate, a.season) : a.season,
@@ -105,6 +107,8 @@ const shared = (a: readonly string[], b: readonly string[]) => a.filter(x => b.i
 /** Scores one candidate against the current piece; undefined when they share nothing. */
 export function connection(current: ConnectedPiece, other: ConnectedPiece) {
   if (other.href === current.href || (current.series && other.series === current.series)) return undefined;
+  if (current.studyReading?.includes(other.href) || other.studyReading?.includes(current.href))
+    return { score: 30, reasons: ["How Liverpool Played"] };
   const subject = current.series && other.subjectOf === current.series ? other
     : other.series && current.subjectOf === other.series ? current : undefined;
   if (subject) return { score: 5, reasons: [subject.title.split(":")[0]] };

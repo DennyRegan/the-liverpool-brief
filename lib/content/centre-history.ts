@@ -1,5 +1,5 @@
 import { summary, type Game } from "../league.ts";
-import { getArchiveFeatures } from "./archive.ts";
+import { featureAuthor, getArchiveFeatures } from "./archive.ts";
 import { getLondonToday } from "./homepage.ts";
 import { getLiveMatchRevisited, MATCH_REVISITED_PATH } from "./history.ts";
 import { getResultArchive } from "./league.ts";
@@ -45,7 +45,7 @@ export function centreHistory(f: Centre, now = new Date()) {
       games.some((g) => g[0] === a.historicalEventDate && g[1] === f.opponent)
     )
       add(a.historicalEventDate, {
-        label: "Denny Regan · Archive",
+        label: featureAuthor(a) + " · Archive",
         title: a.title,
         href: "/archive/" + a.slug,
       });

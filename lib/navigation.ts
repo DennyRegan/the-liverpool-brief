@@ -77,6 +77,7 @@ export const sections = [
   },
 ] as const;
 export function parentSection(path: string) {
+  if (path === "/looking-back/features") return sections[1];
   const direct = sections.find((s) => s.href === path);
   if (direct) return direct;
   const match = sections.find((s) =>

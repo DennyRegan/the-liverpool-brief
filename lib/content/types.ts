@@ -17,6 +17,8 @@ export const ArchiveFeatureSchema = z.object({
     historicalEventDate: z.iso.date().optional(),
     title: z.string(),
     date: z.iso.date(),
+    strand: z.literal("How Liverpool Played").optional(),
+    reading: z.array(z.string().regex(/^\/looking-back\/(biographies|match-revisited)\/[a-z0-9-]+$/)).max(3).optional(),
     historicalPeriod: z.string(),
     // The decade of the event ("1980s"), shown as the Features kicker.
     decade: z.string().regex(/^\d{3}0s$/, 'Use a decade such as "1980s"').optional(),
@@ -29,7 +31,10 @@ export const ArchiveFeatureSchema = z.object({
     season: SeasonSchema,
     opponents: OpponentsSchema,
     body: z.string(),
-});
+}).refine(a => a.strand
+    ? a.editorialMode === "factual" && !!a.historicalPeriod.trim() && !!a.excerpt.trim() &&
+      !!a.reading?.length && new Set(a.reading).size === a.reading.length
+    : !a.reading, "Football studies require factual mode, period, deck and distinct reviewed reading paths");
 
 export type ArchiveFeature = z.infer<typeof ArchiveFeatureSchema>;
 

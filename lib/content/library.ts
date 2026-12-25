@@ -68,7 +68,7 @@ export function getLibrary(now = new Date()) {
       ? [match.eventDate.slice(0, 4), ...fixture].join(" · ")
       : bio
         ? [bio.historicalPeriod, bio.role].filter(Boolean).join(" · ")
-        : [p.kind, p.season?.replace("-", "–")].filter(Boolean).join(" · ");
+        : [p.studyReading ? "How Liverpool Played · The Liverpool Brief" : p.kind, p.season?.replace("-", "–")].filter(Boolean).join(" · ");
     return {
       group,
       title: p.title,
