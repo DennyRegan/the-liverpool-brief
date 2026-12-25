@@ -160,11 +160,12 @@ test('Looking Back index pages share one header with plain list styling, and eve
 });
 
 test('History is the section label and the original article types and URLs stay intact', async () => {
-  const {parentSection} = await import('../lib/navigation.ts');
+  const {parentSection, sections} = await import('../lib/navigation.ts');
   assert.equal(parentSection('/looking-back/series').label,'The History');
   assert.equal(parentSection('/looking-back/biographies').label,'The People');
   assert.equal(parentSection('/looking-back/match-revisited').label,'The Matches');
-  assert.equal(parentSection('/looking-back/features').label,'The Magazine');
+  assert.equal(parentSection('/looking-back/features').label,'The History');
+  assert.ok(sections[0].links.some(([href]) => href === '/looking-back/features'));
   assert.doesNotMatch(fs.readFileSync('app/components/ArticlesNavigation.tsx', 'utf8'), /"History"/);
 });
 
@@ -180,7 +181,8 @@ test('the hub has rows counted from live content: series and parts, the current 
   assert.equal(hub.series.newThisWeek, true);
   assert.equal(history.getLookingBackHub(at('2026-11-20T12:00:00Z')).series.newThisWeek, false);
   const page = fs.readFileSync('app/looking-back/page.tsx', 'utf8');
-  for (const gone of ['Features', 'Latest', 'lbh-new', 'lbh-contents-text']) assert.doesNotMatch(page, new RegExp(gone));
+  assert.equal(page.match(/href="\/looking-back\/features">Historical Features/g)?.length, 1);
+  for (const gone of ['Latest' , 'lbh-new', 'lbh-contents-text']) assert.doesNotMatch(page, new RegExp(gone));
   assert.match(page, /"On This Day"/);
   assert.doesNotMatch(page, /Keepsake/);
 });
