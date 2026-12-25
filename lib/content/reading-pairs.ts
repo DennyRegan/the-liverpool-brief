@@ -1,6 +1,7 @@
 // Exact published subjects, not new player tags. Never link an absent story.
 // The scouting link and trophy guides point outwards only.
 export const readingPairs = [
+  ["match-revisited/the-other-centre-forward", "match-revisited/both-full-backs-off", "Two changes of shape under Benítez"],
   ["biographies/george-allan", "match-revisited/george-allan-red-shirt-olive-grove", "Allan’s two finishes"],
   ["biographies/sam-raybould", "match-revisited/1902-12-06-grimsby-town", "Raybould’s four goals"],
   ["biographies/arthur-goddard", "match-revisited/1915-11-06-blackpool", "Goddard at centre-half in wartime"],
