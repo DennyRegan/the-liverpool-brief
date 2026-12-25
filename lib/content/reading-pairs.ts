@@ -3,7 +3,7 @@
 export const readingPairs = [
   ["biographies/bill-lacey", "match-revisited/bill-lacey-and-the-west-ham-replay", "Lacey’s two goals against West Ham"],
   ["biographies/ray-lambert", "match-revisited/two-shots-at-jack-kelsey", "Lambert’s goal-line clearance at Highbury"],
-  ["match-revisited/the-other-centre-forward", "match-revisited/both-full-backs-off", "Two changes of shape under Benítez"],
+  ["match-revisited/the-other-centre-forward", "match-revisited/both-full-backs-off", "Changes of shape against Wigan and Tottenham"],
   ["biographies/george-allan", "match-revisited/george-allan-red-shirt-olive-grove", "Allan’s two finishes"],
   ["biographies/sam-raybould", "match-revisited/1902-12-06-grimsby-town", "Raybould’s four goals"],
   ["biographies/arthur-goddard", "match-revisited/1915-11-06-blackpool", "Goddard at centre-half in wartime"],
