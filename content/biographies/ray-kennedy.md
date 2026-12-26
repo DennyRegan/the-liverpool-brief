@@ -30,7 +30,7 @@ Its value was clear in the 1976 UEFA Cup final. Brugge led 2–0 at Anfield, lea
 
 Kennedy started the European Cup final victories of 1977 and 1978. On the way to the second, he scored the opening goal in Liverpool's 3–0 semi-final win over Borussia Mönchengladbach at Anfield, helping reverse a first-leg defeat. These were substantial contributions to the European record, made before the more famous goal in Munich.
 
-His attacking instincts were equally visible at home. In the 7–0 defeat of Tottenham on 2 September 1978, Kennedy headed Liverpool's third goal at the far post. The match is often remembered for Terry McDermott's spectacular finish at the end of a sweeping move, but Kennedy's earlier header offered another example of the threat Liverpool carried from midfield. The club's [analysis of the match](https://www.liverpoolfc.com/news/first-team/121297-analysis-longest-90-minutes) records his part in a commanding first half.
+His attacking instincts were equally visible at home. In the 7–0 defeat of Tottenham on 2 September 1978, Kennedy headed Liverpool's third goal at the far post. The match is often remembered for Terry McDermott's spectacular finish at the end of a sweeping move, but Kennedy's earlier header offered another example of the threat Liverpool carried from midfield. [LFChistory’s account of the match](https://www.lfchistory.net/articles/595) records his part in a commanding first half.
 
 Liverpool won the league in 1979 and retained it in 1980. Kennedy's contribution rested on availability as well as decisive moments: across the five seasons from 1976–77 to 1980–81, he missed only five league games. Personnel changed around him, but the left side of midfield remained remarkably settled.
 

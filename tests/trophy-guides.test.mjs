@@ -25,7 +25,7 @@ test("Trophy readings and match accounts share one address each across discovery
   const original = getLiveMatchRevisited(now).filter(m => m.date <= "2026-12-22");
   assert.equal(original.length, 199);
   assert.equal(original.filter(m => m.aiAssisted).length, 27);
-  assert.equal(getLiveMatchRevisited(now).length, 329);
+  assert.equal(getLiveMatchRevisited(now).length, 332);
   assert.equal(guides.length, 38);
   assert.equal(reports.length, 157);
   const rows = getLibrary(now),

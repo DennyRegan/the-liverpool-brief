@@ -111,6 +111,8 @@ export function dailyReading(now = new Date()) {
   ]);
   // Keep full stories first. Retain the existing season or result as an alternative.
   const dated = datedReading(today, now);
+  // Keep Tommy Smith’s selected May 23 reading ahead of the Athens final.
+  if (today.endsWith("-05-23")) return selectAnniversary(today, [...dated, ...articles]);
   if (articles.length) return selectAnniversary(today, [...articles, ...dated]);
   const moments = selectAnniversary(today, getSeasonRecords().flatMap(s =>
     s.events.flatMap(e => e.date ? [{

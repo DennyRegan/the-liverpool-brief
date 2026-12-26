@@ -53,7 +53,7 @@ test("June selections reuse the founding milestone and the published championshi
 
 test("New European reports retain existing anniversary leads and return once", () => {
   assert.deepEqual(day("2027-03-10").map(r => r.event), ["1997-03-10", "2009-03-10", "1971-03-10"]);
-  assert.deepEqual(day("2027-11-06").map(r => r.event), ["2007-11-06", "1982-11-06", "1915-11-06", "1973-11-06"]);
+  assert.deepEqual(day("2027-11-06").map(r => r.event), ["2007-11-06", "1982-11-06", "1991-11-06", "1915-11-06", "1973-11-06"]);
   assert.equal(day("2027-04-19").filter(r => r.href.endsWith("/geoff-strongs-six-words")).length, 1);
 });
 
@@ -105,6 +105,7 @@ test("Summer readings preserve full stories, reserved dates and publication gate
     assert.deepEqual(day("2027-" + date + "T12:00:00Z"), []);
   assert.equal(day("2027-05-22")[0].href, "/looking-back/2022-05-22-wolves");
   assert.equal(day("2027-05-20")[0].href, "/looking-back/biographies/roberto-firmino");
+  assert.equal(day("2027-05-23").filter(r => r.event === "2007-05-23").length, 1);
   assert.equal(day("2027-05-23")[0].href, "/looking-back/biographies/tommy-smith");
   assert.equal(day("2027-09-04")[0].href, "/articles/2026-09-04-ipswich-town-report");
   assert.ok(!day("2026-09-04").some(r => r.href.endsWith("ipswich-town-report")));
