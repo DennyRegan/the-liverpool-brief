@@ -2,9 +2,9 @@
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { parentSection, sections } from "@/lib/navigation";
-export function SectionNav() {
+export function SectionNav({ historicalArchive = false }: { historicalArchive?: boolean }) {
   const path = usePathname();
-  const current = parentSection(path);
+  const current = parentSection(path, historicalArchive);
   const links = sections.map((s) => (
     <Link
       href={s.href}

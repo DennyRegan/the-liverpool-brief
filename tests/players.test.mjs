@@ -36,7 +36,16 @@ test('player pages exist only for players with three or more articles, listed ne
     const dates = getPlayerArticles(slug).map(article => article.date);
     assert.deepEqual(dates, [...dates].sort().reverse(), slug);
   }
-  assert.deepEqual(pages.map(playerName), ['Alexander Isak', 'Dominik Szoboszlai', 'Florian Wirtz', 'Kenny Dalglish', 'Ronald Araújo', 'Trey Nyoni', 'Víctor Muñoz']);
+  assert.deepEqual(pages.map(playerName), ['Alexander Isak', 'Dominik Szoboszlai', 'Florian Wirtz', 'Kenny Dalglish', 'Ronald Araújo', 'Terry McDermott', 'Trey Nyoni', 'Víctor Muñoz']);
+});
+
+test('McDermott collects the staff study with the two signed Archive pieces', () => {
+  const pieces = getPlayerArticles('terry-mcdermott');
+  assert.deepEqual(pieces.map(a => [a.href, a.staffFeature]), [
+    ['/archive/terry-mcdermotts-second-chances', true],
+    ['/archive/liverpool-sold-their-best-player', false],
+    ['/archive/liverpool-7-tottenham-0', false],
+  ]);
 });
 
 test('every registered player is tagged somewhere, and no article is tagged twice with the same player', () => {

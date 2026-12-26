@@ -186,3 +186,9 @@ body .ha-page .ha-head {border-bottom:3px double var(--foreground)}
   flex: 0 0 auto;
   margin-block: 0;
 }
+
+@media (max-width: 480px) {
+  .ha-backline > p:has(> a[href="/looking-back/features"]) {
+    flex: 0 0 100%;
+  }
+}

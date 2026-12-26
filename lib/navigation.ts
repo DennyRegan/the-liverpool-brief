@@ -76,7 +76,7 @@ export const sections = [
     ],
   },
 ] as const;
-export function parentSection(path: string) {
+export function parentSection(path: string, historicalArchive = false) {
   if (path === "/looking-back/features") return sections[1];
   const direct = sections.find((s) => s.href === path);
   if (direct) return direct;
@@ -88,6 +88,6 @@ export function parentSection(path: string) {
   );
   if (match) return match;
   if (path.startsWith("/matches/")) return sections[2];
-  if (path.startsWith("/archive/")) return sections[0];
+  if (path.startsWith("/archive/")) return historicalArchive ? sections[1] : sections[0];
   if (path.startsWith("/looking-back/")) return sections[1];
 }

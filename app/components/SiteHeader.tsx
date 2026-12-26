@@ -53,7 +53,7 @@ export function SiteHeader({
         >
           The Liverpool <em>Brief</em>
         </Link>
-        <SectionNav />
+        <SectionNav historicalArchive={active === "looking-back"} />
       </div>
     </header>
   );

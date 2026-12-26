@@ -43,6 +43,9 @@ test("The five sections account for every supporter tool and have unique destina
     "/my-liverpool",
   );
   assert.equal(parentSection("/archive/a-feature").href, "/magazine");
+  assert.equal(parentSection("/archive/a-feature", true).href, "/looking-back");
+  assert.equal(parentSection("/looking-back/explore/finder", true).href, "/matches");
+  assert.equal(parentSection("/players/ian-rush", true).href, "/people");
   assert.equal(
     parentSection("/looking-back/on-this-day/previous").href,
     "/looking-back",
