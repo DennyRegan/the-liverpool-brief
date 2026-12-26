@@ -1,6 +1,8 @@
 // Exact published subjects, not new player tags. Never link an absent story.
 // The scouting link and trophy guides point outwards only.
 export const readingPairs = [
+  ["biographies/alan-acourt", "match-revisited/alan-acourt-comes-in-from-the-left", "A’Court’s winner against Chelsea"],
+  ["biographies/markus-babbel", "match-revisited/nine-goals-and-a-golden-own-goal", "Babbel’s header in Dortmund"],
   ["biographies/bill-lacey", "match-revisited/bill-lacey-and-the-west-ham-replay", "Lacey’s two goals against West Ham"],
   ["biographies/ray-lambert", "match-revisited/two-shots-at-jack-kelsey", "Lambert’s goal-line clearance at Highbury"],
   ["match-revisited/the-other-centre-forward", "match-revisited/both-full-backs-off", "Changes of shape against Wigan and Tottenham"],

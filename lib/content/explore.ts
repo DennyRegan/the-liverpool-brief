@@ -188,7 +188,7 @@ const cities = [
   ["Glossop", 53.446, -1.953, "1900-04-28"],
   ["Bradford", 53.79, -1.75, "1919-08-30"],
   ["Chester", 53.20, -2.91, "1946-01-05"],
-  ["Swansea", 51.62, -3.95, "1959-04-25"],
+  ["Swansea", 51.62, -3.95, "1959-04-25 1982-01-02"],
   ["Hull", 53.75, -0.33, "1999-09-14 2013-12-01"],
   ["Huddersfield", 53.65, -1.79, "1923-11-10 1938-04-02 1949-12-10 1999-12-12"],
   ["Düsseldorf", 51.23, 6.77, "1978-03-29"],
@@ -214,6 +214,7 @@ export function places() {
 }
 // Non-final cup fixtures away from Anfield, including the neutral Maine Road semi-final.
 const cupVenues = new Map<string, "N" | "A">([
+  ["1982-01-02", "A"],
   ["1932-01-23", "A"],
   ["1997-04-10", "A"],
   ["1998-02-18", "A"],

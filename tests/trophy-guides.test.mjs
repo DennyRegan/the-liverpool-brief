@@ -25,9 +25,9 @@ test("Trophy readings and match accounts share one address each across discovery
   const original = getLiveMatchRevisited(now).filter(m => m.date <= "2026-12-22");
   assert.equal(original.length, 199);
   assert.equal(original.filter(m => m.aiAssisted).length, 27);
-  assert.equal(getLiveMatchRevisited(now).length, 328);
+  assert.equal(getLiveMatchRevisited(now).length, 329);
   assert.equal(guides.length, 38);
-  assert.equal(reports.length, 156);
+  assert.equal(reports.length, 157);
   const rows = getLibrary(now),
     docs = research(now),
     paths = new Set(getPublicSitemap().map((x) => new URL(x.url).pathname));
@@ -64,6 +64,7 @@ test("New results keep fixture identity, venue, shootouts, map and evidence", ()
     reports = getLiveMatchRevisited(now);
   const { cupReading } = getResultArchive(now);
   for (const [date, city, venue] of [
+    ["1982-01-02", "Swansea", "A"],
     ["1966-08-13", "Liverpool", "A"],
     ["1977-12-06", "Liverpool", "H"],
     ["1922-04-17", "Liverpool", "H"],
