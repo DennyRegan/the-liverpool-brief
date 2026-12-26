@@ -27,7 +27,7 @@ test("Trophy readings and match accounts share one address each across discovery
   assert.equal(original.filter(m => m.aiAssisted).length, 27);
   assert.equal(getLiveMatchRevisited(now).length, 332);
   assert.equal(guides.length, 38);
-  assert.equal(reports.length, 157);
+  assert.equal(reports.length, 160);
   const rows = getLibrary(now),
     docs = research(now),
     paths = new Set(getPublicSitemap().map((x) => new URL(x.url).pathname));
