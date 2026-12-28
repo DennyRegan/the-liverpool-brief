@@ -35,3 +35,11 @@ test("No archive, future, draft, held or publication-credit fillers", () => {
     { draft: true }, { aiAssisted: true }, { assistedAnalysis: true }, { staffColumn: true }];
   for (const flag of excluded) assert.deepEqual(at("2026-12-28", [{ ...piece, ...flag }]), []);
 });
+
+test("A signed Opinion is eligible in the shared inventory only from its original day", async () => {
+  const { visibleWriting } = await import("../lib/content/fixtures.ts");
+  assert.equal(visibleWriting(piece, "2026-12-26", atDate("2026-12-26")), false);
+  assert.equal(visibleWriting(piece, "2026-12-27", atDate("2026-12-27")), true);
+  assert.equal(visibleWriting(piece, "2027-01-02", atDate("2027-01-02")), true);
+  function atDate(day) { return new Date(day + "T12:00:00Z"); }
+});
