@@ -1,3 +1,4 @@
+import { currentWriting } from "../lib/content/current-writing.ts";
 import assert from 'node:assert/strict';
 import { getReganOnFootballEditions, isReganOnFootball, REGAN_ON_FOOTBALL_PATH } from '../lib/content/regan-on-football.ts';
 import { getEditionContents } from '../lib/edition-contents.ts';
@@ -29,7 +30,11 @@ for (const [section, path] of [['/magazine','/articles'], ['/looking-back','/loo
   assert.ok((await page(section)).includes('href="' + path + '"'), path);
 }
 if (editions.length) {
-  assert.ok(!home.includes(`/articles/${editions[0].slug}`));
+  const columns = editions.map(a => ({ ...a, href: "/articles/" + a.slug }));
+  const eligible = new Set(currentWriting(columns).map(a => a.href));
+  for (const { href } of columns) {
+    assert.equal(home.split('href="' + href + '"').length - 1, eligible.has(href) ? 1 : 0, href);
+  }
   assert.ok(landing.includes(escape(editions[0].title)));
   assert.equal(landing.includes('id="previous-editions-heading"'), editions.length > 1);
 } else {

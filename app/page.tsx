@@ -11,7 +11,9 @@ import { latestReport } from "@/lib/content/fixtures";
 import { getWriting } from "@/lib/content/writing";
 import { getLiveMatchRevisited } from "@/lib/content/history";
 import { getNewsletterConfig } from "@/lib/newsletter-config";
-import { getArticleExcerpt } from "@/lib/format";
+import { currentWriting } from "@/lib/content/current-writing";
+import { HomeDateRefresh } from "@/app/components/HomeDateRefresh";
+import { formatListDate, getArticleExcerpt } from "@/lib/format";
 import { sections } from "@/lib/navigation";
 
 export const metadata = {
@@ -22,14 +24,13 @@ export const metadata = {
 // The first visit after London midnight must select the new match and anniversary.
 export const dynamic = "force-dynamic";
 export default function Home() {
-  const today = getLondonToday(),
+  const now = new Date(),
+    today = getLondonToday(now),
     writing = getWriting().filter((a) => a.date <= today);
-  const analysis = writing.find(a => a.category === "Analysis");
+  const recent = currentWriting(writing, now);
+  const analysis = writing.find(a => "assistedAnalysis" in a && a.assistedAnalysis);
   const report = latestReport(writing.flatMap(a => "matchType" in a ? [a] : []));
-  const essay =
-    writing.find(
-      (article) => article.slug === "liverpool-sold-their-best-player",
-    ) ?? writing.find(a => !("aiAssisted" in a && a.aiAssisted) && !("assistedAnalysis" in a && a.assistedAnalysis))!;
+  const essay = writing.find(a => a.href === "/archive/liverpool-sold-their-best-player");
   const count = getLiveMatchRevisited().length;
   const lines = [
     "From the founding of the club in 1892 to the story of each season.",
@@ -42,7 +43,18 @@ export default function Home() {
       <SiteHeader active="home" />
       <main className="site-width edition home-edition" id="main-content">
         <h1 className="sr-only">The Liverpool Brief</h1>
-        <section className="cover-story">
+        <HomeDateRefresh today={today} />
+        {recent.length > 0 && (
+          <section aria-label="New writing by Denny Regan">
+            {recent.map(article => (
+              <Link key={article.href} className="feature-row home-analysis" href={article.href}>
+                <small>By Denny Regan · <time dateTime={article.date}>{formatListDate(article.date)}</time></small>
+                <h2>{article.title} →</h2>
+              </Link>
+            ))}
+          </section>
+        )}
+        {essay && <section className="cover-story">
           <div>
             <h2>
               <Link className="folio-link" href="/magazine">
@@ -66,14 +78,14 @@ export default function Home() {
             preload
             alt="An illustrated view of supporters walking between terraced houses towards Anfield"
           />
-        </section>
-        {analysis && analysis !== essay && (
+        </section>}
+        {analysis && (
           <Link className="feature-row home-analysis" href={analysis.href}>
             <small>Analysis{"assistedAnalysis" in analysis && analysis.assistedAnalysis && " · By The Liverpool Brief"}</small>
             <h2>{analysis.title} →</h2>
           </Link>
         )}
-        <MatchCentreInvitation report={report} />
+        <MatchCentreInvitation report={recent.some(a => a.slug === report?.slug) ? undefined : report} />
         <OnThisDayFeature />
         <MuseumInvitation museum={featuredMuseum()} illustrated />
         <section className="museum-invite illustrated trophy-invite" aria-labelledby="trophy-invite-title">
