@@ -4,6 +4,7 @@ import { modes } from "../lib/daily.ts";
 import { trophies } from "../lib/content/explore.ts";
 import { leagueGames, opponentIndex } from "../lib/content/league.ts";
 import { getSeasonMap } from "../lib/content/season-map.ts";
+import { SHARE_IMAGE } from "../lib/social-metadata.ts";
 import { SITE_URL } from "../lib/site.ts";
 const base = new URL(process.argv[2] ?? "http://127.0.0.1:3000");
 if (!["localhost", "127.0.0.1"].includes(base.hostname))
@@ -77,12 +78,21 @@ async function worker() {
     const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
     if (!canonical || new URL(canonical).href !== new URL(path, SITE_URL).href)
       bad.push([path, "canonical", canonical]);
-    const image = html.match(
-      /<meta property="og:image" content="([^"]+)"/,
-    )?.[1];
-    if (!image || new URL(image).origin !== SITE_URL)
-      bad.push([path, "image", image]);
-    else images.add(new URL(image).pathname);
+    for (const [tag, value] of [
+      ["og:image", SHARE_IMAGE.url],
+      ["twitter:image", SHARE_IMAGE.url],
+      ["og:image:width", String(SHARE_IMAGE.width)],
+      ["og:image:height", String(SHARE_IMAGE.height)],
+      ["og:image:alt", SHARE_IMAGE.alt],
+      ["twitter:image:alt", SHARE_IMAGE.alt],
+      ["twitter:card", "summary_large_image"],
+    ]) {
+      const pattern = new RegExp(`<meta (?:property|name)="${tag}" content="([^"]+)"`, "g");
+      const found = Array.from(html.matchAll(pattern), m => m[1]);
+      if (found.length !== 1 || found[0] !== value)
+        bad.push([path, tag, found]);
+    }
+    images.add(new URL(SHARE_IMAGE.url).pathname);
     identifiers.set(
       path,
       new Set(Array.from(html.matchAll(/\sid="([^"]+)"/g), (m) => m[1])),

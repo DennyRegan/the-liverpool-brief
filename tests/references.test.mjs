@@ -43,6 +43,6 @@ test("Section sharing never routes to an anniversary image", () => {
     assert.match(
       socialMetadata("Title", "Description", "/looking-back/" + slug).openGraph
         .images[0].url,
-      /\/opengraph-image\.png/,
+      /\/social\/anfield-676b1599\.jpg$/,
     );
 });

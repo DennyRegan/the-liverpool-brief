@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from "@/lib/social-metadata";
 import { OnThisDayFeature } from "@/app/components/OnThisDayFeature";
 import { MatchCentreInvitation } from "@/app/components/MatchCentre";
 import { MuseumInvitation } from "@/app/components/MuseumInvitation";
@@ -17,6 +18,8 @@ import { formatListDate, getArticleExcerpt } from "@/lib/format";
 import { sections } from "@/lib/navigation";
 
 export const metadata = {
+  // At the root, Next would otherwise prefer the legacy opengraph-image.png.
+  openGraph: { images: [SHARE_IMAGE] },
   description:
     "Independent Liverpool FC writing by Denny Regan, classic matches and season records.",
   alternates: { canonical: "/" },

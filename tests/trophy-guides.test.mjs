@@ -41,7 +41,7 @@ test("Trophy readings and match accounts share one address each across discovery
   assert.equal(new Set(list.map((a) => a.href)).size, guides.length + reports.length);
   for (const a of list) {
     assert.ok(paths.has(a.href), a.href);
-    assert.equal(new URL(socialMetadata(a.title, a.title, a.href).openGraph.images[0].url).pathname,a.href+"/opengraph-image");
+    assert.equal(new URL(socialMetadata(a.title, a.title, a.href).openGraph.images[0].url).pathname,"/social/anfield-676b1599.jpg");
     assert.equal(docs.filter((d) => d.href === a.href).length, 1, a.href);
     assert.equal(
       findRows(rows, a.title).filter((r) => r.href === a.href).length,

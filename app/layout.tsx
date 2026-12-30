@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from "@/lib/social-metadata";
 import {Passage} from "./components/Passage";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
@@ -27,6 +28,8 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
+  openGraph: { images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", images: [SHARE_IMAGE] },
   metadataBase: new URL(SITE_URL),
   verification: { google: "xn6fBN5IjgA8G7Lr2P4ULNvj25btuyc-S8MEF4P-CsY" },
   title: "The Liverpool Brief",
