@@ -10,11 +10,20 @@ import { getFootballObservedOpinions, getReganOnFootballEditions, REGAN_ON_FOOTB
 import { getWriting } from "@/lib/content/writing";
 import { socialMetadata } from "@/lib/social-metadata";
 
-export const metadata = socialMetadata(
-  "Football Observed | The Liverpool Brief",
-  "A weekly column and occasional articles by Denny Regan. Opinions, observations and commentary on football, published in The Liverpool Brief.",
-  REGAN_ON_FOOTBALL_PATH,
-);
+function columnIntro() {
+  const articles = [...getReganOnFootballEditions(), ...getFootballObservedOpinions()];
+  return articles.some(a => a.staffColumn)
+    ? "A weekly column and occasional articles"
+    : "A weekly column and occasional articles by Denny Regan";
+}
+
+export function generateMetadata() {
+  return socialMetadata(
+    "Football Observed | The Liverpool Brief",
+    columnIntro() + ". Opinions, observations and commentary on football, published in The Liverpool Brief.",
+    REGAN_ON_FOOTBALL_PATH,
+  );
+}
 
 export default function ReganOnFootballPage() {
   const [latest, ...previous] = getReganOnFootballEditions();
@@ -26,7 +35,7 @@ export default function ReganOnFootballPage() {
     <SiteHeader active="football-observed" />
     <main id="main-content" className="site-width collection column-page">
       <ArticlesNavigation selected="Football Observed" hasAnalysis={getWriting().some(article => article.category === "Analysis")} />
-      <Opening plate="manager"><ReganOnFootballMasthead byline="A weekly column and occasional articles by Denny Regan" />
+      <Opening plate="manager"><ReganOnFootballMasthead byline={columnIntro()} />
       <p className="observed-introduction">Opinions, observations and commentary on football.</p></Opening>
       {opinionFirst && <FootballObservedFeature article={latestOpinion} />}
       {latest ? <FootballObservedFeature article={latest} />
@@ -37,7 +46,7 @@ export default function ReganOnFootballPage() {
           <ArticleMeta {...article} showColumn={false} />
           <h3><Link href={`/articles/${article.slug}`}>{article.title}</Link></h3>
           <p className="preview-excerpt">{getArticleExcerpt(article, 180)}</p>
-          <Link className="read-link" href={`/articles/${article.slug}`} aria-label={`Read article: ${article.title}`}>Read the article</Link>
+          <Link className="read-link" href={`/articles/${article.slug}`} aria-label={`Read the article: ${article.title}`}>Read the article</Link>
         </article>)}</div>
       </section>}
       {previous.length > 0 && <section className="observed-previous" aria-labelledby="previous-editions-heading">
@@ -46,7 +55,7 @@ export default function ReganOnFootballPage() {
           <ArticleMeta {...article} showColumn={false} />
           <h3><Link href={`/articles/${article.slug}`}>{article.title}</Link></h3>
           <p className="preview-excerpt">{getArticleExcerpt(article, 180)}</p>
-          <Link className="read-link" href={`/articles/${article.slug}`} aria-label={`Read edition: ${article.title}`}>Read the edition</Link>
+          <Link className="read-link" href={`/articles/${article.slug}`} aria-label={`Read the edition: ${article.title}`}>Read the edition</Link>
         </article>)}</div>
       </section>}
     </main>

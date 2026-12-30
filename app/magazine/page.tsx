@@ -52,7 +52,7 @@ export default function Magazine() {
         <section className="mag-lead">
           <Plate name="press" />
           <div>
-            <small>Opinion &nbsp; / &nbsp; Denny Regan</small>
+            <small>Opinion &nbsp; / &nbsp; {"staffColumn" in lead && lead.staffColumn ? "The Liverpool Brief" : "Denny Regan"}</small>
             <h2>
               <Link href={lead.href}>{lead.title}</Link>
             </h2>
@@ -93,6 +93,7 @@ export default function Magazine() {
                   more="The column"
                 />
                 <Link className="feature-row" href={column.href}>
+                  {"staffColumn" in column && column.staffColumn && <small>By The Liverpool Brief</small>}
                   <h3>{column.title}</h3>
                   <p>{getArticleExcerpt(column, 165)}</p>
                 </Link>

@@ -78,7 +78,7 @@ export default async function ArticlePage({
         </div>
 
 <header className="essay-title">
-        {column && <ReganOnFootballMasthead compact byline={isFootballObservedOpinion(article) ? null : undefined} />}
+        {column && <ReganOnFootballMasthead compact byline={article.staffColumn || isFootballObservedOpinion(article) ? null : undefined} />}
         <h1 className="article-title">{article.title}</h1>
         {/* Every article and Football Observed edition carries the byline under its headline. */}
         <ArticleMeta {...article} author showColumn={false} />

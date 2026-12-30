@@ -2,7 +2,7 @@
 
 The permanent column home is `/regan-on-football`, presented as a collection within Articles. The primary navigation is Home / Articles / Football Observed; the Articles category row links to All, Opinion, Matchday, Features and Football Observed. Analysis remains available when published. About is in the shared footer at the bottom of the homepage and every reader page. The category row is horizontally scrollable when needed and works without JavaScript. Editions remain Opinion articles in `content/articles/liverpool/`, at their existing `/articles/[slug]` URLs. There is no separate content store or article copy.
 
-The public name is **Football Observed**, with the byline “A weekly column by Denny Regan”. The existing route, internal identifiers and exact `regan-on-football` tag are retained so published links and edition membership remain unchanged.
+The public name is **Football Observed**, with the default signed byline “A weekly column by Denny Regan”. The existing route, internal identifiers and exact `regan-on-football` tag are retained so published links and edition membership remain unchanged.
 
 ## Publishing an edition
 
@@ -47,3 +47,7 @@ Edition readers provide an All editions return link and previous/newer links der
 `lib/content/regan-on-football.ts` defines the shared tag/predicate, selects from the validated article loader and derives edition neighbours. `FootballObservedFeature` shares the latest edition between the homepage and column page. `EditionContents` and `lib/edition-contents.ts` derive subject links. The Markdown parser packages already in the lockfile are now declared direct dependencies; no versions changed. All new components render on the server, with no new client state, service or account dependency. `ArticlesNavigation` and `ArticleMeta` retain the ordinary collection navigation and metadata. The reusable `ReganOnFootballMasthead` uses the publication’s existing Source Serif, palette and rules; its compact linked version sits above an edition’s separate headline. `app/editorial.css` holds the common responsive presentation scale. List excerpts are visually limited to three or four lines; stored excerpts and manuscripts stay intact. Social metadata uses the existing helper, and the landing page remains in the existing public sitemap. Individual canonicals and article social images remain unchanged.
 
 The History section was removed on 31 October 2026 (see `CLAUDE.md`). The existing footer and conditional newsletter integration are retained. Interactive analysis is outside this change. Denny approved committing and making this feature live on 30 October 2026, including replacing About with Football Observed in the main navigation and moving About into the footer. That approval does not publish any forthcoming edition. Future content and deployment approvals remain explicit.
+
+### Credit for a publication edition
+
+Existing signed entries keep their default Denny Regan credit. Only for an explicitly approved Football Observed staff piece, use `staffColumn: true` with Opinion and the existing `regan-on-football` tag. Confirm the publication byline on the article, cards, Library and sharing metadata. Keep the collection introduction neutral when authorship is mixed. Do not put a byline in the body. Keep unapproved work outside the website.

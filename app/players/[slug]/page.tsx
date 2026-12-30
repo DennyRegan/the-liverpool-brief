@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!getPlayerPageSlugs().includes(slug)) return {};
   const name = playerName(slug);
   const mixed = getPlayerArticles(slug).some(a =>
-    ("assistedAnalysis" in a && a.assistedAnalysis) || ("staffFeature" in a && a.staffFeature)
+    ("staffColumn" in a && a.staffColumn) || ("assistedAnalysis" in a && a.assistedAnalysis) || ("staffFeature" in a && a.staffFeature)
   );
   return socialMetadata(`${name} | The Liverpool Brief`, mixed ? `Articles about ${name} in The Liverpool Brief.` : `Articles about ${name} by Denny Regan.`, `${PLAYERS_PATH}/${slug}`);
 }

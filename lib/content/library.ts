@@ -100,8 +100,8 @@ export function getLibrary(now = new Date()) {
       group: "Writing",
       title: a.title,
       href: "/articles/" + a.slug,
-      detail: "Football Observed · " + a.date,
-      keywords: "Denny Regan",
+      detail: "Football Observed · " + a.date + (a.staffColumn ? " · By The Liverpool Brief" : ""),
+      keywords: a.staffColumn ? "The Liverpool Brief" : "Denny Regan",
     });
   }
   for (const m of moments) {

@@ -15,7 +15,7 @@ export function FootballObservedFeature({ article, home = false }: { article: Ar
       <ArticleMeta {...article} showColumn={false} showCategory={!(opinion && home)} />
       <Heading><Link href={href}>{article.title}</Link></Heading>
       <p className="preview-excerpt">{getArticleExcerpt(article, 240)}</p>
-      <Link href={href} className="read-link" aria-label={`${opinion ? "Read article" : "Read edition"}: ${article.title}`}>{opinion ? "Read the article" : "Read the edition"}</Link>
+      <Link href={href} className="read-link" aria-label={`${opinion ? "Read the article" : "Read the edition"}: ${article.title}`}>{opinion ? "Read the article" : "Read the edition"}</Link>
     </article>
     <EditionContents body={article.body} title={article.title} href={href} />
   </div>;

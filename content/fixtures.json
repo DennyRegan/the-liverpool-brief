@@ -208,7 +208,8 @@
     "competition": "Premier League",
     "ground": "MKM Stadium",
     "date": "2026-12-26",
-    "kickoff": "2026-12-26T17:30:00Z"
+    "kickoff": "2026-12-26T17:30:00Z",
+    "completed": true
   },
   {
     "id": "2026-27-aston-villa-away-premier-league",
