@@ -17,6 +17,7 @@ export const CentreSchema = FixtureSchema.extend({
   kickoff: z.iso.datetime({ offset: true }).optional(),
   postponed: z.boolean().optional(),
   completed: z.boolean().optional(),
+  finalScore: z.string().regex(/^\d+–\d+$/).optional(),
 })
   .strict()
   .refine(
@@ -24,6 +25,7 @@ export const CentreSchema = FixtureSchema.extend({
       (!f.kickoff || getLondonToday(new Date(f.kickoff)) === f.date) &&
       (!f.weekCommencing || (!f.date && new Date(f.weekCommencing).getUTCDay() === 1)) &&
       (!f.provisional || (f.date && !f.completed)) &&
+      (!f.finalScore || f.completed) &&
       (!f.completed || (f.date && !f.postponed)) &&
       (!f.postponed || !f.kickoff),
     "Inconsistent fixture schedule",
@@ -154,4 +156,19 @@ export function previewExclusions(article: Article, articles: Article[]) {
   return new Set(centreWriting(f, articles)
     .filter(a => a.slug !== article.slug && a.matchType !== "Preview")
     .map(a => "/articles/" + a.slug));
+}
+
+// Only the most recent fixture can supply a result. Never carry an older score
+// across an unconfirmed match or promote a prediction to a result.
+export function homeFixtures(list: Centre[], now = new Date()) {
+  const today = getLondonToday(now);
+  const current = currentCentre(list, now);
+  const finished = (f: Centre) => f.completed && (!f.kickoff || Date.parse(f.kickoff) < now.getTime());
+  const upcoming = current && !finished(current) && (!current.date || current.date >= today)
+    ? {...current, completed: undefined, finalScore: undefined} : undefined;
+  const last = list.filter(f => !f.postponed && f.date && f.date <= today &&
+    (f.date < today || finished(f))).sort((a,b) => b.date!.localeCompare(a.date!))[0];
+  const result = last && finished(last)
+    ? last : undefined;
+  return { upcoming, result };
 }

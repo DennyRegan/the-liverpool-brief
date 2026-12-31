@@ -1,3 +1,4 @@
+import { MatchHeadline } from "@/app/components/MatchHeadline";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleMeta } from "@/app/components/ArticleMeta";
@@ -77,8 +78,8 @@ export default async function MatchCentre({ params }: Props) {
           <TypeSize article={false} offline={false} />
         </div>
         <header>
-          <small>Match Centre</small>
-          <h1>{pairing(f)}</h1>
+          <small>Match Centre{f.completed && " · Full time"}</small>
+          <h1>{f.finalScore ? pairing(f).replace(" v ", " " + f.finalScore + " ") : pairing(f)}</h1>
           <p>{details(f)}</p>
         </header>
         {writing.length > 0 && (
@@ -87,7 +88,7 @@ export default async function MatchCentre({ params }: Props) {
               <article key={a.slug}>
                 <ArticleMeta {...a} author showCategory={false} />
                 <h2>
-                  <Link href={"/articles/" + a.slug}>{a.title}</Link>
+                  <MatchHeadline href={"/articles/" + a.slug} title={a.title} />
                 </h2>
                 {i === 0 && a.excerpt && <p>{a.excerpt}</p>}
               </article>

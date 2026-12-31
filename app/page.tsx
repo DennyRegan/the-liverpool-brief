@@ -1,6 +1,6 @@
 import { SHARE_IMAGE } from "@/lib/social-metadata";
 import { OnThisDayFeature } from "@/app/components/OnThisDayFeature";
-import { MatchCentreInvitation } from "@/app/components/MatchCentre";
+import { HomeMatchCentre } from "@/app/components/MatchCentre";
 import { MuseumInvitation } from "@/app/components/MuseumInvitation";
 import { featuredMuseum } from "@/lib/exhibition/published";
 import Image from "next/image";
@@ -31,6 +31,12 @@ export default function Home() {
     today = getLondonToday(now),
     writing = getWriting().filter((a) => a.date <= today);
   const recent = currentWriting(writing, now);
+  const signed = (article: (typeof recent)[number]) => (
+    <Link key={article.href} className="home-signed" href={article.href}>
+      <small>By Denny Regan · <time dateTime={article.date}>{formatListDate(article.date)}</time></small>
+      <h2>{article.title} →</h2>
+    </Link>
+  );
   const analysis = writing.find(a => "assistedAnalysis" in a && a.assistedAnalysis);
   const report = latestReport(writing.flatMap(a => "matchType" in a ? [a] : []));
   const essay = writing.find(a => a.href === "/archive/liverpool-sold-their-best-player");
@@ -47,16 +53,12 @@ export default function Home() {
       <main className="site-width edition home-edition" id="main-content">
         <h1 className="sr-only">The Liverpool Brief</h1>
         <HomeDateRefresh today={today} />
-        {recent.length > 0 && (
-          <section aria-label="New writing by Denny Regan">
-            {recent.map(article => (
-              <Link key={article.href} className="feature-row home-analysis" href={article.href}>
-                <small>By Denny Regan · <time dateTime={article.date}>{formatListDate(article.date)}</time></small>
-                <h2>{article.title} →</h2>
-              </Link>
-            ))}
-          </section>
-        )}
+        <div className="home-opening">
+          {recent.slice(0, 1).map(signed)}
+          <HomeMatchCentre now={now} rows={recent.length}
+            report={recent.some(a => a.slug === report?.slug) ? undefined : report} />
+          {recent.slice(1).map(signed)}
+        </div>
         {essay && <section className="cover-story">
           <div>
             <h2>
@@ -88,7 +90,6 @@ export default function Home() {
             <h2>{analysis.title} →</h2>
           </Link>
         )}
-        <MatchCentreInvitation report={recent.some(a => a.slug === report?.slug) ? undefined : report} />
         <OnThisDayFeature />
         <MuseumInvitation museum={featuredMuseum()} illustrated />
         <section className="museum-invite illustrated trophy-invite" aria-labelledby="trophy-invite-title">

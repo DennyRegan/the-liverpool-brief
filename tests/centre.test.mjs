@@ -6,6 +6,7 @@ import {
   centrePath,
   centreWriting,
   currentCentre,
+  homeFixtures,
   details,
   latestReport,
   pairing,
@@ -141,7 +142,13 @@ test("same-day reports resolve by fixture and today lasts until London midnight"
 });
 
 test("cup windows stay separate from the league game and never imply a kick-off", () => {
-  const at = iso => currentCentre(centres, new Date(iso));
+  // Recreate the pre-confirmation schedule including Arsenal on the Saturday.
+  const windows = centres.map(f => f.date === "2027-02-07"
+    ? {...f, date: "2027-02-06", kickoff: "2027-02-06T15:00:00Z"}
+    : f.competition === "League Cup" && f.opponent === "Crystal Palace"
+    ? {...f, date: undefined, kickoff: undefined, weekCommencing: f.venue === "Home" ? "2027-01-11" : "2027-02-01"}
+    : f);
+  const at = iso => currentCentre(windows, new Date(iso));
   const first = at("2027-01-10"), second = at("2027-01-31");
   assert.equal(first.opponent, "Crystal Palace");
   assert.equal(second.opponent, first.opponent);
@@ -170,5 +177,24 @@ test("both Hull fixtures show the 1999 cup account outside the 16 league meeting
     assert.equal(record.last, "2017-02-04");
     const [,items] = reading.find(([day]) => day === "1999-09-14");
     assert.deepEqual(items.map(a => a.href), ["/looking-back/match-revisited/erik-meijer-danny-murphy-hull-1999"]);
+  }
+});
+
+test("current result, next game and confirmed winter dates keep their identities", () => {
+  const at = iso => homeFixtures(centres, new Date(iso));
+  const { upcoming, result } = at("2026-12-31");
+  assert.equal(result.id, "2026-27-aston-villa-away-premier-league");
+  assert.equal(result.finalScore, "2–5");
+  assert.equal(at("2026-12-30T19:00Z").upcoming.finalScore, undefined);
+  assert.equal(at("2026-12-30T19:00Z").result.opponent, "Hull City");
+  assert.equal(pairing(upcoming), "Liverpool v Coventry City");
+  assert.equal(upcoming.kickoff, "2027-01-02T15:00:00Z");
+  assert.throws(() => parseFixtures([{...upcoming, finalScore:"2–5"}]));
+  assert.equal(at("2027-01-03").result, undefined);
+  assert.equal(at("2027-01-03").upcoming.opponent, "Sunderland");
+  for (const [day,time] of [["01-13","20:00"],["02-03","20:00"],["02-07","16:30"],
+    ["02-10","19:30"],["02-21","14:00"],["02-27","17:30"]]) {
+    const date = "2027-" + day;
+    assert.equal(at(date).upcoming.kickoff, date + "T" + time + ":00Z");
   }
 });

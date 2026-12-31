@@ -218,7 +218,9 @@
     "competition": "Premier League",
     "ground": "Villa Park",
     "date": "2026-12-30",
-    "kickoff": "2026-12-30T20:15:00Z"
+    "kickoff": "2026-12-30T20:15:00Z",
+    "completed": true,
+    "finalScore": "2–5"
   },
   {
     "id": "2026-27-coventry-city-home-premier-league",
@@ -255,7 +257,8 @@
     "competition": "League Cup",
     "ground": "Anfield",
     "round": "Semi-final, first leg",
-    "weekCommencing": "2027-01-11"
+    "date": "2027-01-13",
+    "kickoff": "2027-01-13T20:00:00Z"
   },
   {
     "id": "2026-27-crystal-palace-home-premier-league",
@@ -309,7 +312,8 @@
     "competition": "League Cup",
     "ground": "Selhurst Park",
     "round": "Semi-final, second leg",
-    "weekCommencing": "2027-02-01"
+    "date": "2027-02-03",
+    "kickoff": "2027-02-03T20:00:00Z"
   },
   {
     "id": "2026-27-arsenal-away-premier-league",
@@ -317,9 +321,8 @@
     "venue": "Away",
     "competition": "Premier League",
     "ground": "Emirates Stadium",
-    "date": "2027-02-06",
-    "kickoff": "2027-02-06T15:00:00Z",
-    "provisional": true
+    "date": "2027-02-07",
+    "kickoff": "2027-02-07T16:30:00Z"
   },
   {
     "id": "2026-27-coventry-city-away-premier-league",
@@ -328,8 +331,7 @@
     "competition": "Premier League",
     "ground": "Coventry Building Society Arena",
     "date": "2027-02-10",
-    "kickoff": "2027-02-10T20:00:00Z",
-    "provisional": true
+    "kickoff": "2027-02-10T19:30:00Z"
   },
   {
     "id": "2026-27-hull-city-home-premier-league",
@@ -337,9 +339,8 @@
     "venue": "Home",
     "competition": "Premier League",
     "ground": "Anfield",
-    "date": "2027-02-20",
-    "kickoff": "2027-02-20T15:00:00Z",
-    "provisional": true
+    "date": "2027-02-21",
+    "kickoff": "2027-02-21T14:00:00Z"
   },
   {
     "id": "2026-27-tottenham-hotspur-away-premier-league",
@@ -348,8 +349,7 @@
     "competition": "Premier League",
     "ground": "Tottenham Hotspur Stadium",
     "date": "2027-02-27",
-    "kickoff": "2027-02-27T15:00:00Z",
-    "provisional": true
+    "kickoff": "2027-02-27T17:30:00Z"
   },
   {
     "id": "2026-27-aston-villa-home-premier-league",
