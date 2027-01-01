@@ -5,7 +5,7 @@ date: "2026-11-10"
 historicalPeriod: "1958–1969"
 decade: "1960s"
 role: "Forward"
-excerpt: "Roger Hunt scored 285 goals in 492 games for Liverpool, 41 of them in the 1961–62 promotion season. He won two league titles and the club's first FA Cup, and played in every game of England's 1966 World Cup."
+excerpt: "Roger Hunt scored 285 goals in 492 games for Liverpool, including 42 in the 1961–62 promotion season (41 in the league and one in the FA Cup). He won two league titles and the club's first FA Cup, and played in every game of England's 1966 World Cup."
 ---
 Roger Hunt scored 285 goals in 492 competitive games for Liverpool. He scored 41 in 41 league matches as they won promotion from the Second Division in 1961–62, then helped win the First Division twice and the club's first FA Cup. He was Liverpool's leading scorer in eight successive seasons. In 1966 he played in all six of England's games at the World Cup and won a winner's medal. Supporters called him "Sir Roger", though he was never knighted.
 

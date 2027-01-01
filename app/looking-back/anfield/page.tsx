@@ -1,3 +1,4 @@
+import { ReturnToReading } from "@/app/components/ReturnToReading";
 import { CollectionPage } from "../CollectionPage";
 import stands from "@/lib/content/stands.json";
 import { ground } from "@/lib/content/ground";
@@ -11,6 +12,12 @@ export const metadata = socialMetadata(
 );
 export default function Ground() {
   const { events, games } = ground();
+  const decades = new Map<string, typeof games>();
+  for (const game of games.toSorted((a, b) => b.date.localeCompare(a.date))) {
+    const decade = game.date.slice(0, 3) + "0s";
+    if (!decades.has(decade)) decades.set(decade, []);
+    decades.get(decade)?.push(game);
+  }
   return (
     <CollectionPage
       title="Anfield"
@@ -48,7 +55,7 @@ export default function Ground() {
           <time dateTime={s.date}>{dateName(s.date)}</time>
           <div>
             <h3>{s.title}</h3>
-            <nav>
+            <nav aria-label={`Sources for ${s.title}`}>
               {s.sources.map((url) => (
                 <a key={url} href={url}>
                   {url.includes("skysports")
@@ -68,15 +75,21 @@ export default function Ground() {
         </section>
       ))}
       <h2 id="games">At Anfield</h2>
-      <div className="reg-grid">
-        {games.map((g) => (
-          <a href={g.href} key={g.href}>
-            <small>{dateName(g.date)}</small>
-            <h3>{g.title}</h3>
-            {g.detail} →
-          </a>
-        ))}
-      </div>
+      <ReturnToReading />
+      {[...decades].map(([decade, reports]) => (
+        <details key={decade}>
+          <summary>{decade} · {reports.length} {reports.length === 1 ? "report" : "reports"}</summary>
+          <div className="reg-grid">
+            {reports.map((g) => (
+              <a data-reading-link id={`game-${g.date}`} href={g.href} key={g.href}>
+                <small>{dateName(g.date)}</small>
+                <h3>{g.title}</h3>
+                {g.detail} →
+              </a>
+            ))}
+          </div>
+        </details>
+      ))}
     </CollectionPage>
   );
 }

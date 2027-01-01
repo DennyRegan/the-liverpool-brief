@@ -22,3 +22,9 @@ Barcola, Liverpool's £106 million summer signing, has shown glimpses of his abi
 Gakpo has been Liverpool's best wide player across the season in my opinion, but Ngumoha's display against Villarreal was comfortably the best individual performance from any Liverpool wide player so far. It would be harsh to leave him out after that. My preferred front three against Brighton would be **Alexander Isak, Bradley Barcola and Rio Ngumoha**, with Gakpo starting on the bench.
 
 Liverpool face Brighton at Anfield on Sunday, 25 October, with kick-off at 2pm GMT.
+
+---
+
+**Editorial correction · Checked 30 December 2026**
+
+Bradley Barcola was 24 when this article appeared on 24 October 2026. The original text gives his age as 23. The [French Football Federation](https://www.fff.fr/equipe-nationale/joueur/10632-barcola-bradley/fiche.html) records his date of birth as 2 September 2002.

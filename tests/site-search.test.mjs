@@ -148,3 +148,18 @@ test("A partial or withdrawn release has no entrance or search record", (t) => {
   rmSync(join(root, folder, "release.json"));
   hidden();
 });
+
+test("The exact study strand leads to its published features without changing other collections", () => {
+  const date = new Date("2026-12-27T00:00:00Z");
+  const rows = research(date);
+  const expected = ["/archive/terry-mcdermotts-second-chances", "/archive/two-teams-at-anfield", "/archive/who-ran-past-john-barnes"];
+  for (const q of ["how LIVERPOOL played", '"How Liverpool Played"']) {
+    const hits = siteSearch(rows, q, "", quoted(q), date);
+    assert.deepEqual(hits.slice(0, 3).map(h => h.href).sort(), expected);
+    assert.equal(destinations(q)[0][0], "/looking-back/features");
+    assert.ok(siteSearch(rows, q, "Matches", quoted(q), date).every(h => h.kind === "Matches"));
+  }
+  const report = siteSearch(rows, "Anfield", "", false, date)
+    .find(h => h.href === "/articles/2026-12-16-afc-bournemouth-report");
+  assert.match(report.line, /Bournemouth 16 December/);
+});

@@ -51,6 +51,9 @@ export function destinations(q: string, exact = quoted(q)) {
       ? text.includes(phrase)
       : phrase.split(" ").every((w) => text.includes(w));
   });
+  if (phrase === "how liverpool played") {
+    tools.unshift(["/looking-back/features", "How Liverpool Played"]);
+  }
   for (const row of findRows(museumRows(), q, exact)) {
     const link = [row.href, row.title];
     if (isDestinationAlias(row, phrase)) tools.unshift(link);

@@ -15,6 +15,7 @@ import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
 import type { Nodes } from "mdast";
 function plain(n: Nodes): string {
+  if (n.type === "break") return " ";
   return "value" in n
     ? n.value
     : "children" in n
@@ -62,6 +63,7 @@ export function research(now = new Date()) {
     href: item.href,
     kind: item.kind,
     date: item.date,
+    ...("strand" in item && typeof item.strand === "string" ? { strand: item.strand } : {}),
     matchTerms: "matchTerms" in item ? item.matchTerms : "",
     lines: parser.parse(item.body).children.map(plain).filter(Boolean),
   }));
@@ -147,7 +149,8 @@ export function results(
         "matchTerms" in doc &&
         typeof doc.matchTerms === "string" &&
         match(fold(doc.matchTerms));
-      if (!score && !match(title) && !fixture) return [];
+      const strand = "strand" in doc && typeof doc.strand === "string" && fold(doc.strand) === phrase;
+      if (!strand && !score && !match(title) && !fixture) return [];
       return [
         {
           title: doc.title,
@@ -156,7 +159,7 @@ export function results(
           date: doc.date,
           line,
           score:
-            score +
+            score + (strand ? 20 : 0) +
             (day && doc.kind === "Matches" && doc.date === day ? 20 : 0) +
             (fixture ? 2 : 0) +
             (match(title) ? 4 : 0) +

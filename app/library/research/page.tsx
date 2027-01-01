@@ -1,3 +1,4 @@
+import { ReturnToReading } from "@/app/components/ReturnToReading";
 import { destinations, siteSearch } from "@/lib/content/site-search";
 import { dateName } from "@/lib/league";
 import { SiteHeader } from "@/app/components/SiteHeader";
@@ -153,6 +154,7 @@ export default async function Research({
                 ))}
               </nav>
             )}
+            <ReturnToReading />
             {hits.slice(0, limit).map((h,index) => {
               const at = fold(h.line).indexOf(
                 day
@@ -174,7 +176,7 @@ export default async function Research({
                   </small>
                   <div>
                     <h2>
-                      <a id={`hit-${index+1}`}
+                      <a data-reading-link id={`hit-${index+1}`}
                         href={
                           h.href +
                           (h.line
