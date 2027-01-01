@@ -128,7 +128,10 @@ test('a pin may name a series part, and is active only between its start and exp
 test('the selected essay resolves to a retained canonical URL', async () => {
   const { getWriting } = await import('../lib/content/writing.ts');
   const page = fs.readFileSync('app/page.tsx', 'utf8');
-  const href = '/archive/liverpool-sold-their-best-player';
+  const href = '/archive/ray-kennedy-on-the-left-of-midfield';
   assert.ok(page.includes(`a.href === "${href}"`));
-  assert.equal(getWriting().filter(a => a.href === href).length, 1);
+  const writing = getWriting();
+  assert.equal(writing.filter(a => a.href === href).length, 1);
+  assert.equal(writing.find(a => a.href === href)?.staffFeature, true);
+  assert.equal(writing.filter(a => a.href === "/archive/liverpool-sold-their-best-player").length, 1);
 });

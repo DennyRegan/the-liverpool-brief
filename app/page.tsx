@@ -1,3 +1,4 @@
+import { featureAuthor } from "@/lib/content/archive";
 import { SHARE_IMAGE } from "@/lib/social-metadata";
 import { OnThisDayFeature } from "@/app/components/OnThisDayFeature";
 import { HomeMatchCentre } from "@/app/components/MatchCentre";
@@ -39,7 +40,7 @@ export default function Home() {
   );
   const analysis = writing.find(a => "assistedAnalysis" in a && a.assistedAnalysis);
   const report = latestReport(writing.flatMap(a => "matchType" in a ? [a] : []));
-  const essay = writing.find(a => a.href === "/archive/liverpool-sold-their-best-player");
+  const essay = writing.find(a => a.href === "/archive/ray-kennedy-on-the-left-of-midfield");
   const count = getLiveMatchRevisited().length;
   const lines = [
     "From the founding of the club in 1892 to the story of each season.",
@@ -70,7 +71,7 @@ export default function Home() {
               <Link href={essay.href}>{essay.title}</Link>
             </h3>
             <p>{getArticleExcerpt(essay, 230)}</p>
-            <div className="signature">By Denny Regan</div>
+            <div className="signature">By {"staffFeature" in essay ? featureAuthor(essay) : "Denny Regan"}</div>
             <Link className="ink-link" href={essay.href}>
               Read the piece →
             </Link>
