@@ -83,6 +83,17 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: 20px 0;
 }
+/* Keep long saved stage names inside the native WebKit control. */
+.fieldbook .finder-competition select {
+  contain: paint;
+  text-overflow: ellipsis;
+}
+@media (max-width: 800px) {
+  .fieldbook .filters .finder-opponent,
+  .fieldbook .filters .finder-competition {
+    grid-column: 1 / -1;
+  }
+}
 .fieldbook .ledger {
   display: grid;
   align-items: baseline;
@@ -619,4 +630,30 @@
   width: fit-content;
   padding-block: 6px;
   line-height: 1.45;
+}
+
+.fieldbook .finder-season {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  align-items: center;
+  border-left: 3px solid var(--accent);
+  padding-left: 16px;
+  margin-bottom: 22px;
+}
+.fieldbook .finder-season p {
+  flex: 1 1 26rem;
+  margin: 0;
+}
+.fieldbook .finder-season button {
+  border-color: var(--accent);
+}
+.fieldbook .ledger a[data-reading-link] {
+  overflow-wrap: anywhere;
+  scroll-margin-block: 5rem;
+}
+.fieldbook .ledger a[data-reading-link]:focus,
+.fieldbook #finder-count:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }

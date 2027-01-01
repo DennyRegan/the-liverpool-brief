@@ -31,11 +31,13 @@ export default function Home() {
   const now = new Date(),
     today = getLondonToday(now),
     writing = getWriting().filter((a) => a.date <= today);
+  const museum = featuredMuseum();
   const recent = currentWriting(writing, now);
   const signed = (article: (typeof recent)[number]) => (
     <Link key={article.href} className="home-signed" href={article.href}>
       <small>By Denny Regan · <time dateTime={article.date}>{formatListDate(article.date)}</time></small>
-      <h2>{article.title} →</h2>
+      <h2>{article.title}<span className="signed-arrow"> →</span></h2>
+      <span className="phone-read">Read the piece →</span>
     </Link>
   );
   const analysis = writing.find(a => "assistedAnalysis" in a && a.assistedAnalysis);
@@ -58,6 +60,11 @@ export default function Home() {
           {recent.slice(0, 1).map(signed)}
           <HomeMatchCentre now={now} rows={recent.length}
             report={recent.some(a => a.slug === report?.slug) ? undefined : report} />
+          <nav className="phone-archive" aria-label="Explore Liverpool history">
+            <Link href="/looking-back">History</Link>
+            <Link href="/looking-back/explore/finder">Match Finder</Link>
+            {museum && <Link href={museum.href}>Museum</Link>}
+          </nav>
           {recent.slice(1).map(signed)}
         </div>
         {essay && <section className="cover-story">
@@ -92,7 +99,7 @@ export default function Home() {
           </Link>
         )}
         <OnThisDayFeature />
-        <MuseumInvitation museum={featuredMuseum()} illustrated />
+        <MuseumInvitation museum={museum} illustrated />
         <section className="museum-invite illustrated trophy-invite" aria-labelledby="trophy-invite-title">
           <figure>
             <Image src="/trophies/cabinet.webp" width={1672} height={941} sizes="(max-width:760px) 92vw, 46vw" alt="Illustrated cabinet of Liverpool's trophies" />

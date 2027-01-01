@@ -753,3 +753,62 @@ main.hub #records nav a {
 @media(max-width:800px){
   .centre article h2 a {display:block;scroll-margin-block:14px}
 }
+
+/* Phone front page. Use the same Anfield print and the same reading order. */
+.phone-read, .phone-archive { display: none }
+@media (max-width: 600px) {
+  .home-edition {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-edition .cover-story { display: contents }
+  .home-edition .cover-story img {
+    grid-row: 1;
+    aspect-ratio: 2.65;
+    object-position: center 55%;
+    border-bottom: 3px solid var(--accent);
+    mix-blend-mode: normal;
+  }
+  .home-edition .cover-story > div { padding: 24px 0 }
+  .home-opening .home-signed:first-child {
+    padding: 14px 0 16px;
+    align-items: flex-start;
+  }
+  .home-signed:first-child h2 {
+    font-size: clamp(1.85rem, 8.6vw, 2.65rem);
+    line-height: 1.03;
+    letter-spacing: -.05em;
+  }
+  .home-signed:first-child .signed-arrow { display: none }
+  .home-signed:first-child .phone-read {
+    display: block;
+    margin-top: 10px;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: .92rem;
+  }
+  .home-opening .home-ticker .fixture-line { padding-block: 9px }
+  .home-opening .line-bottom > span:first-child { min-width: 0; flex-basis: 11em }
+  .home-opening .line-bottom { overflow-wrap: anywhere }
+  .phone-archive {
+    display: flex;
+    flex-wrap: wrap;
+    background: var(--foreground);
+    color: var(--background);
+  }
+  .phone-archive a {
+    flex: 1 0 max-content;
+    min-height: 46px;
+    display: grid;
+    place-items: center;
+    padding: 6px 10px;
+    font: 700 .98rem/1.25 var(--book);
+    letter-spacing: -.02em;
+  }
+  .phone-archive a:is(:focus-visible, :hover) {
+    color: inherit;
+    text-decoration: underline;
+    outline-color: currentColor;
+    outline-offset: -4px;
+  }
+}

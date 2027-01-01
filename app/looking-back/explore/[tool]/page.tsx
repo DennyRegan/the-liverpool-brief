@@ -10,7 +10,8 @@ import { SiteHeader } from "@/app/components/SiteHeader";
 import { LeagueCredit } from "@/app/components/LeagueCredit";
 import { SeasonMapBase } from "@/app/components/SeasonMapBase";
 import { socialMetadata } from "@/lib/social-metadata";
-import { people, trophies, places, matches } from "@/lib/content/explore";
+import { people, trophies, places } from "@/lib/content/explore";
+import { finderMatches } from "@/lib/content/finder";
 import { getResultArchive } from "@/lib/content/league";
 import { getLondonToday } from "@/lib/content/homepage";
 import { tools, explorePath, type Tool } from "@/lib/explore";
@@ -51,7 +52,7 @@ function Feature({ tool }: { tool: Tool }) {
         </Atlas>
       );
     case "finder":
-      return <Finder {...matches()} />;
+      return <Finder {...finderMatches()} />;
     case "lifetime":
       return <Lifetime seasons={getResultArchive().seasons} today={getLondonToday()} />;
     case "quiz":

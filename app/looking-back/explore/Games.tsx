@@ -1,13 +1,16 @@
 "use client";
 import { useState, useEffect, useMemo } from "react";
+import { competitionOptions, matchesCompetition } from "@/lib/finder-competition";
 import Link from "next/link";
 import { dateName, gamePath, summary, type SeasonGames } from "@/lib/league";
 import { emptyFilters, finderFilters, fold } from "@/lib/library-search";
-import type { matches } from "@/lib/content/explore";
+import type { finderMatches } from "@/lib/content/finder";
+import { ReturnToReading } from "@/app/components/ReturnToReading";
 function selectItems(values: string[]) {
   return [...new Set(values)].sort().map((v) => <option key={v}>{v}</option>);
 }
-export function Finder({ rows, reports }: ReturnType<typeof matches>) {
+export function Finder({ rows, reports, campaign }: ReturnType<typeof finderMatches>) {
+  const [restored, ready] = useState(false);
   const [q, set] = useState(emptyFilters);
   const [limit, more] = useState(25);
   const [back, setBack] = useState("");
@@ -32,6 +35,7 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
         if (value) previous.set(key, value);
       }
       setBack(previous.toString());
+      ready(true);
     }
     restore();
     window.addEventListener("popstate", restore);
@@ -66,20 +70,30 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
     (m, i) =>
       (!q.club || names[i].includes(opponent)) &&
       (!q.score || m.score.split(" ")[0] === q.score) &&
-      (!q.competition || q.competition === m.competition) &&
+      matchesCompetition(q.competition, m.competition) &&
       (!q.venue || q.venue === m.venue) &&
       (!q.from || m.date >= q.from) &&
       (!q.until || m.date <= q.until),
   );
   return (
     <>
+      {restored && <ReturnToReading />}
+      {campaign && (
+        <div className="finder-season">
+          <p>The {campaign.year} museum covers all {campaign.count} competitive matches, including individual legs and replays.</p>
+          <button type="button" onClick={() => {
+            update({ ...emptyFilters, from: campaign.from, until: campaign.until }, campaign.count);
+            requestAnimationFrame(() => document.getElementById("finder-count")?.focus());
+          }}>Browse {campaign.year} →</button>
+        </div>
+      )}
       {back && (
         <p>
           <a href={"/library/research?" + back}>← Back to site search</a>
         </p>
       )}
       <form className="filters" onSubmit={(e) => e.preventDefault()}>
-        <label>
+        <label className="finder-opponent">
           Opponent
           <input type="search" placeholder="e.g. Everton" {...field("club")} />
         </label>
@@ -99,11 +113,13 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
             <option value="N">Neutral</option>
           </select>
         </label>
-        <label>
+        <label className="finder-competition">
           Competition
           <select {...field("competition")}>
             <option value="">All competitions</option>
-            {selectItems(rows.map((m) => m.competition))}
+            {competitionOptions(rows.map((m) => m.competition)).map(label => (
+              <option key={label}>{label}</option>
+            ))}
           </select>
         </label>
         <label>
@@ -116,7 +132,7 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
         </label>
       </form>
       <div className="toolbar">
-        <strong role="status">
+        <strong id="finder-count" role="status" tabIndex={-1}>
           {q.until && q.from > q.until
             ? "Check the date range"
             : found.length + " " + (found.length === 1 ? "match" : "matches")}
@@ -125,7 +141,7 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
       </div>
       {!found.length && !(q.until && q.from > q.until) && (
         <p>
-          No matches in the league results or selected cup reports with these
+          No matches in the available records with these
           filters.{" "}
           {q.club && (
             <a href={"/library/research?q=" + encodeURIComponent(q.club)}>
@@ -137,14 +153,17 @@ export function Finder({ rows, reports }: ReturnType<typeof matches>) {
       {found.slice(0, limit).map((m) => (
         <div className="ledger" key={m.date}>
           <span>
-            {dateName(m.date)} · {m.reportCompetition ?? m.competition}
+            {dateName(m.date)} · {m.reportCompetition ?? m.museumStage ?? m.competition}
           </span>
-          <Link id={`match-${m.date}`} href={m.href}>
-            {m.reportCompetition && <small>Match Revisited · </small>}Liverpool {m.score} {m.alias || m.club}{" "}
+          <a data-reading-link="" id={`match-${m.date}`} href={m.href}>
+            {m.museumStage && <small>Museum · </small>}{m.reportCompetition && <small>Match Revisited · </small>}Liverpool {m.score} {m.alias || m.club}{" "}
             {m.venue && "(" + m.venue + ")"} →
-          </Link>
+          </a>
           {reports[m.date] && (
-            <Link href={reports[m.date].href}>{reports[m.date].kind} · {reports[m.date].title} →</Link>
+            <a data-reading-link="" id={`reading-${m.date}`} href={reports[m.date].href}>{reports[m.date].kind} · {reports[m.date].title} →</a>
+          )}
+          {m.museum && (
+            <a data-reading-link="" id={`museum-${m.date}`} href={m.museum} aria-label={`Museum match record, ${dateName(m.date)}, ${m.club}`}>Museum match record →</a>
           )}
         </div>
       ))}
